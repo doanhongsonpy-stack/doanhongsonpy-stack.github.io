@@ -34,7 +34,7 @@ DEFAULT_GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3-flash-preview")
 SUPPORTED_GEMINI_MODELS = ("gemini-3-flash-preview", "gemini-3.1-flash-lite-preview")
 
 GA4_MEASUREMENT_ID = os.environ.get("GA4_MEASUREMENT_ID", "")
-GOATCOUNTER_SITE = os.environ.get("GOATCOUNTER_SITE", "")
+GOATCOUNTER_SITE = os.environ.get("GOATCOUNTER_SITE", "").strip() or "son"
 
 TARGET_IMAGE_SIZE = (1200, 675)
 MAX_IMAGE_BYTES = 200 * 1024  # 200 KB
