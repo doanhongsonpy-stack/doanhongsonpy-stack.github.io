@@ -12,7 +12,7 @@
   const ga4Id =
     (window.CHD_ANALYTICS && window.CHD_ANALYTICS.ga4Id) ||
     (gaMeta && gaMeta.content) ||
-    "";
+    "G-F9DD0M0BTF";
   const goatSite =
     (window.CHD_ANALYTICS && window.CHD_ANALYTICS.goatcounterSite) ||
     (gcMeta && gcMeta.content) ||
