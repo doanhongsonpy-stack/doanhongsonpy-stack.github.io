@@ -249,7 +249,8 @@ async function inspectDom(page, viewportName, isMobile, baseOrigin, imageByteSiz
           pathname = rawSrc;
         }
 
-        if (!img.complete || img.naturalWidth === 0) {
+        const isVisible = img.getClientRects().length > 0 && window.getComputedStyle(img).display !== "none";
+        if (isVisible && (!img.complete || img.naturalWidth === 0)) {
           broken_images.push({
             src: rawSrc,
             resolved_src: resolvedSrc,
