@@ -1,0 +1,482 @@
+[
+  {
+    "id": "seo-dog-001",
+    "category": "pet",
+    "sub_category": "dogs",
+    "topic": "Best Washable Dog Paw Washers and Mudroom Mats for Rainy U.S. Seasons",
+    "target_keyword": "washable dog paw washer mudroom mat",
+    "query": "dog paws clean towel entryway floor",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "How often should you wash a mudroom dog mat during rainy months?",
+        "answer": "Shake out dried dirt daily and machine-wash microfiber runner mats once a week using fragrance-free detergent and cold water."
+      },
+      {
+        "question": "Are silicone cup paw washers safe for dogs with sensitive webbing?",
+        "answer": "Yes, soft silicone bristles gently loosen mud without scratching when you fill the cup with lukewarm water and pat paws dry afterward."
+      },
+      {
+        "question": "What water temperature is best for rinsing muddy dog paws?",
+        "answer": "Use lukewarm water rather than hot or ice-cold water to protect cracked paw pads and rinse away lawn de-icers or fertilizer."
+      }
+    ]
+  },
+  {
+    "id": "seo-dog-002",
+    "category": "pet",
+    "sub_category": "dogs",
+    "topic": "How to Stop Senior Dogs From Slipping on Hardwood and Tile Floors",
+    "target_keyword": "stop senior dog slipping hardwood floors",
+    "query": "senior golden retriever resting on hardwood floor rug",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "Do rug runners or dog socks work better on hardwood floors?",
+        "answer": "Low-pile non-slip rug runners along high-traffic hallways provide continuous traction 24/7, while grip socks help during short indoor potty trips."
+      },
+      {
+        "question": "Can overgrown paw fur make dogs slip on laminate and tile?",
+        "answer": "Yes. Trimming hair flush with the paw pads and keeping nails short so they do not click on the floor improves grip immediately."
+      },
+      {
+        "question": "Are peel-and-stick paw pads safe for senior dogs?",
+        "answer": "Breathable adhesive paw grips can help for a few days, but inspect between toes daily for moisture or skin irritation."
+      }
+    ]
+  },
+  {
+    "id": "seo-dog-003",
+    "category": "pet",
+    "sub_category": "dogs",
+    "topic": "Summer Asphalt Temperature Test: Protecting Dog Paws on U.S. Sidewalks",
+    "target_keyword": "dog paw protection hot asphalt temperature test",
+    "query": "dog walking on shaded suburban sidewalk morning",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "How hot does blacktop asphalt get when air temperature is 85°F?",
+        "answer": "Direct afternoon sunlight can heat black asphalt to 135°F or higher, which can blister unprotected dog paw pads in under a minute."
+      },
+      {
+        "question": "What is the seven-second hand test for dog walks?",
+        "answer": "Press the back of your hand against the pavement for seven seconds; if it feels too hot to hold comfortably, walk only on grass or wait until dusk."
+      },
+      {
+        "question": "Should dogs wear booties or paw balm in summer heat?",
+        "answer": "Breathable mesh-top dog boots block radiant heat better than wax balm alone, which mainly prevents dryness rather than burns."
+      }
+    ]
+  },
+  {
+    "id": "seo-dog-004",
+    "category": "pet",
+    "sub_category": "pet-alerts",
+    "topic": "Hidden Yard Toxins for Dogs: Mulch, Sago Palm, and Lawn Fertilizer Rules",
+    "target_keyword": "cocoa mulch dog toxicity lawn fertilizer wait time",
+    "query": "dog sniffing green backyard grass sunny",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "How long should dogs stay off freshly fertilized U.S. lawns?",
+        "answer": "Keep dogs off treated turf until granules are watered in and the grass has dried completely, typically 24 to 72 hours depending on the label."
+      },
+      {
+        "question": "Why is cocoa bean mulch dangerous for dogs?",
+        "answer": "Cocoa shell mulch contains theobromine and caffeine—the same toxic compounds found in chocolate—and attracts dogs with its sweet smell."
+      },
+      {
+        "question": "What yard mulch is safest around curious dogs?",
+        "answer": "Plain shredded cedar, cypress, or pine bark mulch without added dyes or cocoa shells is generally much safer for pet-friendly yards."
+      }
+    ]
+  },
+  {
+    "id": "seo-dog-005",
+    "category": "pet",
+    "sub_category": "dogs",
+    "topic": "Crate-Training & Separation Anxiety Setup for New Rescue Dogs in Apartments",
+    "target_keyword": "rescue dog apartment crate setup separation anxiety",
+    "query": "dog relaxing inside cozy apartment living room",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "Where should a dog crate be placed in a small apartment?",
+        "answer": "Place the crate in a quiet corner of the living room or bedroom away from drafty doors and direct heating vents so the dog feels included without overstimulation."
+      },
+      {
+        "question": "How big should a crate be for an adult rescue dog?",
+        "answer": "Your dog should be able to stand without ducking, turn around in a full circle, and lie stretched out comfortably on its side."
+      },
+      {
+        "question": "What safe chews can you leave inside a crate when stepping out?",
+        "answer": "Stick to durable rubber toys stuffed with frozen plain pumpkin or kibble, and remove rawhide or split antlers when unsupervised."
+      }
+    ]
+  },
+  {
+    "id": "seo-cat-001",
+    "category": "pet",
+    "sub_category": "cats",
+    "topic": "Stainless Steel vs. Ceramic vs. Plastic Cat Litter Boxes: Odor & Hygiene Guide",
+    "target_keyword": "stainless steel vs ceramic cat litter box odor",
+    "query": "clean indoor cat sitting bright room floor",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "Why do plastic litter boxes smell even after scrubbing?",
+        "answer": "Cat claws carve microscopic scratches into plastic that trap urine bacteria and ammonia odors over time."
+      },
+      {
+        "question": "How many litter boxes does a two-cat U.S. home need?",
+        "answer": "Follow the N+1 rule recommended by feline behaviorists: one box per cat plus one extra, totaling three boxes across separate areas."
+      },
+      {
+        "question": "Is a stainless steel litter box cold for indoor cats?",
+        "answer": "Maintaining 2 to 3 inches of soft clumping litter keeps paws insulated from the metal base while preventing stuck clumps."
+      }
+    ]
+  },
+  {
+    "id": "seo-cat-002",
+    "category": "pet",
+    "sub_category": "cats",
+    "topic": "Stopping Early-Morning Cat Meowing With Timed Feeders and Play Routines",
+    "target_keyword": "stop cat meowing at 5am timed feeder routine",
+    "query": "tabby cat stretching on sunny bedroom windowsill",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "Why do indoor cats wake owners around 5 a.m.?",
+        "answer": "Cats are crepuscular hunters naturally active at dawn, and waking up to feed them reinforces early-morning meowing."
+      },
+      {
+        "question": "Do automatic timed feeders reduce dawn wake-up calls?",
+        "answer": "Yes. Shifting the first small meal to an automatic dispenser breaks the association between your alarm or getting out of bed and food."
+      },
+      {
+        "question": "When is the best time to play with a cat before bedtime?",
+        "answer": "Run a 15-minute wand-toy session about 45 minutes before bed, followed immediately by their evening meal to trigger natural sleep."
+      }
+    ]
+  },
+  {
+    "id": "seo-cat-003",
+    "category": "pet",
+    "sub_category": "pet-alerts",
+    "topic": "12 Common U.S. Houseplants That Are Toxic to Cats (and Pet-Safe Swaps)",
+    "target_keyword": "common houseplants toxic to cats safe alternatives",
+    "query": "indoor cat beside green potted houseplant sunlit",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "Which common bouquet flower is most dangerous to cats?",
+        "answer": "True lilies (Lilium and Hemerocallis species) can cause rapid, life-threatening kidney failure in cats even from tiny amounts of pollen or vase water."
+      },
+      {
+        "question": "Are spider plants and parlor palms safe for cats?",
+        "answer": "Yes, ASPCA lists spider plants, parlor palms, Boston ferns, and calatheas as non-toxic to cats and dogs."
+      },
+      {
+        "question": "What should I do if my cat chews a pothos or philodendron leaf?",
+        "answer": "Rinse the mouth gently if tolerated and call your veterinarian or ASPCA Animal Poison Control if drooling, pawing, or swelling persists."
+      }
+    ]
+  },
+  {
+    "id": "seo-cat-004",
+    "category": "pet",
+    "sub_category": "cats",
+    "topic": "How to Keep Indoor Cats Off Kitchen Counters Without Harsh Punishments",
+    "target_keyword": "keep cat off kitchen counters humane training",
+    "query": "domestic shorthair cat sitting on cat tree near window",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "Why do yell-and-squirt-bottle methods fail on kitchen counters?",
+        "answer": "Spray bottles teach cats to fear you rather than avoid the counter, so they simply jump up when you leave the kitchen."
+      },
+      {
+        "question": "What is the best legal perch swap near a kitchen?",
+        "answer": "Place a tall cat tree or sturdy barstool with a washable mat right beside the kitchen entry so your cat can watch safely."
+      },
+      {
+        "question": "Do double-sided sticky mats protect countertops?",
+        "answer": "Temporarily placing pet-safe double-sided tape on baking sheets along counter edges deters jumping without leaving sticky residue on stone."
+      }
+    ]
+  },
+  {
+    "id": "seo-cat-005",
+    "category": "pet",
+    "sub_category": "cats",
+    "topic": "Vertical Cat Enrichment for Small Apartments: Shelves, Window Perches & Scratchers",
+    "target_keyword": "small apartment vertical cat enrichment perches",
+    "query": "cat lounging in window hammock sunlight apartment",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "How high should a sisal cat scratching post be?",
+        "answer": "Choose a sturdy post at least 30 to 36 inches tall so an adult cat can stretch its full spine without tipping the base."
+      },
+      {
+        "question": "Are suction-cup window perches safe for large cats?",
+        "answer": "Clean the glass and suction cups with rubbing alcohol before mounting, and check weight ratings (look for 35+ lb rated brackets)."
+      },
+      {
+        "question": "Why does vertical space lower tension in multi-cat homes?",
+        "answer": "Elevated shelves allow cats to pass each other without hallway standoffs and provide quiet resting zones above floor traffic."
+      }
+    ]
+  },
+  {
+    "id": "seo-clean-001",
+    "category": "home",
+    "sub_category": "home-cleaning",
+    "topic": "How Enzymatic Cleaners Eliminate Dog Urine Odor From Subfloors & Carpet Pads",
+    "target_keyword": "enzymatic cleaner dog urine odor carpet pad",
+    "query": "clean beige living room carpet natural light",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "Why does vinegar fail to stop repeat dog marking on carpets?",
+        "answer": "Vinegar masks surface smells briefly, but only bio-enzymatic cleaners break down uric acid crystals that dogs still detect."
+      },
+      {
+        "question": "How long should enzymatic cleaner sit on a urine spot?",
+        "answer": "Blot thoroughly first, saturate down to the pad level, cover with a damp towel, and let enzymes work for 12 to 24 hours before air-drying."
+      },
+      {
+        "question": "Should you use a hot steam cleaner on fresh pet stains?",
+        "answer": "Never apply high heat before enzyme treatment—steam can permanently bond protein stains into synthetic carpet fibers."
+      }
+    ]
+  },
+  {
+    "id": "seo-clean-002",
+    "category": "home",
+    "sub_category": "home-cleaning",
+    "topic": "HEPA Air Purifier Sizing & Filter Maintenance for Shedding Dogs and Cats",
+    "target_keyword": "hepa air purifier sizing pet dander maintenance",
+    "query": "bright living room air purifier sofa plant",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "What CADR rating do you need for pet dander in a living room?",
+        "answer": "Look for a Clean Air Delivery Rate (CADR) roughly two-thirds of your room's square footage so the unit achieves 4 to 5 air changes per hour."
+      },
+      {
+        "question": "How often should you vacuum a purifier's pre-filter in a pet home?",
+        "answer": "Vacuum the washable mesh pre-filter every two weeks so trapped dog and cat fur does not choke airflow into the True HEPA cartridge."
+      },
+      {
+        "question": "Are ozone-generating air ionizers safe around pets?",
+        "answer": "Avoid ozone generators and disable optional ionizer switches; stick to mechanical True HEPA plus activated carbon pellets."
+      }
+    ]
+  },
+  {
+    "id": "seo-clean-003",
+    "category": "home",
+    "sub_category": "home-cleaning",
+    "topic": "Washing Machine Pet-Hair Trap Guide: Protecting Drain Pumps From Fur Clogs",
+    "target_keyword": "prevent pet hair clogging washing machine drain",
+    "query": "clean front load washing machine laundry room",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "Why should you put pet blankets in the dryer before washing?",
+        "answer": "A 10-minute no-heat air-fluff cycle shakes loose hair into the dryer lint screen before water turns fur into heavy clumps in the washer."
+      },
+      {
+        "question": "Where is the lint trap on a front-load washing machine?",
+        "answer": "Most U.S. front-load washers hide a coin-trap filter behind a small access door near the bottom-left or bottom-right front corner."
+      },
+      {
+        "question": "Can silicone laundry fur catchers replace brushing?",
+        "answer": "Reusable silicone discs help lift loose hair during the wash, but wiping the rubber door gasket afterward is still essential."
+      }
+    ]
+  },
+  {
+    "id": "seo-clean-004",
+    "category": "home",
+    "sub_category": "home-cleaning",
+    "topic": "Essential Oils & Floor Cleaners to Avoid Around Dogs and Cats (ASPCA Checklist)",
+    "target_keyword": "pet safe floor cleaner essential oils toxic cats",
+    "query": "mopping clean hardwood floor sunlit living room",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "Why are pine, tea tree, and phenolic cleaners risky for cats?",
+        "answer": "Cats lack key liver glucuronidation enzymes needed to clear phenols and concentrated essential oils absorbed through paws or grooming."
+      },
+      {
+        "question": "Is diluted white vinegar safe on sealed hardwood floors?",
+        "answer": "Use vinegar sparingly—acid can dull polyurethane finishes over time; a pH-neutral plant-based floor cleaner rinsed lightly is safer."
+      },
+      {
+        "question": "How long should pets stay off freshly mopped floors?",
+        "answer": "Keep dogs and cats in another room until the floor is 100% dry to the touch so they do not lick damp residue off their paws."
+      }
+    ]
+  },
+  {
+    "id": "seo-clean-005",
+    "category": "home",
+    "sub_category": "home-cleaning",
+    "topic": "Removing Skunk and Wet-Dog Smells From Upholstery Without Harsh Fragrances",
+    "target_keyword": "remove wet dog smell from couch upholstery",
+    "query": "cozy fabric sofa throw pillows bright living room",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "Does baking soda sprinkled on a sofa actually remove dog odor?",
+        "answer": "Dry baking soda absorbs surface moisture and light odor when left for 30 minutes and vacuumed thoroughly, though washable covers work faster."
+      },
+      {
+        "question": "What cleaning code tags matter on U.S. upholstery?",
+        "answer": "Check the cushion tag: 'W' allows water-based cleaners, 'S' requires solvent cleaners only, and 'X' means vacuum-only."
+      },
+      {
+        "question": "How do you prevent wet-dog smell after rainy walks?",
+        "answer": "Keep two microfiber dog robes by the door and blot paws, belly, and ears before your dog jumps onto living-room furniture."
+      }
+    ]
+  },
+  {
+    "id": "seo-home-001",
+    "category": "home",
+    "sub_category": "kitchen",
+    "topic": "Refrigerator Coil & Door Gasket Cleaning Checklist to Cut U.S. Energy Bills",
+    "target_keyword": "clean refrigerator coils gasket pet hair checklist",
+    "query": "modern clean stainless steel refrigerator kitchen",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "How often should pet owners vacuum refrigerator condenser coils?",
+        "answer": "Vacuum coils every 3 to 6 months in shedding-pet households, because fur mats insulate the condenser and force the compressor to run hot."
+      },
+      {
+        "question": "What is the dollar-bill test for fridge door seals?",
+        "answer": "Close the door on a dollar bill; if it slides out without resistance, clean the rubber gasket with mild soap or replace the worn seal."
+      },
+      {
+        "question": "Should you unplug the fridge before brushing condenser coils?",
+        "answer": "Yes—unplug the unit or flip the breaker first so the condenser fan blade cannot spin against your brush."
+      }
+    ]
+  },
+  {
+    "id": "seo-home-002",
+    "category": "home",
+    "sub_category": "kitchen",
+    "topic": "Dishwasher Filter & Spray Arm Deep Clean: Fixing Cloudy Glasses and Musty Odors",
+    "target_keyword": "dishwasher filter cleaning cloudy glasses odor",
+    "query": "clean open kitchen dishwasher dishes modern",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "Do U.S. dishwashers have a manual filter you need to clean?",
+        "answer": "Yes—most modern dishwashers made after 2010 use a twist-out cylindrical mesh filter at the bottom of the tub that needs monthly rinsing."
+      },
+      {
+        "question": "Can you put vinegar and baking soda in the dishwasher at the same time?",
+        "answer": "Run them in separate cycles: place a cup of white vinegar upright on the top rack for a hot wash, then run a short rinse with baking soda if odors linger."
+      },
+      {
+        "question": "Why do pet bowls come out smelling fishy from the dishwasher?",
+        "answer": "Oily fish-based pet foods leave film inside the filter trap; rinse pet bowls in the sink first and clean the mesh filter weekly."
+      }
+    ]
+  },
+  {
+    "id": "seo-home-003",
+    "category": "home",
+    "sub_category": "home-cleaning",
+    "topic": "MERV 11 vs. MERV 13 HVAC Filters for Homes With Dogs, Cats, and Seasonal Allergies",
+    "target_keyword": "merv 11 vs merv 13 filter pet hair hvac",
+    "query": "clean modern living room sunlit air vent",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "How often should pet owners change a 1-inch HVAC furnace filter?",
+        "answer": "Check monthly and replace every 30 to 45 days in multi-pet homes—waiting 90 days can restrict blower airflow and freeze A/C coils."
+      },
+      {
+        "question": "Can a MERV 13 filter strain an older U.S. HVAC blower?",
+        "answer": "Some older 1-inch systems experience higher static pressure with MERV 13; MERV 11 often balances dander capture and airflow safely."
+      },
+      {
+        "question": "Does fiberglass blue spun-glass filter trap pet dander?",
+        "answer": "No—cheap MERV 1–4 fiberglass filters catch large hair clumps only and let fine dander pass straight onto the evaporator coil."
+      }
+    ]
+  },
+  {
+    "id": "seo-home-004",
+    "category": "home",
+    "sub_category": "kitchen",
+    "topic": "Garbage Disposal & Kitchen Sink Drain Maintenance Without Caustic Drain Openers",
+    "target_keyword": "clean smelly garbage disposal safely baking soda",
+    "query": "clean stainless steel kitchen sink faucet",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "Why should you avoid pouring chemical drain cleaners into a garbage disposal?",
+        "answer": "Caustic lye formulas can corrode rubber splash guards, metal seals, and PVC traps—and splash dangerously if you later run the disposal."
+      },
+      {
+        "question": "Does grinding ice cubes clean a garbage disposal?",
+        "answer": "A handful of ice cubes with coarse kosher salt helps knock off sticky food film from the chamber walls, followed by cold running water."
+      },
+      {
+        "question": "What foods should never go down a U.S. kitchen disposal?",
+        "answer": "Keep cooking grease, coffee grounds, eggshells, fibrous celery strings, and starchy potato peels out of the drain."
+      }
+    ]
+  },
+  {
+    "id": "seo-home-005",
+    "category": "home",
+    "sub_category": "home-cleaning",
+    "topic": "Dryer Vent Fire-Safety & Lint-Trap Cleaning Schedule for Pet Households",
+    "target_keyword": "dryer vent cleaning schedule pet hair fire safety",
+    "query": "neat laundry room dryer clean towels",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "Why do pet-friendly homes accumulate dryer lint faster?",
+        "answer": "Shedding dog and cat hair slips past fabric weaves and mats together with cotton lint inside exhaust ducts and behind the lint screen housing."
+      },
+      {
+        "question": "What are signs your exterior dryer vent duct is blocked?",
+        "answer": "Clothes take more than one cycle to dry, the laundry room feels unusually humid, or the outside exhaust flap barely opens while running."
+      },
+      {
+        "question": "How often should rigid metal dryer ducts be brushed out?",
+        "answer": "Clean the lint screen before every load, vacuum the lint housing monthly, and brush the full exhaust duct at least once a year."
+      }
+    ]
+  }
+]

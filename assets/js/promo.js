@@ -9,32 +9,31 @@
       .replace(/"/g, "&quot;");
   }
 
-  function buildUtmUrl(baseUrl, campaign, placement) {
+  function buildUtmUrl(baseUrl, category) {
+    var safeCat = category === "home" ? "home" : "pet";
     try {
-      const url = new URL(baseUrl);
+      var url = new URL(baseUrl);
       url.searchParams.set("utm_source", "cozyhomedispatch");
-      url.searchParams.set("utm_medium", placement || "wirecutter_pick");
-      url.searchParams.set("utm_campaign", campaign || "daily_pick");
+      url.searchParams.set("utm_medium", "article");
+      url.searchParams.set("utm_campaign", safeCat);
       return url.toString();
     } catch (_) {
-      const sep = baseUrl.includes("?") ? "&" : "?";
+      var sep = String(baseUrl || "").indexOf("?") !== -1 ? "&" : "?";
       return (
         baseUrl +
         sep +
-        "utm_source=cozyhomedispatch&utm_medium=" +
-        encodeURIComponent(placement || "wirecutter_pick") +
-        "&utm_campaign=" +
-        encodeURIComponent(campaign || "daily_pick")
+        "utm_source=cozyhomedispatch&utm_medium=article&utm_campaign=" +
+        encodeURIComponent(safeCat)
       );
     }
   }
 
-  function pickProduct(items) {
+  function pickProduct(items, category) {
     if (!Array.isArray(items) || items.length === 0) return null;
-    const key = "chd_promo_idx";
-    let idx = 0;
+    var key = "chd_promo_idx_" + (category === "home" ? "home" : "pet");
+    var idx = 0;
     try {
-      const stored = parseInt(sessionStorage.getItem(key) || "0", 10);
+      var stored = parseInt(sessionStorage.getItem(key) || "0", 10);
       idx = Number.isNaN(stored) ? 0 : stored % items.length;
       sessionStorage.setItem(key, String((idx + 1) % items.length));
     } catch (_) {
@@ -45,12 +44,12 @@
 
   function renderWirecutterCard(container, product, category, placement) {
     if (!container || !product) return;
-    const catLabel = category === "pet" ? "Pet Care" : "Home & Kitchen";
-    const targetUrl = buildUtmUrl(
-      product.url,
-      product.utm_campaign || category + "_pick",
-      placement
-    );
+    var catLabel = category === "home" ? "Home Care" : "Pet Care";
+    var targetUrl = buildUtmUrl(product.url, category);
+    var promoId = escapeHtml(product.id);
+    var safeUrl = escapeHtml(targetUrl);
+    var safeTitle = escapeHtml(product.title);
+    var safeImg = product.image ? escapeHtml(product.image) : "";
 
     if (placement === "mobile_sticky") {
       try {
@@ -61,26 +60,39 @@
       } catch (_) {}
 
       container.innerHTML =
+        (safeImg
+          ? '<a href="' +
+            safeUrl +
+            '" target="_blank" rel="noopener sponsored" data-promo-id="' +
+            promoId +
+            '">' +
+            '<img class="sticky-thumb" src="' +
+            safeImg +
+            '" alt="' +
+            safeTitle +
+            '" loading="lazy" decoding="async">' +
+            "</a>"
+          : "") +
         '<div style="min-width:0;flex:1;overflow:hidden;">' +
         '<div class="wc-eyebrow" style="font-size:0.65rem;">Editor&#39;s Pick &bull; ' +
         catLabel +
         "</div>" +
         '<div style="font-size:0.86rem;font-weight:700;color:#1E2A38;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' +
-        escapeHtml(product.title) +
+        safeTitle +
         (product.price ? " (" + escapeHtml(product.price) + ")" : "") +
         "</div>" +
         "</div>" +
         '<a class="promo-cta" href="' +
-        escapeHtml(targetUrl) +
-        '" target="_blank" rel="sponsored noopener" data-promo-id="' +
-        escapeHtml(product.id) +
+        safeUrl +
+        '" target="_blank" rel="noopener sponsored" data-promo-id="' +
+        promoId +
         '">' +
         escapeHtml(product.cta || "View Pick") +
         "</a>" +
         '<button type="button" class="sticky-close" aria-label="Dismiss recommendation">&times;</button>';
 
       document.body.classList.add("has-sticky-bar");
-      const closeBtn = container.querySelector(".sticky-close");
+      var closeBtn = container.querySelector(".sticky-close");
       if (closeBtn) {
         closeBtn.addEventListener("click", function () {
           container.style.display = "none";
@@ -93,48 +105,83 @@
       return;
     }
 
+    var mediaHtml = safeImg
+      ? '<a class="wc-media" href="' +
+        safeUrl +
+        '" target="_blank" rel="noopener sponsored" data-promo-id="' +
+        promoId +
+        '">' +
+        '<img src="' +
+        safeImg +
+        '" alt="' +
+        safeTitle +
+        '" loading="lazy" decoding="async">' +
+        "</a>"
+      : "";
+
+    var priceHtml = product.price
+      ? '<span class="wc-price-group"><span class="wc-price">' +
+        escapeHtml(product.price) +
+        "</span>" +
+        (product.compare_at_price
+          ? '<span class="wc-compare">' +
+            escapeHtml(product.compare_at_price) +
+            "</span>"
+          : "") +
+        "</span>"
+      : "";
+
     container.innerHTML =
       '<div class="wirecutter-card">' +
       '<div class="wc-header">' +
       '<span class="wc-eyebrow">Editor&#39;s Pick &bull; ' +
       catLabel +
       "</span>" +
-      '<span class="wc-badge">Tested</span>' +
+      '<span class="wc-badge">Meovant</span>' +
       "</div>" +
+      mediaHtml +
       '<h3 class="wc-title">' +
-      escapeHtml(product.title) +
+      '<a href="' +
+      safeUrl +
+      '" target="_blank" rel="noopener sponsored" data-promo-id="' +
+      promoId +
+      '">' +
+      safeTitle +
+      "</a>" +
       "</h3>" +
       '<p class="wc-desc">' +
       escapeHtml(product.description) +
       "</p>" +
       '<div class="wc-footer">' +
-      (product.price
-        ? '<span class="wc-price">' + escapeHtml(product.price) + "</span>"
-        : "") +
+      priceHtml +
       '<a class="promo-cta" href="' +
-      escapeHtml(targetUrl) +
-      '" target="_blank" rel="sponsored noopener" data-promo-id="' +
-      escapeHtml(product.id) +
+      safeUrl +
+      '" target="_blank" rel="noopener sponsored" data-promo-id="' +
+      promoId +
       '">' +
-      escapeHtml(product.cta || "Check Price") +
+      escapeHtml(product.cta || "Shop at Meovant") +
       "</a>" +
       "</div>" +
       "</div>";
   }
 
   async function initPromo() {
-    const rawCat =
+    var rawCat =
       (document.body && document.body.getAttribute("data-category")) || "pet";
-    const category = rawCat === "home" ? "home" : "pet";
+    var category = rawCat === "home" ? "home" : "pet";
+    var fallbackCategory = category === "home" ? "pet" : "home";
 
     try {
-      const resp = await fetch("/data/products.json", { cache: "no-store" });
+      var resp = await fetch("/data/products.json", { cache: "no-store" });
       if (!resp.ok) return;
-      const catalog = await resp.json();
-      const pool =
+      var catalog = await resp.json();
+      var pool =
         (catalog && Array.isArray(catalog[category]) && catalog[category]) ||
         [];
-      const product = pickProduct(pool);
+      if (pool.length === 0 && catalog && Array.isArray(catalog[fallbackCategory])) {
+        pool = catalog[fallbackCategory];
+      }
+      var product = pickProduct(pool, category);
       if (!product) return;
 
       renderWirecutterCard(

@@ -1,60 +1,95 @@
 {
+  "store": "https://meovant.com",
   "pet": [
     {
-      "id": "pet-airtight-bin",
-      "title": "Airtight Pet Food Storage Bin (30 lb)",
-      "description": "Keeps kibble crisp, blocks pantry pests, and locks out curious noses with a silicone-gasket latch.",
-      "price": "$29.99",
-      "cta": "Shop Pet Storage",
-      "url": "https://shop.cozyhomedispatch.com/collections/pet-feeding",
-      "utm_campaign": "pet_food_storage"
+      "id": "meovant-m6",
+      "category": "pet",
+      "title": "Meovant M6 Enclosed Automatic Self-Cleaning Litter Box",
+      "description": "Enclosed self-cleaning litter box with sealed odor control and hands-free waste drawer for multi-cat homes.",
+      "price": "$229.99",
+      "compare_at_price": "$299.99",
+      "image": "https://cdn.shopify.com/s/files/1/0797/1838/3670/files/1-1_9a5cf07a-ac6e-4a23-b1ee-fc949924fe53.jpg?v=1796109426",
+      "cta": "Shop at Meovant",
+      "url": "https://meovant.com/products/meovant-m6-enclosed-automatic-self-cleaning-litter-box"
     },
     {
-      "id": "pet-fur-roller",
-      "title": "Reusable Couch & Bedding Pet Hair Roller",
-      "description": "Self-cleaning electrostatic brush lifts embedded dog and cat fur from upholstery without sticky tape refills.",
-      "price": "$18.50",
-      "cta": "Shop Fur Removal",
-      "url": "https://shop.cozyhomedispatch.com/collections/pet-grooming",
-      "utm_campaign": "pet_hair_roller"
+      "id": "meovant-m4",
+      "category": "pet",
+      "title": "Meovant M4 Enclosed Automatic Self-Cleaning Litter Box",
+      "description": "Whisper-quiet enclosed automatic litter box that cycles waste into a leak-proof bin after every visit.",
+      "price": "$219.00",
+      "compare_at_price": "$299.99",
+      "image": "https://cdn.shopify.com/s/files/1/0797/1838/3670/files/2-2_26889151-6e68-426b-8c25-73cb26211136.jpg?v=1796113813",
+      "cta": "Shop at Meovant",
+      "url": "https://meovant.com/products/meovant-m4-enclosed-automatic-self-cleaning-litter-box"
     },
     {
-      "id": "pet-stainless-fountain",
-      "title": "Whisper-Quiet Stainless Steel Cat Fountain",
-      "description": "304-grade stainless basin with triple carbon filtration encourages daily hydration for indoor cats.",
-      "price": "$34.00",
-      "cta": "View Cat Fountain",
-      "url": "https://shop.cozyhomedispatch.com/collections/cat-hydration",
-      "utm_campaign": "cat_hydration"
+      "id": "meovant-m2",
+      "category": "pet",
+      "title": "Meovant M2 Enclosed Automatic Self-Cleaning Litter Box",
+      "description": "Compact enclosed automatic litter box built for low-tracking, low-odor indoor cat care.",
+      "price": "$199.99",
+      "compare_at_price": "$249.99",
+      "image": "https://cdn.shopify.com/s/files/1/0797/1838/3670/files/1-2_c33403c5-e0bf-4cfc-9eaf-c1cd1cbeece2.jpg?v=1796106363",
+      "cta": "Shop at Meovant",
+      "url": "https://meovant.com/products/meovant-m2-enclosed-automatic-self-cleaning-litter-box"
+    },
+    {
+      "id": "cumrige-e3",
+      "category": "pet",
+      "title": "Cumrige E3 Open-Top Automatic Self-Cleaning Litter Box",
+      "description": "Spacious open-top self-cleaning litter box designed for larger cats and stress-free daily transitions.",
+      "price": "$169.99",
+      "compare_at_price": "$259.99",
+      "image": "https://cdn.shopify.com/s/files/1/0797/1838/3670/files/https_3A_2F_2Fcdn.shopify.com_2Fs_2Ffiles_2F1_2F0659_2F3150_2F9850_2Ffiles_2Fb5e66a43-4d5e-4231-91cb-2f810bd11ed1.jpg?v=1795957819",
+      "cta": "Shop at Meovant",
+      "url": "https://meovant.com/products/cumrige-e3-open-top-automatic-self-cleaning-litter-box"
+    },
+    {
+      "id": "meovant-e2",
+      "category": "pet",
+      "title": "Meovant E2 Open-Top Automatic Self-Cleaning Litter Box",
+      "description": "Accessible open-top automatic litter box with safety sensors for effortless everyday scooping.",
+      "price": "$94.99",
+      "compare_at_price": "$169.99",
+      "image": "https://cdn.shopify.com/s/files/1/0797/1838/3670/files/Cumrige_E2_final_2.png?v=1796112039",
+      "cta": "Shop at Meovant",
+      "url": "https://meovant.com/products/meovant-e2-open-top-automatic-self-cleaning-litter-box"
     }
   ],
   "home": [
     {
-      "id": "home-enzyme-cleaner",
-      "title": "Plant-Derived Enzyme Odor & Stain Spray",
-      "description": "Breaks down organic messes on rugs, mattresses, and sealed hardwood without harsh chlorine fumes.",
-      "price": "$16.95",
-      "cta": "Shop Safe Cleaners",
-      "url": "https://shop.cozyhomedispatch.com/collections/home-cleaning",
-      "utm_campaign": "enzyme_cleaner"
+      "id": "meovant-litter-liners",
+      "category": "home",
+      "title": "Meovant Stretchable Cat Litter Liners (3 Rolls / 60 Bags)",
+      "description": "Tear-resistant drawstring waste bags that seal in household odors without artificial fragrance.",
+      "price": "$24.99",
+      "compare_at_price": "$32.99",
+      "image": "https://cdn.shopify.com/s/files/1/0797/1838/3670/files/image_2_d3be3fc6-4b80-4c1b-907a-232b6a2f723d.jpg?v=1796125660",
+      "cta": "Shop Home Care",
+      "url": "https://meovant.com/products/meovant-stretchable-cat-litter-liners-3-rolls-pack-designed-for-meovant-litter-boxes"
     },
     {
-      "id": "home-sink-caddy",
-      "title": "Quick-Dry Diatomite Kitchen Sink Caddy",
-      "description": "Absorbs sponge and soap drips in seconds so kitchen counters stay dry and mildew-free.",
-      "price": "$22.00",
-      "cta": "Organize Your Sink",
-      "url": "https://shop.cozyhomedispatch.com/collections/kitchen-organization",
-      "utm_campaign": "kitchen_caddy"
+      "id": "meovant-m2-m4-bundle",
+      "category": "home",
+      "title": "Waterproof Litter Mat & Drawstring Liners Bundle (M2/M4)",
+      "description": "Waterproof floor-protecting mats paired with leak-proof waste liners to keep floors clean and dry.",
+      "price": "$49.99",
+      "compare_at_price": "$57.98",
+      "image": "https://cdn.shopify.com/s/files/1/0797/1838/3670/files/5a7047e1-63db-48ce-8d58-09e2ac7002ed.png?v=1796117341",
+      "cta": "Shop Home Care",
+      "url": "https://meovant.com/products/cat-litter-pads-and-liners-for-meovant-m2-m4-waterproof-mats-drawstring-waste-bags-bundle"
     },
     {
-      "id": "home-hepa-filter",
-      "title": "True HEPA H13 Compact Room Air Purifier",
-      "description": "Captures pet dander, cooking smoke, and fine household dust in bedrooms up to 350 sq ft.",
-      "price": "$69.00",
-      "cta": "Shop Air Care",
-      "url": "https://shop.cozyhomedispatch.com/collections/air-quality",
-      "utm_campaign": "hepa_purifier"
+      "id": "meovant-e3-accessory-kit",
+      "category": "home",
+      "title": "Meovant E3 Waterproof Floor Pad & Stretchable Liners Kit",
+      "description": "Shields hardwood and tile from spills while making daily household waste cleanup quick and hygienic.",
+      "price": "$49.99",
+      "compare_at_price": "$57.98",
+      "image": "https://cdn.shopify.com/s/files/1/0797/1838/3670/files/f01f74e0-9c90-4fad-89b9-5f0d313bb8cd.png?v=1796115190",
+      "cta": "Shop Home Care",
+      "url": "https://meovant.com/products/meovant-e3-accessory-kit-waterproof-litter-pad-stretchable-litter-liners"
     }
   ]
 }

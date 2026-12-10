@@ -1,4 +1,4 @@
-"""Backfill clean editorial images (stock + Vision audit or FLUX.1-schnell AI) for existing articles."""
+"""Backfill clean real photographs for existing articles; never generates Editorial Graphic cards."""
 
 from __future__ import annotations
 
@@ -10,7 +10,7 @@ from typing import Any, Dict, List
 
 from config import ARTICLES_JSON, BASE_DIR
 from gemini_client import GeminiClient
-from media_engine import fetch_and_prepare_image
+from media_engine import fetch_and_prepare_image, queue_pending_image_request
 
 
 def _needs_backfill(article: Dict[str, Any], mode: str) -> bool:
@@ -31,7 +31,6 @@ def _needs_backfill(article: Dict[str, Any], mode: str) -> bool:
     if not img_path.exists():
         return True
 
-    # Small local fallback cards are typically < 15KB
     if img_path.stat().st_size < 15 * 1024:
         return True
 
@@ -47,11 +46,14 @@ def backfill_images(mode: str = "fallback_only", limit: int = 10) -> int:
     gemini = GeminiClient()
 
     updated = 0
+    queued = 0
+    processed = 0
     for art in articles:
-        if updated >= limit:
+        if processed >= limit:
             break
         if not _needs_backfill(art, mode):
             continue
+        processed += 1
 
         title = art.get("title") or "Cozy Home Story"
         category = art.get("category") if art.get("category") in ("pet", "home") else "pet"
@@ -60,7 +62,7 @@ def backfill_images(mode: str = "fallback_only", limit: int = 10) -> int:
         ).hexdigest()[:6]
         query = art.get("image_query") or title
 
-        print(f"[backfill_clean_images] Refreshing ({updated + 1}/{limit}): {art.get('id')} — {title}")
+        print(f"[backfill_clean_images] Refreshing ({processed}/{limit}): {art.get('id')} — {title}")
         img_local, credit_html = fetch_and_prepare_image(
             query=query,
             title=title,
@@ -68,6 +70,13 @@ def backfill_images(mode: str = "fallback_only", limit: int = 10) -> int:
             slug_hash=hash6,
             gemini=gemini,
         )
+        if not img_local or not credit_html:
+            print(f"[backfill_clean_images] No clean stock photo passed QC for {art.get('id')}; queuing pending request.")
+            art["hash6"] = hash6
+            queue_pending_image_request(dict(art), [query, title], reason="backfill_no_clean_stock")
+            queued += 1
+            continue
+
         art["image_local"] = img_local
         art["media_credit_html"] = credit_html
         art["hash6"] = hash6
@@ -76,12 +85,14 @@ def backfill_images(mode: str = "fallback_only", limit: int = 10) -> int:
     if updated > 0:
         ARTICLES_JSON.write_text(json.dumps(articles, indent=2, ensure_ascii=False), encoding="utf-8")
 
-    print(f"[backfill_clean_images] Completed. Updated {updated} article image(s) (mode={mode}).")
+    print(
+        f"[backfill_clean_images] Completed. Updated {updated} article(s), queued {queued} pending request(s) (mode={mode})."
+    )
     return updated
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Backfill clean images for Cozy Home Dispatch articles.")
+    parser = argparse.ArgumentParser(description="Backfill clean real photos for Cozy Home Dispatch articles.")
     parser.add_argument(
         "--mode",
         choices=("fallback_only", "all"),
@@ -92,7 +103,7 @@ def main() -> None:
         "--limit",
         type=int,
         default=int(os.environ.get("BACKFILL_LIMIT", "10")),
-        help="Maximum number of articles to refresh in one run.",
+        help="Maximum number of articles to check in one run.",
     )
     args = parser.parse_args()
     backfill_images(mode=args.mode, limit=max(1, args.limit))

@@ -22,7 +22,6 @@ from config import (
     NEWS_JSON,
     SITE_URL,
 )
-from media_engine import create_fallback_editorial_image
 
 GOOGLE_FONTS_HTML = """  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -72,6 +71,11 @@ TOPIC_PAGES: List[Dict[str, str]] = [
 ]
 
 TOPIC_MAP = {t["slug"]: t for t in TOPIC_PAGES}
+
+VETERINARY_DISCLAIMER_TEXT = (
+    "This content is for informational purposes only and is not a substitute for "
+    "professional veterinary advice."
+)
 
 
 def _slugify(text: str) -> str:
@@ -250,6 +254,59 @@ def _render_article_page(item: Dict[str, Any]) -> str:
 
     body_with_inline = _inject_mid_article_promo(item["body_html"])
 
+    raw_faqs = item.get("faqs") if isinstance(item.get("faqs"), list) else []
+    faqs: List[Dict[str, str]] = []
+    for entry in raw_faqs:
+        if not isinstance(entry, dict):
+            continue
+        q = str(entry.get("question", "")).strip()
+        a = str(entry.get("answer", "")).strip()
+        if q and a:
+            faqs.append({"question": q, "answer": a})
+        if len(faqs) >= 4:
+            break
+
+    faq_ld_tag = ""
+    faq_section_html = ""
+    if faqs:
+        faq_ld = json.dumps(
+            {
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": f["question"],
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": f["answer"],
+                        },
+                    }
+                    for f in faqs
+                ],
+            },
+            ensure_ascii=False,
+        )
+        faq_ld_tag = f'\n  <script type="application/ld+json">{faq_ld}</script>'
+        faq_items_html = "".join(
+            f'<details class="faq-item"><summary>{html.escape(f["question"])}</summary>'
+            f'<p>{html.escape(f["answer"])}</p></details>'
+            for f in faqs
+        )
+        faq_section_html = f"""<section class="faq-box" aria-label="Frequently Asked Questions">
+        <h2 class="faq-heading">Frequently Asked Questions</h2>
+        {faq_items_html}
+      </section>"""
+
+    is_pet_article = category == "pet" or sub_cat in ("dogs", "cats", "pet-alerts")
+    vet_disclaimer_html = ""
+    if is_pet_article:
+        vet_disclaimer_html = (
+            '<aside class="vet-disclaimer" role="note" aria-label="Veterinary Disclaimer">'
+            f"<strong>Veterinary Disclaimer:</strong> {html.escape(VETERINARY_DISCLAIMER_TEXT)}"
+            "</aside>"
+        )
+
     news_ld = json.dumps(
         {
             "@context": "https://schema.org",
@@ -314,7 +371,7 @@ def _render_article_page(item: Dict[str, Any]) -> str:
   <link rel="stylesheet" href="/assets/css/style.css">
 {_analytics_meta()}
   <script type="application/ld+json">{news_ld}</script>
-  <script type="application/ld+json">{breadcrumb_ld}</script>
+  <script type="application/ld+json">{breadcrumb_ld}</script>{faq_ld_tag}
 </head>
 <body data-category="{html.escape(category)}">
   {_header_html(sub_cat)}
@@ -341,6 +398,10 @@ def _render_article_page(item: Dict[str, Any]) -> str:
       <div class="article-content">
         {body_with_inline}
       </div>
+
+      {faq_section_html}
+
+      {vet_disclaimer_html}
 
       <aside class="source-box" aria-label="Source citation">
         <strong>Original Source &amp; Reference:</strong>
@@ -597,11 +658,13 @@ def build_all() -> int:
 
         img_local = art.get("image_local") or ""
         img_disk = BASE_DIR / img_local.lstrip("/") if img_local else None
+        credit_lower = (art.get("media_credit_html") or "").lower()
         if not img_local or not img_disk or not img_disk.exists():
-            img_local = create_fallback_editorial_image(art["title"], art.get("category", "pet"), hash6)
-            art["image_local"] = img_local
-            if not art.get("media_credit_html"):
-                art["media_credit_html"] = f"Editorial Graphic — {BRAND_NAME}"
+            print(f"[build_seo] Skipping {art.get('id')} — missing local image ({img_local}).")
+            continue
+        if "editorial graphic" in credit_lower or "editorial illustration" in credit_lower:
+            print(f"[build_seo] Skipping {art.get('id')} — Editorial Graphic is disallowed.")
+            continue
 
         art["slug"] = slug
         art["hash6"] = hash6

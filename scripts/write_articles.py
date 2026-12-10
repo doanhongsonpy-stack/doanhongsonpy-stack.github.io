@@ -10,7 +10,7 @@ from typing import Any, Dict, List
 from config import ARTICLES_JSON, BRAND_NAME
 from editorial_guard import audit_article
 from gemini_client import GeminiClient
-from media_engine import fetch_and_prepare_image
+from media_engine import fetch_and_prepare_image, queue_pending_image_request
 
 EDITORIAL_PERSONAS: List[Dict[str, str]] = [
     {
@@ -108,9 +108,10 @@ Return strictly JSON:
                 continue
 
             slug = _slugify(new_title)
-            short_hash = hashlib.sha256(f"{slug}-{item['id']}".encode("utf-8")).hexdigest()[:6]
+            short_hash = hashlib.sha256(f"{item['id']}|{slug}".encode("utf-8")).hexdigest()[:6]
+            img_query = (draft.get("image_query") or new_title).strip()
             img_local, credit_html = fetch_and_prepare_image(
-                draft.get("image_query") or new_title,
+                img_query,
                 new_title,
                 category,
                 short_hash,
@@ -119,13 +120,26 @@ Return strictly JSON:
 
             item["title"] = new_title
             item["slug"] = slug
+            item["hash6"] = short_hash
             item["persona"] = persona["name"]
             item["excerpt"] = draft.get("excerpt", "").strip()[:220]
             item["body_html"] = body_html
-            item["image_local"] = img_local
             item["image_alt"] = draft.get("image_alt", new_title).strip()
-            item["media_credit_html"] = credit_html
+            item["image_query"] = img_query
             item["word_count"] = metrics["word_count"]
+
+            if not img_local or not credit_html:
+                item["status"] = "pending_image"
+                queue_pending_image_request(
+                    dict(item),
+                    [img_query, new_title],
+                    reason="no_clean_stock_passed_vision_qc",
+                )
+                print(f"[write_articles] Queued {item['id']} into draft_articles.json / image_requests.json (no real photo passed QC).")
+                continue
+
+            item["image_local"] = img_local
+            item["media_credit_html"] = credit_html
             item["status"] = "published"
             published_count += 1
         except Exception as exc:

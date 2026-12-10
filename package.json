@@ -1,0 +1,13 @@
+{
+  "name": "cozy-home-dispatch-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "audit:visual": "node scripts/headless_visual_audit.mjs",
+    "audit:visual:local": "node scripts/headless_visual_audit.mjs --local"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^26.1.0"
+  }
+}

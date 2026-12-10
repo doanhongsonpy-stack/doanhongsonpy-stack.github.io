@@ -8,10 +8,10 @@ import re
 from datetime import datetime, timezone
 from typing import Any, Dict, List
 
-from config import ARTICLES_JSON, BRAND_NAME, SITE_URL
+from config import ARTICLES_JSON, BRAND_NAME, SEO_BACKLOG_JSON, SITE_URL
 from editorial_guard import audit_article
 from gemini_client import GeminiClient
-from media_engine import fetch_and_prepare_image
+from media_engine import fetch_and_prepare_image, queue_pending_image_request
 
 EVERGREEN_TOPICS: List[Dict[str, str]] = [
     {
@@ -71,13 +71,40 @@ def publish_daily_evergreen() -> bool:
         print("[publish_niche_seo] No Gemini API keys configured; skipping evergreen generation.")
         return False
 
-    day_idx = datetime.now(timezone.utc).timetuple().tm_yday
-    topic_meta = EVERGREEN_TOPICS[day_idx % len(EVERGREEN_TOPICS)]
+    backlog: List[Dict[str, Any]] = []
+    selected_backlog_idx: int | None = None
+    if SEO_BACKLOG_JSON.exists():
+        try:
+            loaded_backlog = json.loads(SEO_BACKLOG_JSON.read_text(encoding="utf-8"))
+            if isinstance(loaded_backlog, list):
+                backlog = loaded_backlog
+                for idx, entry in enumerate(backlog):
+                    if isinstance(entry, dict) and entry.get("status", "pending") == "pending":
+                        selected_backlog_idx = idx
+                        break
+        except Exception:
+            backlog = []
+
+    if selected_backlog_idx is not None:
+        topic_meta = backlog[selected_backlog_idx]
+    else:
+        day_idx = datetime.now(timezone.utc).timetuple().tm_yday
+        topic_meta = EVERGREEN_TOPICS[day_idx % len(EVERGREEN_TOPICS)]
+
     category = topic_meta["category"]
+    sub_category = topic_meta.get("sub_category", "")
+    target_keyword = topic_meta.get("target_keyword", "")
+    seed_faqs = topic_meta.get("faqs") if isinstance(topic_meta.get("faqs"), list) else []
+    faq_guidance = (
+        f"Seed FAQ questions to answer concisely: {json.dumps([f.get('question') for f in seed_faqs], ensure_ascii=False)}"
+        if seed_faqs
+        else "Include 3-4 practical U.S. reader FAQ question-and-answer pairs."
+    )
 
     prompt = f"""You are Senior Evergreen Editor at "{BRAND_NAME}" ({SITE_URL}), a U.S. Pets & Home lifestyle publication.
 Topic: {topic_meta['topic']}
 Category: {category}
+Target Long-Tail Keyword: {target_keyword or topic_meta['topic']}
 
 Write a deeply practical, original evergreen checklist guide strictly between 800 and 1,050 words.
 Requirements:
@@ -85,12 +112,17 @@ Requirements:
 - Grounded, practical checklist style for American households with pets and chores—no fluff, no robotic transitions.
 - NEVER use AI clichés ("in today's fast-paced world", "delve into", "tapestry", "game-changer", "unlock the secrets", "in conclusion", "look no further").
 - Structure body_html with 4-5 clear <h2> headings, bulleted checklists (<ul><li><strong>...</strong> ...</li></ul>), and a short maintenance schedule.
+- {faq_guidance}
 
 Return strictly JSON:
 {{
   "title": "SEO-friendly U.S. headline (55-82 chars)",
   "excerpt": "Compelling 1-2 sentence meta summary (130-165 chars)",
+  "takeaways": ["Concise takeaway 1", "Concise takeaway 2", "Concise takeaway 3"],
   "body_html": "<p>...</p><h2>...</h2>...",
+  "faqs": [
+    {{"question": "Specific U.S. homeowner/pet-owner question?", "answer": "Direct 1-3 sentence practical answer."}}
+  ],
   "image_alt": "Descriptive alt text for cover photo"
 }}"""
 
@@ -106,37 +138,69 @@ Return strictly JSON:
         return False
 
     slug = _slugify(title)
-    item_id = f"evergreen-{today_str}-{category}"
-    short_hash = hashlib.sha256(f"{slug}-{item_id}".encode("utf-8")).hexdigest()[:6]
+    item_id = f"evergreen-{today_str}-{topic_meta.get('id', category)}"
+    short_hash = hashlib.sha256(f"{item_id}|{slug}".encode("utf-8")).hexdigest()[:6]
     img_local, credit_html = fetch_and_prepare_image(
         topic_meta["query"], title, category, short_hash, gemini=gemini
     )
 
-    articles.insert(
-        0,
-        {
-            "id": item_id,
-            "title": title,
-            "slug": slug,
-            "category": category,
-            "persona": f"{BRAND_NAME} Evergreen Desk",
-            "status": "published",
-            "is_evergreen": True,
-            "excerpt": draft.get("excerpt", "").strip()[:220],
-            "body_html": body_html,
-            "source_name": f"{BRAND_NAME} Editorial Standards",
-            "source_url": f"{SITE_URL}/editorial-policy.html",
-            "published_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-            "image_local": img_local,
-            "image_alt": draft.get("image_alt", title).strip(),
-            "media_credit_html": credit_html,
-            "word_count": metrics["word_count"],
-        },
-    )
+    draft_faqs = [
+        {"question": str(f.get("question", "")).strip(), "answer": str(f.get("answer", "")).strip()}
+        for f in (draft.get("faqs") or [])
+        if isinstance(f, dict) and str(f.get("question", "")).strip() and str(f.get("answer", "")).strip()
+    ][:4]
+    final_faqs = draft_faqs or seed_faqs[:4]
+
+    published_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    article_record: Dict[str, Any] = {
+        "id": item_id,
+        "title": title,
+        "slug": slug,
+        "hash6": short_hash,
+        "category": category,
+        "persona": f"{BRAND_NAME} Evergreen Desk",
+        "status": "published",
+        "is_evergreen": True,
+        "excerpt": draft.get("excerpt", "").strip()[:220],
+        "body_html": body_html,
+        "source_name": f"{BRAND_NAME} Editorial Standards",
+        "source_url": f"{SITE_URL}/editorial-policy.html",
+        "published_at": published_at,
+        "image_local": img_local or "",
+        "image_alt": draft.get("image_alt", title).strip(),
+        "image_query": topic_meta["query"],
+        "media_credit_html": credit_html or "",
+        "word_count": metrics["word_count"],
+    }
+    if sub_category:
+        article_record["sub_category"] = sub_category
+    if target_keyword:
+        article_record["target_keyword"] = target_keyword
+    if isinstance(draft.get("takeaways"), list) and draft["takeaways"]:
+        article_record["takeaways"] = [str(x).strip() for x in draft["takeaways"][:4] if str(x).strip()]
+    if final_faqs:
+        article_record["faqs"] = final_faqs
+
+    if not img_local or not credit_html:
+        queue_pending_image_request(
+            article_record,
+            [topic_meta["query"], title],
+            reason="no_clean_stock_passed_vision_qc",
+        )
+        print(f"[publish_niche_seo] Queued evergreen draft {item_id} into Pending Queue (no clean stock photo).")
+        return False
+
+    articles.insert(0, article_record)
 
     ARTICLES_JSON.write_text(
         json.dumps(articles, indent=2, ensure_ascii=False), encoding="utf-8"
     )
+    if selected_backlog_idx is not None:
+        backlog[selected_backlog_idx]["status"] = "published"
+        backlog[selected_backlog_idx]["published_at"] = published_at
+        SEO_BACKLOG_JSON.write_text(
+            json.dumps(backlog, indent=2, ensure_ascii=False), encoding="utf-8"
+        )
     print(f"[publish_niche_seo] Published evergreen guide ({metrics['word_count']} words): {title}")
     return True
 
