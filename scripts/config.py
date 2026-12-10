@@ -26,8 +26,8 @@ USED_MEDIA_JSON = DATA_DIR / "used_media_urls.json"
 UNSPLASH_RATE_JSON = DATA_DIR / "unsplash_rate.json"
 PRODUCTS_JSON = DATA_DIR / "products.json"
 
-DEFAULT_GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
-SUPPORTED_GEMINI_MODELS = ("gemini-2.5-flash", "gemini-3-flash-preview")
+DEFAULT_GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3-flash-preview")
+SUPPORTED_GEMINI_MODELS = ("gemini-3-flash-preview", "gemini-3.1-flash-lite-preview")
 
 GA4_MEASUREMENT_ID = os.environ.get("GA4_MEASUREMENT_ID", "")
 GOATCOUNTER_SITE = os.environ.get("GOATCOUNTER_SITE", "")

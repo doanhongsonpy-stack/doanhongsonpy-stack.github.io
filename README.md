@@ -26,7 +26,7 @@ Automated 0-server US Pets & Home/Household digital publication powered by GitHu
 | `OPENVERSE_API_TOKEN` | Secret | Optional | Higher rate limit for Openverse CC0/PDM/BY/BY-SA |
 | `HF_TOKEN` | Secret | Optional (Recommended) | Hugging Face `black-forest-labs/FLUX.1-schnell` AI editorial photo fallback |
 | `GA4_MEASUREMENT_ID` / `GOATCOUNTER_SITE` | Secret | Optional | Web analytics injection |
-| `GEMINI_MODEL` | Variable | Optional | Defaults to `gemini-2.5-flash` |
+| `GEMINI_MODEL` | Variable | Optional | Defaults to `gemini-3-flash-preview` |
 | `STORE_URL` | Variable | Optional | Defaults to `https://shop.cozyhomedispatch.com` |
 
 ## Schedule (`cron-job.org` 2-hour trigger)
