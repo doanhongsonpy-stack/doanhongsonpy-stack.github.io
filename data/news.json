@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-10T20:18:00Z",
-  "count": 17,
+  "generated_at": "2026-12-10T22:17:40Z",
+  "count": 20,
   "articles": [
+    {
+      "id": "rss-397c31b2",
+      "title": "5 Practical Year-End Home Audits to Streamline Your Pet-Friendly Space",
+      "excerpt": "Move beyond digital recaps and use these realistic household maintenance audits to reset your home, organize pet supplies, and clear the clutter before the new year.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/5-practical-year-end-home-audits-to-streamline-your-pet-friendly-space-dd1ada.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/dd1ada.jpg",
+      "published_at": "2026-12-10T22:17:40Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-7bfe7587",
+      "title": "Global Crop Resilience: What African Groundnut Research Means for Your Garden",
+      "excerpt": "New climate data on indigenous African crops offers vital lessons for U.S. pet owners looking to diversify their home gardens with safe, resilient native plants.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/global-crop-resilience-what-african-groundnut-research-means-for-your-ga-082fdb.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/082fdb.jpg",
+      "published_at": "2026-12-10T22:17:08Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-7ff464e9",
+      "title": "Amazon Super Saturday Sales: Smart Kitchen Upgrades for the Holidays",
+      "excerpt": "Maximize your year-end budget with Amazon's newly announced Super Saturday and Sunday sales, focusing on pantry organization and high-efficiency kitchen appliances.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/amazon-super-saturday-sales-smart-kitchen-upgrades-for-the-holidays-9e89e0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9e89e0.jpg",
+      "published_at": "2026-12-10T22:16:38Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-330a99b8",
       "title": "A Rescue Dog’s Driveway Vigil: Understanding Canine Grief and Routine",
