@@ -30,7 +30,7 @@ Automated 0-server US Pets & Home/Household digital publication powered by GitHu
 | `STORE_URL` | Variable | Optional | Defaults to `https://shop.cozyhomedispatch.com` |
 
 ## Schedule (`cron-job.org` 2-hour trigger)
-`update-news.yml` exposes `workflow_dispatch` for reliable 2-hour triggering from `cron-job.org`, alongside a backup GitHub Actions schedule (`15 */2 * * *`).
+`update-news.yml` exposes `workflow_dispatch` only (no duplicate GitHub Actions `schedule:`) and is triggered every 2 hours (`15 */2 * * *` UTC) via `cron-job.org`.
 
 ## Local Test
 ```bash
