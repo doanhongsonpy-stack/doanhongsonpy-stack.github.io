@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-10T19:40:03Z",
-  "count": 11,
+  "generated_at": "2026-12-10T19:52:59Z",
+  "count": 14,
   "articles": [
+    {
+      "id": "rss-cafcdc0c",
+      "title": "Protecting Ancient Oaks: Bringing the Spirit of Old-Growth Forests Home",
+      "excerpt": "Learn how the preservation of Lithuania’s rare old-growth oaks inspires sustainable, pet-safe wood care and eco-friendly household habits for American families.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-ancient-oaks-bringing-the-spirit-of-old-growth-forests-home-e00f0c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e00f0c.jpg",
+      "published_at": "2026-12-10T19:52:59Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-f988dfc0",
+      "title": "Holiday Wildlife Gifts: Keeping Your Backyard and Pets Safe This Season",
+      "excerpt": "Support local wildlife this winter with safe gifting practices that protect both migratory birds and your household pets from common seasonal hazards.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/holiday-wildlife-gifts-keeping-your-backyard-and-pets-safe-this-season-d0ba57.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d0ba57.jpg",
+      "published_at": "2026-12-10T19:51:10Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-455dc617",
+      "title": "Managing Rising Household Costs: Smart Kitchen Strategies for Memphis Residents",
+      "excerpt": "As living expenses climb in Memphis, local households can offset rising costs by optimizing pantry systems and adopting high-efficiency kitchen habits.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/managing-rising-household-costs-smart-kitchen-strategies-for-memphis-res-251989.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/251989.jpg",
+      "published_at": "2026-12-10T19:50:10Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "hot-2a-2026-12-10-winter-pet-safety",
       "title": "Winter De-Icer & Holiday Food Alert: Protecting U.S. Dogs and Cats in December",
