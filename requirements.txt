@@ -4,3 +4,6 @@ beautifulsoup4>=4.12.0
 python-dotenv>=1.0.0
 lxml>=5.0.0
 feedparser>=6.0.11
+google-analytics-data>=0.18.0
+google-auth>=2.29.0
+google-api-python-client>=2.140.0

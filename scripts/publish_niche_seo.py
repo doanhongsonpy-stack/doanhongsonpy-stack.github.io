@@ -78,10 +78,13 @@ def publish_daily_evergreen() -> bool:
             loaded_backlog = json.loads(SEO_BACKLOG_JSON.read_text(encoding="utf-8"))
             if isinstance(loaded_backlog, list):
                 backlog = loaded_backlog
+                best_score = -1.0
                 for idx, entry in enumerate(backlog):
                     if isinstance(entry, dict) and entry.get("status", "pending") == "pending":
-                        selected_backlog_idx = idx
-                        break
+                        score = float(entry.get("priority_score", 0.0))
+                        if selected_backlog_idx is None or score > best_score:
+                            best_score = score
+                            selected_backlog_idx = idx
         except Exception:
             backlog = []
 
@@ -94,6 +97,12 @@ def publish_daily_evergreen() -> bool:
     category = topic_meta["category"]
     sub_category = topic_meta.get("sub_category", "")
     target_keyword = topic_meta.get("target_keyword", "")
+    secondary_kws = topic_meta.get("gsc_secondary_keywords") or []
+    secondary_guidance = (
+        f"\nSecondary GSC keywords to weave in naturally: {', '.join(secondary_kws[:5])}"
+        if secondary_kws
+        else ""
+    )
     seed_faqs = topic_meta.get("faqs") if isinstance(topic_meta.get("faqs"), list) else []
     faq_guidance = (
         f"Seed FAQ questions to answer concisely: {json.dumps([f.get('question') for f in seed_faqs], ensure_ascii=False)}"
@@ -104,7 +113,7 @@ def publish_daily_evergreen() -> bool:
     prompt = f"""You are Senior Evergreen Editor at "{BRAND_NAME}" ({SITE_URL}), a U.S. Pets & Home lifestyle publication.
 Topic: {topic_meta['topic']}
 Category: {category}
-Target Long-Tail Keyword: {target_keyword or topic_meta['topic']}
+Target Long-Tail Keyword: {target_keyword or topic_meta['topic']}{secondary_guidance}
 
 Write a deeply practical, original evergreen checklist guide strictly between 800 and 1,050 words.
 Requirements:
