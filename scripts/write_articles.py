@@ -1,11 +1,13 @@
-"""Rewrite queued RSS items into original US English articles across 5 editorial personas."""
+"""Rewrite queued RSS items into original US English articles across 5 editorial personas
+with >=60% Core / <=40% Extended pacing and even pet/home alternation."""
 
 from __future__ import annotations
 
 import hashlib
 import json
 import re
-from typing import Any, Dict, List
+from datetime import datetime, timedelta, timezone
+from typing import Any, Dict, List, Optional, Set, Tuple
 
 from config import ARTICLES_JSON, BRAND_NAME
 from editorial_guard import audit_article
@@ -41,11 +43,102 @@ def _slugify(text: str) -> str:
     return s[:72].strip("-") or "cozy-home-story"
 
 
-def _pick_persona(category: str, index: int) -> Dict[str, str]:
-    pet_pool = EDITORIAL_PERSONAS[:3]
+def _parse_iso(ts: str) -> datetime:
+    try:
+        dt = datetime.fromisoformat((ts or "").replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc)
+    except Exception:
+        return datetime.fromtimestamp(0, tz=timezone.utc)
+
+
+def _pick_persona(category: str, sub_category: str, index: int) -> Dict[str, str]:
+    if category == "pet" or sub_category == "wildlife":
+        if sub_category in ("pet-alerts", "wildlife"):
+            return EDITORIAL_PERSONAS[0]
+        if sub_category == "cats":
+            return EDITORIAL_PERSONAS[2]
+        if sub_category == "dogs":
+            return EDITORIAL_PERSONAS[1]
+        pet_pool = EDITORIAL_PERSONAS[:3]
+        return pet_pool[index % len(pet_pool)]
+
+    if sub_category == "kitchen":
+        return EDITORIAL_PERSONAS[4]
+    if sub_category in ("home-cleaning", "eco", "lifestyle"):
+        return EDITORIAL_PERSONAS[3] if index % 2 == 0 else EDITORIAL_PERSONAS[4]
     home_pool = EDITORIAL_PERSONAS[3:]
-    pool = pet_pool if category == "pet" else home_pool
-    return pool[index % len(pool)]
+    return home_pool[index % len(home_pool)]
+
+
+def _compute_recent_balance(
+    articles: List[Dict[str, Any]],
+) -> Tuple[int, int, int, int, str]:
+    """Return (core_count, ext_count, pet_count, home_count, last_category)."""
+    published = [a for a in articles if a.get("status") == "published"]
+    if not published:
+        return 0, 0, 0, 0, ""
+
+    published_sorted = sorted(
+        published, key=lambda x: _parse_iso(x.get("published_at", "")), reverse=True
+    )
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=24)
+    recent_24h = [a for a in published_sorted if _parse_iso(a.get("published_at", "")) >= cutoff]
+    window = recent_24h if len(recent_24h) >= 12 else published_sorted[:12]
+
+    core_count = sum(1 for a in window if (a.get("tier") or "core") == "core")
+    ext_count = sum(1 for a in window if (a.get("tier") or "core") == "extended")
+    pet_count = sum(1 for a in window if a.get("category", "pet") == "pet")
+    home_count = sum(1 for a in window if a.get("category", "pet") == "home")
+    last_category = published_sorted[0].get("category", "")
+    return core_count, ext_count, pet_count, home_count, last_category
+
+
+def _select_next_queued_item(
+    articles: List[Dict[str, Any]],
+    tried_ids: Set[str],
+) -> Optional[Tuple[int, Dict[str, Any]]]:
+    """Select next queued item enforcing >=60% Core / <=40% Extended and pet/home alternation."""
+    candidates: List[Tuple[int, Dict[str, Any]]] = [
+        (i, a)
+        for i, a in enumerate(articles)
+        if a.get("status") == "queued" and a.get("id") not in tried_ids
+    ]
+    if not candidates:
+        return None
+
+    core_cnt, ext_cnt, pet_cnt, home_cnt, last_cat = _compute_recent_balance(articles)
+    total = core_cnt + ext_cnt
+    allow_extended = ((ext_cnt + 1) / max(1, total + 1)) <= 0.40
+    prefer_core = total == 0 or (core_cnt / max(1, total)) < 0.65
+
+    if last_cat == "pet":
+        preferred_cat = "home"
+    elif last_cat == "home":
+        preferred_cat = "pet"
+    else:
+        preferred_cat = "pet" if pet_cnt <= home_cnt else "home"
+
+    has_core = any((a.get("tier") or "core") == "core" for _, a in candidates)
+
+    def _score(pair: Tuple[int, Dict[str, Any]]) -> Tuple[int, int, int, datetime]:
+        _, item = pair
+        tier = (item.get("tier") or "core").lower()
+        cat = item.get("category", "pet")
+
+        if not allow_extended and has_core:
+            tier_ok = 1 if tier == "core" else 0
+        else:
+            tier_ok = 1
+
+        tier_pref = 1 if (prefer_core and tier == "core") or (not prefer_core and tier == "extended") else 0
+        cat_pref = 1 if cat == preferred_cat else 0
+        pub_dt = _parse_iso(item.get("published_at", ""))
+        return (tier_ok, cat_pref, tier_pref, pub_dt)
+
+    best_idx, best_item = max(candidates, key=_score)
+    return best_idx, best_item
 
 
 def rewrite_queued_articles(max_per_run: int = 3) -> int:
@@ -60,21 +153,31 @@ def rewrite_queued_articles(max_per_run: int = 3) -> int:
         return 0
 
     published_count = 0
-    for idx, item in enumerate(articles):
-        if item.get("status") != "queued":
-            continue
+    tried_ids: Set[str] = set()
+    max_attempts = max_per_run + 3
+
+    for attempt in range(max_attempts):
         if published_count >= max_per_run:
             break
 
+        picked = _select_next_queued_item(articles, tried_ids)
+        if not picked:
+            break
+
+        idx, item = picked
+        tried_ids.add(item.get("id", f"idx-{idx}"))
+
         category = item.get("category", "pet")
-        persona = _pick_persona(category, idx)
+        sub_category = item.get("sub_category", "")
+        tier = item.get("tier") or "core"
+        persona = _pick_persona(category, sub_category, idx + attempt)
         raw_title = item.get("raw_title") or item.get("title", "")
         raw_summary = item.get("raw_summary") or item.get("excerpt", "")
         source_name = item.get("source_name", "US Consumer Advisory")
 
         prompt = f"""You are writing for "{BRAND_NAME}", a trusted U.S. lifestyle publication for pet parents and households.
 Assigned Editorial Desk: {persona['name']} ({persona['tone']}).
-Category: {category}
+Category: {category} (Channel: {sub_category or category}, Tier: {tier})
 Source Headline: {raw_title}
 Source Notes: {raw_summary}
 Source Organization: {source_name}
@@ -122,6 +225,9 @@ Return strictly JSON:
             item["slug"] = slug
             item["hash6"] = short_hash
             item["persona"] = persona["name"]
+            item["tier"] = tier
+            if sub_category:
+                item["sub_category"] = sub_category
             item["excerpt"] = draft.get("excerpt", "").strip()[:220]
             item["body_html"] = body_html
             item["image_alt"] = draft.get("image_alt", new_title).strip()
@@ -141,6 +247,7 @@ Return strictly JSON:
             item["image_local"] = img_local
             item["media_credit_html"] = credit_html
             item["status"] = "published"
+            item["published_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
             published_count += 1
         except Exception as exc:
             print(f"[write_articles] Failed item {item.get('id')}: {exc}")

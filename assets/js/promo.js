@@ -165,10 +165,44 @@
       "</div>";
   }
 
+  function resolvePromoBucket(rawCat, rawSubCat) {
+    var sub = String(rawSubCat || "").trim().toLowerCase();
+    var cat = String(rawCat || "").trim().toLowerCase();
+
+    if (
+      sub === "pet" ||
+      sub === "wildlife" ||
+      sub === "dogs" ||
+      sub === "cats" ||
+      sub === "pet-alerts" ||
+      cat === "pet" ||
+      cat === "wildlife"
+    ) {
+      return "pet";
+    }
+
+    if (
+      sub === "home" ||
+      sub === "eco" ||
+      sub === "lifestyle" ||
+      sub === "home-cleaning" ||
+      sub === "kitchen" ||
+      cat === "home" ||
+      cat === "eco" ||
+      cat === "lifestyle"
+    ) {
+      return "home";
+    }
+
+    return "pet";
+  }
+
   async function initPromo() {
     var rawCat =
-      (document.body && document.body.getAttribute("data-category")) || "pet";
-    var category = rawCat === "home" ? "home" : "pet";
+      (document.body && document.body.getAttribute("data-category")) || "";
+    var rawSubCat =
+      (document.body && document.body.getAttribute("data-sub-category")) || "";
+    var category = resolvePromoBucket(rawCat, rawSubCat);
     var fallbackCategory = category === "home" ? "pet" : "home";
 
     try {

@@ -72,6 +72,35 @@ TOPIC_PAGES: List[Dict[str, str]] = [
 
 TOPIC_MAP = {t["slug"]: t for t in TOPIC_PAGES}
 
+EXTENDED_SUB_MAP: Dict[str, Dict[str, str]] = {
+    "wildlife": {
+        "slug": "wildlife",
+        "path": "/pet-alerts.html",
+        "label": "Wildlife & Rescue",
+        "category": "pet",
+    },
+    "eco": {
+        "slug": "eco",
+        "path": "/home-cleaning.html",
+        "label": "Eco & Green Living",
+        "category": "home",
+    },
+    "lifestyle": {
+        "slug": "lifestyle",
+        "path": "/home-cleaning.html",
+        "label": "Home & Lifestyle",
+        "category": "home",
+    },
+}
+
+
+def _topic_meta_for(sub_cat: str) -> Dict[str, str]:
+    if sub_cat in TOPIC_MAP:
+        return TOPIC_MAP[sub_cat]
+    if sub_cat in EXTENDED_SUB_MAP:
+        return EXTENDED_SUB_MAP[sub_cat]
+    return TOPIC_PAGES[0]
+
 VETERINARY_DISCLAIMER_TEXT = (
     "This content is for informational purposes only and is not a substitute for "
     "professional veterinary advice."
@@ -100,17 +129,23 @@ def _parse_dt(iso_str: str) -> datetime:
 
 def _infer_sub_category(art: Dict[str, Any]) -> str:
     explicit = (art.get("sub_category") or "").strip().lower()
-    if explicit in TOPIC_MAP:
+    if explicit in TOPIC_MAP or explicit in EXTENDED_SUB_MAP:
         return explicit
 
     text = f"{art.get('title', '')} {art.get('excerpt', '')}".lower()
     cat = art.get("category", "pet")
     if cat == "pet":
+        if any(k in text for k in ("wildlife", "conservation", "endangered", "shelter rescue")):
+            return "wildlife"
         if any(k in text for k in ("recall", "fda", "toxin", "poison", "alert", "warning")):
             return "pet-alerts"
         if any(k in text for k in ("cat", "cats", "kitten", "feline", "litter")):
             return "cats"
         return "dogs"
+    if any(k in text for k in ("zero waste", "sustainable", "eco-friendly", "non-toxic", "green living")):
+        return "eco"
+    if any(k in text for k in ("electric bill", "cost of living", "household budget", "homeowners")):
+        return "lifestyle"
     if any(k in text for k in ("kitchen", "fridge", "pantry", "counter", "dishwasher", "oven", "sink")):
         return "kitchen"
     return "home-cleaning"
@@ -235,7 +270,7 @@ def _render_article_page(item: Dict[str, Any]) -> str:
     excerpt = item.get("excerpt", "")
     category = item.get("category", "pet")
     sub_cat = item.get("sub_category") or _infer_sub_category(item)
-    topic_meta = TOPIC_MAP.get(sub_cat, TOPIC_PAGES[0])
+    topic_meta = _topic_meta_for(sub_cat)
     canonical_url = item["url"]
     img_url = f"{SITE_URL}{item['image_local']}"
     dt = _parse_dt(item.get("published_at", ""))
@@ -298,7 +333,7 @@ def _render_article_page(item: Dict[str, Any]) -> str:
         {faq_items_html}
       </section>"""
 
-    is_pet_article = category == "pet" or sub_cat in ("dogs", "cats", "pet-alerts")
+    is_pet_article = category == "pet" or sub_cat in ("dogs", "cats", "pet-alerts", "wildlife")
     vet_disclaimer_html = ""
     if is_pet_article:
         vet_disclaimer_html = (
@@ -373,8 +408,8 @@ def _render_article_page(item: Dict[str, Any]) -> str:
   <script type="application/ld+json">{news_ld}</script>
   <script type="application/ld+json">{breadcrumb_ld}</script>{faq_ld_tag}
 </head>
-<body data-category="{html.escape(category)}">
-  {_header_html(sub_cat)}
+<body data-category="{html.escape(category)}" data-sub-category="{html.escape(sub_cat)}">
+  {_header_html(sub_cat if sub_cat in TOPIC_MAP else ("pet-alerts" if sub_cat == "wildlife" else "home-cleaning"))}
 
   <main id="main-content" class="container article-layout">
     <article class="article-main">
@@ -429,7 +464,7 @@ def _render_article_page(item: Dict[str, Any]) -> str:
 
 def _render_card_html(it: Dict[str, Any]) -> str:
     sub_cat = it.get("sub_category") or _infer_sub_category(it)
-    topic_label = TOPIC_MAP.get(sub_cat, TOPIC_PAGES[0])["label"]
+    topic_label = _topic_meta_for(sub_cat)["label"]
     dt = _parse_dt(it.get("published_at", ""))
     return f"""<article class="article-card">
   <a href="{html.escape(it['rel_url'])}">
@@ -460,7 +495,7 @@ def _render_listing_page(
         lead = items[0]
         grid_items = items[1:] if len(items) > 1 else items
         lead_sub = lead.get("sub_category") or _infer_sub_category(lead)
-        lead_topic = TOPIC_MAP.get(lead_sub, TOPIC_PAGES[0])["label"]
+        lead_topic = _topic_meta_for(lead_sub)["label"]
         lead_dt = _parse_dt(lead.get("published_at", ""))
         hero_html = f"""<article class="hero-feature">
   <a class="hero-media" href="{html.escape(lead['rel_url'])}">
@@ -696,7 +731,12 @@ def build_all() -> int:
 
     # 5 Topic Pages (Home & Cleaning, Kitchen, Dogs, Cats, Pet Alerts)
     for tp in TOPIC_PAGES:
-        sub_items = [a for a in published if a.get("sub_category") == tp["slug"]]
+        sub_items = [
+            a for a in published
+            if a.get("sub_category") == tp["slug"]
+            or (tp["slug"] == "pet-alerts" and a.get("sub_category") == "wildlife")
+            or (tp["slug"] == "home-cleaning" and a.get("sub_category") in ("eco", "lifestyle"))
+        ]
         if not sub_items:
             sub_items = [a for a in published if a.get("category") == tp["category"]]
         (BASE_DIR / tp["path"].lstrip("/")).write_text(
@@ -757,6 +797,7 @@ def build_all() -> int:
                 "excerpt": it.get("excerpt", ""),
                 "category": it.get("category", "pet"),
                 "sub_category": it.get("sub_category", ""),
+                "tier": it.get("tier", "core"),
                 "url": it["url"],
                 "image_url": f"{SITE_URL}{it['image_local']}",
                 "published_at": it.get("published_at", ""),
