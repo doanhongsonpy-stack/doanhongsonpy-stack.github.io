@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-10T19:52:59Z",
-  "count": 14,
+  "generated_at": "2026-12-10T20:18:00Z",
+  "count": 17,
   "articles": [
+    {
+      "id": "rss-330a99b8",
+      "title": "A Rescue Dog’s Driveway Vigil: Understanding Canine Grief and Routine",
+      "excerpt": "When a beloved owner passes, dogs like Sadie often maintain their daily rituals. Learn how to support a grieving pet through consistency and comfort.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/a-rescue-dog-s-driveway-vigil-understanding-canine-grief-and-routine-5005bb.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/5005bb.jpg",
+      "published_at": "2026-12-10T20:18:00Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-2344fe9f",
+      "title": "Smart Pantry Systems: Cutting Household Costs Amid Economic Shifts",
+      "excerpt": "With economic concerns rising across the U.S., mastering kitchen efficiency and pantry longevity is the most effective way to protect your household budget.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/smart-pantry-systems-cutting-household-costs-amid-economic-shifts-bc5ea4.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/bc5ea4.jpg",
+      "published_at": "2026-12-10T20:17:33Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-93dfe2b3",
+      "title": "Exotic Snake Sighting in Africa Prompts Global Pet Safety Reminders",
+      "excerpt": "A rare Asian flying snake discovery in Cameroon highlights the risks of non-native species and the importance of secure enclosures for household exotic pets.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/exotic-snake-sighting-in-africa-prompts-global-pet-safety-reminders-f25834.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/f25834.jpg",
+      "published_at": "2026-12-10T20:16:39Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-cafcdc0c",
       "title": "Protecting Ancient Oaks: Bringing the Spirit of Old-Growth Forests Home",
