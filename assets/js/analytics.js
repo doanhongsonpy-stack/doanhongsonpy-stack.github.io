@@ -1,10 +1,14 @@
 (function () {
   "use strict";
 
-  // Configure IDs in window.CHD_ANALYTICS or meta tags if desired
+  const gtmMeta = document.querySelector('meta[name="gtm-id"]');
   const gaMeta = document.querySelector('meta[name="ga4-id"]');
   const gcMeta = document.querySelector('meta[name="goatcounter-site"]');
 
+  const gtmId =
+    (window.CHD_ANALYTICS && window.CHD_ANALYTICS.gtmId) ||
+    (gtmMeta && gtmMeta.content) ||
+    "GTM-5L9VWGKR";
   const ga4Id =
     (window.CHD_ANALYTICS && window.CHD_ANALYTICS.ga4Id) ||
     (gaMeta && gaMeta.content) ||
@@ -14,6 +18,25 @@
     (gcMeta && gcMeta.content) ||
     "";
 
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () {
+    window.dataLayer.push(arguments);
+  };
+
+  if (gtmId) {
+    window.dataLayer.push({
+      "gtm.start": new Date().getTime(),
+      event: "gtm.js"
+    });
+    window.gtag("js", new Date());
+
+    const gtmScript = document.createElement("script");
+    gtmScript.async = true;
+    gtmScript.src =
+      "https://www.googletagmanager.com/gtm.js?id=" + encodeURIComponent(gtmId);
+    document.head.appendChild(gtmScript);
+  }
+
   if (ga4Id) {
     const gtagScript = document.createElement("script");
     gtagScript.async = true;
@@ -21,10 +44,6 @@
       "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(ga4Id);
     document.head.appendChild(gtagScript);
 
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function () {
-      window.dataLayer.push(arguments);
-    };
     window.gtag("js", new Date());
     window.gtag("config", ga4Id, { anonymize_ip: true });
   }
@@ -44,6 +63,11 @@
     const anchor = ev.target && ev.target.closest("a[data-promo-id]");
     if (!anchor) return;
     const promoId = anchor.getAttribute("data-promo-id");
+    window.dataLayer.push({
+      event: "promo_click",
+      promo_id: promoId,
+      page_path: window.location.pathname
+    });
     if (typeof window.gtag === "function") {
       window.gtag("event", "promo_click", {
         promo_id: promoId,
