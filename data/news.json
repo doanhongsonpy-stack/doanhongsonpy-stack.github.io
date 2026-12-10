@@ -75,6 +75,42 @@
       "published_at": "2026-12-10T05:00:00Z",
       "is_evergreen": true,
       "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-678282cd",
+      "title": "Subaru and ASPCA Launch 2026 Share the Love Event to Support Vulnerable Pets",
+      "excerpt": "The 19th annual partnership aims to provide critical funding for animal welfare, having already impacted over 152,000 animals through nationwide community support.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "url": "https://cozyhomedispatch.com/articles/subaru-and-aspca-launch-2026-share-the-love-event-to-support-vulnerable-997c5a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/fee0d8.jpg",
+      "published_at": "2026-12-03T18:34:22Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-5231fc80",
+      "title": "How New 2026 Animal Welfare Laws Impact Your Home and Community",
+      "excerpt": "Discover how recent legislative shifts led by the ASPCA are strengthening pet protections and learn practical ways to support animal advocacy from your own living room.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "url": "https://cozyhomedispatch.com/articles/how-new-2026-animal-welfare-laws-impact-your-home-and-community-0f3a0f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c27c28.jpg",
+      "published_at": "2026-10-23T18:26:27Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-f7692c7a",
+      "title": "NYC Carriage Horse Ban: Lessons in Animal Welfare for Every Home",
+      "excerpt": "New York City's historic decision to phase out horse-drawn carriages offers a vital reminder of how environment and stress impact the well-being of all animals.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "url": "https://cozyhomedispatch.com/articles/nyc-carriage-horse-ban-lessons-in-animal-welfare-for-every-home-02e64b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/3aad56.jpg",
+      "published_at": "2026-10-22T20:43:39Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
     }
   ]
 }
