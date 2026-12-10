@@ -1,0 +1,80 @@
+{
+  "brand": "Cozy Home Dispatch",
+  "site_url": "https://cozyhomedispatch.com",
+  "generated_at": "2026-12-10T17:20:37Z",
+  "count": 6,
+  "articles": [
+    {
+      "id": "seed-pet-001",
+      "title": "How to Check Dog and Cat Food Lot Numbers During an FDA Pet Recall",
+      "excerpt": "A step-by-step pantry check for U.S. pet parents to verify lot codes, store bags safely, and report suspected contamination.",
+      "category": "pet",
+      "sub_category": "pet-alerts",
+      "url": "https://cozyhomedispatch.com/articles/check-dog-cat-food-lot-numbers-fda-pet-recall-aa66cf.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/aa66cf.jpg",
+      "published_at": "2026-12-10T10:00:00Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "seed-pet-002",
+      "title": "Indoor Cat Hydration Checklist: 6 Fixes When Your Cat Ignores the Water Bowl",
+      "excerpt": "Small changes in bowl placement, material, and water flow can dramatically increase how much water indoor cats drink every day.",
+      "category": "pet",
+      "sub_category": "cats",
+      "url": "https://cozyhomedispatch.com/articles/indoor-cat-hydration-checklist-fixes-water-bowl-ebaf54.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ebaf54.jpg",
+      "published_at": "2026-12-10T09:00:00Z",
+      "is_evergreen": true,
+      "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "seed-home-001",
+      "title": "The 15-Minute Pet-Hair Reset for Sofas, Rugs, and Throw Blankets",
+      "excerpt": "Skip noisy vacuum attachments for quick daily touch-ups with a rubber squeegee, damp microfiber, and smart laundry sequencing.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "url": "https://cozyhomedispatch.com/articles/15-minute-pet-hair-reset-sofas-rugs-blankets-4e4b2e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4e4b2e.jpg",
+      "published_at": "2026-12-10T08:00:00Z",
+      "is_evergreen": true,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "seed-home-002",
+      "title": "Why Mixing Vinegar and Baking Soda Fails—and What to Use on Kitchen Counters Instead",
+      "excerpt": "That satisfying fizz mostly neutralizes both cleaners into salty water. Here is how to use each ingredient separately without etching stone.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "url": "https://cozyhomedispatch.com/articles/why-mixing-vinegar-baking-soda-fails-kitchen-counters-7b3081.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/7b3081.jpg",
+      "published_at": "2026-12-10T07:00:00Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "seed-pet-003",
+      "title": "Muddy-Paw Entryway Checklist: Keep Lawn Chemicals and Salt Off Your Dog's Paws",
+      "excerpt": "Set up a 60-second door-side paw wash station to prevent irritated paw pads and stop outdoor lawn treatments from tracking onto rugs.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "url": "https://cozyhomedispatch.com/articles/muddy-paw-entryway-checklist-lawn-chemicals-dog-1f5adc.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1f5adc.jpg",
+      "published_at": "2026-12-10T06:00:00Z",
+      "is_evergreen": true,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "seed-home-003",
+      "title": "5-Minute Fridge & Pantry Door Reset to Cut Weekly Grocery Waste",
+      "excerpt": "Move short-lived produce and open pet wet-food cans to eye-level bins so nothing spoils behind tall condiment bottles.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "url": "https://cozyhomedispatch.com/articles/5-minute-fridge-pantry-door-reset-grocery-waste-9f7fae.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9f7fae.jpg",
+      "published_at": "2026-12-10T05:00:00Z",
+      "is_evergreen": true,
+      "persona": "Smart Kitchen & Living Editor"
+    }
+  ]
+}

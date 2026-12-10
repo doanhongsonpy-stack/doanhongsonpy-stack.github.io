@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard.html
+Disallow: /data/
+Disallow: /scripts/
+
+Sitemap: https://cozyhomedispatch.com/sitemap.xml
+Sitemap: https://cozyhomedispatch.com/news-sitemap.xml

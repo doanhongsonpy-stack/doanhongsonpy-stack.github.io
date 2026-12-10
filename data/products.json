@@ -1,0 +1,60 @@
+{
+  "pet": [
+    {
+      "id": "pet-airtight-bin",
+      "title": "Airtight Pet Food Storage Bin (30 lb)",
+      "description": "Keeps kibble crisp, blocks pantry pests, and locks out curious noses with a silicone-gasket latch.",
+      "price": "$29.99",
+      "cta": "Shop Pet Storage",
+      "url": "https://shop.cozyhomedispatch.com/collections/pet-feeding",
+      "utm_campaign": "pet_food_storage"
+    },
+    {
+      "id": "pet-fur-roller",
+      "title": "Reusable Couch & Bedding Pet Hair Roller",
+      "description": "Self-cleaning electrostatic brush lifts embedded dog and cat fur from upholstery without sticky tape refills.",
+      "price": "$18.50",
+      "cta": "Shop Fur Removal",
+      "url": "https://shop.cozyhomedispatch.com/collections/pet-grooming",
+      "utm_campaign": "pet_hair_roller"
+    },
+    {
+      "id": "pet-stainless-fountain",
+      "title": "Whisper-Quiet Stainless Steel Cat Fountain",
+      "description": "304-grade stainless basin with triple carbon filtration encourages daily hydration for indoor cats.",
+      "price": "$34.00",
+      "cta": "View Cat Fountain",
+      "url": "https://shop.cozyhomedispatch.com/collections/cat-hydration",
+      "utm_campaign": "cat_hydration"
+    }
+  ],
+  "home": [
+    {
+      "id": "home-enzyme-cleaner",
+      "title": "Plant-Derived Enzyme Odor & Stain Spray",
+      "description": "Breaks down organic messes on rugs, mattresses, and sealed hardwood without harsh chlorine fumes.",
+      "price": "$16.95",
+      "cta": "Shop Safe Cleaners",
+      "url": "https://shop.cozyhomedispatch.com/collections/home-cleaning",
+      "utm_campaign": "enzyme_cleaner"
+    },
+    {
+      "id": "home-sink-caddy",
+      "title": "Quick-Dry Diatomite Kitchen Sink Caddy",
+      "description": "Absorbs sponge and soap drips in seconds so kitchen counters stay dry and mildew-free.",
+      "price": "$22.00",
+      "cta": "Organize Your Sink",
+      "url": "https://shop.cozyhomedispatch.com/collections/kitchen-organization",
+      "utm_campaign": "kitchen_caddy"
+    },
+    {
+      "id": "home-hepa-filter",
+      "title": "True HEPA H13 Compact Room Air Purifier",
+      "description": "Captures pet dander, cooking smoke, and fine household dust in bedrooms up to 350 sq ft.",
+      "price": "$69.00",
+      "cta": "Shop Air Care",
+      "url": "https://shop.cozyhomedispatch.com/collections/air-quality",
+      "utm_campaign": "hepa_purifier"
+    }
+  ]
+}
