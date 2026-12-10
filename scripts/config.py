@@ -10,6 +10,7 @@ load_dotenv(BASE_DIR / ".env")
 DATA_DIR = BASE_DIR / "data"
 ASSETS_DIR = BASE_DIR / "assets"
 IMAGES_DIR = ASSETS_DIR / "images"
+FONTS_DIR = ASSETS_DIR / "fonts"
 ARTICLES_DIR = BASE_DIR / "articles"
 
 BRAND_NAME = os.environ.get("BRAND_NAME", "Cozy Home Dispatch")
@@ -35,5 +36,5 @@ TARGET_IMAGE_SIZE = (1200, 675)
 MAX_IMAGE_BYTES = 200 * 1024  # 200 KB
 
 # Ensure directories exist
-for _d in (DATA_DIR, IMAGES_DIR, ARTICLES_DIR):
+for _d in (DATA_DIR, IMAGES_DIR, FONTS_DIR, ARTICLES_DIR):
     _d.mkdir(parents=True, exist_ok=True)

@@ -1,9 +1,9 @@
 name: Update News & Rebuild Static Site
 
 on:
-  workflow_dispatch:
+  workflow_dispatch:  # Triggered every 2 hours via cron-job.org
   schedule:
-    - cron: "15 */4 * * *"
+    - cron: "15 */2 * * *"
 
 permissions:
   contents: write
@@ -46,6 +46,7 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           OPENVERSE_API_TOKEN: ${{ secrets.OPENVERSE_API_TOKEN }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
           python scripts/write_articles.py
           python scripts/publish_niche_seo.py

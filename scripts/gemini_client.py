@@ -7,7 +7,7 @@ import json
 import os
 import re
 import time
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Tuple
 
 import requests
 
@@ -74,6 +74,7 @@ class GeminiClient:
         temperature: float = 0.4,
         image_bytes: Optional[bytes] = None,
         image_mime: str = "image/jpeg",
+        images: Optional[List[Tuple[bytes, str]]] = None,
     ) -> Dict[str, Any]:
         """Call Gemini Flash expecting JSON.
 
@@ -98,6 +99,17 @@ class GeminiClient:
                     }
                 }
             )
+        if images:
+            for raw_bytes, mime in images:
+                if raw_bytes:
+                    parts.append(
+                        {
+                            "inlineData": {
+                                "mimeType": mime or "image/jpeg",
+                                "data": base64.b64encode(raw_bytes).decode("ascii"),
+                            }
+                        }
+                    )
 
         payload: Dict[str, Any] = {
             "contents": [{"role": "user", "parts": parts}],
