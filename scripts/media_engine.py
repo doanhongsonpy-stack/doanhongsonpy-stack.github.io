@@ -2,12 +2,14 @@
 
 from __future__ import annotations
 
+import hashlib
+import html
 import io
 import json
 import os
 import re
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from html import unescape
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
@@ -17,19 +19,93 @@ from PIL import Image
 
 from config import (
     BRAND_NAME,
+    CONTACT_EMAIL,
     DRAFT_ARTICLES_JSON,
     IMAGE_REQUESTS_JSON,
     IMAGES_DIR,
     MAX_IMAGE_BYTES,
     TARGET_IMAGE_SIZE,
     UNSPLASH_RATE_JSON,
+    USED_MEDIA_HISTORY_JSON,
     USED_MEDIA_JSON,
 )
 from gemini_client import GeminiClient
 
 ALLOWED_OPENVERSE_LICENSES = {"cc0", "pdm", "by", "by-sa"}
 UNSPLASH_HOURLY_CAP = 45  # Strictly below 50 req/h limit
-WIKIMEDIA_USER_AGENT = "CozyHomeDispatch/2.0 (https://cozyhomedispatch.com; contact@cozyhomedispatch.com)"
+DEDUP_WINDOW_DAYS = 21
+DHASH_MAX_HAMMING = 6
+WIKIMEDIA_USER_AGENT = f"CozyHomeDispatch/2.0 (https://cozyhomedispatch.com; {CONTACT_EMAIL})"
+
+HF_FLUX_MODEL = "black-forest-labs/FLUX.1-schnell"
+HF_ENDPOINTS = (
+    f"https://router.huggingface.co/hf-inference/models/{HF_FLUX_MODEL}",
+    f"https://api-inference.huggingface.co/models/{HF_FLUX_MODEL}",
+)
+
+ABSTRACT_AI_ALLOWED_KEYWORDS = (
+    "pet insurance",
+    "insurance",
+    "rental law",
+    "tenant law",
+    "renter rights",
+    "landlord",
+    "lease",
+    "hoa",
+    "renovation budget",
+    "remodel budget",
+    "home budget",
+    "budgeting",
+    "cost breakdown",
+    "vet bill",
+    "financing",
+    "legal",
+    "liability",
+    "warranty",
+    "tax deduction",
+    "policy comparison",
+)
+
+CONCRETE_REAL_PHOTO_KEYWORDS = (
+    "dog",
+    "dogs",
+    "puppy",
+    "canine",
+    "cat",
+    "cats",
+    "kitten",
+    "feline",
+    "paw",
+    "fur",
+    "litter",
+    "sofa",
+    "couch",
+    "rug",
+    "carpet",
+    "floor",
+    "hardwood",
+    "furniture",
+    "kitchen",
+    "pantry",
+    "fridge",
+    "refrigerator",
+    "counter",
+    "sink",
+    "dishwasher",
+    "washer",
+    "dryer",
+    "vacuum",
+    "appliance",
+    "plant",
+    "plants",
+    "houseplant",
+    "garden",
+    "lawn",
+    "backyard",
+    "cleaning",
+    "towel",
+    "blanket",
+)
 
 
 def _load_json(path: Path, default: Any) -> Any:
@@ -44,6 +120,133 @@ def _load_json(path: Path, default: Any) -> Any:
 def _save_json(path: Path, data: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
+
+
+def _compute_sha256(raw_bytes: bytes) -> str:
+    return hashlib.sha256(raw_bytes).hexdigest()
+
+
+def _compute_dhash64(raw_bytes: bytes) -> str:
+    """Compute a 64-bit difference hash (dHash) returned as a 16-char hex string."""
+    with Image.open(io.BytesIO(raw_bytes)) as img:
+        gray = img.convert("L").resize((9, 8), Image.Resampling.LANCZOS)
+        pixels = list(gray.getdata())
+    bits = 0
+    for row in range(8):
+        row_start = row * 9
+        for col in range(8):
+            bits = (bits << 1) | (1 if pixels[row_start + col] > pixels[row_start + col + 1] else 0)
+    return f"{bits:016x}"
+
+
+def _dhash_hamming(h1: str, h2: str) -> int:
+    if not h1 or not h2:
+        return 64
+    try:
+        return (int(h1, 16) ^ int(h2, 16)).bit_count()
+    except Exception:
+        return 64
+
+
+def _parse_utc_iso(ts: str) -> Optional[datetime]:
+    if not ts:
+        return None
+    try:
+        dt = datetime.fromisoformat(str(ts).replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc)
+    except Exception:
+        return None
+
+
+def _load_recent_media_history(
+    window_days: int = DEDUP_WINDOW_DAYS,
+) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]]:
+    raw = _load_json(USED_MEDIA_HISTORY_JSON, [])
+    entries: List[Dict[str, Any]] = [e for e in raw if isinstance(e, dict)] if isinstance(raw, list) else []
+    cutoff = datetime.now(timezone.utc) - timedelta(days=window_days)
+    active: List[Dict[str, Any]] = []
+    for entry in entries:
+        dt = _parse_utc_iso(entry.get("used_at", ""))
+        if dt is None or dt >= cutoff:
+            active.append(entry)
+    return entries, active
+
+
+def _is_duplicate_media(
+    url: str,
+    sha256_hex: Optional[str],
+    dhash_hex: Optional[str],
+    active_entries: List[Dict[str, Any]],
+    legacy_urls: Optional[set] = None,
+) -> Optional[str]:
+    if url and legacy_urls and url in legacy_urls:
+        return "legacy_url"
+    for entry in active_entries:
+        if url and entry.get("url") == url:
+            return "url"
+        if sha256_hex and entry.get("sha256") == sha256_hex:
+            return "sha256"
+        existing_dhash = entry.get("dhash")
+        if dhash_hex and existing_dhash:
+            dist = _dhash_hamming(dhash_hex, existing_dhash)
+            if dist <= DHASH_MAX_HAMMING:
+                return f"dhash(dist={dist})"
+    return None
+
+
+def _record_media_history(
+    all_entries: List[Dict[str, Any]],
+    url: str,
+    sha256_hex: str,
+    dhash_hex: str,
+    source: str,
+    slug_hash: str,
+) -> None:
+    all_entries.append(
+        {
+            "url": url,
+            "sha256": sha256_hex,
+            "dhash": dhash_hex,
+            "source": source,
+            "slug_hash": slug_hash,
+            "used_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        }
+    )
+    _save_json(USED_MEDIA_HISTORY_JSON, all_entries[-5000:])
+    if url and not url.startswith("ai://"):
+        used_list: List[str] = _load_json(USED_MEDIA_JSON, [])
+        if url not in used_list:
+            used_list.append(url)
+            _save_json(USED_MEDIA_JSON, used_list[-5000:])
+
+
+def _format_tasl_credit(
+    title: str,
+    author: str,
+    source_name: str,
+    source_url: str,
+    license_name: str,
+    license_url: str = "",
+) -> str:
+    safe_title = html.escape((title or "Untitled Photo").strip()[:90])
+    safe_author = html.escape((author or "Unknown Creator").strip()[:70])
+    safe_source = html.escape(source_name)
+    safe_source_url = html.escape(source_url or "#")
+    safe_lic = html.escape(license_name)
+    if license_url:
+        lic_part = (
+            f'<a href="{html.escape(license_url)}" target="_blank" '
+            f'rel="noopener noreferrer">{safe_lic}</a>'
+        )
+    else:
+        lic_part = safe_lic
+    return (
+        f'"{safe_title}" by {safe_author} &middot; '
+        f'<a href="{safe_source_url}" target="_blank" rel="noopener noreferrer">{safe_source}</a> '
+        f"({lic_part})"
+    )
 
 
 def _can_call_unsplash() -> bool:
@@ -182,7 +385,7 @@ def _search_openverse(query: str, used_urls: set) -> List[Dict[str, str]]:
                 "mature": "false",
             },
             headers=headers,
-            timeout=15,
+            timeout=8,
         )
         resp.raise_for_status()
         results = []
@@ -194,15 +397,55 @@ def _search_openverse(query: str, used_urls: set) -> List[Dict[str, str]]:
             if not img_url or img_url in used_urls:
                 continue
             creator = item.get("creator") or "Openverse Creator"
+            photo_title = item.get("title") or query
             source_url = item.get("foreign_landing_url") or img_url
-            lic_label = lic.upper()
-            credit_html = (
-                f'Photo by <a href="{source_url}" target="_blank" rel="noopener noreferrer">'
-                f"{creator}</a> ({lic_label}) via Openverse"
+            lic_url = item.get("license_url") or f"https://creativecommons.org/licenses/{lic}/4.0/"
+            credit_html = _format_tasl_credit(
+                title=photo_title,
+                author=creator,
+                source_name="Openverse",
+                source_url=source_url,
+                license_name=lic.upper(),
+                license_url=lic_url,
             )
             results.append(
                 {
                     "source": "openverse",
+                    "image_url": img_url,
+                    "credit_html": credit_html,
+                }
+            )
+        return results
+    except Exception:
+        return []
+
+
+def _search_pexels(query: str, used_urls: set) -> List[Dict[str, str]]:
+    api_key = os.environ.get("PEXELS_API_KEY", "").strip()
+    if not api_key:
+        return []
+    try:
+        resp = requests.get(
+            "https://api.pexels.com/v1/search",
+            params={"query": query, "orientation": "landscape", "per_page": 6},
+            headers={"Authorization": api_key},
+            timeout=15,
+        )
+        resp.raise_for_status()
+        results = []
+        for item in resp.json().get("photos", []):
+            img_url = item.get("src", {}).get("large2x") or item.get("src", {}).get("large") or ""
+            if not img_url or img_url in used_urls:
+                continue
+            photographer = item.get("photographer") or "Pexels Photographer"
+            photo_url = item.get("url") or "https://www.pexels.com"
+            credit_html = (
+                f'Photo by <a href="{photo_url}" target="_blank" rel="noopener noreferrer">'
+                f"{photographer}</a> via Pexels"
+            )
+            results.append(
+                {
+                    "source": "pexels",
                     "image_url": img_url,
                     "credit_html": credit_html,
                 }
@@ -252,19 +495,29 @@ def _search_wikimedia(query: str, used_urls: set) -> List[Dict[str, str]]:
                 continue
 
             meta = info.get("extmetadata") or {}
-            lic_short = _strip_tags((meta.get("LicenseShortName") or {}).get("value", "")).lower()
-            if any(bad in lic_short for bad in ("nc", "nd", "fair use", "copyright", "non-free")):
+            lic_short = _strip_tags((meta.get("LicenseShortName") or {}).get("value", ""))
+            lic_lower = lic_short.lower()
+            if not lic_lower:
                 continue
-            if not any(ok in lic_short for ok in ("cc", "public domain", "pd", "gfdl", "mit", "bsd")):
+            if any(bad in lic_lower for bad in ("nc", "nd", "non-commercial", "noncommercial", "noderiv", "fair use", "copyright", "non-free")):
+                continue
+            if not any(ok in lic_lower for ok in ("cc0", "cc-by", "cc by", "public domain", "pd")):
                 continue
 
+            raw_title = _strip_tags((meta.get("ObjectName") or {}).get("value", "")) or _strip_tags(
+                page.get("title", "").replace("File:", "")
+            )
+            raw_title = re.sub(r"\.[a-zA-Z0-9]{2,5}$", "", raw_title).strip() or query
             artist = _strip_tags((meta.get("Artist") or {}).get("value", "")) or "Wikimedia Contributor"
-            artist = artist[:60]
             desc_url = info.get("descriptionurl") or "https://commons.wikimedia.org"
-            lic_label = _strip_tags((meta.get("LicenseShortName") or {}).get("value", "")) or "CC"
-            credit_html = (
-                f'Photo by <a href="{desc_url}" target="_blank" rel="noopener noreferrer">'
-                f"{artist}</a> ({lic_label}) via Wikimedia Commons"
+            lic_url = _strip_tags((meta.get("LicenseUrl") or {}).get("value", ""))
+            credit_html = _format_tasl_credit(
+                title=raw_title,
+                author=artist,
+                source_name="Wikimedia Commons",
+                source_url=desc_url,
+                license_name=lic_short or "CC",
+                license_url=lic_url,
             )
             results.append(
                 {
@@ -419,9 +672,70 @@ def compress_to_editorial_jpeg(raw_bytes: bytes, dest_path: Path) -> Tuple[int, 
     return TARGET_IMAGE_SIZE
 
 
+def _is_abstract_ai_eligible(title: str, category: str, query: str = "") -> bool:
+    """Allow AI illustration ONLY for abstract non-physical topics (insurance, rental law, budget)."""
+    text = f"{title} {query}".lower()
+    if not any(kw in text for kw in ABSTRACT_AI_ALLOWED_KEYWORDS):
+        return False
+    strict_abstract = any(
+        kw in text
+        for kw in (
+            "insurance",
+            "rental law",
+            "tenant law",
+            "renter rights",
+            "landlord",
+            "lease",
+            "hoa",
+            "budget",
+            "cost breakdown",
+            "financing",
+            "tax deduction",
+            "liability",
+            "policy comparison",
+        )
+    )
+    if strict_abstract:
+        return True
+    return not any(kw in text for kw in CONCRETE_REAL_PHOTO_KEYWORDS)
+
+
+def _generate_hf_flux_image(
+    title: str, category: str, ai_prompt: str, slug_hash: str
+) -> Optional[Tuple[str, str]]:
+    hf_token = os.environ.get("HF_TOKEN", "").strip()
+    if not hf_token:
+        return None
+    anti_plastic_prompt = (
+        f"{ai_prompt}. Clean flat-editorial magazine illustration for U.S. home & pet publication, "
+        "warm cream and navy palette, NO text, NO letters, NO labels, NO watermarks, NO logos."
+    )
+    headers = {"Authorization": f"Bearer {hf_token}", "Accept": "image/jpeg"}
+    payload = {"inputs": anti_plastic_prompt[:900], "parameters": {"width": 1200, "height": 672, "num_inference_steps": 4}}
+    for endpoint in HF_ENDPOINTS:
+        try:
+            resp = requests.post(endpoint, headers=headers, json=payload, timeout=60)
+            if resp.status_code in (404, 410):
+                continue
+            if resp.status_code == 503:
+                time.sleep(3)
+                resp = requests.post(endpoint, headers=headers, json=payload, timeout=60)
+            resp.raise_for_status()
+            if "image" not in resp.headers.get("content-type", "").lower() and len(resp.content) < 5000:
+                continue
+            dest_name = f"{slug_hash}.jpg"
+            dest_path = IMAGES_DIR / dest_name
+            compress_to_editorial_jpeg(resp.content, dest_path)
+            return f"/assets/images/{dest_name}", f"Editorial Illustration — {BRAND_NAME}"
+        except Exception:
+            continue
+    return None
+
+
 def _collect_and_audit_round(
     queries: List[str],
-    used_urls: set,
+    active_entries: List[Dict[str, Any]],
+    legacy_urls: set,
     seen_urls: set,
     title: str,
     category: str,
@@ -432,11 +746,12 @@ def _collect_and_audit_round(
         for cand in (
             _search_unsplash(q, seen_urls)
             + _search_pixabay(q, seen_urls)
+            + _search_pexels(q, seen_urls)
             + _search_openverse(q, seen_urls)
             + _search_wikimedia(q, seen_urls)
         ):
             u = cand["image_url"]
-            if u not in seen_urls and u not in used_urls:
+            if u not in seen_urls and _is_duplicate_media(u, None, None, active_entries, legacy_urls) is None:
                 seen_urls.add(u)
                 raw_candidates.append(cand)
 
@@ -444,19 +759,33 @@ def _collect_and_audit_round(
     for cand in raw_candidates:
         if len(valid_candidates) >= 4:
             break
+        u = cand["image_url"]
         try:
             headers = {"User-Agent": WIKIMEDIA_USER_AGENT} if cand["source"] == "wikimedia" else {}
-            r = requests.get(cand["image_url"], headers=headers, timeout=20)
+            r = requests.get(u, headers=headers, timeout=15)
             r.raise_for_status()
             raw_bytes = r.content
             with Image.open(io.BytesIO(raw_bytes)) as probe:
                 w, h = probe.size
                 if w < 800 or w < h:
                     continue
+            sha256_hex = _compute_sha256(raw_bytes)
+            dhash_hex = _compute_dhash64(raw_bytes)
+            dup_reason = _is_duplicate_media(u, sha256_hex, dhash_hex, active_entries, legacy_urls)
+            if dup_reason is not None:
+                print(f"[media_engine] Blocked duplicate ({dup_reason}): {u}")
+                continue
+            if any(
+                c["sha256"] == sha256_hex or _dhash_hamming(dhash_hex, c["dhash"]) <= DHASH_MAX_HAMMING
+                for c in valid_candidates
+            ):
+                continue
             valid_candidates.append(
                 {
                     **cand,
                     "raw_bytes": raw_bytes,
+                    "sha256": sha256_hex,
+                    "dhash": dhash_hex,
                     "preview_bytes": _make_vision_preview(raw_bytes),
                 }
             )
@@ -476,42 +805,66 @@ def fetch_and_prepare_image(
     slug_hash: str,
     gemini: Optional[GeminiClient] = None,
 ) -> Tuple[Optional[str], Optional[str]]:
-    """Run 2-round real photo search (specific -> broad) across 4 clean stock sources + Vision QC.
+    """Run 2-round real photo search (specific -> broad) across clean stock sources + 3-layer 21-day dedup + Vision QC.
 
-    Returns (local_web_path, media_credit_html) on approval, or (None, None) when rejected.
-    Never generates Editorial Graphic text cards.
+    Hard rule: 100% real photos for dogs, cats, furniture, appliances, plants.
+    AI illustration (HF_TOKEN) is allowed ONLY for abstract topics when both real-photo rounds fail.
+    Otherwise returns (None, None) so caller queues pending_image without generating Editorial Graphic cards.
     """
     gemini = gemini or GeminiClient()
     if not gemini.has_keys():
         return None, None
 
-    used_list: List[str] = _load_json(USED_MEDIA_JSON, [])
-    used_urls = set(used_list)
-    seen_urls = set(used_urls)
+    all_entries, active_entries = _load_recent_media_history(DEDUP_WINDOW_DAYS)
+    legacy_urls = set(_load_json(USED_MEDIA_JSON, []))
+    seen_urls = legacy_urls | {e.get("url", "") for e in active_entries if e.get("url")}
 
     plan = _plan_search_queries(gemini, title, category, query)
 
     winner = _collect_and_audit_round(
-        plan["specific_queries"], used_urls, seen_urls, title, category, gemini
+        plan["specific_queries"], active_entries, legacy_urls, seen_urls, title, category, gemini
     )
     if winner is None:
         winner = _collect_and_audit_round(
-            plan["broad_queries"], used_urls, seen_urls, title, category, gemini
+            plan["broad_queries"], active_entries, legacy_urls, seen_urls, title, category, gemini
         )
 
-    if winner is None:
-        return None, None
+    if winner is not None:
+        if winner["source"] == "unsplash" and winner.get("download_location"):
+            _trigger_unsplash_download(winner["download_location"])
 
-    if winner["source"] == "unsplash" and winner.get("download_location"):
-        _trigger_unsplash_download(winner["download_location"])
+        dest_name = f"{slug_hash}.jpg"
+        dest_path = IMAGES_DIR / dest_name
+        compress_to_editorial_jpeg(winner["raw_bytes"], dest_path)
 
-    dest_name = f"{slug_hash}.jpg"
-    dest_path = IMAGES_DIR / dest_name
-    compress_to_editorial_jpeg(winner["raw_bytes"], dest_path)
+        _record_media_history(
+            all_entries=all_entries,
+            url=winner["image_url"],
+            sha256_hex=winner["sha256"],
+            dhash_hex=winner["dhash"],
+            source=winner["source"],
+            slug_hash=slug_hash,
+        )
+        return f"/assets/images/{dest_name}", winner["credit_html"]
 
-    used_list.append(winner["image_url"])
-    _save_json(USED_MEDIA_JSON, used_list[-5000:])
-    return f"/assets/images/{dest_name}", winner["credit_html"]
+    if _is_abstract_ai_eligible(title, category, query):
+        ai_res = _generate_hf_flux_image(
+            title, category, f"Editorial concept illustration for {title}", slug_hash
+        )
+        if ai_res is not None:
+            local_web_path, credit_html = ai_res
+            dest_bytes = (IMAGES_DIR / f"{slug_hash}.jpg").read_bytes()
+            _record_media_history(
+                all_entries=all_entries,
+                url=f"ai://hf-flux/{slug_hash}",
+                sha256_hex=_compute_sha256(dest_bytes),
+                dhash_hex=_compute_dhash64(dest_bytes),
+                source="hf_flux_abstract",
+                slug_hash=slug_hash,
+            )
+            return local_web_path, credit_html
+
+    return None, None
 
 
 def queue_pending_image_request(
