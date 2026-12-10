@@ -257,7 +257,12 @@ async function inspectDom(page, viewportName, isMobile, baseOrigin, imageByteSiz
           });
         }
 
-        srcCounts.set(pathname, (srcCounts.get(pathname) || 0) + 1);
+        const inPromoWidget = Boolean(
+          img.closest(".wirecutter-card, .promo-inline-mobile, .promo-sticky-mobile, .promo-sticky-pc")
+        );
+        if (!inPromoWidget) {
+          srcCounts.set(pathname, (srcCounts.get(pathname) || 0) + 1);
+        }
 
         const fig = img.closest("figure");
         const captionText = fig?.querySelector(".media-credit, figcaption")?.textContent?.toLowerCase() || "";

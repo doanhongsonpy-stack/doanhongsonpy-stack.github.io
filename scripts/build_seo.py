@@ -135,13 +135,15 @@ def _infer_sub_category(art: Dict[str, Any]) -> str:
     text = f"{art.get('title', '')} {art.get('excerpt', '')}".lower()
     cat = art.get("category", "pet")
     if cat == "pet":
-        if any(k in text for k in ("wildlife", "conservation", "endangered", "shelter rescue")):
-            return "wildlife"
         if any(k in text for k in ("recall", "fda", "toxin", "poison", "alert", "warning")):
             return "pet-alerts"
+        if any(k in text for k in ("wildlife", "conservation", "endangered", "horse", "carriage", "animal welfare", "shelter", "aspca")):
+            return "wildlife"
         if any(k in text for k in ("cat", "cats", "kitten", "feline", "litter")):
             return "cats"
-        return "dogs"
+        if any(k in text for k in ("dog", "dogs", "puppy", "puppies", "canine", "paw", "paws", "leash", "crate", "mudroom")):
+            return "dogs"
+        return "pet-alerts"
     if any(k in text for k in ("zero waste", "sustainable", "eco-friendly", "non-toxic", "green living")):
         return "eco"
     if any(k in text for k in ("electric bill", "cost of living", "household budget", "homeowners")):
@@ -510,7 +512,11 @@ def _render_listing_page(
   </div>
 </article>"""
 
-    cards = "".join(_render_card_html(it) for it in grid_items)
+    cards = (
+        "".join(_render_card_html(it) for it in grid_items)
+        if grid_items
+        else '<p class="section-sub">New guides for this topic are currently being prepared. Check back soon.</p>'
+    )
     section_heading_tag = "h2" if (show_hero and items) else "h1"
 
     org_ld = json.dumps(
@@ -729,7 +735,7 @@ def build_all() -> int:
         encoding="utf-8",
     )
 
-    # 5 Topic Pages (Home & Cleaning, Kitchen, Dogs, Cats, Pet Alerts)
+    # 5 Topic Pages (strict filtering — never mix cats/dogs/kitchen across topics)
     for tp in TOPIC_PAGES:
         sub_items = [
             a for a in published
@@ -737,8 +743,6 @@ def build_all() -> int:
             or (tp["slug"] == "pet-alerts" and a.get("sub_category") == "wildlife")
             or (tp["slug"] == "home-cleaning" and a.get("sub_category") in ("eco", "lifestyle"))
         ]
-        if not sub_items:
-            sub_items = [a for a in published if a.get("category") == tp["category"]]
         (BASE_DIR / tp["path"].lstrip("/")).write_text(
             _render_listing_page(
                 sub_items,
