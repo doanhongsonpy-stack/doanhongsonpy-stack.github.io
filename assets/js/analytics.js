@@ -16,7 +16,7 @@
   const goatSite =
     (window.CHD_ANALYTICS && window.CHD_ANALYTICS.goatcounterSite) ||
     (gcMeta && gcMeta.content) ||
-    "";
+    "son";
 
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () {
