@@ -28,21 +28,30 @@
       .replace(/"/g, "&quot;");
   }
 
-  function buildUtmUrl(baseUrl, category) {
-    var safeCat = category === "home" ? "home" : "pet";
+  function sanitizeCampaign(subCategory, category) {
+    var raw = String(subCategory || category || "editorial")
+      .trim()
+      .toLowerCase()
+      .replace(/[^a-z0-9_-]+/g, "-")
+      .replace(/^-+|-+$/g, "");
+    return raw || "editorial";
+  }
+
+  function buildUtmUrl(baseUrl, subCategory, category) {
+    var campaign = sanitizeCampaign(subCategory, category);
     try {
       var url = new URL(baseUrl);
       url.searchParams.set("utm_source", "cozyhomedispatch");
-      url.searchParams.set("utm_medium", "article");
-      url.searchParams.set("utm_campaign", safeCat);
+      url.searchParams.set("utm_medium", "editorial_pick");
+      url.searchParams.set("utm_campaign", campaign);
       return url.toString();
     } catch (_) {
       var sep = String(baseUrl || "").indexOf("?") !== -1 ? "&" : "?";
       return (
         baseUrl +
         sep +
-        "utm_source=cozyhomedispatch&utm_medium=article&utm_campaign=" +
-        encodeURIComponent(safeCat)
+        "utm_source=cozyhomedispatch&utm_medium=editorial_pick&utm_campaign=" +
+        encodeURIComponent(campaign)
       );
     }
   }
@@ -100,71 +109,25 @@
     return topCandidates[idx];
   }
 
-  function renderWirecutterCard(container, product, category, placement) {
+  function buildWhyItHelps(product) {
+    var desc = String((product && product.description) || "").trim();
+    if (!desc) {
+      return "Why it helps: Built for cleaner, lower-effort routines in pet-friendly U.S. homes.";
+    }
+    return "Why it helps: " + desc;
+  }
+
+  function renderCozyHomePickCard(container, product, category, subCategory) {
     if (!container || !product) return;
-    var catLabel = category === "home" ? "Home Care" : "Pet Care";
-    var targetUrl = buildUtmUrl(product.url, category);
+    var targetUrl = buildUtmUrl(product.url, subCategory, category);
     var promoId = escapeHtml(product.id);
     var safeUrl = escapeHtml(targetUrl);
     var safeTitle = escapeHtml(product.title);
     var safeImg = product.image ? escapeHtml(product.image) : "";
-
-    if (placement === "mobile_sticky") {
-      try {
-        if (sessionStorage.getItem("chd_sticky_closed") === "1") {
-          container.style.display = "none";
-          return;
-        }
-      } catch (_) {}
-
-      container.innerHTML =
-        (safeImg
-          ? '<a href="' +
-            safeUrl +
-            '" target="_blank" rel="noopener sponsored" data-promo-id="' +
-            promoId +
-            '">' +
-            '<img class="sticky-thumb" src="' +
-            safeImg +
-            '" alt="' +
-            safeTitle +
-            '" loading="lazy" decoding="async">' +
-            "</a>"
-          : "") +
-        '<div style="min-width:0;flex:1;overflow:hidden;">' +
-        '<div class="wc-eyebrow" style="font-size:0.65rem;">Matched to This Guide &bull; ' +
-        catLabel +
-        "</div>" +
-        '<div style="font-size:0.86rem;font-weight:700;color:#1E2A38;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' +
-        safeTitle +
-        (product.price ? " (" + escapeHtml(product.price) + ")" : "") +
-        "</div>" +
-        "</div>" +
-        '<a class="promo-cta" href="' +
-        safeUrl +
-        '" target="_blank" rel="noopener sponsored" data-promo-id="' +
-        promoId +
-        '">' +
-        escapeHtml(product.cta || "View Pick") +
-        "</a>" +
-        '<button type="button" class="sticky-close" aria-label="Dismiss recommendation">&times;</button>';
-
-      document.body.classList.add("has-sticky-bar");
-      var closeBtn = container.querySelector(".sticky-close");
-      if (closeBtn) {
-        closeBtn.addEventListener("click", function () {
-          container.style.display = "none";
-          document.body.classList.remove("has-sticky-bar");
-          try {
-            sessionStorage.setItem("chd_sticky_closed", "1");
-          } catch (_) {}
-        });
-      }
-      return;
-    }
+    var whyText = escapeHtml(buildWhyItHelps(product));
 
     var mediaHtml = safeImg
-      ? '<a class="wc-media" href="' +
+      ? '<a class="cozy-pick-media" href="' +
         safeUrl +
         '" target="_blank" rel="noopener sponsored" data-promo-id="' +
         promoId +
@@ -178,27 +141,23 @@
       : "";
 
     var priceHtml = product.price
-      ? '<span class="wc-price-group"><span class="wc-price">' +
+      ? '<span class="cozy-pick-price-group"><span class="cozy-pick-price">' +
         escapeHtml(product.price) +
         "</span>" +
         (product.compare_at_price
-          ? '<span class="wc-compare">' +
+          ? '<span class="cozy-pick-compare">' +
             escapeHtml(product.compare_at_price) +
             "</span>"
           : "") +
         "</span>"
-      : "";
+      : "<span></span>";
 
     container.innerHTML =
-      '<div class="wirecutter-card">' +
-      '<div class="wc-header">' +
-      '<span class="wc-eyebrow">Matched to This Guide &bull; ' +
-      catLabel +
-      "</span>" +
-      '<span class="wc-badge">Meovant</span>' +
-      "</div>" +
+      '<aside class="cozy-pick-card" aria-label="Cozy Home Pick">' +
       mediaHtml +
-      '<h3 class="wc-title">' +
+      '<div class="cozy-pick-body">' +
+      '<span class="cozy-pick-eyebrow">COZY HOME PICK</span>' +
+      '<h3 class="cozy-pick-title">' +
       '<a href="' +
       safeUrl +
       '" target="_blank" rel="noopener sponsored" data-promo-id="' +
@@ -207,20 +166,19 @@
       safeTitle +
       "</a>" +
       "</h3>" +
-      '<p class="wc-desc">' +
-      escapeHtml(product.description) +
+      '<p class="cozy-pick-why">' +
+      whyText +
       "</p>" +
-      '<div class="wc-footer">' +
+      '<div class="cozy-pick-footer">' +
       priceHtml +
-      '<a class="promo-cta" href="' +
+      '<a class="cozy-pick-cta" href="' +
       safeUrl +
       '" target="_blank" rel="noopener sponsored" data-promo-id="' +
       promoId +
-      '">' +
-      escapeHtml(product.cta || "Shop at Meovant") +
-      "</a>" +
+      '">Shop on Meovant &rarr;</a>' +
       "</div>" +
-      "</div>";
+      "</div>" +
+      "</aside>";
   }
 
   function resolvePromoBucket(rawCat, rawSubCat) {
@@ -276,24 +234,12 @@
       var product = pickContextualProduct(pool, category);
       if (!product) return;
 
-      renderWirecutterCard(
-        document.getElementById("promo-sidebar-pc"),
-        product,
-        category,
-        "pc_sidebar"
-      );
-      renderWirecutterCard(
-        document.getElementById("promo-inline-mobile"),
-        product,
-        category,
-        "mobile_inline"
-      );
-      renderWirecutterCard(
-        document.getElementById("promo-sticky-mobile"),
-        product,
-        category,
-        "mobile_sticky"
-      );
+      var inlineTarget =
+        document.getElementById("promo-inline-mobile") ||
+        document.getElementById("promo-inline-editorial");
+      if (inlineTarget) {
+        renderCozyHomePickCard(inlineTarget, product, category, rawSubCat);
+      }
     } catch (err) {
       console.warn("Promo widget load skipped:", err);
     }

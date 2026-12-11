@@ -21,6 +21,7 @@ from config import (
     GA4_MEASUREMENT_ID,
     GOATCOUNTER_SITE,
     NEWS_JSON,
+    PRODUCTS_JSON,
     SITE_URL,
 )
 
@@ -180,37 +181,117 @@ def _infer_sub_category(art: Dict[str, Any]) -> str:
 def _extract_takeaways(art: Dict[str, Any]) -> List[str]:
     explicit = art.get("takeaways")
     if isinstance(explicit, list) and explicit:
-        return [str(x).strip() for x in explicit[:4] if str(x).strip()]
+        cleaned_explicit = [
+            re.sub(r"\s+", " ", str(x)).strip()
+            for x in explicit
+            if str(x).strip()
+        ]
+        if cleaned_explicit:
+            return cleaned_explicit[:3]
 
     body = art.get("body_html") or ""
-    li_matches = re.findall(r"<li[^>]*>(.*?)</li>", body, flags=re.I | re.S)
     cleaned: List[str] = []
-    for raw in li_matches[:4]:
-        plain = re.sub(r"<[^>]+>", "", raw)
+
+    li_matches = re.findall(r"<li[^>]*>(.*?)</li>", body, flags=re.I | re.S)
+    for raw in li_matches:
+        plain = re.sub(r"<[^>]+>", " ", raw)
         plain = re.sub(r"\s+", " ", html.unescape(plain)).strip()
-        if plain:
-            cleaned.append(plain)
-    if cleaned:
-        return cleaned
+        if len(plain) >= 30:
+            if plain[-1] not in ".!?":
+                plain += "."
+            if plain not in cleaned:
+                cleaned.append(plain)
+        if len(cleaned) >= 3:
+            return cleaned[:3]
 
-    excerpt = (art.get("excerpt") or "").strip()
-    return [excerpt] if excerpt else ["Review the step-by-step checklist below before starting."]
+    p_matches = re.findall(r"<p[^>]*>(.*?)</p>", body, flags=re.I | re.S)
+    for raw_p in p_matches:
+        plain_p = re.sub(r"<[^>]+>", " ", raw_p)
+        plain_p = re.sub(r"\s+", " ", html.unescape(plain_p)).strip()
+        if not plain_p:
+            continue
+        sentences = re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\"'])", plain_p)
+        for sent in sentences:
+            s = sent.strip()
+            if len(s) >= 35 and s[-1] in ".!?" and s not in cleaned:
+                cleaned.append(s)
+            if len(cleaned) >= 3:
+                return cleaned[:3]
+
+    excerpt = re.sub(r"\s+", " ", (art.get("excerpt") or "").strip())
+    if excerpt and excerpt not in cleaned:
+        cleaned.append(excerpt if excerpt[-1] in ".!?" else excerpt + ".")
+    while len(cleaned) < 3:
+        fallback_items = [
+            "Review the step-by-step safety guidance below before making changes at home.",
+            "Double-check product labels, lot codes, and pet-safe ingredients for your household.",
+            "Consult a licensed U.S. veterinarian promptly if your pet shows sudden or unusual symptoms.",
+        ]
+        candidate = fallback_items[len(cleaned)]
+        if candidate not in cleaned:
+            cleaned.append(candidate)
+        else:
+            break
+    return cleaned[:3]
 
 
-def _inject_mid_article_promo(body_html: str) -> str:
-    """Place NYT Wirecutter mobile inline card naturally mid-article."""
-    slot = '\n<div id="promo-inline-mobile" class="promo-inline-mobile"></div>\n'
-    h2_positions = [m.start() for m in re.finditer(r"<h2\b", body_html, flags=re.I)]
-    if len(h2_positions) >= 2:
-        pos = h2_positions[1]
-        return body_html[:pos] + slot + body_html[pos:]
+def _pick_in_article_related(item: Dict[str, Any], all_published: List[Dict[str, Any]]) -> Dict[str, Any] | None:
+    cur_id = item.get("id")
+    cur_sub = item.get("sub_category") or _infer_sub_category(item)
+    cur_cat = item.get("category", "pet")
 
+    for a in all_published:
+        if a.get("id") != cur_id and (a.get("sub_category") or _infer_sub_category(a)) == cur_sub:
+            return a
+    for a in all_published:
+        if a.get("id") != cur_id and a.get("category") == cur_cat:
+            return a
+    return None
+
+
+def _in_article_related_html(rel: Dict[str, Any]) -> str:
+    sub_cat = rel.get("sub_category") or _infer_sub_category(rel)
+    label = "RELATED ALERT" if sub_cat == "pet-alerts" else "READ ALSO"
+    return f"""<aside class="in-article-related" aria-label="Related Story">
+  <a class="in-article-related-media" href="{html.escape(rel['rel_url'])}">
+    <img src="{html.escape(rel['image_local'])}" alt="{html.escape(rel.get('image_alt', rel['title']))}" width="1200" height="675" loading="lazy" decoding="async">
+  </a>
+  <div class="in-article-related-body">
+    <span class="in-article-related-label">{label}</span>
+    <p class="in-article-related-title"><a href="{html.escape(rel['rel_url'])}">{html.escape(rel['title'])}</a></p>
+  </div>
+</aside>"""
+
+
+def _inject_in_article_elements(body_html: str, related_item: Dict[str, Any] | None) -> str:
+    """Insert editorial Cozy Home Pick slot and mid-article Related Story card cleanly."""
+    promo_slot = '\n<div id="promo-inline-mobile" class="promo-inline-editorial"></div>\n'
     p_ends = [m.end() for m in re.finditer(r"</p>", body_html, flags=re.I)]
-    if len(p_ends) >= 2:
-        pos = p_ends[1]
-        return body_html[:pos] + slot + body_html[pos:]
 
-    return body_html + slot
+    insertions: List[Tuple[int, str]] = []
+    if len(p_ends) >= 4 and related_item is not None:
+        mid_idx = max(2, len(p_ends) // 2)
+        if mid_idx >= len(p_ends):
+            mid_idx = len(p_ends) - 1
+        promo_pos = p_ends[1]
+        related_pos = p_ends[mid_idx]
+        if promo_pos == related_pos:
+            promo_pos = p_ends[0]
+        insertions.append((promo_pos, promo_slot))
+        insertions.append((related_pos, "\n" + _in_article_related_html(related_item) + "\n"))
+    else:
+        h2_positions = [m.start() for m in re.finditer(r"<h2\b", body_html, flags=re.I)]
+        if len(h2_positions) >= 2:
+            insertions.append((h2_positions[1], promo_slot))
+        elif len(p_ends) >= 2:
+            insertions.append((p_ends[1], promo_slot))
+        else:
+            insertions.append((len(body_html), promo_slot))
+
+    out = body_html
+    for pos, snippet in sorted(insertions, key=lambda x: x[0], reverse=True):
+        out = out[:pos] + snippet + out[pos:]
+    return out
 
 
 def _analytics_meta() -> str:
@@ -226,15 +307,11 @@ def _analytics_meta() -> str:
 
 def _header_html(active: str = "latest") -> str:
     nav_links = [
-        ("latest", "/", "Latest"),
-        ("home-cleaning", "/home-cleaning.html", "Home &amp; Cleaning"),
-        ("kitchen", "/kitchen.html", "Kitchen"),
         ("dogs", "/dogs.html", "Dogs"),
         ("cats", "/cats.html", "Cats"),
         ("pet-alerts", "/pet-alerts.html", "Pet Alerts"),
-        ("world-news", "/world-news.html", "World News"),
-        ("tools", "/tools.html", "Tools"),
-        ("about", "/about.html", "About"),
+        ("home-cleaning", "/home-cleaning.html", "Home &amp; Cleaning"),
+        ("kitchen", "/kitchen.html", "Kitchen"),
     ]
     nav_html = "\n      ".join(
         f'<a href="{href}"{" aria-current=\"page\"" if active == key else ""}>{label}</a>'
@@ -252,6 +329,28 @@ def _header_html(active: str = "latest") -> str:
     </nav>
   </div>
 </header>"""
+
+
+def _quick_topic_pills_html(active_slug: str = "") -> str:
+    pill_items = [
+        ("pet-alerts", "/pet-alerts.html", "Pet Alerts"),
+        ("dogs", "/dogs.html", "Dogs"),
+        ("cats", "/cats.html", "Cats"),
+        ("home-cleaning", "/home-cleaning.html", "Home & Cleaning"),
+        ("kitchen", "/kitchen.html", "Kitchen"),
+    ]
+    pills = [
+        f'<a class="topic-pill{" active" if active_slug == slug else ""}" href="{href}">{html.escape(label)}</a>'
+        for slug, href, label in pill_items
+    ]
+    return f"""<div class="quick-topic-bar">
+  <div class="container">
+    <nav class="quick-topic-pills" aria-label="Quick Topic Channels">
+      <span class="quick-topic-label">Topics</span>
+      {"".join(pills)}
+    </nav>
+  </div>
+</div>"""
 
 
 def _alert_ticker_html(published: List[Dict[str, Any]]) -> str:
@@ -343,28 +442,40 @@ def _share_bar_html(title: str, canonical_url: str, img_url: str, extra_cls: str
 </div>"""
 
 
-def _pick_related_articles(item: Dict[str, Any], all_published: List[Dict[str, Any]], limit: int = 4) -> List[Dict[str, Any]]:
+def _pick_related_articles(
+    item: Dict[str, Any],
+    all_published: List[Dict[str, Any]],
+    limit: int = 3,
+    exclude_id: str | None = None,
+) -> List[Dict[str, Any]]:
     cur_id = item.get("id")
     cur_sub = item.get("sub_category") or _infer_sub_category(item)
     cur_cat = item.get("category", "pet")
+    excluded = {cur_id}
+    if exclude_id:
+        excluded.add(exclude_id)
 
     same_sub = [
         a for a in all_published
-        if a.get("id") != cur_id and (a.get("sub_category") or _infer_sub_category(a)) == cur_sub
+        if a.get("id") not in excluded and (a.get("sub_category") or _infer_sub_category(a)) == cur_sub
     ]
     same_cat = [
         a for a in all_published
-        if a.get("id") != cur_id and a not in same_sub and a.get("category") == cur_cat
+        if a.get("id") not in excluded and a not in same_sub and a.get("category") == cur_cat
     ]
     others = [
         a for a in all_published
-        if a.get("id") != cur_id and a not in same_sub and a not in same_cat
+        if a.get("id") not in excluded and a not in same_sub and a not in same_cat
     ]
     return (same_sub + same_cat + others)[:limit]
 
 
-def _related_dispatches_html(item: Dict[str, Any], all_published: List[Dict[str, Any]]) -> str:
-    rel = _pick_related_articles(item, all_published, limit=4)
+def _related_dispatches_html(
+    item: Dict[str, Any],
+    all_published: List[Dict[str, Any]],
+    exclude_id: str | None = None,
+) -> str:
+    rel = _pick_related_articles(item, all_published, limit=3, exclude_id=exclude_id)
     if not rel:
         return ""
     cards = []
@@ -383,7 +494,7 @@ def _related_dispatches_html(item: Dict[str, Any], all_published: List[Dict[str,
 </article>"""
         )
     return f"""<section class="related-dispatches" aria-label="Related Dispatches">
-  <h2 class="related-heading">Related Dispatches &amp; Checklists</h2>
+  <h2 class="related-heading">Related Stories</h2>
   <div class="related-grid">{"".join(cards)}</div>
 </section>"""
 
@@ -448,22 +559,29 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
     dt = _parse_dt(item.get("published_at", ""))
     pub_iso = dt.strftime("%Y-%m-%dT%H:%M:%SZ")
     pub_human = dt.strftime("%B %d, %Y")
+    upd_dt = _parse_dt(item.get("updated_at") or item.get("published_at", ""))
+    upd_iso = upd_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+    upd_human = upd_dt.strftime("%B %d, %Y")
     read_mins = _reading_time_minutes(item.get("body_html", ""))
-    persona = item.get("persona") or f"{BRAND_NAME} Editorial Team"
     source_name = item.get("source_name") or BRAND_NAME
     source_url = item.get("source_url") or f"{SITE_URL}/editorial-policy.html"
 
     takeaways = _extract_takeaways(item)
     takeaways_li = "".join(f"<li>{html.escape(t)}</li>" for t in takeaways)
-    takeaways_html = f"""<section class="takeaways-box" aria-label="Quick Takeaways">
-  <h2 class="takeaways-title">Quick Takeaways &amp; Checklist</h2>
+    takeaways_html = f"""<section class="takeaways-box" aria-label="The 30-Second Takeaway">
+  <h2 class="takeaways-title">THE 30-SECOND TAKEAWAY</h2>
   <ul class="takeaways-list">{takeaways_li}</ul>
 </section>"""
 
-    body_with_inline = _inject_mid_article_promo(item["body_html"])
+    in_article_rel = _pick_in_article_related(item, all_published)
+    body_with_inline = _inject_in_article_elements(item["body_html"], in_article_rel)
     share_top = _share_bar_html(title, canonical_url, img_url)
     share_bottom = _share_bar_html(title, canonical_url, img_url, extra_cls="share-bar--bottom")
-    related_html = _related_dispatches_html(item, all_published)
+    related_html = _related_dispatches_html(
+        item,
+        all_published,
+        exclude_id=(in_article_rel.get("id") if in_article_rel else None),
+    )
 
     raw_faqs = item.get("faqs") if isinstance(item.get("faqs"), list) else []
     faqs: List[Dict[str, str]] = []
@@ -518,6 +636,14 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
             "</aside>"
         )
 
+    editorial_standards_html = (
+        '<aside class="editorial-standards-box" aria-label="Editorial Standards">'
+        "<strong>Editorial Standards:</strong> This dispatch is compiled and cross-checked against FDA recalls, "
+        "CPSC safety notices, and veterinary guidance, then edited for U.S. households. "
+        '<a href="/editorial-policy.html">Read our editorial policy &rarr;</a>'
+        "</aside>"
+    )
+
     news_ld = json.dumps(
         {
             "@context": "https://schema.org",
@@ -526,9 +652,9 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
             "description": excerpt,
             "image": [img_url],
             "datePublished": pub_iso,
-            "dateModified": pub_iso,
+            "dateModified": upd_iso,
             "mainEntityOfPage": {"@type": "WebPage", "@id": canonical_url},
-            "author": {"@type": "Organization", "name": persona},
+            "author": {"@type": "Organization", "name": f"{BRAND_NAME} Editorial Team"},
             "publisher": {
                 "@type": "NewsMediaOrganization",
                 "name": BRAND_NAME,
@@ -556,6 +682,7 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
         ensure_ascii=False,
     )
 
+    active_key = sub_cat if sub_cat in TOPIC_MAP else ("pet-alerts" if sub_cat == "wildlife" else "home-cleaning")
     return f"""<!DOCTYPE html>
 <html lang="en-US">
 <head>
@@ -587,20 +714,23 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
 </head>
 <body data-category="{html.escape(category)}" data-sub-category="{html.escape(sub_cat)}">
   <div class="reading-progress" aria-hidden="true"><div id="reading-progress-bar"></div></div>
-  {_header_html(sub_cat if sub_cat in TOPIC_MAP else ("pet-alerts" if sub_cat == "wildlife" else "home-cleaning"))}
+  {_header_html(active_key)}
+  {_quick_topic_pills_html(active_key)}
 
-  <main id="main-content" class="container article-layout">
+  <main id="main-content" class="article-page-wrap">
     <article class="article-main">
-      <nav class="breadcrumbs" aria-label="Breadcrumb">
-        <a href="/">Home</a> &rsaquo; <a href="{topic_meta['path']}">{html.escape(topic_meta['label'])}</a>
-      </nav>
-      <span class="category-pill">{html.escape(topic_meta['label'])}</span>
-      <h1>{html.escape(title)}</h1>
-      <p class="article-deck">{html.escape(excerpt)}</p>
-      <div class="article-byline">
-        By <strong>{html.escape(persona)}</strong> &middot; Updated <time datetime="{pub_iso}">{pub_human}</time> &middot; {read_mins} min read
-      </div>
-      {share_top}
+      <header class="article-header">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a> &rsaquo; <a href="{topic_meta['path']}">{html.escape(topic_meta['label'])}</a>
+        </nav>
+        <span class="category-pill">{html.escape(topic_meta['label'])}</span>
+        <h1>{html.escape(title)}</h1>
+        <p class="article-deck">{html.escape(excerpt)}</p>
+        <div class="article-byline">
+          By <strong>Cozy Home Dispatch Editorial Team</strong> &bull; Published <time datetime="{pub_iso}">{pub_human}</time> &bull; Updated <time datetime="{upd_iso}">{upd_human}</time> &bull; {read_mins} min read
+        </div>
+        {share_top}
+      </header>
 
       <figure class="hero-figure">
         <img src="{html.escape(item['image_local'])}" alt="{html.escape(item.get('image_alt', title))}" width="1200" height="675" fetchpriority="high" decoding="async">
@@ -617,6 +747,8 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
 
       {vet_disclaimer_html}
 
+      {editorial_standards_html}
+
       <aside class="source-box" aria-label="Source citation">
         <strong>Original Source &amp; Reference:</strong>
         <a href="{html.escape(source_url)}" target="_blank" rel="nofollow noopener noreferrer">{html.escape(source_name)}</a>
@@ -628,13 +760,7 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
 
       {_newsletter_block("world" if category == "world" else ("pet" if is_pet_article else "home"))}
     </article>
-
-    <aside class="article-sidebar" aria-label="Wirecutter-style Editor Pick">
-      <div id="promo-sidebar-pc" class="promo-sticky-pc"></div>
-    </aside>
   </main>
-
-  <div id="promo-sticky-mobile" class="promo-sticky-mobile"></div>
 
   {_footer_html()}
   <script src="/assets/js/promo.js" defer></script>
@@ -647,20 +773,20 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
 """
 
 
-def _render_card_html(it: Dict[str, Any]) -> str:
+def _render_card_html(it: Dict[str, Any], card_cls: str = "mag-card") -> str:
     sub_cat = it.get("sub_category") or _infer_sub_category(it)
     topic_label = _topic_meta_for(sub_cat)["label"]
     dt = _parse_dt(it.get("published_at", ""))
     read_mins = _reading_time_minutes(it.get("body_html", ""))
-    return f"""<article class="article-card">
-  <a href="{html.escape(it['rel_url'])}">
+    return f"""<article class="{card_cls}">
+  <a class="mag-card-media" href="{html.escape(it['rel_url'])}">
     <img src="{html.escape(it['image_local'])}" alt="{html.escape(it.get('image_alt', it['title']))}" width="1200" height="675" loading="lazy" decoding="async">
   </a>
   <div class="card-body">
     <span class="category-pill">{html.escape(topic_label)}</span>
-    <h2 class="card-title"><a href="{html.escape(it['rel_url'])}">{html.escape(it['title'])}</a></h2>
+    <h3 class="card-title"><a href="{html.escape(it['rel_url'])}">{html.escape(it['title'])}</a></h3>
     <p class="card-excerpt">{html.escape(it.get('excerpt', ''))}</p>
-    <div class="card-meta">{dt.strftime('%b %d, %Y')} &middot; {read_mins} min read &middot; {html.escape(it.get('persona', BRAND_NAME))}</div>
+    <div class="card-meta">{dt.strftime('%b %d, %Y')} &middot; {read_mins} min read</div>
   </div>
 </article>"""
 
@@ -676,6 +802,222 @@ def _pick_hero_article(items: List[Dict[str, Any]]) -> Dict[str, Any]:
         if sub in CORE_HERO_SUBCATS:
             return it
     return items[0]
+
+
+def _load_editors_picks(limit: int = 3) -> List[Dict[str, Any]]:
+    if not PRODUCTS_JSON.exists():
+        return []
+    try:
+        catalog = json.loads(PRODUCTS_JSON.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    pet_list = catalog.get("pet") if isinstance(catalog.get("pet"), list) else []
+    home_list = catalog.get("home") if isinstance(catalog.get("home"), list) else []
+    picks: List[Dict[str, Any]] = []
+    if pet_list:
+        picks.append(pet_list[0])
+    if home_list:
+        picks.append(home_list[0])
+    if len(pet_list) > 1:
+        picks.append(pet_list[1])
+    for extra in pet_list[2:] + home_list[1:]:
+        if len(picks) >= limit:
+            break
+        if extra not in picks:
+            picks.append(extra)
+    return picks[:limit]
+
+
+def _with_utm(url: str, campaign: str) -> str:
+    sep = "&" if "?" in url else "?"
+    return (
+        f"{url}{sep}utm_source=cozyhomedispatch"
+        f"&utm_medium=editorial_pick&utm_campaign={quote_plus(campaign)}"
+    )
+
+
+def _render_editors_picks_band() -> str:
+    picks = _load_editors_picks(limit=3)
+    if not picks:
+        return ""
+    cards = []
+    for p in picks:
+        href = _with_utm(str(p.get("url", "https://meovant.com")), "homepage_editors_picks")
+        title = str(p.get("title", "Meovant Pick"))
+        desc = str(p.get("description", ""))
+        img = str(p.get("image", ""))
+        price = str(p.get("price", ""))
+        cards.append(
+            f"""<article class="pick-card">
+  <a class="pick-media" href="{html.escape(href)}" target="_blank" rel="noopener sponsored">
+    <img src="{html.escape(img)}" alt="{html.escape(title)}" loading="lazy" decoding="async">
+  </a>
+  <span class="pick-eyebrow">COZY HOME PICK</span>
+  <h3 class="pick-title"><a href="{html.escape(href)}" target="_blank" rel="noopener sponsored">{html.escape(title)}</a></h3>
+  <p class="pick-desc">{html.escape(desc)}</p>
+  <div class="pick-footer">
+    <span class="pick-price">{html.escape(price)}</span>
+    <a class="pick-cta" href="{html.escape(href)}" target="_blank" rel="noopener sponsored">View on Meovant &rarr;</a>
+  </div>
+</article>"""
+        )
+    return f"""<section class="editors-picks-band" aria-label="Editor's Tested Picks">
+  <div class="container">
+    <div class="mag-section-head">
+      <h2>Editor&rsquo;s Tested Picks</h2>
+      <span class="mag-rule" aria-hidden="true"></span>
+      <a class="mag-view-all" href="https://meovant.com/?utm_source=cozyhomedispatch&amp;utm_medium=editorial_pick&amp;utm_campaign=homepage_editors_picks" target="_blank" rel="noopener sponsored">Shop Meovant &rarr;</a>
+    </div>
+    <div class="mag-grid-3">{"".join(cards)}</div>
+  </div>
+</section>"""
+
+
+def _render_homepage(published: List[Dict[str, Any]]) -> str:
+    canonical_url = f"{SITE_URL}/"
+    page_title = f"{BRAND_NAME} — U.S. Pet Care, Vet Alerts & Home Living"
+    subtitle = "Daily FDA pet safety alerts, veterinary-informed cat and dog care, and practical U.S. household routines."
+
+    hero_html = ""
+    hero_id = None
+    first_img = f"{SITE_URL}/assets/images/default.jpg"
+    if published:
+        lead = _pick_hero_article(published)
+        hero_id = lead.get("id")
+        first_img = f"{SITE_URL}{lead['image_local']}"
+        lead_sub = lead.get("sub_category") or _infer_sub_category(lead)
+        lead_topic = _topic_meta_for(lead_sub)["label"]
+        lead_dt = _parse_dt(lead.get("published_at", ""))
+        lead_mins = _reading_time_minutes(lead.get("body_html", ""))
+        hero_html = f"""<section class="hero-section" aria-label="Lead Story">
+  <div class="container">
+    <article class="hero-feature">
+      <a class="hero-media" href="{html.escape(lead['rel_url'])}">
+        <img src="{html.escape(lead['image_local'])}" alt="{html.escape(lead.get('image_alt', lead['title']))}" width="1200" height="675" fetchpriority="high" decoding="async">
+      </a>
+      <div class="hero-body">
+        <span class="hero-kicker">{html.escape(lead_topic)}</span>
+        <h1><a href="{html.escape(lead['rel_url'])}">{html.escape(lead['title'])}</a></h1>
+        <p class="hero-excerpt">{html.escape(lead.get('excerpt', ''))}</p>
+        <div class="hero-meta">By Cozy Home Dispatch Editorial Team &bull; {lead_dt.strftime('%B %d, %Y')} &bull; {lead_mins} min read</div>
+        <a class="btn-primary" href="{html.escape(lead['rel_url'])}">Read Full Dispatch &rarr;</a>
+      </div>
+    </article>
+  </div>
+</section>"""
+
+    # Tier 2: Urgent Pet Alerts & Recalls (strictly pet-alerts, then wildlife within Pet Alerts hub, never dogs/cats/home/kitchen)
+    alerts_primary = [a for a in published if a.get("id") != hero_id and a.get("sub_category") == "pet-alerts"]
+    alerts_secondary = [a for a in published if a.get("id") != hero_id and a.get("sub_category") == "wildlife"]
+    alerts_items = (alerts_primary + alerts_secondary)[:3]
+    alerts_cards = "".join(_render_card_html(it) for it in alerts_items)
+    alerts_band_html = (
+        f"""<section class="alerts-band" aria-label="Urgent Pet Alerts and Recalls">
+  <div class="container">
+    <div class="mag-section-head">
+      <h2>Urgent Pet Alerts &amp; Recalls</h2>
+      <span class="mag-rule" aria-hidden="true"></span>
+      <a class="mag-view-all" href="/pet-alerts.html">View all alerts &rarr;</a>
+    </div>
+    <div class="mag-grid-3">{alerts_cards}</div>
+  </div>
+</section>"""
+        if alerts_items
+        else ""
+    )
+
+    # Tier 3: Magazine Category Clusters (strict category filtering — zero cross-category fallback)
+    cluster_defs = [
+        ("dogs", "Dogs", "/dogs.html"),
+        ("cats", "Cats", "/cats.html"),
+        ("home-cleaning", "Home & Cleaning", "/home-cleaning.html"),
+        ("kitchen", "Kitchen", "/kitchen.html"),
+    ]
+    clusters_html: List[str] = []
+    for slug, heading, href in cluster_defs:
+        if slug == "home-cleaning":
+            primary = [a for a in published if a.get("id") != hero_id and a.get("sub_category") == "home-cleaning"]
+            ext = [a for a in published if a.get("id") != hero_id and a.get("sub_category") in ("eco", "lifestyle")]
+            cluster_items = (primary + ext)[:3]
+        else:
+            cluster_items = [a for a in published if a.get("id") != hero_id and a.get("sub_category") == slug][:3]
+
+        if not cluster_items:
+            continue
+        cards = "".join(_render_card_html(it) for it in cluster_items)
+        clusters_html.append(
+            f"""<section class="mag-cluster" aria-label="{html.escape(heading)}">
+  <div class="container">
+    <div class="mag-section-head">
+      <h2>{html.escape(heading)}</h2>
+      <span class="mag-rule" aria-hidden="true"></span>
+      <a class="mag-view-all" href="{href}">View all &rarr;</a>
+    </div>
+    <div class="mag-grid-3">{cards}</div>
+  </div>
+</section>"""
+        )
+
+    # Tier 4: Editor's Tested Picks
+    picks_band_html = _render_editors_picks_band()
+
+    org_ld = json.dumps(
+        {
+            "@context": "https://schema.org",
+            "@type": "NewsMediaOrganization",
+            "name": BRAND_NAME,
+            "url": SITE_URL,
+            "email": CONTACT_EMAIL,
+            "publishingPrinciples": f"{SITE_URL}/editorial-policy.html",
+        },
+        ensure_ascii=False,
+    )
+
+    return f"""<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{html.escape(page_title)}</title>
+  <meta name="description" content="{html.escape(subtitle)}">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="{html.escape(canonical_url)}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{html.escape(BRAND_NAME)}">
+  <meta property="og:title" content="{html.escape(page_title)}">
+  <meta property="og:description" content="{html.escape(subtitle)}">
+  <meta property="og:url" content="{html.escape(canonical_url)}">
+  <meta property="og:image" content="{html.escape(first_img)}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <link rel="alternate" type="application/rss+xml" title="{html.escape(BRAND_NAME)} RSS" href="/feed.xml">
+{PWA_HEAD_HTML}
+{GOOGLE_FONTS_HTML}
+  <link rel="stylesheet" href="/assets/css/style.css">
+{_analytics_meta()}
+  <script type="application/ld+json">{org_ld}</script>
+</head>
+<body data-category="pet">
+  {_header_html("latest")}
+  {_quick_topic_pills_html("")}
+
+  <main id="main-content">
+    {hero_html}
+    {alerts_band_html}
+    {"".join(clusters_html)}
+    {picks_band_html}
+    <div class="container">
+      {_newsletter_block("default")}
+    </div>
+  </main>
+
+  {_footer_html()}
+  <script src="/assets/js/newsletter.js" defer></script>
+  <script src="/assets/js/analytics.js" defer></script>
+  <script src="/assets/js/pwa.js" defer></script>
+</body>
+</html>
+"""
 
 
 def _render_listing_page(
@@ -699,24 +1041,21 @@ def _render_listing_page(
         lead_topic = _topic_meta_for(lead_sub)["label"]
         lead_dt = _parse_dt(lead.get("published_at", ""))
         lead_mins = _reading_time_minutes(lead.get("body_html", ""))
-        hero_html = f"""<article class="hero-feature">
+        hero_html = f"""<article class="hero-feature" style="margin:28px 0 36px;">
   <a class="hero-media" href="{html.escape(lead['rel_url'])}">
     <img src="{html.escape(lead['image_local'])}" alt="{html.escape(lead.get('image_alt', lead['title']))}" width="1200" height="675" fetchpriority="high" decoding="async">
   </a>
   <div class="hero-body">
-    <span class="hero-kicker">Featured &bull; {html.escape(lead_topic)}</span>
+    <span class="hero-kicker">{html.escape(lead_topic)}</span>
     <h1><a href="{html.escape(lead['rel_url'])}">{html.escape(lead['title'])}</a></h1>
     <p class="hero-excerpt">{html.escape(lead.get('excerpt', ''))}</p>
-    <div class="hero-meta">{lead_dt.strftime('%B %d, %Y')} &middot; {lead_mins} min read &middot; {html.escape(lead.get('persona', BRAND_NAME))}</div>
-    <a class="btn-primary" href="{html.escape(lead['rel_url'])}">Read Full Guide</a>
+    <div class="hero-meta">{lead_dt.strftime('%B %d, %Y')} &middot; {lead_mins} min read</div>
+    <a class="btn-primary" href="{html.escape(lead['rel_url'])}">Read Full Dispatch &rarr;</a>
   </div>
 </article>"""
 
-    essential_html = _essential_tools_strip_html(items) if is_homepage else ""
-    ticker_html = _alert_ticker_html(ticker_items if ticker_items is not None else items)
-
     cards = (
-        "".join(_render_card_html(it) for it in grid_items)
+        "".join(_render_card_html(it, card_cls="article-card") for it in grid_items)
         if grid_items
         else '<p class="section-sub">New guides for this topic are currently being prepared. Check back soon.</p>'
     )
@@ -769,17 +1108,15 @@ def _render_listing_page(
 </head>
 <body data-category="{body_cat}">
   {_header_html(active_nav)}
-  {ticker_html}
+  {_quick_topic_pills_html(active_topic_slug)}
 
   <main id="main-content" class="container">
-    {_topic_strip_html(active_topic_slug)}
     {hero_html}
-    {essential_html}
 
-    <div class="section-header">
+    <div class="listing-header">
       <{section_heading_tag}>{html.escape(heading)}</{section_heading_tag}>
+      <p class="section-sub">{html.escape(subtitle)}</p>
     </div>
-    <p class="section-sub">{html.escape(subtitle)}</p>
 
     <section class="articles-grid" aria-label="Published dispatches">
       {cards}
@@ -873,10 +1210,9 @@ def _render_tools_page(published: List[Dict[str, Any]]) -> str:
 </head>
 <body data-category="pet">
   {_header_html("tools")}
-  {_alert_ticker_html(published)}
+  {_quick_topic_pills_html("tools")}
 
   <main id="main-content" class="container">
-    {_topic_strip_html("tools")}
 
     <section class="tools-hero">
       <span class="hero-kicker">Free Household &amp; Vet-Informed Utilities</span>
@@ -1108,20 +1444,9 @@ def build_all() -> int:
         out_path = ARTICLES_DIR / f"{it['slug']}-{it['hash6']}.html"
         out_path.write_text(_render_article_page(it, published), encoding="utf-8")
 
-    # Homepage (1 Quality-Gated Hero + Essential Tools + 3-col Grid)
+    # Homepage (4-tier ELLE magazine layout: Hero + Urgent Pet Alerts + 4 Strict Clusters + Editor's Picks)
     (BASE_DIR / "index.html").write_text(
-        _render_listing_page(
-            published,
-            f"{BRAND_NAME} — U.S. Pet Care, Vet Alerts & Home Living",
-            "Latest Dispatches & Checklists",
-            "Daily FDA pet safety alerts, veterinary-informed cat and dog care, and practical U.S. household routines.",
-            "/",
-            "latest",
-            active_topic_slug="",
-            show_hero=True,
-            is_homepage=True,
-            ticker_items=published,
-        ),
+        _render_homepage(published),
         encoding="utf-8",
     )
 
