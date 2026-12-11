@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-11T09:28:14Z",
-  "count": 18,
+  "generated_at": "2026-12-11T10:17:08Z",
+  "count": 21,
   "articles": [
+    {
+      "id": "rss-a4fbe0f8",
+      "title": "Choosing the Right Pottery Barn Bed Frame for Long-Term Durability",
+      "excerpt": "A deep dive into selecting high-quality bed frames that prioritize structural integrity, material care, and seamless integration into a busy, pet-friendly household.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/choosing-the-right-pottery-barn-bed-frame-for-long-term-durability-4a61ce.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4a61ce.jpg",
+      "published_at": "2026-12-11T10:17:08Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-8572c3a3",
+      "title": "Finding the Hidden Heart in Shelter Dogs: A Lesson from a Patient Pit Bull",
+      "excerpt": "A shelter dog’s third search for a home highlights why we must look past breed labels to discover the unique, gentle temperaments waiting behind the kennel door.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/finding-the-hidden-heart-in-shelter-dogs-a-lesson-from-a-patient-pit-bul-b30e81.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b30e81.jpg",
+      "published_at": "2026-12-11T10:16:53Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-9c759160",
+      "title": "Smart Year-End Home Upgrades: How to Source Lasting Quality on a Budget",
+      "excerpt": "Maximize your home budget with strategic year-end savings. Learn how to identify durable kitchen tools and textiles while prices drop by up to 75 percent.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/smart-year-end-home-upgrades-how-to-source-lasting-quality-on-a-budget-bc4da3.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/bc4da3.jpg",
+      "published_at": "2026-12-11T10:16:18Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "evergreen-2026-12-11-seo-dog-002",
       "title": "How to Stop Senior Dogs From Slipping on Hardwood and Tile Floors",
