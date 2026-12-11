@@ -365,6 +365,23 @@ US_RSS_FEEDS: List[Dict[str, str]] = [
         "tier": "core",
         "group": "9-world",
     },
+    # --- GROUP 10: U.S. Home Readiness & Storm Prep (tier=core) ---
+    {
+        "name": "Google News: U.S. Home Storm & Power Outage Prep",
+        "url": "https://news.google.com/rss/search?q=(%22power+outage+prep%22+OR+%22freeze+pipes%22+OR+%22emergency+kit+home%22+OR+%22pet+evacuation+plan%22)+when:7d&hl=en-US&gl=US&ceid=US:en",
+        "default_category": "home",
+        "sub_category": "readiness",
+        "tier": "core",
+        "group": "10-readiness",
+    },
+    {
+        "name": "FEMA News & Emergency Alerts",
+        "url": "https://www.fema.gov/about/news-multimedia/press-releases/rss.xml",
+        "default_category": "home",
+        "sub_category": "readiness",
+        "tier": "core",
+        "group": "10-readiness",
+    },
 ]
 
 PET_KEYWORDS = {

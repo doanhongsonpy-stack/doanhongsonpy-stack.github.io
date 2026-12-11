@@ -36,19 +36,39 @@
   <div class="reading-progress" aria-hidden="true"><div id="reading-progress-bar"></div></div>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="site-header">
-  <div class="container header-inner">
-    <div class="brand-row">
-      <a class="brand" href="/">Cozy Home Dispatch</a>
-      <span class="brand-tag">U.S. Pets &amp; Home Journal</span>
+  <div class="masthead-bar">
+    <div class="container masthead-inner">
+      <div class="site-search-wrap">
+        <label class="skip-link" for="site-search-input">Search dispatches</label>
+        <input id="site-search-input" type="search" placeholder="Search U.S. pet &amp; home news..." autocomplete="off" aria-label="Search Cozy Home Dispatch">
+        <div id="site-search-results" class="site-search-results" hidden></div>
+      </div>
+      <div class="masthead-center">
+        <a class="brand" href="/">Cozy Home Dispatch</a>
+        <span class="brand-tag">U.S. Pets, Home &amp; News Journal</span>
+      </div>
+      <div class="masthead-right">
+        <span class="live-pill"><span class="live-dot" aria-hidden="true"></span> LIVE &bull; Dec 11, 2026</span>
+      </div>
     </div>
-    <nav class="main-nav" aria-label="Primary Navigation">
+  </div>
+  <nav class="category-nav-bar" aria-label="Primary Navigation">
+    <div class="container category-nav-inner">
+      <a href="/">Home</a>
       <a href="/dogs.html">Dogs</a>
       <a href="/cats.html">Cats</a>
       <a href="/pet-alerts.html" aria-current="page">Pet Alerts</a>
       <a href="/home-cleaning.html">Home &amp; Cleaning</a>
       <a href="/kitchen.html">Kitchen</a>
-    </nav>
-  </div>
+      <a href="/wildlife.html">Wildlife</a>
+      <a href="/eco-living.html">Eco Living</a>
+      <a href="/lifestyle.html">Lifestyle</a>
+      <a href="/readiness.html">Readiness</a>
+      <a href="/world-news.html">World &amp; U.S.</a>
+      <a class="category-nav-accent" href="/tools.html">Alerts &amp; Tools</a>
+      <a class="category-nav-accent" href="https://meovant.com/?utm_source=cozyhomedispatch&amp;utm_medium=editorial_pick&amp;utm_campaign=header_nav" target="_blank" rel="noopener sponsored">Meovant Picks &#8599;</a>
+    </div>
+  </nav>
 </header>
   <div class="quick-topic-bar">
   <div class="container">
@@ -205,21 +225,25 @@
         <li><a href="/pet-alerts.html">Pet Alerts &amp; Recalls</a></li>
         <li><a href="/dogs.html">Dogs: Care &amp; Paws</a></li>
         <li><a href="/cats.html">Cats: Indoor Living</a></li>
+        <li><a href="/wildlife.html">Wildlife &amp; Rescue</a></li>
       </ul>
       <ul class="footer-col">
         <li><a href="/home-cleaning.html">Home &amp; Cleaning</a></li>
         <li><a href="/kitchen.html">Kitchen &amp; Pantry</a></li>
-        <li><a href="/tools.html">Free Safety Tools</a></li>
+        <li><a href="/eco-living.html">Eco &amp; Green Living</a></li>
+        <li><a href="/readiness.html">Home Readiness</a></li>
       </ul>
       <ul class="footer-col">
+        <li><a href="/lifestyle.html">Lifestyle &amp; Budget</a></li>
+        <li><a href="/world-news.html">World &amp; U.S. Briefs</a></li>
+        <li><a href="/tools.html">Free Safety Tools</a></li>
         <li><a href="/about.html">About Our Team</a></li>
-        <li><a href="/editorial-policy.html">Editorial Standards</a></li>
-        <li><a href="mailto:contact@cozyhomedispatch.com">Contact Newsroom</a></li>
       </ul>
       <ul class="footer-col">
         <li><a href="#newsletter">Friday Safety Dispatch</a></li>
         <li><a href="https://meovant.com/?utm_source=cozyhomedispatch&amp;utm_medium=editorial_pick&amp;utm_campaign=footer_picks" target="_blank" rel="noopener sponsored">Editor&rsquo;s Tested Picks</a></li>
-        <li><a href="/feed.xml">RSS Feed</a></li>
+        <li><a href="/editorial-policy.html">Editorial Standards</a></li>
+        <li><a href="mailto:contact@cozyhomedispatch.com">Contact Newsroom</a></li>
       </ul>
     </nav>
 
@@ -251,6 +275,7 @@
 </footer>
   <script src="/assets/js/promo.js" defer></script>
   <script src="/assets/js/article-ux.js" defer></script>
+  <script src="/assets/js/search.js" defer></script>
   <script src="/assets/js/newsletter.js" defer></script>
   <script src="/assets/js/analytics.js" defer></script>
   <script src="/assets/js/pwa.js" defer></script>

@@ -568,5 +568,51 @@
         "answer": "Plain 100% canned pumpkin without added sugar, nutmeg, or xylitol is safe in small amounts, unlike spiced pumpkin pie filling."
       }
     ]
+  },
+  {
+    "id": "seo-ready-001",
+    "category": "home",
+    "sub_category": "readiness",
+    "season": "winter",
+    "is_pillar": true,
+    "priority_score": 9.5,
+    "topic": "Winter Power Outage, Frozen Pipe & Pet Warmth Emergency Checklist for U.S. Homes",
+    "target_keyword": "winter power outage frozen pipe pet emergency checklist",
+    "query": "cozy living room fireplace winter snow window",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "At what temperature should U.S. homeowners drip faucets to prevent frozen pipes?",
+        "answer": "Start a slow pencil-lead drip on exterior-wall faucets when outdoor temperatures drop below 20°F (-6°C) and open under-sink cabinet doors."
+      },
+      {
+        "question": "How do you keep indoor cats and dogs warm during a winter blackout?",
+        "answer": "Set up a single small insulated interior room with extra wool blankets, elevated pet beds off cold floors, and never run portable gas generators indoors."
+      }
+    ]
+  },
+  {
+    "id": "seo-ready-002",
+    "category": "home",
+    "sub_category": "readiness",
+    "season": "summer",
+    "is_pillar": true,
+    "priority_score": 8.5,
+    "topic": "Hurricane & Wildfire Evacuation Go-Bag Checklist for U.S. Households With Dogs and Cats",
+    "target_keyword": "pet evacuation go bag checklist wildfire hurricane us",
+    "query": "dog carrier leash emergency kit modern entryway",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "How many days of pet food and water belong in an emergency go-bag?",
+        "answer": "FEMA recommends packing at least 3 to 7 days of sealed kibble or canned food, plus 1 gallon of drinking water per person and extra water for each pet."
+      },
+      {
+        "question": "What documents should you keep inside your pet emergency kit?",
+        "answer": "Include waterproof copies of rabies and vaccination records, microchip registration numbers, current medications, and a recent clear photo of each pet."
+      }
+    ]
   }
 ]
