@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-11T12:19:19Z",
-  "count": 24,
+  "generated_at": "2026-12-11T13:30:06Z",
+  "count": 27,
   "articles": [
+    {
+      "id": "rss-7923cf34",
+      "title": "5 Simple Tricks to Build a Stronger Bond With Your Dog Today",
+      "excerpt": "Transform your training routine with these five beginner-friendly tricks that focus on positive reinforcement and practical communication for every U.S. household.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/5-simple-tricks-to-build-a-stronger-bond-with-your-dog-today-aa95be.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/aa95be.jpg",
+      "published_at": "2026-12-11T13:27:14Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-ecea556e",
+      "title": "Amazon Slashing DeWalt Prices: Smart Tool Upgrades for a Cleaner Home",
+      "excerpt": "Save up to 59% on DeWalt drills, saws, and batteries to tackle home repairs and pet-proofing projects with professional-grade efficiency.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/amazon-slashing-dewalt-prices-smart-tool-upgrades-for-a-cleaner-home-7181ed.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/7181ed.jpg",
+      "published_at": "2026-12-11T13:26:39Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
     {
       "id": "rss-578348df",
       "title": "Nurturing the Bond Between Rescue Kittens and Infants Safely",
@@ -81,6 +107,19 @@
       "published_at": "2026-12-11T10:16:18Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-07b6ee0f",
+      "title": "Why High-Flying Orange Cats Love the Leap: Managing Your Feline’s Diving Habit",
+      "excerpt": "When indoor cats treat the bedroom furniture like a high-dive platform, it’s a sign of high confidence and a need for vertical enrichment. Here is how to keep them safe.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-high-flying-orange-cats-love-the-leap-managing-your-feline-s-diving-2a6eb2.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2a6eb2.jpg",
+      "published_at": "2026-12-11T09:31:38Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
     },
     {
       "id": "evergreen-2026-12-11-seo-dog-002",
