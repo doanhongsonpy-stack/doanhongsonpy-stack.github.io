@@ -387,6 +387,14 @@ def _is_duplicate_event(
     return False
 
 
+OFF_NICHE_TERMS = (
+    "rare earth", "mining", "geopolitic", "tariff", "election", "senate",
+    "congress", "bodybuilding", "strength goal", "marathon", "crypto",
+    "bitcoin", "stock market", "wall street", "red panda", "ivory trade",
+    "deep sea", "arctic drilling", "tropical forest", "ancient oaks",
+)
+
+
 def _is_stub_title(title: str) -> bool:
     cleaned = title.strip()
     if len(cleaned) < 28 or len(cleaned.split()) < 5:
@@ -395,6 +403,11 @@ def _is_stub_title(title: str) -> bool:
     if lower.startswith(("watch:", "video:", "quiz:", "poll:", "sponsored:")):
         return True
     return False
+
+
+def _is_off_niche_title(title: str) -> bool:
+    lower = (title or "").lower()
+    return any(term in lower for term in OFF_NICHE_TERMS)
 
 
 def _classify_item(
@@ -548,7 +561,7 @@ def _fetch_single_feed(
             or (entry.get("content", [{}])[0].get("value", "") if entry.get("content") else "")
         )
         desc = _clean_text(raw_desc)
-        if not title or not link or _is_stub_title(title):
+        if not title or not link or _is_stub_title(title) or _is_off_niche_title(title):
             continue
         cat, sub_cat = _classify_item(title, desc, feed_meta)
         items.append(

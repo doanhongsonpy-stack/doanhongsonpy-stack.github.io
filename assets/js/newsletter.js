@@ -22,6 +22,26 @@
     }
   }
 
+  function trackSignup() {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: "newsletter_subscribe",
+      page_path: window.location.pathname
+    });
+    if (typeof window.gtag === "function") {
+      window.gtag("event", "newsletter_subscribe", {
+        page_path: window.location.pathname
+      });
+    }
+    if (window.goatcounter && typeof window.goatcounter.count === "function") {
+      window.goatcounter.count({
+        path: "newsletter-subscribe",
+        title: "Newsletter Subscribe",
+        event: true
+      });
+    }
+  }
+
   function bindForm(form, cfg) {
     if (!form) return;
     const statusEl = form.parentElement.querySelector(".newsletter-status");
@@ -60,6 +80,7 @@
             statusEl.textContent = cfg.success_message;
             statusEl.style.color = "#8de0b6";
           }
+          trackSignup();
           form.reset();
         } else {
           if (statusEl) {

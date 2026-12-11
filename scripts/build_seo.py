@@ -9,6 +9,7 @@ import re
 from datetime import datetime, timezone
 from email.utils import format_datetime
 from typing import Any, Dict, List, Tuple
+from urllib.parse import quote_plus
 from xml.sax.saxutils import escape as xml_escape
 
 from config import (
@@ -26,6 +27,12 @@ from config import (
 GOOGLE_FONTS_HTML = """  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">"""
+
+PWA_HEAD_HTML = """  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#1E2A38">
+  <link rel="apple-touch-icon" href="/assets/images/icon-192.png">"""
+
+CORE_HERO_SUBCATS = {"pet-alerts", "dogs", "cats", "home-cleaning", "kitchen"}
 
 TOPIC_PAGES: List[Dict[str, str]] = [
     {
@@ -101,6 +108,7 @@ def _topic_meta_for(sub_cat: str) -> Dict[str, str]:
         return EXTENDED_SUB_MAP[sub_cat]
     return TOPIC_PAGES[0]
 
+
 VETERINARY_DISCLAIMER_TEXT = (
     "This content is for informational purposes only and is not a substitute for "
     "professional veterinary advice."
@@ -125,6 +133,12 @@ def _parse_dt(iso_str: str) -> datetime:
         return dt.astimezone(timezone.utc)
     except Exception:
         return datetime.now(timezone.utc)
+
+
+def _reading_time_minutes(body_html: str) -> int:
+    plain = re.sub(r"<[^>]+>", " ", body_html or "")
+    words = len(re.findall(r"\b\w+\b", plain))
+    return max(1, round(words / 220))
 
 
 def _infer_sub_category(art: Dict[str, Any]) -> str:
@@ -208,6 +222,7 @@ def _header_html(active: str = "latest") -> str:
         ("dogs", "/dogs.html", "Dogs"),
         ("cats", "/cats.html", "Cats"),
         ("pet-alerts", "/pet-alerts.html", "Pet Alerts"),
+        ("tools", "/tools.html", "Tools"),
         ("about", "/about.html", "About"),
     ]
     nav_html = "\n      ".join(
@@ -228,6 +243,37 @@ def _header_html(active: str = "latest") -> str:
 </header>"""
 
 
+def _alert_ticker_html(published: List[Dict[str, Any]]) -> str:
+    alerts = [
+        a for a in published
+        if (a.get("sub_category") == "pet-alerts" or a.get("tier") == "core")
+    ]
+    alerts.sort(
+        key=lambda a: (0 if a.get("sub_category") == "pet-alerts" else 1, a.get("published_at", "")),
+        reverse=False,
+    )
+    # Keep newest pet-alerts first, then newest core
+    pet_alerts = [a for a in published if a.get("sub_category") == "pet-alerts"][:2]
+    other_core = [a for a in published if a.get("sub_category") in CORE_HERO_SUBCATS and a not in pet_alerts][:2]
+    picked = (pet_alerts + other_core)[:4]
+    if not picked:
+        return ""
+
+    links = [
+        f'<a href="{html.escape(it["rel_url"])}">{html.escape(it["title"])}</a>'
+        for it in picked
+    ]
+    chunk = ' <span class="ticker-sep">&bull;</span> '.join(links)
+    return f"""<div class="alert-ticker" role="region" aria-label="Latest Safety Alerts">
+  <div class="container alert-ticker-inner">
+    <span class="ticker-label">Alerts &amp; Briefs</span>
+    <div class="ticker-viewport">
+      <div class="ticker-track">{chunk} <span class="ticker-sep">&bull;</span> {chunk}</div>
+    </div>
+  </div>
+</div>"""
+
+
 def _topic_strip_html(active_slug: str = "") -> str:
     pills = [
         f'<a class="topic-pill{" active" if not active_slug else ""}" href="/">All Dispatches</a>'
@@ -237,13 +283,29 @@ def _topic_strip_html(active_slug: str = "") -> str:
         pills.append(
             f'<a class="{cls}" href="{tp["path"]}">{html.escape(tp["label"])}</a>'
         )
+    pills.append(
+        f'<a class="topic-pill{" active" if active_slug == "tools" else ""}" href="/tools.html">Interactive Tools</a>'
+    )
     return f'<nav class="topic-strip" aria-label="Topic Channels">{"".join(pills)}</nav>'
 
 
-def _newsletter_block() -> str:
-    return """<section class="newsletter-box" aria-label="Newsletter signup">
-  <h2>Get Weekly Pet Safety &amp; Home Care Dispatches</h2>
-  <p>FDA recall alerts, non-toxic home checklists, and seasonal routines—delivered every week.</p>
+def _newsletter_block(context: str = "default") -> str:
+    if context == "pet":
+        heading = "Get Weekly FDA Pet Recall Alerts &amp; Safety Checklists"
+        sub = "Veterinary-informed toxin warnings, recall lot updates, and printable dog &amp; cat routines."
+    elif context == "home":
+        heading = "Get the Weekly 15-Minute Pet-Friendly Home Reset"
+        sub = "Non-toxic surface care, fur-control shortcuts, and kitchen maintenance reminders."
+    elif context == "tools":
+        heading = "Get New Safety Checkers &amp; Seasonal Pet Alerts by Email"
+        sub = "Stay ahead of summer pavement heat waves, winter de-icers, and FDA recalls."
+    else:
+        heading = "Get Weekly Pet Safety &amp; Home Care Dispatches"
+        sub = "FDA recall alerts, non-toxic home checklists, and seasonal routines—delivered every week."
+
+    return f"""<section class="newsletter-box" aria-label="Newsletter signup">
+  <h2>{heading}</h2>
+  <p>{sub}</p>
   <form class="newsletter-form">
     <input type="email" name="email" placeholder="you@example.com" aria-label="Email address" required>
     <button type="submit">Subscribe Free</button>
@@ -252,11 +314,104 @@ def _newsletter_block() -> str:
 </section>"""
 
 
+def _share_bar_html(title: str, canonical_url: str, img_url: str, extra_cls: str = "") -> str:
+    enc_url = quote_plus(canonical_url)
+    enc_title = quote_plus(title)
+    enc_img = quote_plus(img_url)
+    bsky_text = quote_plus(f"{title} {canonical_url}")
+    return f"""<div class="share-bar {extra_cls}" aria-label="Share this guide">
+  <span class="share-label">Share:</span>
+  <a class="share-btn" data-share-network="facebook" href="https://www.facebook.com/sharer/sharer.php?u={enc_url}" target="_blank" rel="noopener noreferrer">Facebook</a>
+  <a class="share-btn" data-share-network="bluesky" href="https://bsky.app/intent/compose?text={bsky_text}" target="_blank" rel="noopener noreferrer">Bluesky</a>
+  <a class="share-btn" data-share-network="pinterest" href="https://pinterest.com/pin/create/button/?url={enc_url}&media={enc_img}&description={enc_title}" target="_blank" rel="noopener noreferrer">Pinterest</a>
+  <button type="button" class="share-btn share-copy-btn" data-copy-url="{html.escape(canonical_url)}">Copy Link</button>
+</div>"""
+
+
+def _pick_related_articles(item: Dict[str, Any], all_published: List[Dict[str, Any]], limit: int = 4) -> List[Dict[str, Any]]:
+    cur_id = item.get("id")
+    cur_sub = item.get("sub_category") or _infer_sub_category(item)
+    cur_cat = item.get("category", "pet")
+
+    same_sub = [
+        a for a in all_published
+        if a.get("id") != cur_id and (a.get("sub_category") or _infer_sub_category(a)) == cur_sub
+    ]
+    same_cat = [
+        a for a in all_published
+        if a.get("id") != cur_id and a not in same_sub and a.get("category") == cur_cat
+    ]
+    others = [
+        a for a in all_published
+        if a.get("id") != cur_id and a not in same_sub and a not in same_cat
+    ]
+    return (same_sub + same_cat + others)[:limit]
+
+
+def _related_dispatches_html(item: Dict[str, Any], all_published: List[Dict[str, Any]]) -> str:
+    rel = _pick_related_articles(item, all_published, limit=4)
+    if not rel:
+        return ""
+    cards = []
+    for r in rel:
+        sub_cat = r.get("sub_category") or _infer_sub_category(r)
+        topic_label = _topic_meta_for(sub_cat)["label"]
+        cards.append(
+            f"""<article class="related-card">
+  <a href="{html.escape(r['rel_url'])}">
+    <img src="{html.escape(r['image_local'])}" alt="{html.escape(r.get('image_alt', r['title']))}" width="1200" height="675" loading="lazy" decoding="async">
+  </a>
+  <div class="related-card-body">
+    <span class="category-pill">{html.escape(topic_label)}</span>
+    <h3 class="related-card-title"><a href="{html.escape(r['rel_url'])}">{html.escape(r['title'])}</a></h3>
+  </div>
+</article>"""
+        )
+    return f"""<section class="related-dispatches" aria-label="Related Dispatches">
+  <h2 class="related-heading">Related Dispatches &amp; Checklists</h2>
+  <div class="related-grid">{"".join(cards)}</div>
+</section>"""
+
+
+def _essential_tools_strip_html(published: List[Dict[str, Any]]) -> str:
+    evergreens = [a for a in published if a.get("is_evergreen")][:3]
+    if not evergreens:
+        evergreens = [a for a in published if a.get("sub_category") in CORE_HERO_SUBCATS][:3]
+    if not evergreens:
+        return ""
+
+    items_html = []
+    for it in evergreens:
+        sub_cat = it.get("sub_category") or _infer_sub_category(it)
+        topic_label = _topic_meta_for(sub_cat)["label"]
+        items_html.append(
+            f"""<article class="essential-item">
+  <span class="category-pill">{html.escape(topic_label)}</span>
+  <h3><a href="{html.escape(it['rel_url'])}">{html.escape(it['title'])}</a></h3>
+  <div class="card-meta">{_reading_time_minutes(it.get('body_html', ''))} min read</div>
+</article>"""
+        )
+
+    return f"""<section class="essential-strip" aria-label="Essential Checklists and Tools">
+  <div class="essential-head">
+    <h2>Essential Checklists &amp; Interactive Safety Tools</h2>
+    <a class="btn-primary" href="/tools.html">Open Free Tools &rarr;</a>
+  </div>
+  <div class="essential-grid">{"".join(items_html)}</div>
+  <div class="essential-tools-links">
+    <a class="topic-pill" href="/tools.html#toxin-checker">Pet Toxin Checker</a>
+    <a class="topic-pill" href="/tools.html#asphalt-calc">Hot Asphalt Paw-Burn Test</a>
+    <a class="topic-pill" href="/tools.html#hepa-calc">HEPA Air Purifier CADR Calculator</a>
+  </div>
+</section>"""
+
+
 def _footer_html() -> str:
     return f"""<footer class="site-footer">
   <div class="container footer-inner">
     <p>&copy; 2026 {html.escape(BRAND_NAME)}. Newsroom: <a href="mailto:{html.escape(CONTACT_EMAIL)}">{html.escape(CONTACT_EMAIL)}</a></p>
     <div class="footer-links">
+      <a href="/tools.html">Tools</a>
       <a href="/about.html">About</a>
       <a href="/editorial-policy.html">Editorial Policy</a>
       <a href="/privacy.html">Privacy</a>
@@ -267,7 +422,7 @@ def _footer_html() -> str:
 </footer>"""
 
 
-def _render_article_page(item: Dict[str, Any]) -> str:
+def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any]]) -> str:
     title = item["title"]
     excerpt = item.get("excerpt", "")
     category = item.get("category", "pet")
@@ -278,6 +433,7 @@ def _render_article_page(item: Dict[str, Any]) -> str:
     dt = _parse_dt(item.get("published_at", ""))
     pub_iso = dt.strftime("%Y-%m-%dT%H:%M:%SZ")
     pub_human = dt.strftime("%B %d, %Y")
+    read_mins = _reading_time_minutes(item.get("body_html", ""))
     persona = item.get("persona") or f"{BRAND_NAME} Editorial Team"
     source_name = item.get("source_name") or BRAND_NAME
     source_url = item.get("source_url") or f"{SITE_URL}/editorial-policy.html"
@@ -290,6 +446,9 @@ def _render_article_page(item: Dict[str, Any]) -> str:
 </section>"""
 
     body_with_inline = _inject_mid_article_promo(item["body_html"])
+    share_top = _share_bar_html(title, canonical_url, img_url)
+    share_bottom = _share_bar_html(title, canonical_url, img_url, extra_cls="share-bar--bottom")
+    related_html = _related_dispatches_html(item, all_published)
 
     raw_faqs = item.get("faqs") if isinstance(item.get("faqs"), list) else []
     faqs: List[Dict[str, str]] = []
@@ -404,6 +563,7 @@ def _render_article_page(item: Dict[str, Any]) -> str:
   <meta name="twitter:description" content="{html.escape(excerpt)}">
   <meta name="twitter:image" content="{html.escape(img_url)}">
   <link rel="alternate" type="application/rss+xml" title="{html.escape(BRAND_NAME)} RSS" href="/feed.xml">
+{PWA_HEAD_HTML}
 {GOOGLE_FONTS_HTML}
   <link rel="stylesheet" href="/assets/css/style.css">
 {_analytics_meta()}
@@ -411,6 +571,7 @@ def _render_article_page(item: Dict[str, Any]) -> str:
   <script type="application/ld+json">{breadcrumb_ld}</script>{faq_ld_tag}
 </head>
 <body data-category="{html.escape(category)}" data-sub-category="{html.escape(sub_cat)}">
+  <div class="reading-progress" aria-hidden="true"><div id="reading-progress-bar"></div></div>
   {_header_html(sub_cat if sub_cat in TOPIC_MAP else ("pet-alerts" if sub_cat == "wildlife" else "home-cleaning"))}
 
   <main id="main-content" class="container article-layout">
@@ -422,8 +583,9 @@ def _render_article_page(item: Dict[str, Any]) -> str:
       <h1>{html.escape(title)}</h1>
       <p class="article-deck">{html.escape(excerpt)}</p>
       <div class="article-byline">
-        By <strong>{html.escape(persona)}</strong> &middot; Updated <time datetime="{pub_iso}">{pub_human}</time>
+        By <strong>{html.escape(persona)}</strong> &middot; Updated <time datetime="{pub_iso}">{pub_human}</time> &middot; {read_mins} min read
       </div>
+      {share_top}
 
       <figure class="hero-figure">
         <img src="{html.escape(item['image_local'])}" alt="{html.escape(item.get('image_alt', title))}" width="1200" height="675" fetchpriority="high" decoding="async">
@@ -445,7 +607,11 @@ def _render_article_page(item: Dict[str, Any]) -> str:
         <a href="{html.escape(source_url)}" target="_blank" rel="nofollow noopener noreferrer">{html.escape(source_name)}</a>
       </aside>
 
-      {_newsletter_block()}
+      {share_bottom}
+
+      {related_html}
+
+      {_newsletter_block("pet" if is_pet_article else "home")}
     </article>
 
     <aside class="article-sidebar" aria-label="Wirecutter-style Editor Pick">
@@ -457,8 +623,10 @@ def _render_article_page(item: Dict[str, Any]) -> str:
 
   {_footer_html()}
   <script src="/assets/js/promo.js" defer></script>
+  <script src="/assets/js/article-ux.js" defer></script>
   <script src="/assets/js/newsletter.js" defer></script>
   <script src="/assets/js/analytics.js" defer></script>
+  <script src="/assets/js/pwa.js" defer></script>
 </body>
 </html>
 """
@@ -468,6 +636,7 @@ def _render_card_html(it: Dict[str, Any]) -> str:
     sub_cat = it.get("sub_category") or _infer_sub_category(it)
     topic_label = _topic_meta_for(sub_cat)["label"]
     dt = _parse_dt(it.get("published_at", ""))
+    read_mins = _reading_time_minutes(it.get("body_html", ""))
     return f"""<article class="article-card">
   <a href="{html.escape(it['rel_url'])}">
     <img src="{html.escape(it['image_local'])}" alt="{html.escape(it.get('image_alt', it['title']))}" width="1200" height="675" loading="lazy" decoding="async">
@@ -476,9 +645,22 @@ def _render_card_html(it: Dict[str, Any]) -> str:
     <span class="category-pill">{html.escape(topic_label)}</span>
     <h2 class="card-title"><a href="{html.escape(it['rel_url'])}">{html.escape(it['title'])}</a></h2>
     <p class="card-excerpt">{html.escape(it.get('excerpt', ''))}</p>
-    <div class="card-meta">{dt.strftime('%b %d, %Y')} &middot; {html.escape(it.get('persona', BRAND_NAME))}</div>
+    <div class="card-meta">{dt.strftime('%b %d, %Y')} &middot; {read_mins} min read &middot; {html.escape(it.get('persona', BRAND_NAME))}</div>
   </div>
 </article>"""
+
+
+def _pick_hero_article(items: List[Dict[str, Any]]) -> Dict[str, Any]:
+    """Hero Quality Gate: prioritize core U.S. Pet & Home dispatches over extended wildlife/lifestyle items."""
+    for it in items:
+        sub = it.get("sub_category") or _infer_sub_category(it)
+        if sub in CORE_HERO_SUBCATS and it.get("tier", "core") != "extended":
+            return it
+    for it in items:
+        sub = it.get("sub_category") or _infer_sub_category(it)
+        if sub in CORE_HERO_SUBCATS:
+            return it
+    return items[0]
 
 
 def _render_listing_page(
@@ -490,15 +672,18 @@ def _render_listing_page(
     active_nav: str,
     active_topic_slug: str = "",
     show_hero: bool = True,
+    is_homepage: bool = False,
+    ticker_items: List[Dict[str, Any]] | None = None,
 ) -> str:
     hero_html = ""
     grid_items = items
     if show_hero and items:
-        lead = items[0]
-        grid_items = items[1:] if len(items) > 1 else items
+        lead = _pick_hero_article(items) if is_homepage else items[0]
+        grid_items = [it for it in items if it is not lead] if len(items) > 1 else items
         lead_sub = lead.get("sub_category") or _infer_sub_category(lead)
         lead_topic = _topic_meta_for(lead_sub)["label"]
         lead_dt = _parse_dt(lead.get("published_at", ""))
+        lead_mins = _reading_time_minutes(lead.get("body_html", ""))
         hero_html = f"""<article class="hero-feature">
   <a class="hero-media" href="{html.escape(lead['rel_url'])}">
     <img src="{html.escape(lead['image_local'])}" alt="{html.escape(lead.get('image_alt', lead['title']))}" width="1200" height="675" fetchpriority="high" decoding="async">
@@ -507,10 +692,13 @@ def _render_listing_page(
     <span class="hero-kicker">Featured &bull; {html.escape(lead_topic)}</span>
     <h1><a href="{html.escape(lead['rel_url'])}">{html.escape(lead['title'])}</a></h1>
     <p class="hero-excerpt">{html.escape(lead.get('excerpt', ''))}</p>
-    <div class="hero-meta">{lead_dt.strftime('%B %d, %Y')} &middot; {html.escape(lead.get('persona', BRAND_NAME))}</div>
+    <div class="hero-meta">{lead_dt.strftime('%B %d, %Y')} &middot; {lead_mins} min read &middot; {html.escape(lead.get('persona', BRAND_NAME))}</div>
     <a class="btn-primary" href="{html.escape(lead['rel_url'])}">Read Full Guide</a>
   </div>
 </article>"""
+
+    essential_html = _essential_tools_strip_html(items) if is_homepage else ""
+    ticker_html = _alert_ticker_html(ticker_items if ticker_items is not None else items)
 
     cards = (
         "".join(_render_card_html(it) for it in grid_items)
@@ -534,6 +722,7 @@ def _render_listing_page(
     canonical_url = f"{SITE_URL}{canonical_path}"
     first_img = f"{SITE_URL}{items[0]['image_local']}" if items else f"{SITE_URL}/assets/images/default.jpg"
     body_cat = "home" if active_nav in ("home", "home-cleaning", "kitchen") else "pet"
+    nl_ctx = "home" if body_cat == "home" else ("pet" if active_nav in ("dogs", "cats", "pet-alerts") else "default")
 
     return f"""<!DOCTYPE html>
 <html lang="en-US">
@@ -553,6 +742,7 @@ def _render_listing_page(
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="675">
   <link rel="alternate" type="application/rss+xml" title="{html.escape(BRAND_NAME)} RSS" href="/feed.xml">
+{PWA_HEAD_HTML}
 {GOOGLE_FONTS_HTML}
   <link rel="stylesheet" href="/assets/css/style.css">
 {_analytics_meta()}
@@ -560,10 +750,12 @@ def _render_listing_page(
 </head>
 <body data-category="{body_cat}">
   {_header_html(active_nav)}
+  {ticker_html}
 
   <main id="main-content" class="container">
     {_topic_strip_html(active_topic_slug)}
     {hero_html}
+    {essential_html}
 
     <div class="section-header">
       <{section_heading_tag}>{html.escape(heading)}</{section_heading_tag}>
@@ -574,12 +766,187 @@ def _render_listing_page(
       {cards}
     </section>
 
-    {_newsletter_block()}
+    {_newsletter_block(nl_ctx)}
   </main>
 
   {_footer_html()}
   <script src="/assets/js/newsletter.js" defer></script>
   <script src="/assets/js/analytics.js" defer></script>
+  <script src="/assets/js/pwa.js" defer></script>
+</body>
+</html>
+"""
+
+
+def _render_tools_page(published: List[Dict[str, Any]]) -> str:
+    canonical_url = f"{SITE_URL}/tools.html"
+    page_title = f"Interactive Pet Safety & Home Calculators | {BRAND_NAME}"
+    desc = "Free U.S. pet toxin food & plant checker, hot asphalt paw-burn calculator, and HEPA air purifier CADR sizing tool."
+    first_img = f"{SITE_URL}{published[0]['image_local']}" if published else f"{SITE_URL}/assets/images/icon-512.png"
+
+    app_ld = json.dumps(
+        {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": f"{BRAND_NAME} Pet & Home Safety Tools",
+            "url": canonical_url,
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Web",
+            "description": desc,
+        },
+        ensure_ascii=False,
+    )
+    faq_ld = json.dumps(
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "What foods and houseplants are most dangerous to dogs and cats?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Grapes, raisins, xylitol, onions, garlic, chocolate, and sago palm pose severe hazards to dogs, while true lilies and concentrated tea tree or pine oils can cause acute organ failure in cats.",
+                    },
+                },
+                {
+                    "@type": "Question",
+                    "name": "How hot does asphalt get for dog paws at 85 degrees Fahrenheit?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "In direct afternoon sunlight, 85°F air temperature can heat dark blacktop asphalt to 135°F or higher—hot enough to blister unprotected paw pads in under 60 seconds.",
+                    },
+                },
+                {
+                    "@type": "Question",
+                    "name": "What CADR rating do you need for a HEPA purifier in a pet home?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Aim for a Clean Air Delivery Rate (CADR) equal to roughly two-thirds to one hundred percent of your room's square footage depending on shedding volume, with zero ozone generation.",
+                    },
+                },
+            ],
+        },
+        ensure_ascii=False,
+    )
+
+    return f"""<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{html.escape(page_title)}</title>
+  <meta name="description" content="{html.escape(desc)}">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="{html.escape(canonical_url)}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{html.escape(BRAND_NAME)}">
+  <meta property="og:title" content="{html.escape(page_title)}">
+  <meta property="og:description" content="{html.escape(desc)}">
+  <meta property="og:url" content="{html.escape(canonical_url)}">
+  <meta property="og:image" content="{html.escape(first_img)}">
+{PWA_HEAD_HTML}
+{GOOGLE_FONTS_HTML}
+  <link rel="stylesheet" href="/assets/css/style.css">
+{_analytics_meta()}
+  <script type="application/ld+json">{app_ld}</script>
+  <script type="application/ld+json">{faq_ld}</script>
+</head>
+<body data-category="pet">
+  {_header_html("tools")}
+  {_alert_ticker_html(published)}
+
+  <main id="main-content" class="container">
+    {_topic_strip_html("tools")}
+
+    <section class="tools-hero">
+      <span class="hero-kicker">Free Household &amp; Vet-Informed Utilities</span>
+      <h1>Pet Safety &amp; Home Care Interactive Tools</h1>
+      <p class="section-sub" style="margin-bottom:0;">Instant U.S. lookups for toxic foods &amp; plants, summer sidewalk paw heat, and pet-dander HEPA purifier sizing. Works offline once installed.</p>
+    </section>
+
+    <div class="tools-grid">
+      <section id="toxin-checker" class="tool-card" aria-label="Pet Toxin Checker">
+        <h2>1. Pet Food, Plant &amp; Cleaner Safety Checker</h2>
+        <p class="tool-sub">Type any ingredient, houseplant, or household cleaner below. For suspected poisoning, call <strong>ASPCA Poison Control: (888) 426-4435</strong>.</p>
+        <input id="toxin-search" class="tool-input" type="search" placeholder="Search e.g. grapes, lily, xylitol, tea tree, chocolate, pumpkin..." aria-label="Search pet toxins">
+        <div class="toxin-chips">
+          <button type="button" class="toxin-chip" data-query="Lily">Lilies</button>
+          <button type="button" class="toxin-chip" data-query="Xylitol">Xylitol</button>
+          <button type="button" class="toxin-chip" data-query="Grapes">Grapes</button>
+          <button type="button" class="toxin-chip" data-query="Tea Tree">Tea Tree Oil</button>
+          <button type="button" class="toxin-chip" data-query="Pine">Pine Cleaner</button>
+          <button type="button" class="toxin-chip" data-query="Pumpkin">Pumpkin</button>
+        </div>
+        <div id="toxin-results" class="toxin-results"></div>
+      </section>
+
+      <section id="asphalt-calc" class="tool-card" aria-label="Hot Asphalt Paw Burn Calculator">
+        <h2>2. Summer Asphalt Paw-Burn Safety Calculator</h2>
+        <p class="tool-sub">Estimate pavement surface temperature from local U.S. air forecast and sun exposure before stepping out.</p>
+        <div class="tool-row">
+          <div class="tool-field">
+            <label for="air-temp">Air Temperature: <span id="air-temp-val">85°F</span></label>
+            <input id="air-temp" type="range" min="65" max="115" value="85" style="width:100%;">
+          </div>
+          <div class="tool-field">
+            <label for="surface-type">Walking Surface</label>
+            <select id="surface-type" class="tool-select">
+              <option value="asphalt" selected>Blacktop Asphalt</option>
+              <option value="turf">Artificial Turf</option>
+              <option value="concrete">Light Concrete Sidewalk</option>
+              <option value="grass">Natural Grass</option>
+            </select>
+          </div>
+          <div class="tool-field">
+            <label for="sun-level">Sun Exposure</label>
+            <select id="sun-level" class="tool-select">
+              <option value="direct" selected>Direct Sunlight</option>
+              <option value="partial">Partly Cloudy</option>
+              <option value="shade">Full Shade</option>
+            </select>
+          </div>
+        </div>
+        <div id="asphalt-result" class="calc-result-box"></div>
+      </section>
+
+      <section id="hepa-calc" class="tool-card" aria-label="HEPA Purifier CADR Calculator">
+        <h2>3. Pet-Dander HEPA Air Purifier CADR Calculator</h2>
+        <p class="tool-sub">Size your room purifier accurately for 4.8–5 air changes per hour based on square footage and shedding load.</p>
+        <div class="tool-row">
+          <div class="tool-field">
+            <label for="room-len">Room Length (ft)</label>
+            <input id="room-len" class="tool-input" type="number" min="4" max="80" value="16">
+          </div>
+          <div class="tool-field">
+            <label for="room-wid">Room Width (ft)</label>
+            <input id="room-wid" class="tool-input" type="number" min="4" max="80" value="18">
+          </div>
+          <div class="tool-field">
+            <label for="pet-shed-tier">Household Shedding Load</label>
+            <select id="pet-shed-tier" class="tool-select">
+              <option value="0.65">1 Low-Shedding Pet</option>
+              <option value="0.75" selected>1–2 Shedding Dogs or Cats</option>
+              <option value="0.90">Multi-Pet / Heavy Double-Coat</option>
+            </select>
+          </div>
+        </div>
+        <div id="hepa-result" class="calc-result-box"></div>
+      </section>
+    </div>
+
+    <aside class="vet-disclaimer" role="note">
+      <strong>Veterinary Disclaimer:</strong> {html.escape(VETERINARY_DISCLAIMER_TEXT)}
+    </aside>
+
+    {_newsletter_block("tools")}
+  </main>
+
+  {_footer_html()}
+  <script src="/assets/js/tools.js" defer></script>
+  <script src="/assets/js/newsletter.js" defer></script>
+  <script src="/assets/js/analytics.js" defer></script>
+  <script src="/assets/js/pwa.js" defer></script>
 </body>
 </html>
 """
@@ -588,6 +955,7 @@ def _render_listing_page(
 def _write_sitemaps_and_rss(published: List[Dict[str, Any]]) -> None:
     static_urls: List[Tuple[str, str, str]] = [
         ("/", "hourly", "1.0"),
+        ("/tools.html", "weekly", "0.9"),
         ("/pet.html", "hourly", "0.9"),
         ("/home.html", "hourly", "0.9"),
         ("/home-cleaning.html", "hourly", "0.9"),
@@ -718,9 +1086,9 @@ def build_all() -> int:
 
     for it in published:
         out_path = ARTICLES_DIR / f"{it['slug']}-{it['hash6']}.html"
-        out_path.write_text(_render_article_page(it), encoding="utf-8")
+        out_path.write_text(_render_article_page(it, published), encoding="utf-8")
 
-    # Homepage (1 Hero + 3-col Grid)
+    # Homepage (1 Quality-Gated Hero + Essential Tools + 3-col Grid)
     (BASE_DIR / "index.html").write_text(
         _render_listing_page(
             published,
@@ -731,9 +1099,14 @@ def build_all() -> int:
             "latest",
             active_topic_slug="",
             show_hero=True,
+            is_homepage=True,
+            ticker_items=published,
         ),
         encoding="utf-8",
     )
+
+    # Interactive Tools Hub (/tools.html)
+    (BASE_DIR / "tools.html").write_text(_render_tools_page(published), encoding="utf-8")
 
     # 5 Topic Pages (strict filtering — never mix cats/dogs/kitchen across topics)
     for tp in TOPIC_PAGES:
@@ -753,6 +1126,7 @@ def build_all() -> int:
                 tp["slug"],
                 active_topic_slug=tp["slug"],
                 show_hero=False,
+                ticker_items=published,
             ),
             encoding="utf-8",
         )
@@ -769,6 +1143,7 @@ def build_all() -> int:
             "pet-alerts",
             active_topic_slug="pet-alerts",
             show_hero=True,
+            ticker_items=published,
         ),
         encoding="utf-8",
     )
@@ -783,6 +1158,7 @@ def build_all() -> int:
             "home-cleaning",
             active_topic_slug="home-cleaning",
             show_hero=True,
+            ticker_items=published,
         ),
         encoding="utf-8",
     )
@@ -817,7 +1193,7 @@ def build_all() -> int:
     ARTICLES_JSON.write_text(
         json.dumps(articles, indent=2, ensure_ascii=False), encoding="utf-8"
     )
-    print(f"[build_seo] Built {len(published)} articles, homepage, 5 topic pages + pet/home, sitemaps, feed.xml, and data/news.json.")
+    print(f"[build_seo] Built {len(published)} articles, homepage, /tools.html, 5 topic pages + pet/home, sitemaps, feed.xml, and data/news.json.")
     return len(published)
 
 

@@ -1,6 +1,25 @@
 (function () {
   "use strict";
 
+  var KEYWORD_BOOSTS = [
+    {
+      terms: ["multi-cat", "multicat", "odor", "smell", "ammonia", "enclosed", "tracking", "cabinet"],
+      ids: ["meovant-m6", "meovant-m4"]
+    },
+    {
+      terms: ["large cat", "senior", "kitten", "open-top", "open top", "transition", "stress"],
+      ids: ["cumrige-e3", "meovant-e2"]
+    },
+    {
+      terms: ["floor", "hardwood", "tile", "rug", "carpet", "mat", "pad", "spill", "waterproof", "mudroom", "paw"],
+      ids: ["meovant-m2-m4-bundle", "meovant-e3-accessory-kit"]
+    },
+    {
+      terms: ["liner", "bag", "waste", "trash", "drawstring", "cleanup", "drain", "pantry", "kitchen"],
+      ids: ["meovant-litter-liners", "meovant-m2-m4-bundle"]
+    }
+  ];
+
   function escapeHtml(str) {
     return String(str || "")
       .replace(/&/g, "&amp;")
@@ -28,18 +47,57 @@
     }
   }
 
-  function pickProduct(items, category) {
+  function pageContextText() {
+    var h1 = document.querySelector("h1");
+    var sub = (document.body && document.body.getAttribute("data-sub-category")) || "";
+    return (
+      (document.title || "") +
+      " " +
+      (h1 ? h1.textContent : "") +
+      " " +
+      sub
+    ).toLowerCase();
+  }
+
+  function pickContextualProduct(items, category) {
     if (!Array.isArray(items) || items.length === 0) return null;
+    var ctx = pageContextText();
+    var scores = items.map(function (prod) {
+      var score = 0;
+      var pid = String(prod.id || "").toLowerCase();
+      var hay = (String(prod.title || "") + " " + String(prod.description || "")).toLowerCase();
+      KEYWORD_BOOSTS.forEach(function (rule) {
+        var matchedRule = rule.terms.some(function (t) {
+          return ctx.indexOf(t) !== -1;
+        });
+        if (matchedRule && rule.ids.indexOf(pid) !== -1) {
+          score += 5;
+        }
+      });
+      ctx.split(/[^a-z0-9]+/).forEach(function (w) {
+        if (w.length >= 4 && hay.indexOf(w) !== -1) {
+          score += 1;
+        }
+      });
+      return score;
+    });
+
+    var maxScore = Math.max.apply(null, scores);
+    var topCandidates = [];
+    for (var i = 0; i < items.length; i++) {
+      if (scores[i] === maxScore) topCandidates.push(items[i]);
+    }
+
     var key = "chd_promo_idx_" + (category === "home" ? "home" : "pet");
     var idx = 0;
     try {
       var stored = parseInt(sessionStorage.getItem(key) || "0", 10);
-      idx = Number.isNaN(stored) ? 0 : stored % items.length;
-      sessionStorage.setItem(key, String((idx + 1) % items.length));
+      idx = Number.isNaN(stored) ? 0 : stored % topCandidates.length;
+      sessionStorage.setItem(key, String((idx + 1) % topCandidates.length));
     } catch (_) {
-      idx = Math.floor(Math.random() * items.length);
+      idx = Math.floor(Math.random() * topCandidates.length);
     }
-    return items[idx];
+    return topCandidates[idx];
   }
 
   function renderWirecutterCard(container, product, category, placement) {
@@ -74,7 +132,7 @@
             "</a>"
           : "") +
         '<div style="min-width:0;flex:1;overflow:hidden;">' +
-        '<div class="wc-eyebrow" style="font-size:0.65rem;">Editor&#39;s Pick &bull; ' +
+        '<div class="wc-eyebrow" style="font-size:0.65rem;">Matched to This Guide &bull; ' +
         catLabel +
         "</div>" +
         '<div style="font-size:0.86rem;font-weight:700;color:#1E2A38;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' +
@@ -134,7 +192,7 @@
     container.innerHTML =
       '<div class="wirecutter-card">' +
       '<div class="wc-header">' +
-      '<span class="wc-eyebrow">Editor&#39;s Pick &bull; ' +
+      '<span class="wc-eyebrow">Matched to This Guide &bull; ' +
       catLabel +
       "</span>" +
       '<span class="wc-badge">Meovant</span>' +
@@ -215,7 +273,7 @@
       if (pool.length === 0 && catalog && Array.isArray(catalog[fallbackCategory])) {
         pool = catalog[fallbackCategory];
       }
-      var product = pickProduct(pool, category);
+      var product = pickContextualProduct(pool, category);
       if (!product) return;
 
       renderWirecutterCard(
