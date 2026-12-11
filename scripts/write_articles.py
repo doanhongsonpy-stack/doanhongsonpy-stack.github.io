@@ -35,6 +35,10 @@ EDITORIAL_PERSONAS: List[Dict[str, str]] = [
         "name": "Smart Kitchen & Living Editor",
         "tone": "methodical home-systems editor covering small appliances, pantry longevity, and material care",
     },
+    {
+        "name": "World & Breaking News Desk",
+        "tone": "objective, crisp wire-service journalist delivering verified U.S. & global breaking briefings and context",
+    },
 ]
 
 
@@ -54,6 +58,8 @@ def _parse_iso(ts: str) -> datetime:
 
 
 def _pick_persona(category: str, sub_category: str, index: int) -> Dict[str, str]:
+    if category == "world" or sub_category == "world-news":
+        return EDITORIAL_PERSONAS[5]
     if category == "pet" or sub_category == "wildlife":
         if sub_category in ("pet-alerts", "wildlife"):
             return EDITORIAL_PERSONAS[0]
@@ -68,7 +74,7 @@ def _pick_persona(category: str, sub_category: str, index: int) -> Dict[str, str
         return EDITORIAL_PERSONAS[4]
     if sub_category in ("home-cleaning", "eco", "lifestyle"):
         return EDITORIAL_PERSONAS[3] if index % 2 == 0 else EDITORIAL_PERSONAS[4]
-    home_pool = EDITORIAL_PERSONAS[3:]
+    home_pool = EDITORIAL_PERSONAS[3:5]
     return home_pool[index % len(home_pool)]
 
 
@@ -113,9 +119,12 @@ def _select_next_queued_item(
     allow_extended = ((ext_cnt + 1) / max(1, total + 1)) <= 0.40
     prefer_core = total == 0 or (core_cnt / max(1, total)) < 0.65
 
+    has_world = any(a.get("category") == "world" for _, a in candidates)
     if last_cat == "pet":
         preferred_cat = "home"
     elif last_cat == "home":
+        preferred_cat = "world" if has_world else "pet"
+    elif last_cat == "world":
         preferred_cat = "pet"
     else:
         preferred_cat = "pet" if pet_cnt <= home_cnt else "home"
@@ -175,16 +184,40 @@ def rewrite_queued_articles(max_per_run: int = 3) -> int:
         raw_summary = item.get("raw_summary") or item.get("excerpt", "")
         source_name = item.get("source_name", "US Consumer Advisory")
 
-        prompt = f"""You are writing for "{BRAND_NAME}", a trusted U.S. lifestyle publication for pet parents and households.
+        if category == "world":
+            prompt = f"""You are a senior wire journalist at "{BRAND_NAME}", delivering a crisp, factual global news briefing.
+Assigned Editorial Desk: {persona['name']} ({persona['tone']}).
+Category: world (Channel: world-news)
+Source Headline: {raw_title}
+Source Notes: {raw_summary}
+Source Organization: {source_name}
+
+Write a 100% original, objective U.S. English breaking news briefing strictly between 520 and 750 words (never under 450 words).
+Rules:
+- Use clean semantic HTML in body_html (<p>, <h2>, <ul>, <li>, <strong>) with 3-4 detailed <h2> sections such as "What Happened", "Background & Context", "Why It Matters Globally", and "What to Watch Next", each with 2 substantive paragraphs plus a bulleted summary list.
+- Stick strictly to facts implied by the source notes; never invent quotes, casualties, or statistics.
+- NEVER use AI clichés ("in today's fast-paced world", "delve into", "game-changer", "in conclusion", "look no further").
+- Suggest a clean 3-5 word landscape documentary/editorial photo search query in image_query (city, parliament, diplomacy, landmark—no brand names).
+
+Return strictly JSON:
+{{
+  "title": "Sharp wire-style headline (50-82 chars)",
+  "excerpt": "1-2 sentence news summary (120-180 chars)",
+  "body_html": "<p>...</p><h2>...</h2>...",
+  "image_query": "short editorial landscape photo query",
+  "image_alt": "descriptive alt text for accessibility"
+}}"""
+        else:
+            prompt = f"""You are writing for "{BRAND_NAME}", a trusted U.S. lifestyle publication for pet parents and households.
 Assigned Editorial Desk: {persona['name']} ({persona['tone']}).
 Category: {category} (Channel: {sub_category or category}, Tier: {tier})
 Source Headline: {raw_title}
 Source Notes: {raw_summary}
 Source Organization: {source_name}
 
-Write a 100% original, deeply practical U.S. English article (450 to 700 words).
+Write a 100% original, deeply practical U.S. English article strictly between 520 and 750 words (never under 450 words).
 Rules:
-- Use clean semantic HTML in body_html (<p>, <h2>, <ul>, <li>, <strong>) with at least two <h2> headings.
+- Use clean semantic HTML in body_html (<p>, <h2>, <ul>, <li>, <strong>) with at least three <h2> headings and substantive paragraphs plus a practical bulleted checklist.
 - Include concrete, real-world U.S. household steps or a quick checklist.
 - NEVER use AI clichés ("in today's fast-paced world", "delve into", "game-changer", "in conclusion", "look no further").
 - Do not fabricate quotes or statistics not implied by the notes; remind readers to consult a licensed vet for pet illness.
@@ -200,7 +233,7 @@ Return strictly JSON:
 }}"""
 
         try:
-            draft = gemini.generate_json(prompt, max_output_tokens=2048, temperature=0.45)
+            draft = gemini.generate_json(prompt, max_output_tokens=2600, temperature=0.45)
             new_title = draft["title"].strip()
             body_html = draft["body_html"].strip()
             passed, issues, metrics = audit_article(

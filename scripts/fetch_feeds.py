@@ -316,6 +316,55 @@ US_RSS_FEEDS: List[Dict[str, str]] = [
         "tier": "extended",
         "group": "8-wildlife",
     },
+    # --- GROUP 9: World & Breaking News (mwnwire.live style) ---
+    {
+        "name": "BBC World News",
+        "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "default_category": "world",
+        "sub_category": "world-news",
+        "tier": "core",
+        "group": "9-world",
+    },
+    {
+        "name": "BBC Top Stories",
+        "url": "https://feeds.bbci.co.uk/news/rss.xml",
+        "default_category": "world",
+        "sub_category": "world-news",
+        "tier": "core",
+        "group": "9-world",
+    },
+    {
+        "name": "NPR World News",
+        "url": "https://feeds.npr.org/1004/rss.xml",
+        "default_category": "world",
+        "sub_category": "world-news",
+        "tier": "core",
+        "group": "9-world",
+    },
+    {
+        "name": "NPR National US News",
+        "url": "https://feeds.npr.org/1003/rss.xml",
+        "default_category": "world",
+        "sub_category": "world-news",
+        "tier": "core",
+        "group": "9-world",
+    },
+    {
+        "name": "Al Jazeera World",
+        "url": "https://www.aljazeera.com/xml/rss/all.xml",
+        "default_category": "world",
+        "sub_category": "world-news",
+        "tier": "core",
+        "group": "9-world",
+    },
+    {
+        "name": "ABC News International",
+        "url": "https://abcnews.go.com/abcnews/internationalheadlines",
+        "default_category": "world",
+        "sub_category": "world-news",
+        "tier": "core",
+        "group": "9-world",
+    },
 ]
 
 PET_KEYWORDS = {
@@ -417,6 +466,8 @@ def _classify_item(
     group = feed_meta.get("group", "")
     default_cat = feed_meta.get("default_category", "home")
     default_sub = feed_meta.get("sub_category", "home-cleaning")
+    if group == "9-world":
+        return "world", "world-news"
     tokens = set(re.findall(r"[a-z]+", f"{title} {summary}".lower()))
 
     if group == "1-govt":
@@ -561,7 +612,8 @@ def _fetch_single_feed(
             or (entry.get("content", [{}])[0].get("value", "") if entry.get("content") else "")
         )
         desc = _clean_text(raw_desc)
-        if not title or not link or _is_stub_title(title) or _is_off_niche_title(title):
+        is_world_feed = feed_meta.get("group") == "9-world"
+        if not title or not link or _is_stub_title(title) or (not is_world_feed and _is_off_niche_title(title)):
             continue
         cat, sub_cat = _classify_item(title, desc, feed_meta)
         items.append(

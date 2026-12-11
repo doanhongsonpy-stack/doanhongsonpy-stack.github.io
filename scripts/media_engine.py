@@ -550,7 +550,11 @@ def _plan_search_queries(
     broad_default = (
         "happy dog cat home kitchen natural light"
         if category == "pet"
-        else "clean bright modern home kitchen living room"
+        else (
+            "city skyline international diplomacy landmark"
+            if category == "world"
+            else "clean bright modern home kitchen living room"
+        )
     )
     default_plan = {
         "specific_queries": [clean_fallback],

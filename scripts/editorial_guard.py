@@ -75,8 +75,8 @@ def audit_article(
     if "<h2>" not in (body_html or "").lower():
         issues.append("Missing <h2> section subheadings.")
 
-    if category not in ("pet", "home"):
-        issues.append(f"Invalid category '{category}'. Expected 'pet' or 'home'.")
+    if category not in ("pet", "home", "world"):
+        issues.append(f"Invalid category '{category}'. Expected 'pet', 'home', or 'world'.")
 
     metrics = {
         "word_count": words,

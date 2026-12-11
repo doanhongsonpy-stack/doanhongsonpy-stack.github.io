@@ -75,6 +75,14 @@ TOPIC_PAGES: List[Dict[str, str]] = [
         "title": "Pet Safety & Recall Alerts",
         "subtitle": "FDA recall lot-code verification, toxin warnings, and veterinary preparedness.",
     },
+    {
+        "slug": "world-news",
+        "path": "/world-news.html",
+        "label": "World News",
+        "category": "world",
+        "title": "World & Breaking News Briefings",
+        "subtitle": "Verified U.S. and global breaking developments from BBC, NPR, ABC, and international wire desks.",
+    },
 ]
 
 TOPIC_MAP = {t["slug"]: t for t in TOPIC_PAGES}
@@ -148,6 +156,8 @@ def _infer_sub_category(art: Dict[str, Any]) -> str:
 
     text = f"{art.get('title', '')} {art.get('excerpt', '')}".lower()
     cat = art.get("category", "pet")
+    if cat == "world":
+        return "world-news"
     if cat == "pet":
         if any(k in text for k in ("recall", "fda", "toxin", "poison", "alert", "warning")):
             return "pet-alerts"
@@ -222,6 +232,7 @@ def _header_html(active: str = "latest") -> str:
         ("dogs", "/dogs.html", "Dogs"),
         ("cats", "/cats.html", "Cats"),
         ("pet-alerts", "/pet-alerts.html", "Pet Alerts"),
+        ("world-news", "/world-news.html", "World News"),
         ("tools", "/tools.html", "Tools"),
         ("about", "/about.html", "About"),
     ]
@@ -254,8 +265,9 @@ def _alert_ticker_html(published: List[Dict[str, Any]]) -> str:
     )
     # Keep newest pet-alerts first, then newest core
     pet_alerts = [a for a in published if a.get("sub_category") == "pet-alerts"][:2]
+    world_briefs = [a for a in published if a.get("sub_category") == "world-news"][:1]
     other_core = [a for a in published if a.get("sub_category") in CORE_HERO_SUBCATS and a not in pet_alerts][:2]
-    picked = (pet_alerts + other_core)[:4]
+    picked = (pet_alerts + world_briefs + other_core)[:4]
     if not picked:
         return ""
 
@@ -296,6 +308,9 @@ def _newsletter_block(context: str = "default") -> str:
     elif context == "home":
         heading = "Get the Weekly 15-Minute Pet-Friendly Home Reset"
         sub = "Non-toxic surface care, fur-control shortcuts, and kitchen maintenance reminders."
+    elif context == "world":
+        heading = "Get the Daily U.S. &amp; World Morning Briefing"
+        sub = "Breaking international developments, U.S. policy updates, and daily household dispatches."
     elif context == "tools":
         heading = "Get New Safety Checkers &amp; Seasonal Pet Alerts by Email"
         sub = "Stay ahead of summer pavement heat waves, winter de-icers, and FDA recalls."
@@ -611,7 +626,7 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
 
       {related_html}
 
-      {_newsletter_block("pet" if is_pet_article else "home")}
+      {_newsletter_block("world" if category == "world" else ("pet" if is_pet_article else "home"))}
     </article>
 
     <aside class="article-sidebar" aria-label="Wirecutter-style Editor Pick">
@@ -721,8 +736,12 @@ def _render_listing_page(
 
     canonical_url = f"{SITE_URL}{canonical_path}"
     first_img = f"{SITE_URL}{items[0]['image_local']}" if items else f"{SITE_URL}/assets/images/default.jpg"
-    body_cat = "home" if active_nav in ("home", "home-cleaning", "kitchen") else "pet"
-    nl_ctx = "home" if body_cat == "home" else ("pet" if active_nav in ("dogs", "cats", "pet-alerts") else "default")
+    body_cat = "home" if active_nav in ("home", "home-cleaning", "kitchen", "world-news") else "pet"
+    nl_ctx = (
+        "world"
+        if active_nav == "world-news"
+        else ("home" if body_cat == "home" else ("pet" if active_nav in ("dogs", "cats", "pet-alerts") else "default"))
+    )
 
     return f"""<!DOCTYPE html>
 <html lang="en-US">
@@ -955,6 +974,7 @@ def _render_tools_page(published: List[Dict[str, Any]]) -> str:
 def _write_sitemaps_and_rss(published: List[Dict[str, Any]]) -> None:
     static_urls: List[Tuple[str, str, str]] = [
         ("/", "hourly", "1.0"),
+        ("/world-news.html", "hourly", "0.9"),
         ("/tools.html", "weekly", "0.9"),
         ("/pet.html", "hourly", "0.9"),
         ("/home.html", "hourly", "0.9"),
@@ -1125,7 +1145,7 @@ def build_all() -> int:
                 tp["path"],
                 tp["slug"],
                 active_topic_slug=tp["slug"],
-                show_hero=False,
+                show_hero=(tp["slug"] == "world-news"),
                 ticker_items=published,
             ),
             encoding="utf-8",

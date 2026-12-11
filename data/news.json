@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-11T14:18:21Z",
-  "count": 30,
+  "generated_at": "2026-12-11T15:58:02Z",
+  "count": 33,
   "articles": [
+    {
+      "id": "rss-48a18847",
+      "title": "Market Shifts and Your Home: Practical Steps for Financial Peace of Mind",
+      "excerpt": "As market volatility rises, focus on the stability of your household. We share practical tips to secure your home environment and manage your pet care budget.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/market-shifts-and-your-home-practical-steps-for-financial-peace-of-mind-e7f964.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e7f964.jpg",
+      "published_at": "2026-12-11T15:50:34Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-137c4f49",
+      "title": "When Your Dog Needs Extra Attention: Managing Jealousy During Baby Cuddle Time",
+      "excerpt": "Is your dog competing for your attention when the baby is around? Here is how to navigate the transition and keep your pup feeling like part of the pack.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/when-your-dog-needs-extra-attention-managing-jealousy-during-baby-cuddle-5abc4b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/5abc4b.jpg",
+      "published_at": "2026-12-11T15:47:29Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-42c7b6ae",
+      "title": "Ghana President Declares End to Colonial Era, Urges African Resource Control",
+      "excerpt": "Ghanaian President John Mahama has called for African nations to assert sovereignty over their mineral wealth, signaling a shift away from colonial-era economic models.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/ghana-president-declares-end-to-colonial-era-urges-african-resource-cont-2f666a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2f666a.jpg",
+      "published_at": "2026-12-11T15:45:55Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-0b75031b",
       "title": "New Federal Hemp Restrictions: How to Manage Your Pantry and Home Inventory",
