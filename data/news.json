@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-11T17:15:56Z",
-  "count": 34,
+  "generated_at": "2026-12-11T18:18:17Z",
+  "count": 37,
   "articles": [
+    {
+      "id": "rss-00a47084",
+      "title": "Photojournalism Project Shifts Focus from Wisconsin Election to Local Community",
+      "excerpt": "A documentary initiative in Wisconsin has pivoted from standard political coverage to a deep exploration of civic belonging and the foundational work of building community.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/photojournalism-project-shifts-focus-from-wisconsin-election-to-local-co-185e82.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/185e82.jpg",
+      "published_at": "2026-12-11T18:18:16Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-6111294c",
+      "title": "How to Track Your Dog’s Fitness with the Latest Garmin Wearable Update",
+      "excerpt": "Garmin's new software update allows pet owners to track their dog's activity levels directly from their wrist, turning every walk into a data-driven fitness session.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/how-to-track-your-dog-s-fitness-with-the-latest-garmin-wearable-update-b01f77.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b01f77.jpg",
+      "published_at": "2026-12-11T18:17:15Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-4061bbe9",
+      "title": "Are Dogs Carnivores or Omnivores? Understanding Your Pup’s Unique Diet",
+      "excerpt": "While dogs belong to the order Carnivora, their biology tells a more complex story. Learn how to balance your dog's bowl based on science and nutrition.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/are-dogs-carnivores-or-omnivores-understanding-your-pup-s-unique-diet-934387.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/934387.jpg",
+      "published_at": "2026-12-11T18:16:38Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
     {
       "id": "rss-801e61d3",
       "title": "Eritrean Authorities Intensify Military Call-Up as Citizens Flee to Mountains",
