@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-11T00:17:11Z",
-  "count": 23,
+  "generated_at": "2026-12-11T02:18:15Z",
+  "count": 26,
   "articles": [
+    {
+      "id": "rss-b3d19386",
+      "title": "Kitchen Systems to Support a High-Performance 2027 Strength Goal",
+      "excerpt": "Streamline your recovery and nutrition with smart kitchen upgrades designed to help you meet your 2027 fitness resolutions without the friction of daily prep.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/kitchen-systems-to-support-a-high-performance-2027-strength-goal-9dfe1b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9dfe1b.jpg",
+      "published_at": "2026-12-11T02:18:05Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-3a59a9b1",
+      "title": "What Your Vet Wishes You Knew: Lessons from the Exam Room",
+      "excerpt": "Discover the lighter side of veterinary medicine and learn practical tips to make your dog's next clinic visit stress-free for both you and your pet.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/what-your-vet-wishes-you-knew-lessons-from-the-exam-room-097d9f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/097d9f.jpg",
+      "published_at": "2026-12-11T02:16:39Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-62a3331e",
+      "title": "Managing Household Costs: Smart Cleaning and Maintenance for Idaho Families",
+      "excerpt": "With PERSI board members urging cost-of-living increases, Idaho households can offset rising expenses through strategic, pet-safe home maintenance and bulk-buying habits.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/managing-household-costs-smart-cleaning-and-maintenance-for-idaho-famili-f8da95.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/f8da95.jpg",
+      "published_at": "2026-12-11T02:16:21Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
     {
       "id": "rss-8f7b3cad",
       "title": "Why Your Dog Treats Vegetables Like Playmates: Lessons from Spud the Rescue",
