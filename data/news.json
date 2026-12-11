@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-10T22:17:40Z",
-  "count": 20,
+  "generated_at": "2026-12-11T00:17:11Z",
+  "count": 23,
   "articles": [
+    {
+      "id": "rss-8f7b3cad",
+      "title": "Why Your Dog Treats Vegetables Like Playmates: Lessons from Spud the Rescue",
+      "excerpt": "Meet Spud, the tiny rescue dog turning mealtime into playtime, and learn how to safely introduce healthy produce to your own dog's daily enrichment routine.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-your-dog-treats-vegetables-like-playmates-lessons-from-spud-the-resc-a7df46.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a7df46.jpg",
+      "published_at": "2026-12-11T00:16:59Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-5a6ec9d6",
+      "title": "Managing Your Kitchen Budget as Inflation Holds Steady at 3.7 Percent",
+      "excerpt": "With the cost of living still climbing despite lower gas prices, these practical kitchen systems help U.S. households protect their grocery budgets and reduce waste.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/managing-your-kitchen-budget-as-inflation-holds-steady-at-3-7-percent-2863f0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2863f0.jpg",
+      "published_at": "2026-12-11T00:16:41Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-2a452151",
+      "title": "Boston Terriers and the Art of the Miss: Why Uncoordinated Play is Good for Dogs",
+      "excerpt": "A viral pack of Kentucky Boston Terriers is proving that you don't need athletic precision to have a blast with an automatic ball launcher.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/boston-terriers-and-the-art-of-the-miss-why-uncoordinated-play-is-good-f-6b1faf.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/6b1faf.jpg",
+      "published_at": "2026-12-11T00:16:16Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
     {
       "id": "rss-397c31b2",
       "title": "5 Practical Year-End Home Audits to Streamline Your Pet-Friendly Space",
