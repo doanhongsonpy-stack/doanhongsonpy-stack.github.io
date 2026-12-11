@@ -35,6 +35,7 @@ body {
 
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
+picture { display: block; width: 100%; }
 img { max-width: 100%; height: auto; display: block; }
 
 .skip-link {

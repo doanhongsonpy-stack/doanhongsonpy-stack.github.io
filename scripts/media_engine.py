@@ -672,6 +672,12 @@ def compress_to_editorial_jpeg(raw_bytes: bytes, dest_path: Path) -> Tuple[int, 
             data = buf.getvalue()
             if len(data) <= MAX_IMAGE_BYTES or quality == 45:
                 dest_path.write_bytes(data)
+                try:
+                    webp_buf = io.BytesIO()
+                    img.save(webp_buf, format="WEBP", quality=80, method=6)
+                    dest_path.with_suffix(".webp").write_bytes(webp_buf.getvalue())
+                except Exception:
+                    pass
                 return target_w, target_h
     return TARGET_IMAGE_SIZE
 

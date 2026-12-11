@@ -12,6 +12,8 @@ from typing import Any, Dict, List, Tuple
 from urllib.parse import quote_plus
 from xml.sax.saxutils import escape as xml_escape
 
+from PIL import Image
+
 from config import (
     ARTICLES_DIR,
     ARTICLES_JSON,
@@ -249,12 +251,65 @@ def _pick_in_article_related(item: Dict[str, Any], all_published: List[Dict[str,
     return None
 
 
+def _ensure_webp_for_local_image(img_local: str) -> str:
+    """Return local .webp path for a local image, generating it from JPG/PNG if missing."""
+    if not img_local or not img_local.startswith("/assets/images/"):
+        return ""
+    src_disk = BASE_DIR / img_local.lstrip("/")
+    if not src_disk.exists() or src_disk.suffix.lower() not in (".jpg", ".jpeg", ".png"):
+        return ""
+    webp_disk = src_disk.with_suffix(".webp")
+    if not webp_disk.exists():
+        try:
+            with Image.open(src_disk) as im:
+                im.convert("RGB").save(webp_disk, format="WEBP", quality=80, method=6)
+        except Exception:
+            return ""
+    return "/" + webp_disk.relative_to(BASE_DIR).as_posix()
+
+
+def _picture_img_html(
+    img_local: str,
+    alt: str,
+    width: int = 1200,
+    height: int = 675,
+    eager: bool = False,
+) -> str:
+    """Render responsive <picture> with WebP <source> and JPG fallback."""
+    load_attr = 'fetchpriority="high"' if eager else 'loading="lazy"'
+    img_tag = (
+        f'<img src="{html.escape(img_local)}" alt="{html.escape(alt)}" '
+        f'width="{width}" height="{height}" {load_attr} decoding="async">'
+    )
+    webp_local = _ensure_webp_for_local_image(img_local)
+    if not webp_local:
+        return img_tag
+    return (
+        f"<picture>"
+        f'<source srcset="{html.escape(webp_local)}" type="image/webp">'
+        f"{img_tag}"
+        f"</picture>"
+    )
+
+
+def _optimize_shopify_img(url: str, width: int = 600) -> str:
+    if not url or "cdn.shopify.com" not in url or "width=" in url:
+        return url
+    sep = "&" if "?" in url else "?"
+    return f"{url}{sep}width={width}"
+
+
 def _in_article_related_html(rel: Dict[str, Any]) -> str:
     sub_cat = rel.get("sub_category") or _infer_sub_category(rel)
     label = "RELATED ALERT" if sub_cat == "pet-alerts" else "READ ALSO"
+    media_html = _picture_img_html(
+        rel["image_local"],
+        rel.get("image_alt", rel["title"]),
+        eager=False,
+    )
     return f"""<aside class="in-article-related" aria-label="Related Story">
   <a class="in-article-related-media" href="{html.escape(rel['rel_url'])}">
-    <img src="{html.escape(rel['image_local'])}" alt="{html.escape(rel.get('image_alt', rel['title']))}" width="1200" height="675" loading="lazy" decoding="async">
+    {media_html}
   </a>
   <div class="in-article-related-body">
     <span class="in-article-related-label">{label}</span>
@@ -554,7 +609,7 @@ def _related_dispatches_html(
         cards.append(
             f"""<article class="related-card">
   <a href="{html.escape(r['rel_url'])}">
-    <img src="{html.escape(r['image_local'])}" alt="{html.escape(r.get('image_alt', r['title']))}" width="1200" height="675" loading="lazy" decoding="async">
+    {_picture_img_html(r['image_local'], r.get('image_alt', r['title']), eager=False)}
   </a>
   <div class="related-card-body">
     <span class="category-pill">{html.escape(topic_label)}</span>
@@ -811,7 +866,7 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
       </header>
 
       <figure class="hero-figure">
-        <img src="{html.escape(item['image_local'])}" alt="{html.escape(item.get('image_alt', title))}" width="1200" height="675" fetchpriority="high" decoding="async">
+        {_picture_img_html(item['image_local'], item.get('image_alt', title), eager=True)}
         <figcaption class="media-credit">{item.get('media_credit_html', '')}</figcaption>
       </figure>
 
@@ -860,7 +915,7 @@ def _render_card_html(it: Dict[str, Any], card_cls: str = "mag-card") -> str:
     read_mins = _reading_time_minutes(it.get("body_html", ""))
     return f"""<article class="{card_cls}">
   <a class="mag-card-media" href="{html.escape(it['rel_url'])}">
-    <img src="{html.escape(it['image_local'])}" alt="{html.escape(it.get('image_alt', it['title']))}" width="1200" height="675" loading="lazy" decoding="async">
+    {_picture_img_html(it['image_local'], it.get('image_alt', it['title']), eager=False)}
   </a>
   <div class="card-body">
     <span class="category-pill">{html.escape(topic_label)}</span>
@@ -925,7 +980,7 @@ def _render_editors_picks_band() -> str:
         href = _with_utm(str(p.get("url", "https://meovant.com")), "homepage_editors_picks")
         title = str(p.get("title", "Meovant Pick"))
         desc = str(p.get("description", ""))
-        img = str(p.get("image", ""))
+        img = _optimize_shopify_img(str(p.get("image", "")), 600)
         price = str(p.get("price", ""))
         cards.append(
             f"""<article class="pick-card">
@@ -973,7 +1028,7 @@ def _render_homepage(published: List[Dict[str, Any]]) -> str:
   <div class="container">
     <article class="hero-feature">
       <a class="hero-media" href="{html.escape(lead['rel_url'])}">
-        <img src="{html.escape(lead['image_local'])}" alt="{html.escape(lead.get('image_alt', lead['title']))}" width="1200" height="675" fetchpriority="high" decoding="async">
+        {_picture_img_html(lead['image_local'], lead.get('image_alt', lead['title']), eager=True)}
       </a>
       <div class="hero-body">
         <span class="hero-kicker">{html.escape(lead_topic)}</span>
@@ -1123,7 +1178,7 @@ def _render_listing_page(
         lead_mins = _reading_time_minutes(lead.get("body_html", ""))
         hero_html = f"""<article class="hero-feature" style="margin:28px 0 36px;">
   <a class="hero-media" href="{html.escape(lead['rel_url'])}">
-    <img src="{html.escape(lead['image_local'])}" alt="{html.escape(lead.get('image_alt', lead['title']))}" width="1200" height="675" fetchpriority="high" decoding="async">
+    {_picture_img_html(lead['image_local'], lead.get('image_alt', lead['title']), eager=True)}
   </a>
   <div class="hero-body">
     <span class="hero-kicker">{html.escape(lead_topic)}</span>

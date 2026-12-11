@@ -160,13 +160,22 @@
     return desc || "Built to simplify daily cleanup and protect home surfaces.";
   }
 
+  function optimizeProductImageUrl(url, width) {
+    var raw = String(url || "");
+    if (!raw || raw.indexOf("cdn.shopify.com") === -1 || raw.indexOf("width=") !== -1) {
+      return raw;
+    }
+    var sep = raw.indexOf("?") !== -1 ? "&" : "?";
+    return raw + sep + "width=" + String(width || 600);
+  }
+
   function renderCozyHomePickCard(container, product, category, subCategory) {
     if (!container || !product) return;
     var targetUrl = buildUtmUrl(product.url, subCategory, category);
     var promoId = escapeHtml(product.id);
     var safeUrl = escapeHtml(targetUrl);
     var safeTitle = escapeHtml(product.title);
-    var safeImg = product.image ? escapeHtml(product.image) : "";
+    var safeImg = product.image ? escapeHtml(optimizeProductImageUrl(product.image, 600)) : "";
     var bestForText = escapeHtml(buildBestFor(product));
     var whyText = escapeHtml(buildWhyItHelps(product));
 
