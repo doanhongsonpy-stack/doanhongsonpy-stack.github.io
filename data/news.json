@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-11T18:18:17Z",
-  "count": 37,
+  "generated_at": "2026-12-11T20:18:35Z",
+  "count": 39,
   "articles": [
+    {
+      "id": "rss-9534aa40",
+      "title": "Smart Pantry Systems: Managing Household Costs Amid Global Retail Shifts",
+      "excerpt": "Learn how to insulate your kitchen budget from fluctuating retail trends with methodical pantry management and high-efficiency appliance care strategies.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/smart-pantry-systems-managing-household-costs-amid-global-retail-shifts-b9044e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b9044e.jpg",
+      "published_at": "2026-12-11T20:17:02Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-175e8b08",
+      "title": "Safe Adoption Strategies: Preparing Your Home for New Rescue Pets",
+      "excerpt": "As Henderson Home Animal Rescue prepares for its latest adoption event, we provide a safety-first guide for welcoming a new companion into your household.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/safe-adoption-strategies-preparing-your-home-for-new-rescue-pets-7a293b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/7a293b.jpg",
+      "published_at": "2026-12-11T20:16:36Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-00a47084",
       "title": "Photojournalism Project Shifts Focus from Wisconsin Election to Local Community",
