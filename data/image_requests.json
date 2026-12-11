@@ -1,47 +1,64 @@
 [
   {
-    "article_id": "rss-6d81cd61",
-    "slug": "international-mountain-day-protecting-your-pets-on-high-altitude-adventu",
-    "hash6": "104951",
-    "title": "International Mountain Day: Protecting Your Pets on High-Altitude Adventures",
+    "article_id": "rss-b6166b7f",
+    "slug": "how-to-safely-upgrade-your-cat-s-view-during-long-road-trips",
+    "hash6": "670797",
+    "title": "How to Safely Upgrade Your Cat’s View During Long Road Trips",
     "category": "pet",
     "suggested_queries": [
-      "snowy mountain peak landscape",
-      "International Mountain Day: Protecting Your Pets on High-Altitude Adventures"
+      "cat looking out car window",
+      "How to Safely Upgrade Your Cat’s View During Long Road Trips"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-11T06:17:23Z",
-    "updated_at": "2026-12-11T06:17:23Z"
+    "created_at": "2026-12-11T09:24:51Z",
+    "updated_at": "2026-12-11T09:24:51Z"
   },
   {
-    "article_id": "rss-5657e5fb",
-    "slug": "preserving-1920s-lime-green-tile-a-guide-to-vintage-kitchen-restoration",
-    "hash6": "a2b33a",
-    "title": "Preserving 1920s Lime Green Tile: A Guide to Vintage Kitchen Restoration",
-    "category": "home",
+    "article_id": "rss-8d15d199",
+    "slug": "golden-retriever-wears-bunny-ears-to-win-over-the-family-rabbit",
+    "hash6": "f01467",
+    "title": "Golden Retriever Wears Bunny Ears to Win Over the Family Rabbit",
+    "category": "pet",
     "suggested_queries": [
-      "vintage green kitchen tile",
-      "Preserving 1920s Lime Green Tile: A Guide to Vintage Kitchen Restoration"
+      "golden retriever rabbit friendship",
+      "Golden Retriever Wears Bunny Ears to Win Over the Family Rabbit"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-11T02:17:44Z",
-    "updated_at": "2026-12-11T02:17:44Z"
+    "created_at": "2026-12-11T09:23:55Z",
+    "updated_at": "2026-12-11T09:23:55Z"
   },
   {
-    "article_id": "rss-a4fbe0f8",
-    "slug": "the-best-pottery-barn-bed-frames-for-pet-friendly-low-maintenance-homes",
-    "hash6": "d53f91",
-    "title": "The Best Pottery Barn Bed Frames for Pet-Friendly, Low-Maintenance Homes",
-    "category": "home",
+    "article_id": "rss-5b2f1bcb",
+    "slug": "the-staffy-off-switch-why-belly-rubs-are-essential-for-high-energy-breed",
+    "hash6": "dedcb1",
+    "title": "The Staffy 'Off Switch': Why Belly Rubs Are Essential for High-Energy Breeds",
+    "category": "pet",
     "suggested_queries": [
-      "modern minimalist wooden bedroom",
-      "The Best Pottery Barn Bed Frames for Pet-Friendly, Low-Maintenance Homes"
+      "dog belly rub living room",
+      "The Staffy 'Off Switch': Why Belly Rubs Are Essential for High-Energy Breeds"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-11T02:17:12Z",
-    "updated_at": "2026-12-11T02:17:12Z"
+    "created_at": "2026-12-11T09:23:06Z",
+    "updated_at": "2026-12-11T09:23:06Z"
+  },
+  {
+    "article_id": "rss-66a87668",
+    "slug": "climate-displacement-and-pet-safety-preparing-for-coastal-relocation",
+    "hash6": "91a44a",
+    "title": "Climate Displacement and Pet Safety: Preparing for Coastal Relocation",
+    "category": "pet",
+    "suggested_queries": [
+      "coastal house flood preparation",
+      "Climate Displacement and Pet Safety: Preparing for Coastal Relocation"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-11T09:20:50Z",
+    "updated_at": "2026-12-11T09:28:14Z",
+    "image_local": "/assets/images/91a44a.jpg",
+    "media_credit_html": "\"Cigo puppy\" by GSmit1941 &middot; <a href=\"https://www.flickr.com/photos/64050619@N04/5835780663\" target=\"_blank\" rel=\"noopener noreferrer\">Openverse</a> (<a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noopener noreferrer\">BY</a>)"
   }
 ]
