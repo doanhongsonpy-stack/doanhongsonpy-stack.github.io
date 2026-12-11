@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-11T13:30:06Z",
-  "count": 27,
+  "generated_at": "2026-12-11T14:18:21Z",
+  "count": 30,
   "articles": [
+    {
+      "id": "rss-0b75031b",
+      "title": "New Federal Hemp Restrictions: How to Manage Your Pantry and Home Inventory",
+      "excerpt": "Recent federal shifts regarding hemp-derived THC are changing how households source and store wellness products. Learn how to audit your kitchen and stay compliant.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/new-federal-hemp-restrictions-how-to-manage-your-pantry-and-home-invento-1b513b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1b513b.jpg",
+      "published_at": "2026-12-11T14:18:21Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-d631fd61",
+      "title": "Golden Retriever Pilot Finds Holiday Bliss in a New Christmas Blanket",
+      "excerpt": "When a Golden Retriever named Pilot received a festive new blanket, he claimed the couch as his ultimate holiday nesting spot, proving comfort is king this season.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/golden-retriever-pilot-finds-holiday-bliss-in-a-new-christmas-blanket-ee0c85.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ee0c85.jpg",
+      "published_at": "2026-12-11T14:17:19Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-93295e4c",
+      "title": "Smart Household Budgeting: Protecting Your Home During Economic Shifts",
+      "excerpt": "Learn how to recession-proof your household maintenance and pet care routines using historical financial lessons to keep your living space stable and cozy.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/smart-household-budgeting-protecting-your-home-during-economic-shifts-da96a9.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/da96a9.jpg",
+      "published_at": "2026-12-11T14:16:43Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
     {
       "id": "rss-7923cf34",
       "title": "5 Simple Tricks to Build a Stronger Bond With Your Dog Today",
