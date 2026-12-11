@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-11T06:54:35Z",
-  "count": 14,
+  "generated_at": "2026-12-11T08:17:01Z",
+  "count": 17,
   "articles": [
+    {
+      "id": "rss-fa58e943",
+      "title": "Long-Term Shelter Dogs: How to Support Pups Waiting Years for a Home",
+      "excerpt": "Izzy has spent over 1,300 days in a kennel. Learn how long-term shelter residents can successfully transition into your household with the right patience and plan.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/long-term-shelter-dogs-how-to-support-pups-waiting-years-for-a-home-6c0a2b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/6c0a2b.jpg",
+      "published_at": "2026-12-11T08:16:52Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-c4928249",
+      "title": "Maintaining Your Home and Mental Health During a Job Search",
+      "excerpt": "Practical strategies for managing household systems, protecting your self-esteem, and staying productive while navigating a long-term career transition.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/maintaining-your-home-and-mental-health-during-a-job-search-f049c3.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/f049c3.jpg",
+      "published_at": "2026-12-11T08:16:37Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-66a87668",
+      "title": "Climate Displacement and Pet Safety: Preparing for Rising Water Risks",
+      "excerpt": "As global sea levels rise and climate funding lags, U.S. pet owners must prioritize emergency relocation plans and water safety for household animals.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/climate-displacement-and-pet-safety-preparing-for-rising-water-risks-fb1a54.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/fb1a54.jpg",
+      "published_at": "2026-12-11T08:16:22Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-cafcdc0c",
       "title": "Protecting Ancient Oaks: Bringing the Spirit of Old-Growth Forests Home",
