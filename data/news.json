@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-11T15:58:02Z",
-  "count": 33,
+  "generated_at": "2026-12-11T16:19:28Z",
+  "count": 34,
   "articles": [
+    {
+      "id": "rss-801e61d3",
+      "title": "Eritrean Authorities Intensify Military Call-Up as Citizens Flee to Mountains",
+      "excerpt": "Eritrea has expanded its mandatory military recruitment to include school dropouts and elderly citizens, prompting many to flee into remote mountainous regions to avoid service.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/eritrean-authorities-intensify-military-call-up-as-citizens-flee-to-moun-3d884e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/3d884e.jpg",
+      "published_at": "2026-12-11T16:19:27Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-48a18847",
       "title": "Market Shifts and Your Home: Practical Steps for Financial Peace of Mind",

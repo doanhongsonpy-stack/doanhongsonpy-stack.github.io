@@ -1,5 +1,80 @@
 [
   {
+    "article_id": "rss-02ff7680",
+    "slug": "princess-diana-black-sheep-sweater-fetches-record-1-1-million-at-auction",
+    "hash6": "9074e9",
+    "title": "Princess Diana Black Sheep Sweater Fetches Record $1.1 Million at Auction",
+    "category": "world",
+    "suggested_queries": [
+      "London Buckingham Palace gates landscape",
+      "Princess Diana Black Sheep Sweater Fetches Record $1.1 Million at Auction"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-11T16:19:00Z",
+    "updated_at": "2026-12-11T16:19:00Z"
+  },
+  {
+    "article_id": "rss-ff5206f6",
+    "slug": "widespread-hunger-strikes-reported-across-u-s-immigration-detention-cent",
+    "hash6": "f6023a",
+    "title": "Widespread Hunger Strikes Reported Across U.S. Immigration Detention Centers",
+    "category": "world",
+    "suggested_queries": [
+      "government building exterior flags landscape",
+      "Widespread Hunger Strikes Reported Across U.S. Immigration Detention Centers"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-11T16:18:33Z",
+    "updated_at": "2026-12-11T16:18:33Z"
+  },
+  {
+    "article_id": "rss-1404fd25",
+    "slug": "trump-congratulates-new-israeli-pm-eisenkot-as-netanyahu-vows-continued",
+    "hash6": "8253f7",
+    "title": "Trump Congratulates New Israeli PM Eisenkot as Netanyahu Vows Continued Opposition",
+    "category": "world",
+    "suggested_queries": [
+      "Knesset building Jerusalem sunset landscape",
+      "Trump Congratulates New Israeli PM Eisenkot as Netanyahu Vows Continued Opposition"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-11T16:17:57Z",
+    "updated_at": "2026-12-11T16:17:57Z"
+  },
+  {
+    "article_id": "rss-f6012a0b",
+    "slug": "israel-installs-new-government-as-diane-rehm-shares-end-of-life-decision",
+    "hash6": "005f85",
+    "title": "Israel Installs New Government as Diane Rehm Shares End-of-Life Decision",
+    "category": "world",
+    "suggested_queries": [
+      "israel parliament building landscape",
+      "Israel Installs New Government as Diane Rehm Shares End-of-Life Decision"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-11T16:17:17Z",
+    "updated_at": "2026-12-11T16:17:17Z"
+  },
+  {
+    "article_id": "rss-fdb0cfa8",
+    "slug": "indonesia-appoints-amran-sulaiman-as-vice-president-amid-political-probe",
+    "hash6": "db33bf",
+    "title": "Indonesia Appoints Amran Sulaiman as Vice President Amid Political Probe",
+    "category": "world",
+    "suggested_queries": [
+      "indonesia parliament building jakarta landscape",
+      "Indonesia Appoints Amran Sulaiman as Vice President Amid Political Probe"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-11T16:16:40Z",
+    "updated_at": "2026-12-11T16:16:40Z"
+  },
+  {
     "article_id": "rss-959640d6",
     "slug": "kyiv-car-bomb-attack-triggers-emergency-response-amid-ongoing-air-raid-a",
     "hash6": "5be555",
