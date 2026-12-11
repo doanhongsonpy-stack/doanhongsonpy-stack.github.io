@@ -1005,22 +1005,135 @@ img { max-width: 100%; height: auto; display: block; }
 .newsletter-form button:hover { background: var(--accent-hover); }
 .newsletter-status { margin-top: 10px; font-size: 0.9rem; min-height: 1.2em; }
 
-/* Footer */
+/* Footer (ELLE-Inspired Dark Editorial Footer) */
 .site-footer {
-  background: var(--cream);
-  border-top: 1px solid var(--border);
-  padding: 28px 0 42px;
+  background: var(--navy);
+  color: #FAF6F0;
+  border-top: 3px solid var(--accent);
+  padding: 48px 0 46px;
   font-size: 0.86rem;
-  color: var(--muted);
 }
-.footer-inner {
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px 36px;
+}
+.footer-brand {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  color: #FFFFFF;
+}
+.footer-brand:hover {
+  color: #FAF6F0;
+  text-decoration: none;
+}
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.footer-socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #FAF6F0;
+  transition: color 0.15s ease;
+}
+.footer-socials a:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+.footer-links-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 24px;
+  margin: 30px 0 34px;
+}
+.footer-col {
+  list-style: none;
+  margin: 0;
+  padding: 0;
   display: flex;
   flex-direction: column;
   gap: 12px;
 }
-.footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
-.footer-links a { color: var(--navy); font-weight: 600; }
-.footer-links a:hover { color: var(--accent); }
+.footer-col a {
+  color: #FAF6F0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: color 0.15s ease;
+}
+.footer-col a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+.footer-emblem {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.footer-emblem-main {
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  font-weight: 800;
+  letter-spacing: 0.28em;
+  color: #FFFFFF;
+}
+.footer-emblem-rule {
+  width: 150px;
+  height: 1px;
+  background: rgba(250, 246, 240, 0.35);
+  margin: 6px 0;
+}
+.footer-emblem-sub {
+  font-size: 0.62rem;
+  letter-spacing: 0.16em;
+  color: #D3CEC6;
+  text-transform: uppercase;
+}
+.footer-disclosures {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: #D3CEC6;
+  max-width: 780px;
+  margin-bottom: 22px;
+}
+.footer-disclosures p { margin: 0; }
+.footer-legal-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  font-size: 0.82rem;
+  margin-bottom: 26px;
+}
+.footer-legal-row a {
+  color: #FAF6F0;
+  font-weight: 500;
+}
+.footer-legal-row a:hover {
+  color: var(--accent);
+}
+.footer-choices-btn {
+  display: inline-block;
+  border: 1px solid rgba(250, 246, 240, 0.65);
+  color: #FFFFFF;
+  font-family: var(--font-serif);
+  font-size: 0.8rem;
+  padding: 9px 18px;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+.footer-choices-btn:hover {
+  border-color: var(--accent);
+  color: #FAF6F0;
+  text-decoration: none;
+}
 
 /* Reading Progress Bar (Article Pages) */
 .reading-progress {
@@ -1256,7 +1369,7 @@ img { max-width: 100%; height: auto; display: block; }
   }
   .mag-grid-3,
   .articles-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .footer-inner { flex-direction: row; justify-content: space-between; align-items: center; }
+  .footer-links-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px 32px; }
 }
 
 @media (min-width: 960px) {
