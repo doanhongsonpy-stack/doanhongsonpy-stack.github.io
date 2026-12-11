@@ -35,6 +35,23 @@ PWA_HEAD_HTML = """  <link rel="manifest" href="/manifest.json">
   <meta name="theme-color" content="#1E2A38">
   <link rel="apple-touch-icon" href="/assets/images/icon-192.png">"""
 
+
+def _css_version() -> str:
+    css_path = BASE_DIR / "assets" / "css" / "style.css"
+    try:
+        return hashlib.md5(css_path.read_bytes()).hexdigest()[:8]
+    except OSError:
+        return "1"
+
+
+def _asset_url(rel_path: str) -> str:
+    disk_path = BASE_DIR / rel_path.lstrip("/")
+    try:
+        h = hashlib.sha256(disk_path.read_bytes()).hexdigest()[:8]
+        return f"{rel_path}?v={h}"
+    except OSError:
+        return f"{rel_path}?v=1"
+
 CORE_HERO_SUBCATS = {"pet-alerts", "dogs", "cats", "home-cleaning", "kitchen"}
 
 TOPIC_PAGES: List[Dict[str, str]] = [
@@ -704,63 +721,87 @@ def _footer_html() -> str:
     return f"""<footer class="site-footer" aria-label="Site Footer">
   <div class="container">
     <div class="footer-top">
-      <a class="footer-brand" href="/">{safe_brand}</a>
-      <div class="footer-socials" aria-label="Follow Cozy Home Dispatch">
-        <a href="https://www.facebook.com/sharer/sharer.php?u={quote_plus(SITE_URL + '/')}" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V5c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1V11H7.7v3h2.6v8h3.2z"/></svg>
-        </a>
-        <a href="https://pinterest.com/pin/create/button/?url={quote_plus(SITE_URL + '/')}" target="_blank" rel="noopener noreferrer" aria-label="Pinterest">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12c0 4.2 2.6 7.8 6.4 9.3-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.9-2.5.9 0 1.3.7 1.3 1.5 0 .9-.6 2.3-.9 3.5-.3 1.1.5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.9 0-2.5-1.8-4.3-4.4-4.3-3 0-4.8 2.2-4.8 4.6 0 .9.3 1.9.8 2.4.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.3-.6-2.1-2.5-2.1-4.1 0-3.3 2.4-6.4 7-6.4 3.7 0 6.5 2.6 6.5 6.1 0 3.6-2.3 6.6-5.5 6.6-1.1 0-2.1-.6-2.4-1.2l-.7 2.5c-.2.9-.9 2-1.3 2.7 1 .3 2 .5 3.1.5 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
-        </a>
-        <a href="https://bsky.app/intent/compose?text={quote_plus(BRAND_NAME + ' ' + SITE_URL)}" target="_blank" rel="noopener noreferrer" aria-label="Bluesky">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 10.8c-1.1-2.1-4-6-6.7-7.9C2.7 1.1 1.7 1.4 1.1 2c-.7.7-.6 2.5-.6 3.5 0 2 .9 6.3 1.6 7.9.9 2.1 3 2.8 5.2 2.5-3.3.5-6.2 1.7-2.4 5.9 4.2 4.3 5.8-.9 7.1-3.5 1.3 2.6 2.3 7.6 7 3.5 3.6-3.7 1-5.4-2.3-5.9 2.2.3 4.3-.4 5.2-2.5.7-1.6 1.6-5.9 1.6-7.9 0-1 .1-2.8-.6-3.5-.6-.6-1.6-.9-4.2.9C16 4.8 13.1 8.7 12 10.8z"/></svg>
-        </a>
-        <a href="/feed.xml" aria-label="RSS Feed">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M6.2 17.8a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM2.2 10.2v3a8.6 8.6 0 0 1 8.6 8.6h3c0-6.4-5.2-11.6-11.6-11.6zm0-5.4v3c7.7 0 14 6.3 14 14h3c0-9.4-7.6-17-17-17z"/></svg>
-        </a>
-        <a href="mailto:{safe_email}" aria-label="Email Newsroom">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
-        </a>
+      <div class="footer-brand-block">
+        <a class="footer-brand" href="/">{safe_brand}</a>
+        <p class="footer-tagline">Independent U.S. Pet Safety &amp; Home Care Journalism</p>
+      </div>
+      <div class="footer-top-actions">
+        <div class="footer-socials" aria-label="Follow Cozy Home Dispatch">
+          <a href="https://www.facebook.com/sharer/sharer.php?u={quote_plus(SITE_URL + '/')}" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V5c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1V11H7.7v3h2.6v8h3.2z"/></svg>
+          </a>
+          <a href="https://pinterest.com/pin/create/button/?url={quote_plus(SITE_URL + '/')}" target="_blank" rel="noopener noreferrer" aria-label="Pinterest">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12c0 4.2 2.6 7.8 6.4 9.3-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.9-2.5.9 0 1.3.7 1.3 1.5 0 .9-.6 2.3-.9 3.5-.3 1.1.5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.9 0-2.5-1.8-4.3-4.4-4.3-3 0-4.8 2.2-4.8 4.6 0 .9.3 1.9.8 2.4.1.1.1.2.1.3l-.3 1.2c0 .2-.2.2-.4.1-1.3-.6-2.1-2.5-2.1-4.1 0-3.3 2.4-6.4 7-6.4 3.7 0 6.5 2.6 6.5 6.1 0 3.6-2.3 6.6-5.5 6.6-1.1 0-2.1-.6-2.4-1.2l-.7 2.5c-.2.9-.9 2-1.3 2.7 1 .3 2 .5 3.1.5 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+          </a>
+          <a href="https://bsky.app/intent/compose?text={quote_plus(BRAND_NAME + ' ' + SITE_URL)}" target="_blank" rel="noopener noreferrer" aria-label="Bluesky">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 10.8c-1.1-2.1-4-6-6.7-7.9C2.7 1.1 1.7 1.4 1.1 2c-.7.7-.6 2.5-.6 3.5 0 2 .9 6.3 1.6 7.9.9 2.1 3 2.8 5.2 2.5-3.3.5-6.2 1.7-2.4 5.9 4.2 4.3 5.8-.9 7.1-3.5 1.3 2.6 2.3 7.6 7 3.5 3.6-3.7 1-5.4-2.3-5.9 2.2.3 4.3-.4 5.2-2.5.7-1.6 1.6-5.9 1.6-7.9 0-1 .1-2.8-.6-3.5-.6-.6-1.6-.9-4.2.9C16 4.8 13.1 8.7 12 10.8z"/></svg>
+          </a>
+          <a href="/feed.xml" aria-label="RSS Feed">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M6.2 17.8a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM2.2 10.2v3a8.6 8.6 0 0 1 8.6 8.6h3c0-6.4-5.2-11.6-11.6-11.6zm0-5.4v3c7.7 0 14 6.3 14 14h3c0-9.4-7.6-17-17-17z"/></svg>
+          </a>
+          <a href="mailto:{safe_email}" aria-label="Email Newsroom">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          </a>
+        </div>
+        <a class="footer-top-btn" href="#top" onclick="window.scrollTo({{top:0,behavior:'smooth'}});return false;" aria-label="Back to top">Back to top &uarr;</a>
       </div>
     </div>
 
     <nav class="footer-links-grid" aria-label="Footer Navigation">
-      <ul class="footer-col">
-        <li><a href="/pet-alerts.html">Pet Alerts &amp; Recalls</a></li>
-        <li><a href="/dogs.html">Dogs: Care &amp; Paws</a></li>
-        <li><a href="/cats.html">Cats: Indoor Living</a></li>
-        <li><a href="/wildlife.html">Wildlife &amp; Rescue</a></li>
-      </ul>
-      <ul class="footer-col">
-        <li><a href="/home-cleaning.html">Home &amp; Cleaning</a></li>
-        <li><a href="/kitchen.html">Kitchen &amp; Pantry</a></li>
-        <li><a href="/eco-living.html">Eco &amp; Green Living</a></li>
-        <li><a href="/readiness.html">Home Readiness</a></li>
-      </ul>
-      <ul class="footer-col">
-        <li><a href="/lifestyle.html">Lifestyle &amp; Budget</a></li>
-        <li><a href="/world-news.html">World &amp; U.S. Briefs</a></li>
-        <li><a href="/tools.html">Free Safety Tools</a></li>
-        <li><a href="/about.html">About Our Team</a></li>
-      </ul>
-      <ul class="footer-col">
-        <li><a href="#newsletter">Friday Safety Dispatch</a></li>
-        <li><a href="{meovant_url}" target="_blank" rel="noopener sponsored">Editor&rsquo;s Tested Picks</a></li>
-        <li><a href="/editorial-policy.html">Editorial Standards</a></li>
-        <li><a href="mailto:{safe_email}">Contact Newsroom</a></li>
-      </ul>
+      <div class="footer-col-group">
+        <h2 class="footer-col-title">Pets &amp; Safety</h2>
+        <ul class="footer-col">
+          <li><a href="/pet-alerts.html">Pet Alerts &amp; Recalls</a></li>
+          <li><a href="/dogs.html">Dogs: Care &amp; Paws</a></li>
+          <li><a href="/cats.html">Cats: Indoor Living</a></li>
+          <li><a href="/wildlife.html">Wildlife &amp; Rescue</a></li>
+        </ul>
+      </div>
+      <div class="footer-col-group">
+        <h2 class="footer-col-title">Home &amp; Kitchen</h2>
+        <ul class="footer-col">
+          <li><a href="/home-cleaning.html">Home &amp; Cleaning</a></li>
+          <li><a href="/kitchen.html">Kitchen &amp; Pantry</a></li>
+          <li><a href="/eco-living.html">Eco &amp; Green Living</a></li>
+          <li><a href="/readiness.html">Home Readiness</a></li>
+        </ul>
+      </div>
+      <div class="footer-col-group">
+        <h2 class="footer-col-title">Living &amp; Tools</h2>
+        <ul class="footer-col">
+          <li><a href="/lifestyle.html">Lifestyle &amp; Budget</a></li>
+          <li><a href="/world-news.html">World &amp; U.S. Briefs</a></li>
+          <li><a href="/tools.html">Free Safety Tools</a></li>
+          <li><a href="/about.html">About Our Team</a></li>
+        </ul>
+      </div>
+      <div class="footer-col-group">
+        <h2 class="footer-col-title">Newsroom</h2>
+        <ul class="footer-col">
+          <li><a href="/#newsletter">Friday Safety Dispatch</a></li>
+          <li><a href="{meovant_url}" target="_blank" rel="noopener sponsored">Editor&rsquo;s Tested Picks</a></li>
+          <li><a href="/editorial-policy.html">Editorial Standards</a></li>
+          <li><a href="mailto:{safe_email}">Contact Newsroom</a></li>
+        </ul>
+      </div>
     </nav>
 
-    <div class="footer-emblem">
-      <span class="footer-emblem-main">COZY HOME</span>
-      <span class="footer-emblem-rule" aria-hidden="true"></span>
-      <span class="footer-emblem-sub">U.S. PETS &amp; HOME EDITORIAL NETWORK</span>
-    </div>
-
-    <div class="footer-disclosures">
-      <p>An Independent U.S. Pet Safety &amp; Home Care Publication</p>
-      <p>We may earn commission from links on this page, including curated Meovant partner picks, but we only recommend products we back.</p>
-      <p>&copy;2026 {safe_brand}. All Rights Reserved.</p>
+    <div class="footer-lower">
+      <div class="footer-lower-meta">
+        <div class="footer-emblem">
+          <span class="footer-emblem-main">COZY HOME</span>
+          <span class="footer-emblem-rule" aria-hidden="true"></span>
+          <span class="footer-emblem-sub">U.S. PETS &amp; HOME EDITORIAL NETWORK</span>
+        </div>
+        <div class="footer-disclosures">
+          <p>An Independent U.S. Pet Safety &amp; Home Care Publication</p>
+          <p>We may earn commission from links on this page, including curated Meovant partner picks, but we only recommend products we back.</p>
+          <p>&copy;2026 {safe_brand}. All Rights Reserved.</p>
+        </div>
+      </div>
+      <div class="footer-bottom-cta">
+        <a class="footer-choices-btn" href="/privacy.html">Privacy &amp; Cookie Choices</a>
+      </div>
     </div>
 
     <div class="footer-legal-row">
@@ -770,10 +811,6 @@ def _footer_html() -> str:
       <a href="/about.html">About Us</a>
       <a href="/sitemap.xml">Site Map</a>
       <a href="/feed.xml">RSS</a>
-    </div>
-
-    <div class="footer-bottom-cta">
-      <a class="footer-choices-btn" href="/privacy.html">Privacy &amp; Cookie Choices</a>
     </div>
   </div>
 </footer>"""
@@ -947,7 +984,7 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
   <link rel="alternate" type="application/rss+xml" title="{html.escape(BRAND_NAME)} RSS" href="/feed.xml">
 {PWA_HEAD_HTML}
 {GOOGLE_FONTS_HTML}
-  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/style.css?v={_css_version()}">
 {_analytics_meta()}
   <script type="application/ld+json">{news_ld}</script>
   <script type="application/ld+json">{breadcrumb_ld}</script>{faq_ld_tag}
@@ -1005,10 +1042,10 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
   </main>
 
   {_footer_html()}
-  <script src="/assets/js/promo.js" defer></script>
+  <script src="{_asset_url('/assets/js/promo.js')}" defer></script>
   <script src="/assets/js/article-ux.js" defer></script>
-  <script src="/assets/js/search.js" defer></script>
-  <script src="/assets/js/newsletter.js" defer></script>
+  <script src="{_asset_url('/assets/js/search.js')}" defer></script>
+  <script src="{_asset_url('/assets/js/newsletter.js')}" defer></script>
   <script src="/assets/js/analytics.js" defer></script>
   <script src="/assets/js/pwa.js" defer></script>
 </body>
@@ -1333,7 +1370,7 @@ def _render_homepage(published: List[Dict[str, Any]]) -> str:
   <link rel="alternate" type="application/rss+xml" title="{html.escape(BRAND_NAME)} RSS" href="/feed.xml">
 {PWA_HEAD_HTML}
 {GOOGLE_FONTS_HTML}
-  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/style.css?v={_css_version()}">
 {_analytics_meta()}
   <script type="application/ld+json">{org_ld}</script>
 </head>
@@ -1354,8 +1391,8 @@ def _render_homepage(published: List[Dict[str, Any]]) -> str:
   </main>
 
   {_footer_html()}
-  <script src="/assets/js/search.js" defer></script>
-  <script src="/assets/js/newsletter.js" defer></script>
+  <script src="{_asset_url('/assets/js/search.js')}" defer></script>
+  <script src="{_asset_url('/assets/js/newsletter.js')}" defer></script>
   <script src="/assets/js/analytics.js" defer></script>
   <script src="/assets/js/pwa.js" defer></script>
 </body>
@@ -1449,7 +1486,7 @@ def _render_listing_page(
   <link rel="alternate" type="application/rss+xml" title="{html.escape(BRAND_NAME)} RSS" href="/feed.xml">
 {PWA_HEAD_HTML}
 {GOOGLE_FONTS_HTML}
-  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/style.css?v={_css_version()}">
 {_analytics_meta()}
   <script type="application/ld+json">{org_ld}</script>
 </head>
@@ -1473,8 +1510,8 @@ def _render_listing_page(
   </main>
 
   {_footer_html()}
-  <script src="/assets/js/search.js" defer></script>
-  <script src="/assets/js/newsletter.js" defer></script>
+  <script src="{_asset_url('/assets/js/search.js')}" defer></script>
+  <script src="{_asset_url('/assets/js/newsletter.js')}" defer></script>
   <script src="/assets/js/analytics.js" defer></script>
   <script src="/assets/js/pwa.js" defer></script>
 </body>
@@ -1551,7 +1588,7 @@ def _render_tools_page(published: List[Dict[str, Any]]) -> str:
   <meta property="og:image" content="{html.escape(first_img)}">
 {PWA_HEAD_HTML}
 {GOOGLE_FONTS_HTML}
-  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/style.css?v={_css_version()}">
 {_analytics_meta()}
   <script type="application/ld+json">{app_ld}</script>
   <script type="application/ld+json">{faq_ld}</script>
@@ -1647,8 +1684,8 @@ def _render_tools_page(published: List[Dict[str, Any]]) -> str:
 
   {_footer_html()}
   <script src="/assets/js/tools.js" defer></script>
-  <script src="/assets/js/search.js" defer></script>
-  <script src="/assets/js/newsletter.js" defer></script>
+  <script src="{_asset_url('/assets/js/search.js')}" defer></script>
+  <script src="{_asset_url('/assets/js/newsletter.js')}" defer></script>
   <script src="/assets/js/analytics.js" defer></script>
   <script src="/assets/js/pwa.js" defer></script>
 </body>
@@ -1757,6 +1794,30 @@ def _write_sitemaps_and_rss(published: List[Dict[str, Any]]) -> None:
     (BASE_DIR / "feed.xml").write_text(feed_xml, encoding="utf-8")
 
 
+def _sync_static_pages() -> None:
+    """Keep standalone static pages aligned with the current CSS version and footer."""
+    css_v = _css_version()
+    footer_markup = _footer_html()
+    for fname in ("about.html", "dmca.html", "editorial-policy.html", "privacy.html"):
+        fpath = BASE_DIR / fname
+        if not fpath.exists():
+            continue
+        text = fpath.read_text(encoding="utf-8")
+        updated = re.sub(
+            r'href="/assets/css/style\.css(?:\?v=[^"]*)?"',
+            lambda _m: f'href="/assets/css/style.css?v={css_v}"',
+            text,
+        )
+        updated = re.sub(
+            r'<footer class="site-footer"[^>]*>.*?</footer>',
+            lambda _m: footer_markup,
+            updated,
+            flags=re.DOTALL,
+        )
+        if updated != text:
+            fpath.write_text(updated, encoding="utf-8")
+
+
 def build_all() -> int:
     if not ARTICLES_JSON.exists():
         print("[build_seo] No data/articles.json found.")
@@ -1856,6 +1917,7 @@ def build_all() -> int:
         encoding="utf-8",
     )
 
+    _sync_static_pages()
     _write_sitemaps_and_rss(published)
 
     news_payload = {

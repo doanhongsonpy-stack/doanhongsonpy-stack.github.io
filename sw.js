@@ -1,4 +1,4 @@
-const CACHE_NAME = "chd-pwa-v1";
+const CACHE_NAME = "chd-pwa-v3";
 const PRECACHE_URLS = [
   "/",
   "/tools.html",
@@ -34,13 +34,15 @@ self.addEventListener("fetch", function (event) {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  const isHtmlOrData =
+  const isNetworkFirst =
     req.headers.get("accept")?.includes("text/html") ||
     url.pathname.endsWith(".html") ||
+    url.pathname.endsWith(".css") ||
+    url.pathname.endsWith(".js") ||
     url.pathname.endsWith(".json") ||
     url.pathname === "/";
 
-  if (isHtmlOrData) {
+  if (isNetworkFirst) {
     event.respondWith(
       fetch(req)
         .then(function (res) {
