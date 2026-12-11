@@ -21,7 +21,9 @@
         "question": "What water temperature is best for rinsing muddy dog paws?",
         "answer": "Use lukewarm water rather than hot or ice-cold water to protect cracked paw pads and rinse away lawn de-icers or fertilizer."
       }
-    ]
+    ],
+    "is_pillar": true,
+    "season": "spring"
   },
   {
     "id": "seo-dog-002",
@@ -45,7 +47,9 @@
         "question": "Are peel-and-stick paw pads safe for senior dogs?",
         "answer": "Breathable adhesive paw grips can help for a few days, but inspect between toes daily for moisture or skin irritation."
       }
-    ]
+    ],
+    "is_pillar": true,
+    "season": "all"
   },
   {
     "id": "seo-dog-003",
@@ -69,7 +73,9 @@
         "question": "Should dogs wear booties or paw balm in summer heat?",
         "answer": "Breathable mesh-top dog boots block radiant heat better than wax balm alone, which mainly prevents dryness rather than burns."
       }
-    ]
+    ],
+    "is_pillar": true,
+    "season": "summer"
   },
   {
     "id": "seo-dog-004",
@@ -93,7 +99,9 @@
         "question": "What yard mulch is safest around curious dogs?",
         "answer": "Plain shredded cedar, cypress, or pine bark mulch without added dyes or cocoa shells is generally much safer for pet-friendly yards."
       }
-    ]
+    ],
+    "is_pillar": true,
+    "season": "spring"
   },
   {
     "id": "seo-dog-005",
@@ -117,7 +125,9 @@
         "question": "What safe chews can you leave inside a crate when stepping out?",
         "answer": "Stick to durable rubber toys stuffed with frozen plain pumpkin or kibble, and remove rawhide or split antlers when unsupervised."
       }
-    ]
+    ],
+    "is_pillar": true,
+    "season": "all"
   },
   {
     "id": "seo-cat-001",
@@ -141,7 +151,9 @@
         "question": "Is a stainless steel litter box cold for indoor cats?",
         "answer": "Maintaining 2 to 3 inches of soft clumping litter keeps paws insulated from the metal base while preventing stuck clumps."
       }
-    ]
+    ],
+    "is_pillar": true,
+    "season": "all"
   },
   {
     "id": "seo-cat-002",
@@ -165,7 +177,9 @@
         "question": "When is the best time to play with a cat before bedtime?",
         "answer": "Run a 15-minute wand-toy session about 45 minutes before bed, followed immediately by their evening meal to trigger natural sleep."
       }
-    ]
+    ],
+    "is_pillar": true,
+    "season": "all"
   },
   {
     "id": "seo-cat-003",
@@ -189,7 +203,9 @@
         "question": "What should I do if my cat chews a pothos or philodendron leaf?",
         "answer": "Rinse the mouth gently if tolerated and call your veterinarian or ASPCA Animal Poison Control if drooling, pawing, or swelling persists."
       }
-    ]
+    ],
+    "is_pillar": true,
+    "season": "all"
   },
   {
     "id": "seo-cat-004",
@@ -213,7 +229,9 @@
         "question": "Do double-sided sticky mats protect countertops?",
         "answer": "Temporarily placing pet-safe double-sided tape on baking sheets along counter edges deters jumping without leaving sticky residue on stone."
       }
-    ]
+    ],
+    "is_pillar": true,
+    "season": "all"
   },
   {
     "id": "seo-cat-005",
@@ -237,7 +255,9 @@
         "question": "Why does vertical space lower tension in multi-cat homes?",
         "answer": "Elevated shelves allow cats to pass each other without hallway standoffs and provide quiet resting zones above floor traffic."
       }
-    ]
+    ],
+    "is_pillar": true,
+    "season": "all"
   },
   {
     "id": "seo-clean-001",
@@ -261,7 +281,9 @@
         "question": "Should you use a hot steam cleaner on fresh pet stains?",
         "answer": "Never apply high heat before enzyme treatment—steam can permanently bond protein stains into synthetic carpet fibers."
       }
-    ]
+    ],
+    "is_pillar": true,
+    "season": "all"
   },
   {
     "id": "seo-clean-002",
@@ -285,7 +307,9 @@
         "question": "Are ozone-generating air ionizers safe around pets?",
         "answer": "Avoid ozone generators and disable optional ionizer switches; stick to mechanical True HEPA plus activated carbon pellets."
       }
-    ]
+    ],
+    "is_pillar": true,
+    "season": "all"
   },
   {
     "id": "seo-clean-003",
@@ -309,7 +333,9 @@
         "question": "Can silicone laundry fur catchers replace brushing?",
         "answer": "Reusable silicone discs help lift loose hair during the wash, but wiping the rubber door gasket afterward is still essential."
       }
-    ]
+    ],
+    "is_pillar": true,
+    "season": "all"
   },
   {
     "id": "seo-clean-004",
@@ -333,7 +359,9 @@
         "question": "How long should pets stay off freshly mopped floors?",
         "answer": "Keep dogs and cats in another room until the floor is 100% dry to the touch so they do not lick damp residue off their paws."
       }
-    ]
+    ],
+    "is_pillar": true,
+    "season": "all"
   },
   {
     "id": "seo-clean-005",
@@ -357,7 +385,9 @@
         "question": "How do you prevent wet-dog smell after rainy walks?",
         "answer": "Keep two microfiber dog robes by the door and blot paws, belly, and ears before your dog jumps onto living-room furniture."
       }
-    ]
+    ],
+    "is_pillar": true,
+    "season": "spring"
   },
   {
     "id": "seo-home-001",
@@ -381,7 +411,9 @@
         "question": "Should you unplug the fridge before brushing condenser coils?",
         "answer": "Yes—unplug the unit or flip the breaker first so the condenser fan blade cannot spin against your brush."
       }
-    ]
+    ],
+    "is_pillar": true,
+    "season": "all"
   },
   {
     "id": "seo-home-002",
@@ -405,7 +437,9 @@
         "question": "Why do pet bowls come out smelling fishy from the dishwasher?",
         "answer": "Oily fish-based pet foods leave film inside the filter trap; rinse pet bowls in the sink first and clean the mesh filter weekly."
       }
-    ]
+    ],
+    "is_pillar": true,
+    "season": "all"
   },
   {
     "id": "seo-home-003",
@@ -429,7 +463,9 @@
         "question": "Does fiberglass blue spun-glass filter trap pet dander?",
         "answer": "No—cheap MERV 1–4 fiberglass filters catch large hair clumps only and let fine dander pass straight onto the evaporator coil."
       }
-    ]
+    ],
+    "is_pillar": true,
+    "season": "summer"
   },
   {
     "id": "seo-home-004",
@@ -453,7 +489,9 @@
         "question": "What foods should never go down a U.S. kitchen disposal?",
         "answer": "Keep cooking grease, coffee grounds, eggshells, fibrous celery strings, and starchy potato peels out of the drain."
       }
-    ]
+    ],
+    "is_pillar": true,
+    "season": "all"
   },
   {
     "id": "seo-home-005",
@@ -476,6 +514,58 @@
       {
         "question": "How often should rigid metal dryer ducts be brushed out?",
         "answer": "Clean the lint screen before every load, vacuum the lint housing monthly, and brush the full exhaust duct at least once a year."
+      }
+    ],
+    "is_pillar": true,
+    "season": "winter"
+  },
+  {
+    "id": "seo-winter-001",
+    "category": "pet",
+    "sub_category": "pet-alerts",
+    "season": "winter",
+    "is_pillar": true,
+    "priority_score": 10.0,
+    "topic": "Winter Sidewalk Salt, Antifreeze & Holiday Toxic Foods Safety Checklist for U.S. Pets",
+    "target_keyword": "winter sidewalk salt pet safety holiday toxic foods checklist",
+    "query": "dog wearing winter sweater walking snowy sidewalk",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "Which sidewalk de-icer is safest for dogs and cats?",
+        "answer": "Look for chloride-free urea or propylene-glycol-free pet-safer blends, and always rinse paws with lukewarm water after walks."
+      },
+      {
+        "question": "Which holiday foods cause urgent pet emergencies?",
+        "answer": "Dark baking chocolate, xylitol (birch sugar) in sugar-free treats, grapes and raisins, macadamia nuts, and raw yeast bread dough."
+      },
+      {
+        "question": "Are holiday lilies toxic to cats?",
+        "answer": "Yes. True lilies (Lilium and Hemerocallis) can trigger acute kidney failure in cats even from tiny amounts of pollen or vase water."
+      }
+    ]
+  },
+  {
+    "id": "seo-fall-001",
+    "category": "pet",
+    "sub_category": "pet-alerts",
+    "season": "fall",
+    "is_pillar": true,
+    "priority_score": 8.0,
+    "topic": "Thanksgiving & Fall Kitchen Hazard Checklist: Turkey Bones, Onions, and Compost Risks for Pets",
+    "target_keyword": "thanksgiving foods toxic to dogs cats kitchen safety",
+    "query": "golden retriever resting near cozy autumn kitchen",
+    "status": "pending",
+    "published_at": null,
+    "faqs": [
+      {
+        "question": "Why are cooked turkey bones dangerous for dogs?",
+        "answer": "Cooked poultry bones splinter easily and can puncture or obstruct a dog's esophagus, stomach, or intestines."
+      },
+      {
+        "question": "Can pets eat plain pumpkin puree?",
+        "answer": "Plain 100% canned pumpkin without added sugar, nutmeg, or xylitol is safe in small amounts, unlike spiced pumpkin pie filling."
       }
     ]
   }

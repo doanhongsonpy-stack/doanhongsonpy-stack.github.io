@@ -13,34 +13,78 @@ from editorial_guard import audit_article
 from gemini_client import GeminiClient
 from media_engine import fetch_and_prepare_image, queue_pending_image_request
 
+def _current_us_season(dt: datetime | None = None) -> str:
+    month = (dt or datetime.now(timezone.utc)).month
+    if month in (12, 1, 2):
+        return "winter"
+    if month in (3, 4, 5):
+        return "spring"
+    if month in (6, 7, 8):
+        return "summer"
+    return "fall"
+
+
 EVERGREEN_TOPICS: List[Dict[str, str]] = [
     {
         "category": "pet",
+        "sub_category": "dogs",
+        "season": "spring",
         "topic": "Spring & Summer Tick, Lawn Chemical, and Paw-Wash Safety Checklist for U.S. Dog Owners",
         "query": "dog walking green backyard lawn sunlight",
     },
     {
+        "category": "pet",
+        "sub_category": "pet-alerts",
+        "season": "winter",
+        "topic": "Winter De-Icer Salt, Antifreeze & Holiday Toxic Food Checklist for U.S. Dogs and Cats",
+        "query": "dog walking snowy winter sidewalk daylight",
+    },
+    {
+        "category": "pet",
+        "sub_category": "dogs",
+        "season": "summer",
+        "topic": "Summer Heatstroke & Hot Asphalt Paw-Burn Prevention Checklist for U.S. Pet Owners",
+        "query": "dog walking on shaded suburban sidewalk morning",
+    },
+    {
+        "category": "pet",
+        "sub_category": "pet-alerts",
+        "season": "fall",
+        "topic": "Holiday & Fall Toxic Foods Checklist: Chocolate, Xylitol, Grapes, and Lily Safety for Pets",
+        "query": "dog and cat resting inside cozy kitchen",
+    },
+    {
         "category": "home",
+        "sub_category": "kitchen",
+        "season": "all",
         "topic": "The Weekly Pet-Safe Kitchen & Pantry Reset Checklist for Busy U.S. Households",
         "query": "organized modern kitchen pantry glass jars",
     },
     {
         "category": "pet",
+        "sub_category": "cats",
+        "season": "all",
         "topic": "Multi-Cat Litter Box & Odor Control Checklist: Placement, Substrate, and Daily Maintenance",
         "query": "indoor cat relaxing bright living room",
     },
     {
         "category": "home",
+        "sub_category": "home-cleaning",
+        "season": "all",
         "topic": "Hardwood Floor & Area Rug Protection Checklist for Homes With Large Dogs",
         "query": "dog sleeping on clean living room rug",
     },
     {
         "category": "pet",
+        "sub_category": "pet-alerts",
+        "season": "all",
         "topic": "Emergency Pet First-Aid & Poison-Proofing Checklist Every U.S. Home Needs",
         "query": "veterinarian checking happy golden retriever",
     },
     {
         "category": "home",
+        "sub_category": "home-cleaning",
+        "season": "all",
         "topic": "Washing Machine, Dishwasher, and Refrigerator Coil Maintenance Checklist to Prevent Odor",
         "query": "clean laundry room folded towels home",
     },
@@ -71,6 +115,7 @@ def publish_daily_evergreen() -> bool:
         print("[publish_niche_seo] No Gemini API keys configured; skipping evergreen generation.")
         return False
 
+    current_season = _current_us_season()
     backlog: List[Dict[str, Any]] = []
     selected_backlog_idx: int | None = None
     if SEO_BACKLOG_JSON.exists():
@@ -82,6 +127,11 @@ def publish_daily_evergreen() -> bool:
                 for idx, entry in enumerate(backlog):
                     if isinstance(entry, dict) and entry.get("status", "pending") == "pending":
                         score = float(entry.get("priority_score", 0.0))
+                        entry_season = str(entry.get("season", "all")).lower()
+                        if entry_season == current_season:
+                            score += 5.0
+                        elif entry_season == "all":
+                            score += 1.5
                         if selected_backlog_idx is None or score > best_score:
                             best_score = score
                             selected_backlog_idx = idx
@@ -91,8 +141,9 @@ def publish_daily_evergreen() -> bool:
     if selected_backlog_idx is not None:
         topic_meta = backlog[selected_backlog_idx]
     else:
+        seasonal_pool = [t for t in EVERGREEN_TOPICS if t.get("season") == current_season] or EVERGREEN_TOPICS
         day_idx = datetime.now(timezone.utc).timetuple().tm_yday
-        topic_meta = EVERGREEN_TOPICS[day_idx % len(EVERGREEN_TOPICS)]
+        topic_meta = seasonal_pool[day_idx % len(seasonal_pool)]
 
     category = topic_meta["category"]
     sub_category = topic_meta.get("sub_category", "")
@@ -170,6 +221,8 @@ Return strictly JSON:
         "persona": f"{BRAND_NAME} Evergreen Desk",
         "status": "published",
         "is_evergreen": True,
+        "is_pillar": bool(topic_meta.get("is_pillar", True)),
+        "season": str(topic_meta.get("season") or current_season),
         "excerpt": draft.get("excerpt", "").strip()[:220],
         "body_html": body_html,
         "source_name": f"{BRAND_NAME} Editorial Standards",

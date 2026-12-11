@@ -1,6 +1,28 @@
 (function () {
   "use strict";
 
+  var SUBCATEGORY_DEFAULTS = {
+    dogs: ["meovant-m2-m4-bundle", "meovant-e3-accessory-kit", "meovant-litter-liners"],
+    cats: ["meovant-m6", "cumrige-e3", "meovant-m4", "meovant-e2", "meovant-m2"],
+    "pet-alerts": ["meovant-m6", "meovant-litter-liners", "meovant-m2-m4-bundle"],
+    wildlife: ["meovant-m2-m4-bundle", "meovant-litter-liners", "meovant-m6"],
+    "home-cleaning": ["meovant-m2-m4-bundle", "meovant-e3-accessory-kit", "meovant-litter-liners"],
+    kitchen: ["meovant-litter-liners", "meovant-m2-m4-bundle", "meovant-e3-accessory-kit"],
+    eco: ["meovant-litter-liners", "meovant-m2-m4-bundle"],
+    lifestyle: ["meovant-m2-m4-bundle", "meovant-litter-liners"]
+  };
+
+  var PRODUCT_BEST_FOR = {
+    "meovant-m6": "Multi-cat U.S. households needing sealed odor control between daily chores.",
+    "meovant-m4": "Apartments and busy owners seeking quiet, hands-free litter cycling.",
+    "meovant-m2": "Compact indoor spaces where low tracking and minimal footprint matter.",
+    "cumrige-e3": "Larger or cautious cats transitioning from traditional open litter pans.",
+    "meovant-e2": "Single-cat homes wanting simple, sensor-guided daily scooping.",
+    "meovant-litter-liners": "Clean, fragrance-free kitchen, pantry, and pet waste bag changes.",
+    "meovant-m2-m4-bundle": "Hardwood, laminate, and tile floors exposed to muddy paws or spills.",
+    "meovant-e3-accessory-kit": "High-traffic entryways and pet feeding or litter zones needing floor protection."
+  };
+
   var KEYWORD_BOOSTS = [
     {
       terms: ["multi-cat", "multicat", "odor", "smell", "ammonia", "enclosed", "tracking", "cabinet"],
@@ -68,13 +90,39 @@
     ).toLowerCase();
   }
 
-  function pickContextualProduct(items, category) {
-    if (!Array.isArray(items) || items.length === 0) return null;
+  function pickDeterministicProduct(catalog, category, rawSubCat) {
+    var sub = String(rawSubCat || "").trim().toLowerCase();
+    var petItems = (catalog && Array.isArray(catalog.pet) && catalog.pet) || [];
+    var homeItems = (catalog && Array.isArray(catalog.home) && catalog.home) || [];
+
+    var pool;
+    if (sub === "dogs" || sub === "pet-alerts" || sub === "wildlife") {
+      pool = homeItems.concat(petItems);
+    } else if (sub === "cats") {
+      pool = petItems.length ? petItems : homeItems;
+    } else if (category === "home") {
+      pool = homeItems.length ? homeItems : petItems;
+    } else {
+      pool = petItems.length ? petItems : homeItems;
+    }
+
+    if (!pool.length) return null;
+
     var ctx = pageContextText();
-    var scores = items.map(function (prod) {
+    var subPrefs = SUBCATEGORY_DEFAULTS[sub] || [];
+    var bestProduct = pool[0];
+    var bestScore = -1;
+
+    pool.forEach(function (prod) {
       var score = 0;
       var pid = String(prod.id || "").toLowerCase();
       var hay = (String(prod.title || "") + " " + String(prod.description || "")).toLowerCase();
+
+      var prefIdx = subPrefs.indexOf(pid);
+      if (prefIdx !== -1) {
+        score += 12 - prefIdx * 2;
+      }
+
       KEYWORD_BOOSTS.forEach(function (rule) {
         var matchedRule = rule.terms.some(function (t) {
           return ctx.indexOf(t) !== -1;
@@ -83,38 +131,33 @@
           score += 5;
         }
       });
+
       ctx.split(/[^a-z0-9]+/).forEach(function (w) {
         if (w.length >= 4 && hay.indexOf(w) !== -1) {
           score += 1;
         }
       });
-      return score;
+
+      if (score > bestScore) {
+        bestScore = score;
+        bestProduct = prod;
+      }
     });
 
-    var maxScore = Math.max.apply(null, scores);
-    var topCandidates = [];
-    for (var i = 0; i < items.length; i++) {
-      if (scores[i] === maxScore) topCandidates.push(items[i]);
-    }
+    return bestProduct;
+  }
 
-    var key = "chd_promo_idx_" + (category === "home" ? "home" : "pet");
-    var idx = 0;
-    try {
-      var stored = parseInt(sessionStorage.getItem(key) || "0", 10);
-      idx = Number.isNaN(stored) ? 0 : stored % topCandidates.length;
-      sessionStorage.setItem(key, String((idx + 1) % topCandidates.length));
-    } catch (_) {
-      idx = Math.floor(Math.random() * topCandidates.length);
-    }
-    return topCandidates[idx];
+  function buildBestFor(product) {
+    var pid = String((product && product.id) || "").toLowerCase();
+    return (
+      PRODUCT_BEST_FOR[pid] ||
+      "U.S. pet-friendly households looking for cleaner, lower-effort daily maintenance."
+    );
   }
 
   function buildWhyItHelps(product) {
     var desc = String((product && product.description) || "").trim();
-    if (!desc) {
-      return "Why it helps: Built for cleaner, lower-effort routines in pet-friendly U.S. homes.";
-    }
-    return "Why it helps: " + desc;
+    return desc || "Built to simplify daily cleanup and protect home surfaces.";
   }
 
   function renderCozyHomePickCard(container, product, category, subCategory) {
@@ -124,6 +167,7 @@
     var safeUrl = escapeHtml(targetUrl);
     var safeTitle = escapeHtml(product.title);
     var safeImg = product.image ? escapeHtml(product.image) : "";
+    var bestForText = escapeHtml(buildBestFor(product));
     var whyText = escapeHtml(buildWhyItHelps(product));
 
     var mediaHtml = safeImg
@@ -166,16 +210,17 @@
       safeTitle +
       "</a>" +
       "</h3>" +
-      '<p class="cozy-pick-why">' +
-      whyText +
-      "</p>" +
+      '<ul class="cozy-pick-bullets">' +
+      "<li><strong>Best for:</strong> " + bestForText + "</li>" +
+      "<li><strong>Why it helps:</strong> " + whyText + "</li>" +
+      "</ul>" +
       '<div class="cozy-pick-footer">' +
       priceHtml +
       '<a class="cozy-pick-cta" href="' +
       safeUrl +
       '" target="_blank" rel="noopener sponsored" data-promo-id="' +
       promoId +
-      '">Shop on Meovant &rarr;</a>' +
+      '">View on Meovant &rarr;</a>' +
       "</div>" +
       "</div>" +
       "</aside>";
@@ -184,18 +229,6 @@
   function resolvePromoBucket(rawCat, rawSubCat) {
     var sub = String(rawSubCat || "").trim().toLowerCase();
     var cat = String(rawCat || "").trim().toLowerCase();
-
-    if (
-      sub === "pet" ||
-      sub === "wildlife" ||
-      sub === "dogs" ||
-      sub === "cats" ||
-      sub === "pet-alerts" ||
-      cat === "pet" ||
-      cat === "wildlife"
-    ) {
-      return "pet";
-    }
 
     if (
       sub === "home" ||
@@ -209,7 +242,6 @@
     ) {
       return "home";
     }
-
     return "pet";
   }
 
@@ -219,19 +251,12 @@
     var rawSubCat =
       (document.body && document.body.getAttribute("data-sub-category")) || "";
     var category = resolvePromoBucket(rawCat, rawSubCat);
-    var fallbackCategory = category === "home" ? "pet" : "home";
 
     try {
       var resp = await fetch("/data/products.json", { cache: "no-store" });
       if (!resp.ok) return;
       var catalog = await resp.json();
-      var pool =
-        (catalog && Array.isArray(catalog[category]) && catalog[category]) ||
-        [];
-      if (pool.length === 0 && catalog && Array.isArray(catalog[fallbackCategory])) {
-        pool = catalog[fallbackCategory];
-      }
-      var product = pickContextualProduct(pool, category);
+      var product = pickDeterministicProduct(catalog, category, rawSubCat);
       if (!product) return;
 
       var inlineTarget =

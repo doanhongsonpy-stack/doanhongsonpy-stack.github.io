@@ -4,9 +4,10 @@
   async function getConfig() {
     const fallback = {
       endpoint: "https://formsubmit.co/ajax/contact@cozyhomedispatch.com",
-      subject: "New Cozy Home Dispatch Newsletter Subscriber",
+      sheets_webhook_url: "",
+      subject: "New Cozy Home Dispatch Friday Safety Dispatch Subscriber",
       success_message:
-        "You're subscribed! Check your inbox for our weekly pet & home digest.",
+        "You're subscribed! Watch your inbox on Fridays for FDA pet recall alerts and home care checklists.",
       error_message:
         "Could not complete subscription right now. Please try again shortly."
     };
@@ -53,10 +54,11 @@
       if (!emailInput || !emailInput.value.trim()) return;
 
       const email = emailInput.value.trim();
+      const placement = form.getAttribute("data-placement") || "default";
       if (submitBtn) submitBtn.disabled = true;
       if (statusEl) {
         statusEl.textContent = "Submitting...";
-        statusEl.style.color = "#d6ddd9";
+        statusEl.style.color = "#E5E0D8";
       }
 
       try {
@@ -70,12 +72,26 @@
             email: email,
             _subject: cfg.subject,
             page: window.location.pathname,
+            placement: placement,
             _template: "table"
           })
         });
         const data = await res.json();
 
         if (data && (data.success === "true" || data.success === true)) {
+          if (cfg.sheets_webhook_url) {
+            fetch(cfg.sheets_webhook_url, {
+              method: "POST",
+              mode: "no-cors",
+              headers: { "Content-Type": "text/plain;charset=utf-8" },
+              body: JSON.stringify({
+                email: email,
+                page: window.location.pathname,
+                placement: placement,
+                subscribed_at: new Date().toISOString()
+              })
+            }).catch(function () {});
+          }
           if (statusEl) {
             statusEl.textContent = cfg.success_message;
             statusEl.style.color = "#8de0b6";

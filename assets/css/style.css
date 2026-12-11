@@ -702,13 +702,57 @@ img { max-width: 100%; height: auto; display: block; }
 }
 .cozy-pick-title a { color: var(--navy); }
 .cozy-pick-title a:hover { color: var(--accent); text-decoration: none; }
-.cozy-pick-why {
-  font-size: 0.92rem;
-  line-height: 1.55;
+.cozy-pick-bullets {
+  margin: 0 0 16px;
+  padding-left: 18px;
+  font-size: 0.9rem;
+  line-height: 1.52;
   color: var(--muted);
-  margin: 0 0 14px;
 }
-.cozy-pick-why strong { color: var(--navy); }
+.cozy-pick-bullets li {
+  margin-bottom: 5px;
+}
+.cozy-pick-bullets li:last-child { margin-bottom: 0; }
+.cozy-pick-bullets strong { color: var(--navy); }
+
+/* Seasonal Pillar Guide Internal Callout */
+.pillar-callout-box {
+  margin: 28px 0;
+  padding: 18px 20px;
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--navy);
+  border-radius: 0 8px 8px 0;
+}
+.pillar-callout-eyebrow {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+.pillar-callout-title {
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  line-height: 1.35;
+  margin: 0 0 6px;
+}
+.pillar-callout-title a { color: var(--navy); }
+.pillar-callout-title a:hover { color: var(--accent); text-decoration: none; }
+.pillar-callout-excerpt {
+  font-size: 0.9rem;
+  line-height: 1.52;
+  color: var(--muted);
+  margin: 0 0 10px;
+}
+.pillar-callout-link {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+.pillar-callout-link:hover { color: var(--navy); }
 .cozy-pick-footer {
   display: flex;
   flex-wrap: wrap;
@@ -913,10 +957,30 @@ img { max-width: 100%; height: auto; display: block; }
 .newsletter-box h2 {
   font-family: var(--font-serif);
   margin: 0 0 8px;
-  font-size: 1.35rem;
+  font-size: 1.32rem;
+  line-height: 1.32;
   color: #FFFFFF;
 }
-.newsletter-box p { margin: 0 0 16px; color: #E5E0D8; font-size: 0.95rem; }
+.newsletter-box p { margin: 0 0 16px; color: #E5E0D8; font-size: 0.94rem; }
+.newsletter-box--compact {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  align-items: center;
+  padding: 22px 24px;
+  margin: 34px 0 32px;
+}
+.newsletter-box--compact h2 {
+  font-size: 1.18rem;
+  margin-bottom: 4px;
+}
+.newsletter-box--compact p { margin-bottom: 0; font-size: 0.9rem; }
+@media (min-width: 860px) {
+  .newsletter-box--compact {
+    grid-template-columns: 1.15fr 1fr;
+    gap: 24px;
+  }
+}
 .newsletter-form { display: flex; gap: 10px; flex-wrap: wrap; }
 .newsletter-form input[type="email"] {
   flex: 1;

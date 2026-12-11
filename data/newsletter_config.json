@@ -1,6 +1,7 @@
 {
   "endpoint": "https://formsubmit.co/ajax/contact@cozyhomedispatch.com",
-  "subject": "New Cozy Home Dispatch Newsletter Subscriber",
-  "success_message": "Thanks for subscribing! Watch your inbox for our weekly pet safety & home care dispatch.",
+  "sheets_webhook_url": "",
+  "subject": "New Cozy Home Dispatch Friday Safety Dispatch Subscriber",
+  "success_message": "You're subscribed! Watch your inbox on Fridays for FDA pet recall alerts and home care checklists.",
   "error_message": "Subscription failed. Please verify your email and try again."
 }

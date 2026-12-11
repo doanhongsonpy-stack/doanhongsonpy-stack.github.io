@@ -333,11 +333,11 @@ def _header_html(active: str = "latest") -> str:
 
 def _quick_topic_pills_html(active_slug: str = "") -> str:
     pill_items = [
-        ("pet-alerts", "/pet-alerts.html", "Pet Alerts"),
-        ("dogs", "/dogs.html", "Dogs"),
-        ("cats", "/cats.html", "Cats"),
-        ("home-cleaning", "/home-cleaning.html", "Home & Cleaning"),
-        ("kitchen", "/kitchen.html", "Kitchen"),
+        ("pet-alerts", "/pet-alerts.html", "FDA Recalls"),
+        ("tools", "/tools.html#toxin-checker", "Vet Warnings"),
+        ("cats", "/cats.html", "Indoor Cats"),
+        ("dogs", "/dogs.html", "Rainy Day Paws"),
+        ("home-cleaning", "/home-cleaning.html", "Clean Home"),
     ]
     pills = [
         f'<a class="topic-pill{" active" if active_slug == slug else ""}" href="{href}">{html.escape(label)}</a>'
@@ -346,7 +346,7 @@ def _quick_topic_pills_html(active_slug: str = "") -> str:
     return f"""<div class="quick-topic-bar">
   <div class="container">
     <nav class="quick-topic-pills" aria-label="Quick Topic Channels">
-      <span class="quick-topic-label">Topics</span>
+      <span class="quick-topic-label">Hot Topics</span>
       {"".join(pills)}
     </nav>
   </div>
@@ -401,7 +401,22 @@ def _topic_strip_html(active_slug: str = "") -> str:
 
 
 def _newsletter_block(context: str = "default") -> str:
-    if context == "pet":
+    extra_cls = ""
+    btn_label = "Subscribe Free"
+    placement = "article_digest"
+
+    if context == "homepage_compact":
+        extra_cls = " newsletter-box--compact"
+        heading = "Never Miss a U.S. Pet Recall or Seasonal Home Reset"
+        sub = "Free Friday Safety Dispatch — FDA alerts &amp; practical pet-home checklists, zero spam."
+        btn_label = "Join Free Dispatch"
+        placement = "homepage_compact"
+    elif context == "pet-alert":
+        heading = "Never miss a U.S. pet food recall &mdash; Get our free Friday Safety Dispatch"
+        sub = "One concise Friday email covering active FDA pet recalls, CPSC household warnings, and vet-checked seasonal checklists."
+        btn_label = "Get Friday Safety Dispatch"
+        placement = "article_alert_digest"
+    elif context == "pet":
         heading = "Get Weekly FDA Pet Recall Alerts &amp; Safety Checklists"
         sub = "Veterinary-informed toxin warnings, recall lot updates, and printable dog &amp; cat routines."
     elif context == "home":
@@ -417,14 +432,18 @@ def _newsletter_block(context: str = "default") -> str:
         heading = "Get Weekly Pet Safety &amp; Home Care Dispatches"
         sub = "FDA recall alerts, non-toxic home checklists, and seasonal routines—delivered every week."
 
-    return f"""<section class="newsletter-box" aria-label="Newsletter signup">
-  <h2>{heading}</h2>
-  <p>{sub}</p>
-  <form class="newsletter-form">
-    <input type="email" name="email" placeholder="you@example.com" aria-label="Email address" required>
-    <button type="submit">Subscribe Free</button>
-  </form>
-  <div class="newsletter-status" role="status" aria-live="polite"></div>
+    return f"""<section class="newsletter-box{extra_cls}" aria-label="Newsletter signup">
+  <div class="newsletter-copy">
+    <h2>{heading}</h2>
+    <p>{sub}</p>
+  </div>
+  <div class="newsletter-actions">
+    <form class="newsletter-form" data-placement="{placement}">
+      <input type="email" name="email" placeholder="you@example.com" aria-label="Email address" required>
+      <button type="submit">{btn_label}</button>
+    </form>
+    <div class="newsletter-status" role="status" aria-live="polite"></div>
+  </div>
 </section>"""
 
 
@@ -442,18 +461,68 @@ def _share_bar_html(title: str, canonical_url: str, img_url: str, extra_cls: str
 </div>"""
 
 
+PILLAR_KEYWORDS = (
+    "rain", "mud", "paw", "winter", "salt", "de-icer", "holiday", "chocolate",
+    "xylitol", "summer", "asphalt", "heat", "senior", "hardwood", "slip",
+    "litter", "hydration", "kitchen", "pantry", "recall", "toxin", "fur",
+    "cleaner", "carpet", "floor",
+)
+
+
+def _pick_pillar_for_article(item: Dict[str, Any], all_published: List[Dict[str, Any]]) -> Dict[str, Any] | None:
+    if item.get("is_evergreen"):
+        return None
+    cur_id = item.get("id")
+    cur_sub = item.get("sub_category") or _infer_sub_category(item)
+    cur_cat = item.get("category", "pet")
+    cur_text = f"{item.get('title', '')} {item.get('excerpt', '')}".lower()
+
+    best_score = -1
+    best_pillar: Dict[str, Any] | None = None
+    for cand in all_published:
+        if cand.get("id") == cur_id or not cand.get("is_evergreen"):
+            continue
+        score = 0
+        cand_sub = cand.get("sub_category") or _infer_sub_category(cand)
+        if cand_sub == cur_sub:
+            score += 10
+        if cand.get("category") == cur_cat:
+            score += 4
+        cand_text = f"{cand.get('title', '')} {cand.get('target_keyword', '')}".lower()
+        for kw in PILLAR_KEYWORDS:
+            if kw in cur_text and kw in cand_text:
+                score += 3
+        if score > best_score:
+            best_score = score
+            best_pillar = cand
+    return best_pillar
+
+
+def _pillar_callout_html(pillar: Dict[str, Any] | None) -> str:
+    if not pillar:
+        return ""
+    sub_cat = pillar.get("sub_category") or _infer_sub_category(pillar)
+    topic_label = _topic_meta_for(sub_cat)["label"]
+    return f"""<aside class="pillar-callout-box" aria-label="Essential Seasonal Pillar Guide">
+  <span class="pillar-callout-eyebrow">ESSENTIAL SEASONAL PILLAR GUIDE &bull; {html.escape(topic_label)}</span>
+  <h3 class="pillar-callout-title"><a href="{html.escape(pillar['rel_url'])}">{html.escape(pillar['title'])}</a></h3>
+  <p class="pillar-callout-excerpt">{html.escape(pillar.get('excerpt', ''))}</p>
+  <a class="pillar-callout-link" href="{html.escape(pillar['rel_url'])}">Read the complete checklist &rarr;</a>
+</aside>"""
+
+
 def _pick_related_articles(
     item: Dict[str, Any],
     all_published: List[Dict[str, Any]],
     limit: int = 3,
-    exclude_id: str | None = None,
+    exclude_ids: List[str] | None = None,
 ) -> List[Dict[str, Any]]:
     cur_id = item.get("id")
     cur_sub = item.get("sub_category") or _infer_sub_category(item)
     cur_cat = item.get("category", "pet")
     excluded = {cur_id}
-    if exclude_id:
-        excluded.add(exclude_id)
+    if exclude_ids:
+        excluded.update(x for x in exclude_ids if x)
 
     same_sub = [
         a for a in all_published
@@ -473,9 +542,9 @@ def _pick_related_articles(
 def _related_dispatches_html(
     item: Dict[str, Any],
     all_published: List[Dict[str, Any]],
-    exclude_id: str | None = None,
+    exclude_ids: List[str] | None = None,
 ) -> str:
-    rel = _pick_related_articles(item, all_published, limit=3, exclude_id=exclude_id)
+    rel = _pick_related_articles(item, all_published, limit=3, exclude_ids=exclude_ids)
     if not rel:
         return ""
     cards = []
@@ -574,13 +643,20 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
 </section>"""
 
     in_article_rel = _pick_in_article_related(item, all_published)
+    pillar_guide = _pick_pillar_for_article(item, all_published)
+    if pillar_guide and in_article_rel and pillar_guide.get("id") == in_article_rel.get("id"):
+        pillar_guide = None
     body_with_inline = _inject_in_article_elements(item["body_html"], in_article_rel)
+    pillar_html = _pillar_callout_html(pillar_guide)
     share_top = _share_bar_html(title, canonical_url, img_url)
     share_bottom = _share_bar_html(title, canonical_url, img_url, extra_cls="share-bar--bottom")
     related_html = _related_dispatches_html(
         item,
         all_published,
-        exclude_id=(in_article_rel.get("id") if in_article_rel else None),
+        exclude_ids=[
+            in_article_rel.get("id") if in_article_rel else "",
+            pillar_guide.get("id") if pillar_guide else "",
+        ],
     )
 
     raw_faqs = item.get("faqs") if isinstance(item.get("faqs"), list) else []
@@ -637,10 +713,12 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
         )
 
     editorial_standards_html = (
-        '<aside class="editorial-standards-box" aria-label="Editorial Standards">'
-        "<strong>Editorial Standards:</strong> This dispatch is compiled and cross-checked against FDA recalls, "
-        "CPSC safety notices, and veterinary guidance, then edited for U.S. households. "
-        '<a href="/editorial-policy.html">Read our editorial policy &rarr;</a>'
+        '<aside class="editorial-standards-box" aria-label="Editorial Standards and About Our Team">'
+        "<strong>Editorial Standards &amp; About Our Team:</strong> Every Cozy Home Dispatch guide is "
+        "compiled and cross-checked against U.S. FDA recall bulletins, CPSC product safety alerts, and "
+        "veterinary guidance, then edited for everyday American households. "
+        '<a href="/editorial-policy.html">Editorial Policy &rarr;</a> &middot; '
+        '<a href="/about.html">About Our Team &rarr;</a>'
         "</aside>"
     )
 
@@ -727,7 +805,7 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
         <h1>{html.escape(title)}</h1>
         <p class="article-deck">{html.escape(excerpt)}</p>
         <div class="article-byline">
-          By <strong>Cozy Home Dispatch Editorial Team</strong> &bull; Published <time datetime="{pub_iso}">{pub_human}</time> &bull; Updated <time datetime="{upd_iso}">{upd_human}</time> &bull; {read_mins} min read
+          By <strong>Cozy Home Dispatch Editorial Team</strong> &bull; Published <time datetime="{pub_iso}">{pub_human}</time> &bull; Last Updated <time datetime="{upd_iso}">{upd_human}</time> &bull; {read_mins} min read
         </div>
         {share_top}
       </header>
@@ -742,6 +820,8 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
       <div class="article-content">
         {body_with_inline}
       </div>
+
+      {pillar_html}
 
       {faq_section_html}
 
@@ -758,7 +838,7 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
 
       {related_html}
 
-      {_newsletter_block("world" if category == "world" else ("pet" if is_pet_article else "home"))}
+      {_newsletter_block("world" if category == "world" else ("pet-alert" if sub_cat in ("pet-alerts", "wildlife") else ("pet" if is_pet_article else "home")))}
     </article>
   </main>
 
@@ -1007,7 +1087,7 @@ def _render_homepage(published: List[Dict[str, Any]]) -> str:
     {"".join(clusters_html)}
     {picks_band_html}
     <div class="container">
-      {_newsletter_block("default")}
+      {_newsletter_block("homepage_compact")}
     </div>
   </main>
 
@@ -1079,7 +1159,11 @@ def _render_listing_page(
     nl_ctx = (
         "world"
         if active_nav == "world-news"
-        else ("home" if body_cat == "home" else ("pet" if active_nav in ("dogs", "cats", "pet-alerts") else "default"))
+        else (
+            "home"
+            if body_cat == "home"
+            else ("pet-alert" if active_nav == "pet-alerts" else ("pet" if active_nav in ("dogs", "cats") else "default"))
+        )
     )
 
     return f"""<!DOCTYPE html>
