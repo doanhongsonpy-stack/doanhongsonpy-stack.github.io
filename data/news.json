@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-11T22:19:27Z",
-  "count": 42,
+  "generated_at": "2026-12-12T00:20:40Z",
+  "count": 44,
   "articles": [
+    {
+      "id": "rss-6bd0865c",
+      "title": "Hawai‘i Wildlife Art Contest: A Call for Conservation-Minded Pet Parents",
+      "excerpt": "The Hawai‘i Department of Land and Natural Resources has opened its annual wildlife stamp art contest, inviting pet owners to celebrate local biodiversity.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/hawai-i-wildlife-art-contest-a-call-for-conservation-minded-pet-parents-9d9b49.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9d9b49.jpg",
+      "published_at": "2026-12-12T00:20:28Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-85414d56",
+      "title": "Andy Burnham Releases Documentation Regarding Manchester City Dealings",
+      "excerpt": "Greater Manchester Mayor Andy Burnham has disclosed a list of 54 interactions with Manchester City FC to address public scrutiny regarding his professional conduct.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/andy-burnham-releases-documentation-regarding-manchester-city-dealings-4c481a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4c481a.jpg",
+      "published_at": "2026-12-12T00:19:46Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-c9a47f16",
       "title": "Why Your Home Insurance Policy Is Now Dictating Your Smart Home Setup",
