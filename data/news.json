@@ -1,9 +1,61 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-12T10:17:51Z",
-  "count": 45,
+  "generated_at": "2026-12-12T12:18:03Z",
+  "count": 49,
   "articles": [
+    {
+      "id": "evergreen-2026-12-12-seo-winter-001",
+      "title": "Winter Sidewalk Salt and Holiday Food Safety Checklist for U.S. Pets",
+      "excerpt": "Protect your dogs and cats from chemical burns, antifreeze poisoning, and holiday food hazards with our practical winter home maintenance and safety guide.",
+      "category": "pet",
+      "sub_category": "pet-alerts",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/winter-sidewalk-salt-and-holiday-food-safety-checklist-for-u-s-pets-d2fb2c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d2fb2c.jpg",
+      "published_at": "2026-12-12T12:18:03Z",
+      "is_evergreen": true,
+      "persona": "Cozy Home Dispatch Evergreen Desk"
+    },
+    {
+      "id": "rss-d6d4d0dc",
+      "title": "Beyond the Blue Wall: Why Data Center Design Matters for Your Neighborhood",
+      "excerpt": "As massive data centers move into residential areas, smart design is shifting from simple cosmetic fixes to essential community infrastructure and noise mitigation.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/beyond-the-blue-wall-why-data-center-design-matters-for-your-neighborhoo-36e8d0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/36e8d0.jpg",
+      "published_at": "2026-12-12T12:17:17Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-6bd6faab",
+      "title": "Washington State Rescue Operation Expands From 20 to 194 Animals",
+      "excerpt": "A standard request for assistance in Washington state escalated into a massive 194-animal rescue, highlighting the critical need for local veterinary oversight.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/washington-state-rescue-operation-expands-from-20-to-194-animals-e335d6.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e335d6.jpg",
+      "published_at": "2026-12-12T12:16:55Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-1de5d56e",
+      "title": "Yemen Food Crisis Deepens as Humanitarian Aid Funding Drops Amid Renewed Conflict",
+      "excerpt": "Rising food prices and a significant reduction in international aid are pushing Yemeni families toward extreme hunger as regional instability complicates relief efforts.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/yemen-food-crisis-deepens-as-humanitarian-aid-funding-drops-amid-renewed-6c6f56.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/6c6f56.jpg",
+      "published_at": "2026-12-12T12:16:33Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-9fdfad7a",
       "title": "Protecting Your Household Stability During Financial Service Outages",
