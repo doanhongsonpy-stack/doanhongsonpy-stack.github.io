@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-12T16:32:35Z",
-  "count": 74,
+  "generated_at": "2026-12-12T17:23:11Z",
+  "count": 77,
   "articles": [
+    {
+      "id": "rss-4a3c168d",
+      "title": "The Thrift-mas Guide: Sustainable Gifting for the Smart Kitchen and Home",
+      "excerpt": "Transform your holiday traditions with these four practical strategies for sourcing high-quality, pre-loved kitchenware and eco-friendly gifts that last a lifetime.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/the-thrift-mas-guide-sustainable-gifting-for-the-smart-kitchen-and-home-01464a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/01464a.jpg",
+      "published_at": "2026-12-12T17:22:58Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-dd94ab21",
+      "title": "Urgent Recall: OC Raw Dog Treats Pulled Over Salmonella Concerns",
+      "excerpt": "A voluntary recall has been issued for specific batches of OC Raw Dog Chicken Hearts due to potential Salmonella contamination. Check your pantry immediately.",
+      "category": "pet",
+      "sub_category": "pet-alerts",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/urgent-recall-oc-raw-dog-treats-pulled-over-salmonella-concerns-8c897b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/8c897b.jpg",
+      "published_at": "2026-12-12T17:22:03Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-34183ac9",
+      "title": "The Art of the Braise: Mastering Chuck Roast for Cozy Weeknight Dinners",
+      "excerpt": "Transform affordable cuts into restaurant-quality comfort food with our guide to perfecting the slow-braised beef roast in your own kitchen.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-art-of-the-braise-mastering-chuck-roast-for-cozy-weeknight-dinners-84b514.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/84b514.jpg",
+      "published_at": "2026-12-12T17:21:08Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-5e3595f3",
       "title": "Why Martha Stewart’s Favorite $49 Kitchen Staple Belongs on Your Countertop",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-11T09:01:43Z",
       "is_evergreen": false,
       "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-b6166b7f",
-      "title": "How to Safely Upgrade Your Cat’s View During Long Road Trips",
-      "excerpt": "Learn how to transform your car into a stress-free sanctuary for feline travelers by prioritizing window access and secure, elevated seating.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/how-to-safely-upgrade-your-cat-s-view-during-long-road-trips-670797.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/670797.jpg",
-      "published_at": "2026-12-11T08:37:58Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-66a87668",
-      "title": "Climate Displacement and Pet Safety: Preparing for Coastal Relocation",
-      "excerpt": "As global sea levels rise and island communities face relocation, U.S. pet owners in coastal zones must prioritize emergency evacuation and health documentation.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/climate-displacement-and-pet-safety-preparing-for-coastal-relocation-91a44a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/91a44a.jpg",
-      "published_at": "2026-12-11T07:00:30Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-1640e438",
-      "title": "Lowering Your Cincinnati Utility Bills: Pet-Safe Home Efficiency Tips",
-      "excerpt": "With utility costs rising in the Queen City, these practical household adjustments help you save money while keeping your pets comfortable and safe this season.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/lowering-your-cincinnati-utility-bills-pet-safe-home-efficiency-tips-dc73aa.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/dc73aa.jpg",
-      "published_at": "2026-12-11T05:30:00Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
     }
   ]
 }
