@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-12T05:42:55Z",
-  "count": 43,
+  "generated_at": "2026-12-12T06:20:01Z",
+  "count": 44,
   "articles": [
+    {
+      "id": "rss-4ab970bd",
+      "title": "Safety Alert: San Francisco Herb Company Recalls Yellow Dock Root",
+      "excerpt": "Check your pantry for specific Yellow Dock Root products following a recent FDA recall due to potential Salmonella contamination risks.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/safety-alert-san-francisco-herb-company-recalls-yellow-dock-root-b5748c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b5748c.jpg",
+      "published_at": "2026-12-12T06:17:27Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-c156e88e",
       "title": "What Benin’s Nature Success Teaches U.S. Pet Owners About Safety",

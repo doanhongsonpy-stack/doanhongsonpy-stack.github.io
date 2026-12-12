@@ -318,5 +318,13 @@
     "source": "openverse",
     "slug_hash": "0d4c5d",
     "used_at": "2026-12-12T05:42:42Z"
+  },
+  {
+    "url": "https://pixabay.com/get/g1e783592ff4b172c04f7ddaf914e4e4f1b3a7c665e154731461a0c87c3555c4cf4a190b08916bfb5a459f9a2ba58a495bcffa610389a7c4c161c78909fda08c7_1280.jpg",
+    "sha256": "3641a953f55c4075c16972f8a248bd8f815c10b40553ce9ac95c8e34307f6918",
+    "dhash": "9c5a5a5575616169",
+    "source": "pixabay",
+    "slug_hash": "b5748c",
+    "used_at": "2026-12-12T06:17:27Z"
   }
 ]
