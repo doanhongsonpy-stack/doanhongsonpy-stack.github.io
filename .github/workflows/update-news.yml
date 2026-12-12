@@ -46,6 +46,7 @@ jobs:
         run: |
           python scripts/write_articles.py
           python scripts/publish_niche_seo.py
+          python scripts/fulfill_image_request.py --limit 3 --no-build
 
       - name: Build static HTML, sitemaps, RSS feed & news.json
         env:
@@ -67,3 +68,11 @@ jobs:
           git commit -m "chore(news): update articles and rebuild SEO site"
           git pull --rebase -X ours origin main
           git push origin main
+
+      - name: Ping IndexNow & Notify Telegram (optional)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python scripts/ping_indexnow.py
+          python scripts/notify_telegram.py

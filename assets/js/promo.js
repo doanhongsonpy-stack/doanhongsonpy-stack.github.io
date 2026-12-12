@@ -184,7 +184,9 @@
         safeUrl +
         '" target="_blank" rel="noopener sponsored" data-promo-id="' +
         promoId +
-        '">' +
+        '" data-promo-title="' +
+        safeTitle +
+        '" data-promo-placement="article_cozy_pick">' +
         '<img src="' +
         safeImg +
         '" alt="' +
@@ -215,7 +217,9 @@
       safeUrl +
       '" target="_blank" rel="noopener sponsored" data-promo-id="' +
       promoId +
-      '">' +
+      '" data-promo-title="' +
+      safeTitle +
+      '" data-promo-placement="article_cozy_pick">' +
       safeTitle +
       "</a>" +
       "</h3>" +
@@ -229,7 +233,9 @@
       safeUrl +
       '" target="_blank" rel="noopener sponsored" data-promo-id="' +
       promoId +
-      '">View on Meovant &rarr;</a>' +
+      '" data-promo-title="' +
+      safeTitle +
+      '" data-promo-placement="article_cozy_pick">View on Meovant &rarr;</a>' +
       "</div>" +
       "</div>" +
       "</aside>";

@@ -1076,7 +1076,8 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
   <script src="/assets/js/article-ux.js" defer></script>
   <script src="{_asset_url('/assets/js/search.js')}" defer></script>
   <script src="{_asset_url('/assets/js/newsletter.js')}" defer></script>
-  <script src="/assets/js/analytics.js" defer></script>
+  <script src="{_asset_url('/assets/js/support.js')}" defer></script>
+  <script src="{_asset_url('/assets/js/analytics.js')}" defer></script>
   <script src="/assets/js/pwa.js" defer></script>
 </body>
 </html>
@@ -1153,21 +1154,22 @@ def _render_editors_picks_band() -> str:
     cards = []
     for p in picks:
         href = _with_utm(str(p.get("url", "https://meovant.com")), "homepage_editors_picks")
+        pid = str(p.get("id", "meovant-pick"))
         title = str(p.get("title", "Meovant Pick"))
         desc = str(p.get("description", ""))
         img = _optimize_shopify_img(str(p.get("image", "")), 600)
         price = str(p.get("price", ""))
         cards.append(
             f"""<article class="pick-card">
-  <a class="pick-media" href="{html.escape(href)}" target="_blank" rel="noopener sponsored">
+  <a class="pick-media" href="{html.escape(href)}" target="_blank" rel="noopener sponsored" data-promo-id="{html.escape(pid)}" data-promo-title="{html.escape(title)}" data-promo-placement="homepage_editors_picks">
     <img src="{html.escape(img)}" alt="{html.escape(title)}" width="600" height="600" loading="lazy" decoding="async">
   </a>
   <span class="pick-eyebrow">COZY HOME PICK</span>
-  <h3 class="pick-title"><a href="{html.escape(href)}" target="_blank" rel="noopener sponsored">{html.escape(title)}</a></h3>
+  <h3 class="pick-title"><a href="{html.escape(href)}" target="_blank" rel="noopener sponsored" data-promo-id="{html.escape(pid)}" data-promo-title="{html.escape(title)}" data-promo-placement="homepage_editors_picks">{html.escape(title)}</a></h3>
   <p class="pick-desc">{html.escape(desc)}</p>
   <div class="pick-footer">
     <span class="pick-price">{html.escape(price)}</span>
-    <a class="pick-cta" href="{html.escape(href)}" target="_blank" rel="noopener sponsored">View on Meovant &rarr;</a>
+    <a class="pick-cta" href="{html.escape(href)}" target="_blank" rel="noopener sponsored" data-promo-id="{html.escape(pid)}" data-promo-title="{html.escape(title)}" data-promo-placement="homepage_editors_picks">View on Meovant &rarr;</a>
   </div>
 </article>"""
         )
@@ -1176,7 +1178,7 @@ def _render_editors_picks_band() -> str:
     <div class="mag-section-head">
       <h2>Editor&rsquo;s Tested Picks</h2>
       <span class="mag-rule" aria-hidden="true"></span>
-      <a class="mag-view-all" href="https://meovant.com/?utm_source=cozyhomedispatch&amp;utm_medium=editorial_pick&amp;utm_campaign=homepage_editors_picks" target="_blank" rel="noopener sponsored">Shop Meovant &rarr;</a>
+      <a class="mag-view-all" href="https://meovant.com/?utm_source=cozyhomedispatch&amp;utm_medium=editorial_pick&amp;utm_campaign=homepage_editors_picks" target="_blank" rel="noopener sponsored" data-promo-id="homepage-shop-meovant" data-promo-title="Shop Meovant" data-promo-placement="homepage_editors_picks">Shop Meovant &rarr;</a>
     </div>
     <div class="mag-grid-3">{"".join(cards)}</div>
   </div>
@@ -1449,7 +1451,8 @@ def _render_homepage(published: List[Dict[str, Any]]) -> str:
   {_footer_html()}
   <script src="{_asset_url('/assets/js/search.js')}" defer></script>
   <script src="{_asset_url('/assets/js/newsletter.js')}" defer></script>
-  <script src="/assets/js/analytics.js" defer></script>
+  <script src="{_asset_url('/assets/js/support.js')}" defer></script>
+  <script src="{_asset_url('/assets/js/analytics.js')}" defer></script>
   <script src="/assets/js/pwa.js" defer></script>
 </body>
 </html>
@@ -1581,7 +1584,8 @@ def _render_listing_page(
   {_footer_html()}
   <script src="{_asset_url('/assets/js/search.js')}" defer></script>
   <script src="{_asset_url('/assets/js/newsletter.js')}" defer></script>
-  <script src="/assets/js/analytics.js" defer></script>
+  <script src="{_asset_url('/assets/js/support.js')}" defer></script>
+  <script src="{_asset_url('/assets/js/analytics.js')}" defer></script>
   <script src="/assets/js/pwa.js" defer></script>
 </body>
 </html>
@@ -1755,7 +1759,8 @@ def _render_tools_page(published: List[Dict[str, Any]]) -> str:
   <script src="/assets/js/tools.js" defer></script>
   <script src="{_asset_url('/assets/js/search.js')}" defer></script>
   <script src="{_asset_url('/assets/js/newsletter.js')}" defer></script>
-  <script src="/assets/js/analytics.js" defer></script>
+  <script src="{_asset_url('/assets/js/support.js')}" defer></script>
+  <script src="{_asset_url('/assets/js/analytics.js')}" defer></script>
   <script src="/assets/js/pwa.js" defer></script>
 </body>
 </html>

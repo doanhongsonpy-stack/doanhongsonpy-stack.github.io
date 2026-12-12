@@ -60,24 +60,66 @@
   }
 
   document.addEventListener("click", function (ev) {
-    const anchor = ev.target && ev.target.closest("a[data-promo-id]");
+    const anchor = ev.target && ev.target.closest('a[data-promo-id], a[href*="meovant.com"]');
     if (!anchor) return;
-    const promoId = anchor.getAttribute("data-promo-id");
+
+    const href = anchor.getAttribute("href") || "";
+    const promoId = anchor.getAttribute("data-promo-id") || "meovant-link";
+    const productName =
+      anchor.getAttribute("data-promo-title") ||
+      (anchor.textContent || "").trim().slice(0, 80) ||
+      promoId;
+    const placement = anchor.getAttribute("data-promo-placement") || "outbound_link";
+    const subCategory =
+      (document.body &&
+        (document.body.getAttribute("data-sub-category") ||
+          document.body.getAttribute("data-category"))) ||
+      "general";
+    const pagePath = window.location.pathname;
+
     window.dataLayer.push({
       event: "promo_click",
       promo_id: promoId,
-      page_path: window.location.pathname
+      product_name: productName,
+      placement: placement,
+      sub_category: subCategory,
+      page_path: pagePath
     });
+
+    if (href.indexOf("meovant.com") !== -1 || anchor.hasAttribute("data-promo-id")) {
+      window.dataLayer.push({
+        event: "meovant_outbound_click",
+        promo_id: promoId,
+        product_name: productName,
+        placement: placement,
+        sub_category: subCategory,
+        page_path: pagePath
+      });
+    }
+
     if (typeof window.gtag === "function") {
       window.gtag("event", "promo_click", {
         promo_id: promoId,
-        page_path: window.location.pathname
+        product_name: productName,
+        placement: placement,
+        sub_category: subCategory,
+        page_path: pagePath
       });
+      if (href.indexOf("meovant.com") !== -1 || anchor.hasAttribute("data-promo-id")) {
+        window.gtag("event", "meovant_outbound_click", {
+          promo_id: promoId,
+          product_name: productName,
+          placement: placement,
+          sub_category: subCategory,
+          page_path: pagePath
+        });
+      }
     }
+
     if (window.goatcounter && typeof window.goatcounter.count === "function") {
       window.goatcounter.count({
-        path: "promo-click/" + promoId,
-        title: "Promo Click",
+        path: "meovant-click/" + encodeURIComponent(subCategory) + "/" + encodeURIComponent(promoId),
+        title: "Meovant Click: " + productName,
         event: true
       });
     }
