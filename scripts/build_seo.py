@@ -36,12 +36,42 @@ PWA_HEAD_HTML = """  <link rel="manifest" href="/manifest.json">
   <link rel="apple-touch-icon" href="/assets/images/icon-192.png">"""
 
 
-def _css_version() -> str:
-    css_path = BASE_DIR / "assets" / "css" / "style.css"
+def _build_minified_css() -> str:
+    """Minify assets/css/style.css -> assets/css/style.min.css and return 8-char hash."""
+    src = BASE_DIR / "assets" / "css" / "style.css"
+    dst = BASE_DIR / "assets" / "css" / "style.min.css"
     try:
-        return hashlib.md5(css_path.read_bytes()).hexdigest()[:8]
+        raw = src.read_text(encoding="utf-8")
     except OSError:
         return "1"
+    stripped = re.sub(r"/\*.*?\*/", "", raw, flags=re.S)
+    collapsed = re.sub(r"\s+", " ", stripped).strip()
+    minified = re.sub(r"\s*([{}:;,])\s*", r"\1", collapsed).replace(";}", "}")
+    dst.write_text(minified, encoding="utf-8")
+    return hashlib.md5(minified.encode("utf-8")).hexdigest()[:8]
+
+
+def _css_version() -> str:
+    min_path = BASE_DIR / "assets" / "css" / "style.min.css"
+    if min_path.exists():
+        try:
+            return hashlib.md5(min_path.read_bytes()).hexdigest()[:8]
+        except OSError:
+            pass
+    return _build_minified_css()
+
+
+def _css_href() -> str:
+    return f"/assets/css/style.min.css?v={_css_version()}"
+
+
+def _hero_preload_html(img_local: str) -> str:
+    if not img_local:
+        return ""
+    webp_local = _ensure_webp_for_local_image(img_local)
+    if webp_local:
+        return f'  <link rel="preload" as="image" href="{html.escape(webp_local)}" type="image/webp" fetchpriority="high">\n'
+    return f'  <link rel="preload" as="image" href="{html.escape(img_local)}" fetchpriority="high">\n'
 
 
 def _asset_url(rel_path: str) -> str:
@@ -436,12 +466,12 @@ def _header_html(active: str = "latest") -> str:
       </div>
     </div>
   </div>
-  <nav class="category-nav-bar" aria-label="Primary Navigation">
-    <div class="container category-nav-inner">
-      {nav_html}
-    </div>
-  </nav>
-</header>"""
+</header>
+<nav class="category-nav-bar" aria-label="Primary Navigation">
+  <div class="container category-nav-inner">
+    {nav_html}
+  </div>
+</nav>"""
 
 
 def _quick_topic_pills_html(active_slug: str = "") -> str:
@@ -984,7 +1014,7 @@ def _render_article_page(item: Dict[str, Any], all_published: List[Dict[str, Any
   <link rel="alternate" type="application/rss+xml" title="{html.escape(BRAND_NAME)} RSS" href="/feed.xml">
 {PWA_HEAD_HTML}
 {GOOGLE_FONTS_HTML}
-  <link rel="stylesheet" href="/assets/css/style.css?v={_css_version()}">
+{_hero_preload_html(item['image_local'])}  <link rel="stylesheet" href="{_css_href()}">
 {_analytics_meta()}
   <script type="application/ld+json">{news_ld}</script>
   <script type="application/ld+json">{breadcrumb_ld}</script>{faq_ld_tag}
@@ -1130,7 +1160,7 @@ def _render_editors_picks_band() -> str:
         cards.append(
             f"""<article class="pick-card">
   <a class="pick-media" href="{html.escape(href)}" target="_blank" rel="noopener sponsored">
-    <img src="{html.escape(img)}" alt="{html.escape(title)}" loading="lazy" decoding="async">
+    <img src="{html.escape(img)}" alt="{html.escape(title)}" width="600" height="600" loading="lazy" decoding="async">
   </a>
   <span class="pick-eyebrow">COZY HOME PICK</span>
   <h3 class="pick-title"><a href="{html.escape(href)}" target="_blank" rel="noopener sponsored">{html.escape(title)}</a></h3>
@@ -1178,27 +1208,38 @@ def _render_homepage(published: List[Dict[str, Any]]) -> str:
 
     used_ids: set = set()
     first_img = f"{SITE_URL}/assets/images/default.jpg"
+    hero_preload = ""
     frontpage_html = ""
 
     if published:
         lead = _pick_hero_article(published)
         used_ids.add(lead.get("id"))
         first_img = f"{SITE_URL}{lead['image_local']}"
+        hero_preload = _hero_preload_html(lead["image_local"])
         lead_sub = lead.get("sub_category") or _infer_sub_category(lead)
         lead_topic = _topic_meta_for(lead_sub)["label"]
         lead_dt = _parse_dt(lead.get("published_at", ""))
         lead_mins = _reading_time_minutes(lead.get("body_html", ""))
 
-        remaining = [a for a in published if a.get("id") not in used_ids]
+        # Keep Tier 1 Front Page anchored on core U.S. Pet, Home, Eco, Wildlife, Lifestyle & Readiness
+        niche_remaining = [
+            a for a in published
+            if a.get("id") not in used_ids and (a.get("sub_category") or _infer_sub_category(a)) != "world-news"
+        ]
+        world_remaining = [
+            a for a in published
+            if a.get("id") not in used_ids and (a.get("sub_category") or _infer_sub_category(a)) == "world-news"
+        ]
+        remaining = niche_remaining + world_remaining
         left_items = remaining[:2]
         for it in left_items:
             used_ids.add(it.get("id"))
 
-        wire_items = [a for a in published if a.get("id") not in used_ids][:4]
+        wire_items = [a for a in remaining if a.get("id") not in used_ids][:4]
         for it in wire_items:
             used_ids.add(it.get("id"))
 
-        bullet_items = [a for a in published if a.get("id") not in used_ids][:3]
+        bullet_items = [a for a in remaining if a.get("id") not in used_ids][:3]
         lead_bullets_html = ""
         if bullet_items:
             lis = "".join(
@@ -1349,6 +1390,20 @@ def _render_homepage(published: List[Dict[str, Any]]) -> str:
         },
         ensure_ascii=False,
     )
+    website_ld = json.dumps(
+        {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "name": BRAND_NAME,
+            "url": f"{SITE_URL}/",
+            "potentialAction": {
+                "@type": "SearchAction",
+                "target": f"{SITE_URL}/?q={{search_term_string}}",
+                "query-input": "required name=search_term_string",
+            },
+        },
+        ensure_ascii=False,
+    )
 
     return f"""<!DOCTYPE html>
 <html lang="en-US">
@@ -1370,9 +1425,10 @@ def _render_homepage(published: List[Dict[str, Any]]) -> str:
   <link rel="alternate" type="application/rss+xml" title="{html.escape(BRAND_NAME)} RSS" href="/feed.xml">
 {PWA_HEAD_HTML}
 {GOOGLE_FONTS_HTML}
-  <link rel="stylesheet" href="/assets/css/style.css?v={_css_version()}">
+{hero_preload}  <link rel="stylesheet" href="{_css_href()}">
 {_analytics_meta()}
   <script type="application/ld+json">{org_ld}</script>
+  <script type="application/ld+json">{website_ld}</script>
 </head>
 <body data-category="pet">
   {_header_html("latest")}
@@ -1455,6 +1511,18 @@ def _render_listing_page(
 
     canonical_url = f"{SITE_URL}{canonical_path}"
     first_img = f"{SITE_URL}{items[0]['image_local']}" if items else f"{SITE_URL}/assets/images/default.jpg"
+    listing_preload = _hero_preload_html(lead["image_local"]) if (show_hero and items) else ""
+    listing_breadcrumb_ld = json.dumps(
+        {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE_URL}/"},
+                {"@type": "ListItem", "position": 2, "name": heading, "item": canonical_url},
+            ],
+        },
+        ensure_ascii=False,
+    )
     body_cat = "home" if active_nav in ("home", "home-cleaning", "kitchen", "eco", "lifestyle", "readiness", "world-news") else "pet"
     nl_ctx = (
         "world"
@@ -1486,9 +1554,10 @@ def _render_listing_page(
   <link rel="alternate" type="application/rss+xml" title="{html.escape(BRAND_NAME)} RSS" href="/feed.xml">
 {PWA_HEAD_HTML}
 {GOOGLE_FONTS_HTML}
-  <link rel="stylesheet" href="/assets/css/style.css?v={_css_version()}">
+{listing_preload}  <link rel="stylesheet" href="{_css_href()}">
 {_analytics_meta()}
   <script type="application/ld+json">{org_ld}</script>
+  <script type="application/ld+json">{listing_breadcrumb_ld}</script>
 </head>
 <body data-category="{body_cat}">
   {_header_html(active_nav)}
@@ -1588,7 +1657,7 @@ def _render_tools_page(published: List[Dict[str, Any]]) -> str:
   <meta property="og:image" content="{html.escape(first_img)}">
 {PWA_HEAD_HTML}
 {GOOGLE_FONTS_HTML}
-  <link rel="stylesheet" href="/assets/css/style.css?v={_css_version()}">
+  <link rel="stylesheet" href="{_css_href()}">
 {_analytics_meta()}
   <script type="application/ld+json">{app_ld}</script>
   <script type="application/ld+json">{faq_ld}</script>
@@ -1795,8 +1864,8 @@ def _write_sitemaps_and_rss(published: List[Dict[str, Any]]) -> None:
 
 
 def _sync_static_pages() -> None:
-    """Keep standalone static pages aligned with the current CSS version and footer."""
-    css_v = _css_version()
+    """Keep standalone static pages aligned with the current minified CSS version and footer."""
+    css_href = _css_href()
     footer_markup = _footer_html()
     for fname in ("about.html", "dmca.html", "editorial-policy.html", "privacy.html"):
         fpath = BASE_DIR / fname
@@ -1804,8 +1873,8 @@ def _sync_static_pages() -> None:
             continue
         text = fpath.read_text(encoding="utf-8")
         updated = re.sub(
-            r'href="/assets/css/style\.css(?:\?v=[^"]*)?"',
-            lambda _m: f'href="/assets/css/style.css?v={css_v}"',
+            r'href="/assets/css/style(?:\.min)?\.css(?:\?v=[^"]*)?"',
+            lambda _m: f'href="{css_href}"',
             text,
         )
         updated = re.sub(
@@ -1819,6 +1888,7 @@ def _sync_static_pages() -> None:
 
 
 def build_all() -> int:
+    _build_minified_css()
     if not ARTICLES_JSON.exists():
         print("[build_seo] No data/articles.json found.")
         return 0

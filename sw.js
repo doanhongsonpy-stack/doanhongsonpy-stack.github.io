@@ -1,8 +1,7 @@
-const CACHE_NAME = "chd-pwa-v3";
+const CACHE_NAME = "chd-pwa-v4";
 const PRECACHE_URLS = [
   "/",
   "/tools.html",
-  "/assets/css/style.css",
   "/manifest.json"
 ];
 
