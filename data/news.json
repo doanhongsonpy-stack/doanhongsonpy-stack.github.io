@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-12T16:13:18Z",
-  "count": 49,
+  "generated_at": "2026-12-12T16:17:32Z",
+  "count": 52,
   "articles": [
+    {
+      "id": "rss-5e3595f3",
+      "title": "Why Martha Stewart’s Favorite $49 Kitchen Staple Belongs on Your Countertop",
+      "excerpt": "Discover the timeless utility of a marble salt cellar, a durable kitchen essential that organizes your workspace while keeping seasonings fresh for years.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-martha-stewart-s-favorite-49-kitchen-staple-belongs-on-your-countert-bb92e9.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/bb92e9.jpg",
+      "published_at": "2026-12-12T16:17:15Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-ce3ffdac",
+      "title": "Protecting Your Home Water Supply After Major Mississippi River Chemical Release",
+      "excerpt": "Recent reports of massive 1,4-dioxane discharges into the Mississippi River highlight the need for robust home water filtration and proactive safety measures for families.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-your-home-water-supply-after-major-mississippi-river-chemical-3dc844.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/3dc844.jpg",
+      "published_at": "2026-12-12T16:16:49Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-eb62cb0e",
+      "title": "Dechra Veterinary Products Recalls 18 Lots of Tzed Vials for Pets",
+      "excerpt": "Pet owners and clinics are urged to check their supplies as Dechra Veterinary Products issues a voluntary recall for Tzed vials due to potential sterility concerns.",
+      "category": "pet",
+      "sub_category": "pet-alerts",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/dechra-veterinary-products-recalls-18-lots-of-tzed-vials-for-pets-2032b9.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2032b9.jpg",
+      "published_at": "2026-12-12T16:16:23Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-50916837",
       "title": "Canada Signals Shift Toward India Trade Deal Amid Global Market Volatility",

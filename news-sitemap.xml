@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/why-martha-stewart-s-favorite-49-kitchen-staple-belongs-on-your-countert-bb92e9.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:17:15Z</news:publication_date>
+      <news:title>Why Martha Stewart’s Favorite $49 Kitchen Staple Belongs on Your Countertop</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/protecting-your-home-water-supply-after-major-mississippi-river-chemical-3dc844.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:16:49Z</news:publication_date>
+      <news:title>Protecting Your Home Water Supply After Major Mississippi River Chemical Release</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/dechra-veterinary-products-recalls-18-lots-of-tzed-vials-for-pets-2032b9.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:16:23Z</news:publication_date>
+      <news:title>Dechra Veterinary Products Recalls 18 Lots of Tzed Vials for Pets</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/canada-signals-shift-toward-india-trade-deal-amid-global-market-volatili-08806e.html</loc>
     <news:news>
       <news:publication>
@@ -515,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T18:34:22Z</news:publication_date>
       <news:title>Subaru and ASPCA Launch 2026 Share the Love Event to Support Vulnerable Pets</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/how-new-2026-animal-welfare-laws-impact-your-home-and-community-0f3a0f.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-10-23T18:26:27Z</news:publication_date>
-      <news:title>How New 2026 Animal Welfare Laws Impact Your Home and Community</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/nyc-carriage-horse-ban-lessons-in-animal-welfare-for-every-home-02e64b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-10-22T20:43:39Z</news:publication_date>
-      <news:title>NYC Carriage Horse Ban: Lessons in Animal Welfare for Every Home</news:title>
     </news:news>
   </url>
 </urlset>
