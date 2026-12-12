@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-12T18:19:54Z",
-  "count": 80,
+  "generated_at": "2026-12-12T20:20:35Z",
+  "count": 83,
   "articles": [
+    {
+      "id": "rss-064964ff",
+      "title": "Healthier Waterways: Lessons from England’s Rising Fish Populations",
+      "excerpt": "Recent studies show a resurgence in freshwater fish diversity, offering a blueprint for how we can protect local water quality and pet safety in our own backyards.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/healthier-waterways-lessons-from-england-s-rising-fish-populations-fd6390.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/fd6390.jpg",
+      "published_at": "2026-12-12T20:18:30Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-6bd0865c",
+      "title": "Hawai‘i Wildlife Art Contest: A Call for Conservation-Minded Pet Owners",
+      "excerpt": "The Hawai‘i Department of Land and Natural Resources has opened its annual wildlife stamp art contest, inviting pet owners to celebrate local biodiversity.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/hawai-i-wildlife-art-contest-a-call-for-conservation-minded-pet-owners-03b771.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/03b771.jpg",
+      "published_at": "2026-12-12T20:17:59Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-279c36bf",
+      "title": "Nationwide Rallies and Silent Tributes Honor Slain Subway Chef Jacky Liang",
+      "excerpt": "Community groups across the United States organize a 42-second moment of silence to honor Liang Jie Cai, a Chinese immigrant killed in the New York City subway system.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/nationwide-rallies-and-silent-tributes-honor-slain-subway-chef-jacky-lia-de4d8b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/de4d8b.jpg",
+      "published_at": "2026-12-12T20:17:23Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-fad06cb0",
       "title": "Harnessing the Sun: A Practical Guide to Solar Energy for U.S. Households",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/how-the-baaja-permitting-reform-impacts-your-home-energy-and-air-quality-6d06ae.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/6d06ae.jpg",
       "published_at": "2026-12-11T09:45:00Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-07b6ee0f",
-      "title": "Why High-Flying Orange Cats Love the Leap: Managing Your Feline’s Diving Habit",
-      "excerpt": "When indoor cats treat the bedroom furniture like a high-dive platform, it’s a sign of high confidence and a need for vertical enrichment. Here is how to keep them safe.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-high-flying-orange-cats-love-the-leap-managing-your-feline-s-diving-2a6eb2.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2a6eb2.jpg",
-      "published_at": "2026-12-11T09:31:38Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "evergreen-2026-12-11-seo-dog-002",
-      "title": "How to Stop Senior Dogs From Slipping on Hardwood and Tile Floors",
-      "excerpt": "Protect your aging dog from slips and falls with this practical guide to traction solutions, paw maintenance, and home modifications for hardwood and tile floors.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/how-to-stop-senior-dogs-from-slipping-on-hardwood-and-tile-floors-57d1fd.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/57d1fd.jpg",
-      "published_at": "2026-12-11T09:25:28Z",
-      "is_evergreen": true,
-      "persona": "Cozy Home Dispatch Evergreen Desk"
-    },
-    {
-      "id": "rss-39107b8d",
-      "title": "Protecting Your Pet and Property During Extreme El Niño Rain Events",
-      "excerpt": "Learn how to safeguard your home and pets from sudden atmospheric rivers and heavy rainfall with practical, time-boxed maintenance tips for high-moisture weather.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-your-pet-and-property-during-extreme-el-ni-o-rain-events-6dc66a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/6dc66a.jpg",
-      "published_at": "2026-12-11T09:22:16Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
     }
