@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/harnessing-the-sun-a-practical-guide-to-solar-energy-for-u-s-households-b91f1e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:18:48Z</news:publication_date>
+      <news:title>Harnessing the Sun: A Practical Guide to Solar Energy for U.S. Households</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/hawai-i-wildlife-art-contest-highlights-axis-deer-and-blue-pheasant-f2a2c9.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:18:16Z</news:publication_date>
+      <news:title>Hawaiʻi Wildlife Art Contest Highlights Axis Deer and Blue Pheasant</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/belgium-prime-minister-bart-de-wever-resigns-following-budget-impasse-382f3e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:17:44Z</news:publication_date>
+      <news:title>Belgium Prime Minister Bart De Wever Resigns Following Budget Impasse</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/the-thrift-mas-guide-sustainable-gifting-for-the-smart-kitchen-and-home-01464a.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T12:17:43Z</news:publication_date>
       <news:title>Why Kittens Overestimate Their Jumps and How to Support Their Growth</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/managing-a-high-cost-household-smart-maintenance-for-california-homeowne-b84d51.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T12:01:56Z</news:publication_date>
-      <news:title>Managing a High-Cost Household: Smart Maintenance for California Homeowners</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/new-u-s-infrastructure-laws-and-your-monthly-electricity-bill-757b0c.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T12:00:00Z</news:publication_date>
-      <news:title>New U.S. Infrastructure Laws and Your Monthly Electricity Bill</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/choosing-the-right-pottery-barn-bed-frame-for-long-term-durability-4a61ce.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T10:17:08Z</news:publication_date>
-      <news:title>Choosing the Right Pottery Barn Bed Frame for Long-Term Durability</news:title>
     </news:news>
   </url>
 </urlset>

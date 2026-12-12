@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-12T17:23:11Z",
-  "count": 77,
+  "generated_at": "2026-12-12T18:19:54Z",
+  "count": 80,
   "articles": [
+    {
+      "id": "rss-fad06cb0",
+      "title": "Harnessing the Sun: A Practical Guide to Solar Energy for U.S. Households",
+      "excerpt": "Transitioning to solar power requires careful planning. We break down the essential steps to assess your home's potential for clean, renewable energy.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/harnessing-the-sun-a-practical-guide-to-solar-energy-for-u-s-households-b91f1e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b91f1e.jpg",
+      "published_at": "2026-12-12T18:18:48Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-4cf8d698",
+      "title": "Hawaiʻi Wildlife Art Contest Highlights Axis Deer and Blue Pheasant",
+      "excerpt": "The annual Hawaiʻi Wildlife Conservation and Game Bird Stamp Art Contest is now open, focusing on the unique axis deer and blue pheasant species.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/hawai-i-wildlife-art-contest-highlights-axis-deer-and-blue-pheasant-f2a2c9.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/f2a2c9.jpg",
+      "published_at": "2026-12-12T18:18:16Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-8d645032",
+      "title": "Belgium Prime Minister Bart De Wever Resigns Following Budget Impasse",
+      "excerpt": "Prime Minister Bart De Wever has officially resigned after failing to reach a consensus on the national budget, triggering a fresh political crisis in Brussels.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/belgium-prime-minister-bart-de-wever-resigns-following-budget-impasse-382f3e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/382f3e.jpg",
+      "published_at": "2026-12-12T18:17:44Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-4a3c168d",
       "title": "The Thrift-mas Guide: Sustainable Gifting for the Smart Kitchen and Home",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-11T09:22:16Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-30d1589a",
-      "title": "Protecting Local Ecosystems: What New Wildlife Policies Mean for Your Backyard",
-      "excerpt": "Recent shifts in Endangered Species Act enforcement, highlighted by the pupfish case study, signal a new era for local wildlife management and household conservation efforts.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-local-ecosystems-what-new-wildlife-policies-mean-for-your-bac-0a1f77.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0a1f77.jpg",
-      "published_at": "2026-12-11T09:21:44Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-5b2f1bcb",
-      "title": "The Staffy 'Off Switch': Why Belly Rubs Are Essential for High-Energy Breeds",
-      "excerpt": "Discover how a simple belly rub routine can help calm high-energy dogs like Staffordshire Bull Terriers while strengthening the bond between pet and parent.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-staffy-off-switch-why-belly-rubs-are-essential-for-high-energy-breed-dedcb1.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/dedcb1.jpg",
-      "published_at": "2026-12-11T09:12:36Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-8d15d199",
-      "title": "Golden Retriever Wears Bunny Ears to Win Over the Family Rabbit",
-      "excerpt": "When a Golden Retriever named Chili struggled to bond with his rabbit sibling, his owner tried a creative costume approach to bridge the species gap through play.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/golden-retriever-wears-bunny-ears-to-win-over-the-family-rabbit-f01467.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/f01467.jpg",
-      "published_at": "2026-12-11T09:01:43Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
     }
   ]
 }
