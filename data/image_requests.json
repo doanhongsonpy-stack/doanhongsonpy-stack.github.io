@@ -1,273 +1,48 @@
 [
   {
-    "article_id": "rss-b6262b59",
-    "slug": "milwaukee-police-investigate-fatal-shooting-as-targeted-attack-on-muslim",
-    "hash6": "486e0c",
-    "title": "Milwaukee Police Investigate Fatal Shooting as Targeted Attack on Muslims",
-    "category": "world",
-    "suggested_queries": [
-      "Milwaukee city skyline architecture",
-      "Milwaukee Police Investigate Fatal Shooting as Targeted Attack on Muslims"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-12T02:20:11Z",
-    "updated_at": "2026-12-12T02:20:11Z"
-  },
-  {
-    "article_id": "rss-96592278",
-    "slug": "fatal-shooting-at-milwaukee-mosque-investigated-as-targeted-attack",
-    "hash6": "5bceba",
-    "title": "Fatal Shooting at Milwaukee Mosque Investigated as Targeted Attack",
-    "category": "world",
-    "suggested_queries": [
-      "Milwaukee city skyline architecture",
-      "Fatal Shooting at Milwaukee Mosque Investigated as Targeted Attack"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-12T02:19:35Z",
-    "updated_at": "2026-12-12T02:19:35Z"
-  },
-  {
-    "article_id": "rss-081c2dd9",
-    "slug": "witness-recounts-survival-during-milwaukee-islamic-dawah-center-shooting",
-    "hash6": "491900",
-    "title": "Witness Recounts Survival During Milwaukee Islamic Dawah Center Shooting",
-    "category": "world",
-    "suggested_queries": [
-      "urban mosque architecture exterior",
-      "Witness Recounts Survival During Milwaukee Islamic Dawah Center Shooting"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-12T02:18:58Z",
-    "updated_at": "2026-12-12T02:18:58Z"
-  },
-  {
     "article_id": "rss-cb757d34",
-    "slug": "global-passport-data-exposure-impacts-millions-high-profile-figures-affe",
-    "hash6": "ab15ba",
-    "title": "Global Passport Data Exposure Impacts Millions; High-Profile Figures Affected",
+    "slug": "security-researchers-uncover-global-passport-data-exposure-affecting-mil",
+    "hash6": "05338b",
+    "title": "Security Researchers Uncover Global Passport Data Exposure Affecting Millions",
     "category": "world",
     "suggested_queries": [
-      "modern government building exterior",
-      "Global Passport Data Exposure Impacts Millions; High-Profile Figures Affected"
+      "modern government building architecture",
+      "Security Researchers Uncover Global Passport Data Exposure Affecting Millions"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-12T02:18:21Z",
-    "updated_at": "2026-12-12T02:18:21Z"
+    "created_at": "2026-12-12T02:47:54Z",
+    "updated_at": "2026-12-12T02:47:54Z"
+  },
+  {
+    "article_id": "rss-bf8c7a58",
+    "slug": "ryanair-confirms-data-breach-impacting-500-000-customers-across-network",
+    "hash6": "38fb46",
+    "title": "Ryanair Confirms Data Breach Impacting 500,000 Customers Across Network",
+    "category": "world",
+    "suggested_queries": [
+      "modern airport terminal interior",
+      "Ryanair Confirms Data Breach Impacting 500,000 Customers Across Network"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-12T02:45:47Z",
+    "updated_at": "2026-12-12T02:45:47Z"
   },
   {
     "article_id": "rss-3e60ba4a",
-    "slug": "how-to-give-your-builder-grade-bathroom-a-bold-pet-safe-refresh",
-    "hash6": "e2079d",
-    "title": "How to Give Your Builder-Grade Bathroom a Bold, Pet-Safe Refresh",
+    "slug": "how-to-transform-a-generic-condo-bathroom-with-high-impact-paint",
+    "hash6": "f6fad5",
+    "title": "How to Transform a Generic Condo Bathroom with High-Impact Paint",
     "category": "home",
     "suggested_queries": [
-      "modern teal bathroom interior design",
-      "How to Give Your Builder-Grade Bathroom a Bold, Pet-Safe Refresh"
+      "modern teal bathroom interior",
+      "How to Transform a Generic Condo Bathroom with High-Impact Paint"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-12T02:16:37Z",
-    "updated_at": "2026-12-12T02:16:37Z"
-  },
-  {
-    "article_id": "rss-3fdd747e",
-    "slug": "sikh-activists-protest-outside-indian-prime-minister-s-rally-in-canada",
-    "hash6": "0997d3",
-    "title": "Sikh Activists Protest Outside Indian Prime Minister's Rally in Canada",
-    "category": "world",
-    "suggested_queries": [
-      "parliament building city protest landscape",
-      "Sikh Activists Protest Outside Indian Prime Minister's Rally in Canada"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-12T00:19:12Z",
-    "updated_at": "2026-12-12T00:19:12Z"
-  },
-  {
-    "article_id": "rss-e358d13c",
-    "slug": "sikh-activists-protest-potential-visit-by-indian-pm-modi-to-canada",
-    "hash6": "128deb",
-    "title": "Sikh Activists Protest Potential Visit by Indian PM Modi to Canada",
-    "category": "world",
-    "suggested_queries": [
-      "Canadian parliament building exterior architecture",
-      "Sikh Activists Protest Potential Visit by Indian PM Modi to Canada"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-12T00:18:32Z",
-    "updated_at": "2026-12-12T00:18:32Z"
-  },
-  {
-    "article_id": "rss-675976db",
-    "slug": "houthi-ballistic-missiles-intercepted-near-riyadh-amid-escalating-yemen",
-    "hash6": "0354da",
-    "title": "Houthi Ballistic Missiles Intercepted Near Riyadh Amid Escalating Yemen Conflict",
-    "category": "world",
-    "suggested_queries": [
-      "Riyadh skyline at sunset",
-      "Houthi Ballistic Missiles Intercepted Near Riyadh Amid Escalating Yemen Conflict"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-12T00:17:39Z",
-    "updated_at": "2026-12-12T00:17:39Z"
-  },
-  {
-    "article_id": "rss-ca744171",
-    "slug": "somali-military-helicopter-crash-results-in-13-fatalities-near-mogadishu",
-    "hash6": "820e1d",
-    "title": "Somali Military Helicopter Crash Results in 13 Fatalities Near Mogadishu",
-    "category": "world",
-    "suggested_queries": [
-      "Somali landscape aerial view",
-      "Somali Military Helicopter Crash Results in 13 Fatalities Near Mogadishu"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-12T00:16:56Z",
-    "updated_at": "2026-12-12T00:16:56Z"
-  },
-  {
-    "article_id": "rss-50366b7f",
-    "slug": "ukraine-and-russia-signal-potential-holiday-ceasefire-following-trump-ta",
-    "hash6": "528afc",
-    "title": "Ukraine and Russia Signal Potential Holiday Ceasefire Following Trump Talks",
-    "category": "world",
-    "suggested_queries": [
-      "diplomatic summit architecture parliament building",
-      "Ukraine and Russia Signal Potential Holiday Ceasefire Following Trump Talks"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-11T22:17:42Z",
-    "updated_at": "2026-12-11T22:17:42Z"
-  },
-  {
-    "article_id": "rss-7cf25b5b",
-    "slug": "supreme-court-reviews-due-process-standards-in-third-country-immigration",
-    "hash6": "0a531e",
-    "title": "Supreme Court Reviews Due Process Standards in Third-Country Immigration Cases",
-    "category": "world",
-    "suggested_queries": [
-      "supreme court building marble columns landscape",
-      "Supreme Court Reviews Due Process Standards in Third-Country Immigration Cases"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-11T22:17:05Z",
-    "updated_at": "2026-12-11T22:17:05Z"
-  },
-  {
-    "article_id": "rss-677b3626",
-    "slug": "guggenheim-abu-dhabi-opens-doors-following-two-decade-development-projec",
-    "hash6": "e5015b",
-    "title": "Guggenheim Abu Dhabi Opens Doors Following Two-Decade Development Project",
-    "category": "world",
-    "suggested_queries": [
-      "modern museum architecture desert landscape",
-      "Guggenheim Abu Dhabi Opens Doors Following Two-Decade Development Project"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-11T20:18:35Z",
-    "updated_at": "2026-12-11T20:18:35Z"
-  },
-  {
-    "article_id": "rss-f3935327",
-    "slug": "manchester-city-hosts-chelsea-in-high-stakes-premier-league-title-race-c",
-    "hash6": "b1e2ca",
-    "title": "Manchester City Hosts Chelsea in High-Stakes Premier League Title Race Clash",
-    "category": "world",
-    "suggested_queries": [
-      "modern football stadium aerial view",
-      "Manchester City Hosts Chelsea in High-Stakes Premier League Title Race Clash"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-11T20:17:39Z",
-    "updated_at": "2026-12-11T20:17:39Z"
-  },
-  {
-    "article_id": "rss-02ff7680",
-    "slug": "princess-diana-black-sheep-sweater-fetches-record-1-1-million-at-auction",
-    "hash6": "9074e9",
-    "title": "Princess Diana Black Sheep Sweater Fetches Record $1.1 Million at Auction",
-    "category": "world",
-    "suggested_queries": [
-      "London Buckingham Palace gates landscape",
-      "Princess Diana Black Sheep Sweater Fetches Record $1.1 Million at Auction"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-11T16:19:00Z",
-    "updated_at": "2026-12-11T16:19:00Z"
-  },
-  {
-    "article_id": "rss-ff5206f6",
-    "slug": "widespread-hunger-strikes-reported-across-u-s-immigration-detention-cent",
-    "hash6": "f6023a",
-    "title": "Widespread Hunger Strikes Reported Across U.S. Immigration Detention Centers",
-    "category": "world",
-    "suggested_queries": [
-      "government building exterior flags landscape",
-      "Widespread Hunger Strikes Reported Across U.S. Immigration Detention Centers"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-11T16:18:33Z",
-    "updated_at": "2026-12-11T16:18:33Z"
-  },
-  {
-    "article_id": "rss-1404fd25",
-    "slug": "trump-congratulates-new-israeli-pm-eisenkot-as-netanyahu-vows-continued",
-    "hash6": "8253f7",
-    "title": "Trump Congratulates New Israeli PM Eisenkot as Netanyahu Vows Continued Opposition",
-    "category": "world",
-    "suggested_queries": [
-      "Knesset building Jerusalem sunset landscape",
-      "Trump Congratulates New Israeli PM Eisenkot as Netanyahu Vows Continued Opposition"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-11T16:17:57Z",
-    "updated_at": "2026-12-11T16:17:57Z"
-  },
-  {
-    "article_id": "rss-f6012a0b",
-    "slug": "israel-installs-new-government-as-diane-rehm-shares-end-of-life-decision",
-    "hash6": "005f85",
-    "title": "Israel Installs New Government as Diane Rehm Shares End-of-Life Decision",
-    "category": "world",
-    "suggested_queries": [
-      "israel parliament building landscape",
-      "Israel Installs New Government as Diane Rehm Shares End-of-Life Decision"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-11T16:17:17Z",
-    "updated_at": "2026-12-11T16:17:17Z"
-  },
-  {
-    "article_id": "rss-fdb0cfa8",
-    "slug": "indonesia-appoints-amran-sulaiman-as-vice-president-amid-political-probe",
-    "hash6": "db33bf",
-    "title": "Indonesia Appoints Amran Sulaiman as Vice President Amid Political Probe",
-    "category": "world",
-    "suggested_queries": [
-      "indonesia parliament building jakarta landscape",
-      "Indonesia Appoints Amran Sulaiman as Vice President Amid Political Probe"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-11T16:16:40Z",
-    "updated_at": "2026-12-11T16:16:40Z"
+    "created_at": "2026-12-12T02:43:17Z",
+    "updated_at": "2026-12-12T02:43:17Z"
   },
   {
     "article_id": "rss-959640d6",
@@ -369,10 +144,12 @@
       "cozy cat near window",
       "Lowering Your Cincinnati Utility Bills: Pet-Safe Home Efficiency Tips"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T15:36:33Z",
-    "updated_at": "2026-12-11T15:36:33Z"
+    "updated_at": "2026-12-12T02:34:51Z",
+    "image_local": "/assets/images/dc73aa.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@ajeetpanesarphotography?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Ajeet Panesar</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-0b75031b",
@@ -384,10 +161,12 @@
       "modern kitchen pantry organization",
       "Navigating the Federal Hemp-Derived THC Ban in Your Home Pantry"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T15:35:17Z",
-    "updated_at": "2026-12-11T15:35:17Z"
+    "updated_at": "2026-12-12T02:36:01Z",
+    "image_local": "/assets/images/8aeb3d.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@steveungermann?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Steven Ungermann</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-20d13795",
@@ -399,10 +178,12 @@
       "modern bright living room dog",
       "Managing a High-Cost Household: Smart Maintenance for California Homeowners"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T15:34:21Z",
-    "updated_at": "2026-12-11T15:34:21Z"
+    "updated_at": "2026-12-12T02:36:47Z",
+    "image_local": "/assets/images/b84d51.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@brookecagle?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Brooke Cagle</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-3c670e46",
@@ -414,10 +195,12 @@
       "solar panels on green field",
       "How the BAAJA Permitting Reform Impacts Your Home Energy and Air Quality"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T13:30:05Z",
-    "updated_at": "2026-12-11T13:30:05Z"
+    "updated_at": "2026-12-12T02:39:07Z",
+    "image_local": "/assets/images/6d06ae.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/living-room-condo-house-apartment-2155353/\" target=\"_blank\" rel=\"noopener noreferrer\">ErikaWittlieb</a> via Pixabay"
   },
   {
     "article_id": "rss-ceb163fe",
