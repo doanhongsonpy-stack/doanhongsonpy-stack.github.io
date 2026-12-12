@@ -1,33 +1,48 @@
 [
   {
-    "article_id": "rss-0fe9127f",
-    "slug": "anthony-joshua-secures-third-world-title-with-decision-victory-over-tyso",
-    "hash6": "051da7",
-    "title": "Anthony Joshua Secures Third World Title with Decision Victory Over Tyson Fury",
+    "article_id": "rss-2b193dfe",
+    "slug": "israel-maintains-closure-of-unrwa-schools-in-east-jerusalem-despite-un-p",
+    "hash6": "8d1365",
+    "title": "Israel Maintains Closure of UNRWA Schools in East Jerusalem Despite UN Pressure",
     "category": "world",
     "suggested_queries": [
-      "professional boxing arena lights night",
-      "Anthony Joshua Secures Third World Title with Decision Victory Over Tyson Fury"
+      "East Jerusalem architecture cityscape",
+      "Israel Maintains Closure of UNRWA Schools in East Jerusalem Despite UN Pressure"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-12T04:17:42Z",
-    "updated_at": "2026-12-12T04:17:42Z"
+    "created_at": "2026-12-12T05:39:22Z",
+    "updated_at": "2026-12-12T05:39:22Z"
   },
   {
-    "article_id": "rss-f542e323",
-    "slug": "milwaukee-mosque-shooting-law-enforcement-identifies-19-year-old-suspect",
-    "hash6": "999bb9",
-    "title": "Milwaukee Mosque Shooting: Law Enforcement Identifies 19-Year-Old Suspect",
+    "article_id": "rss-4e40e1f6",
+    "slug": "syrian-human-rights-activist-returns-to-site-of-former-imprisonment",
+    "hash6": "820027",
+    "title": "Syrian Human Rights Activist Returns to Site of Former Imprisonment",
     "category": "world",
     "suggested_queries": [
-      "Milwaukee city skyline river landscape",
-      "Milwaukee Mosque Shooting: Law Enforcement Identifies 19-Year-Old Suspect"
+      "Damascus cityscape at twilight",
+      "Syrian Human Rights Activist Returns to Site of Former Imprisonment"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-12T04:16:43Z",
-    "updated_at": "2026-12-12T04:16:43Z"
+    "created_at": "2026-12-12T05:38:00Z",
+    "updated_at": "2026-12-12T05:38:00Z"
+  },
+  {
+    "article_id": "rss-d69bb36d",
+    "slug": "myanmar-nationals-return-via-sea-repatriation-as-malaysia-continues-tran",
+    "hash6": "d45347",
+    "title": "Myanmar Nationals Return via Sea Repatriation as Malaysia Continues Transfers",
+    "category": "world",
+    "suggested_queries": [
+      "Yangon port maritime activity",
+      "Myanmar Nationals Return via Sea Repatriation as Malaysia Continues Transfers"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-12T05:36:23Z",
+    "updated_at": "2026-12-12T05:36:23Z"
   },
   {
     "article_id": "rss-cb757d34",
@@ -242,10 +257,12 @@
       "sunny modern home exterior",
       "New U.S. Infrastructure Laws and Your Monthly Electricity Bill"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T13:28:44Z",
-    "updated_at": "2026-12-11T13:28:44Z"
+    "updated_at": "2026-12-12T05:31:19Z",
+    "image_local": "/assets/images/757b0c.jpg",
+    "media_credit_html": "\"Cozy workspace with laptop and tea on vibrant teal couch in a well-lit living room\" by nenadstojkovicart &middot; <a href=\"https://www.flickr.com/photos/202846129@N03/54546249829\" target=\"_blank\" rel=\"noopener noreferrer\">Openverse</a> (<a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noopener noreferrer\">BY</a>)"
   },
   {
     "article_id": "rss-07b6ee0f",
@@ -304,10 +321,12 @@
       "dog belly rub living room",
       "The Staffy 'Off Switch': Why Belly Rubs Are Essential for High-Energy Breeds"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T09:23:06Z",
-    "updated_at": "2026-12-11T09:23:06Z"
+    "updated_at": "2026-12-12T05:34:37Z",
+    "image_local": "/assets/images/dedcb1.jpg",
+    "media_credit_html": "\"Lola Loves Tummy Rubs\" by Furryscaly &middot; <a href=\"https://www.flickr.com/photos/98528214@N00/497325740\" target=\"_blank\" rel=\"noopener noreferrer\">Openverse</a> (<a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" target=\"_blank\" rel=\"noopener noreferrer\">BY-SA</a>)"
   },
   {
     "article_id": "rss-66a87668",
