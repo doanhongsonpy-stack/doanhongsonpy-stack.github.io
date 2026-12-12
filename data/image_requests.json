@@ -1,78 +1,78 @@
 [
   {
-    "article_id": "rss-10f40d6f",
-    "slug": "massive-explosion-at-serbian-explosives-factory-triggers-emergency-evacu",
-    "hash6": "0b0aa5",
-    "title": "Massive Explosion at Serbian Explosives Factory Triggers Emergency Evacuations",
+    "article_id": "rss-c1ea5c0f",
+    "slug": "massive-explosion-at-serbian-defense-facility-leaves-hundreds-injured",
+    "hash6": "6bf8d4",
+    "title": "Massive Explosion at Serbian Defense Facility Leaves Hundreds Injured",
     "category": "world",
     "suggested_queries": [
-      "Belgrade city skyline landscape",
-      "Massive Explosion at Serbian Explosives Factory Triggers Emergency Evacuations"
+      "serbia town landscape industrial horizon",
+      "Massive Explosion at Serbian Defense Facility Leaves Hundreds Injured"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-12T08:16:30Z",
-    "updated_at": "2026-12-12T08:16:30Z"
+    "created_at": "2026-12-12T09:31:07Z",
+    "updated_at": "2026-12-12T09:31:07Z"
   },
   {
-    "article_id": "rss-081c2dd9",
-    "slug": "witness-recounts-survival-during-milwaukee-islamic-dawah-center-shooting",
-    "hash6": "491900",
-    "title": "Witness Recounts Survival During Milwaukee Islamic Dawah Center Shooting",
+    "article_id": "rss-e0b73964",
+    "slug": "explosions-rock-prva-iskra-industrial-complex-near-belgrade-serbia",
+    "hash6": "0aade8",
+    "title": "Explosions Rock Prva Iskra Industrial Complex Near Belgrade, Serbia",
     "category": "world",
     "suggested_queries": [
-      "Milwaukee city skyline urban landscape",
-      "Witness Recounts Survival During Milwaukee Islamic Dawah Center Shooting"
+      "Belgrade Serbia skyline industrial landscape",
+      "Explosions Rock Prva Iskra Industrial Complex Near Belgrade, Serbia"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-12T06:19:52Z",
-    "updated_at": "2026-12-12T06:19:52Z"
+    "created_at": "2026-12-12T09:30:30Z",
+    "updated_at": "2026-12-12T09:30:30Z"
   },
   {
-    "article_id": "rss-727f15ad",
-    "slug": "federal-agents-execute-search-warrant-at-shen-yun-headquarters-in-new-yo",
-    "hash6": "5e9fb5",
-    "title": "Federal Agents Execute Search Warrant at Shen Yun Headquarters in New York",
+    "article_id": "rss-896a1784",
+    "slug": "fatal-explosion-at-serbian-explosives-factory-triggers-mass-casualties",
+    "hash6": "13e592",
+    "title": "Fatal Explosion at Serbian Explosives Factory Triggers Mass Casualties",
     "category": "world",
     "suggested_queries": [
-      "upstate new york rural landscape",
-      "Federal Agents Execute Search Warrant at Shen Yun Headquarters in New York"
+      "belgrade serbia government building landscape",
+      "Fatal Explosion at Serbian Explosives Factory Triggers Mass Casualties"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-12T06:19:08Z",
-    "updated_at": "2026-12-12T06:19:08Z"
+    "created_at": "2026-12-12T09:29:48Z",
+    "updated_at": "2026-12-12T09:29:48Z"
   },
   {
-    "article_id": "rss-d0197b8b",
-    "slug": "islamic-society-of-milwaukee-leaders-address-deadly-shooting-near-mosque",
-    "hash6": "c64b5c",
-    "title": "Islamic Society of Milwaukee Leaders Address Deadly Shooting Near Mosque",
+    "article_id": "rss-d474846e",
+    "slug": "indian-comedy-scene-faces-increasing-scrutiny-amid-shifting-cultural-bou",
+    "hash6": "7ba874",
+    "title": "Indian Comedy Scene Faces Increasing Scrutiny Amid Shifting Cultural Boundaries",
     "category": "world",
     "suggested_queries": [
-      "Milwaukee city skyline architecture",
-      "Islamic Society of Milwaukee Leaders Address Deadly Shooting Near Mosque"
+      "mumbai skyline evening landscape",
+      "Indian Comedy Scene Faces Increasing Scrutiny Amid Shifting Cultural Boundaries"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-12T06:18:28Z",
-    "updated_at": "2026-12-12T06:18:28Z"
+    "created_at": "2026-12-12T09:29:09Z",
+    "updated_at": "2026-12-12T09:29:09Z"
   },
   {
-    "article_id": "rss-91bb491f",
-    "slug": "the-essential-guide-to-curating-a-pet-safe-bakeware-collection",
-    "hash6": "492842",
-    "title": "The Essential Guide to Curating a Pet-Safe Bakeware Collection",
-    "category": "home",
+    "article_id": "rss-2e2fea1f",
+    "slug": "fatal-explosion-at-serbian-explosives-plant-triggers-mass-evacuations-ne",
+    "hash6": "9c5f13",
+    "title": "Fatal Explosion at Serbian Explosives Plant Triggers Mass Evacuations Near Belgrade",
+    "category": "world",
     "suggested_queries": [
-      "clean organized kitchen counter",
-      "The Essential Guide to Curating a Pet-Safe Bakeware Collection"
+      "Belgrade city skyline evening landscape",
+      "Fatal Explosion at Serbian Explosives Plant Triggers Mass Evacuations Near Belgrade"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-12T06:16:54Z",
-    "updated_at": "2026-12-12T06:16:54Z"
+    "created_at": "2026-12-12T09:28:25Z",
+    "updated_at": "2026-12-12T09:28:25Z"
   },
   {
     "article_id": "rss-2b193dfe",
@@ -159,10 +159,12 @@
       "modern teal bathroom interior",
       "How to Transform a Generic Condo Bathroom with High-Impact Paint"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-12T02:43:17Z",
-    "updated_at": "2026-12-12T02:43:17Z"
+    "updated_at": "2026-12-12T09:23:07Z",
+    "image_local": "/assets/images/f6fad5.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@chastityco?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Chastity Cortijo</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-959640d6",
