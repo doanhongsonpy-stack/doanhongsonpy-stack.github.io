@@ -1,9 +1,61 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-12T06:20:01Z",
-  "count": 44,
+  "generated_at": "2026-12-12T08:17:51Z",
+  "count": 48,
   "articles": [
+    {
+      "id": "evergreen-2026-12-12-seo-winter-001",
+      "title": "Winter Sidewalk Salt & Holiday Food Safety Checklist for U.S. Pet Owners",
+      "excerpt": "Protect your pets from sidewalk salt burns, antifreeze poisoning, and toxic holiday treats with our practical winter safety checklist for American households.",
+      "category": "pet",
+      "sub_category": "pet-alerts",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/winter-sidewalk-salt-holiday-food-safety-checklist-for-u-s-pet-owners-5a09c7.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/5a09c7.jpg",
+      "published_at": "2026-12-12T08:17:51Z",
+      "is_evergreen": true,
+      "persona": "Cozy Home Dispatch Evergreen Desk"
+    },
+    {
+      "id": "rss-9fdfad7a",
+      "title": "Protecting Your Household Finances During Major Digital Service Outages",
+      "excerpt": "When financial platforms like Principal Financial Group face extended downtime, smart homeowners must pivot to protect their long-term stability and daily peace of mind.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-your-household-finances-during-major-digital-service-outages-09e176.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/09e176.jpg",
+      "published_at": "2026-12-12T08:17:26Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-6bd6faab",
+      "title": "Washington State Animal Rescue Expands to Nearly 200 Pets",
+      "excerpt": "A request to assist 20 dogs in Washington escalated into a massive 194-animal rescue operation, highlighting the critical need for household emergency preparedness.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/washington-state-animal-rescue-expands-to-nearly-200-pets-dc31b5.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/dc31b5.jpg",
+      "published_at": "2026-12-12T08:17:09Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-c5711e7e",
+      "title": "U.S. Senate Approves Funding Bill to Avert Shutdown, Awaiting Presidential Action",
+      "excerpt": "The U.S. Senate passed a short-term spending measure to fund federal agencies through March 19, shifting the next major budget deadline to a Democrat-controlled Congress.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/u-s-senate-approves-funding-bill-to-avert-shutdown-awaiting-presidential-909956.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/909956.jpg",
+      "published_at": "2026-12-12T08:16:47Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-4ab970bd",
       "title": "Safety Alert: San Francisco Herb Company Recalls Yellow Dock Root",
