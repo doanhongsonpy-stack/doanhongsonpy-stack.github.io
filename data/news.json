@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-12T00:20:40Z",
-  "count": 44,
+  "generated_at": "2026-12-12T02:20:29Z",
+  "count": 45,
   "articles": [
+    {
+      "id": "rss-14cb9c49",
+      "title": "Can You Really Earn Rewards on Rent? A Practical Guide to the Bilt Card",
+      "excerpt": "If you are tired of missing out on credit card rewards for your biggest monthly expense, here is how the Bilt Mastercard works for your household budget.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/can-you-really-earn-rewards-on-rent-a-practical-guide-to-the-bilt-card-384620.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/384620.jpg",
+      "published_at": "2026-12-12T02:17:11Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
     {
       "id": "rss-6bd0865c",
       "title": "Hawai‘i Wildlife Art Contest: A Call for Conservation-Minded Pet Parents",
