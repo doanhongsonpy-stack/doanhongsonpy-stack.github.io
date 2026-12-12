@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-12T13:46:07Z",
-  "count": 48,
+  "generated_at": "2026-12-12T14:18:11Z",
+  "count": 49,
   "articles": [
+    {
+      "id": "rss-50916837",
+      "title": "Canada Signals Shift Toward India Trade Deal Amid Global Market Volatility",
+      "excerpt": "Canadian leadership moves to finalize a trade agreement with India, pivoting away from previous diplomatic approaches as U.S. trade policy shifts toward protectionism.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/canada-signals-shift-toward-india-trade-deal-amid-global-market-volatili-08806e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/08806e.jpg",
+      "published_at": "2026-12-12T14:18:03Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-aa8d3174",
       "title": "The Hotel-Inspired Trick to Create Zones in Your Small Home",
