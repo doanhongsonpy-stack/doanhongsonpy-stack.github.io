@@ -600,51 +600,11 @@
     "used_at": "2026-12-12T17:22:58Z"
   },
   {
-    "url": "https://images.unsplash.com/photo-1548092304-e0205cb0031b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8MXx8QmVsZ2lhbiUyMHBhcmxpYW1lbnQlMjBidWlsZGluZyUyMEJydXNzZWxzJTIwYXJjaGl0ZWN0dXJlfGVufDF8MHx8fDE3OTcwOTk0NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "sha256": "d3d646eb0b725652d4f93f4e3f528526c1d70d112cbb3fdcdb763b32c4073706",
-    "dhash": "16171d193b77470d",
+    "url": "https://images.unsplash.com/photo-1766791785006-1ec1f29ed685?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8Mnx8QnVlbm9zJTIwQWlyZXMlMjBjaXR5JTIwc3RyZWV0JTIwdmlld3xlbnwxfDB8fHwxNzk3MTEwNTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "sha256": "cc4763ffd25c2a0cfc21791b9e72c1e82e054c51862fa8d39f51f2da2e0de8d0",
+    "dhash": "8e2f2d6b2e0c8012",
     "source": "unsplash",
-    "slug_hash": "382f3e",
-    "used_at": "2026-12-12T18:17:44Z"
-  },
-  {
-    "url": "https://pixabay.com/get/g98b6a322f04a790f823debc52161341bed125a53a8a747bef3e64e4faaaa682d73bd71d49d9ecad4f002dea988394c2bb1ee2cdba1df30e4784338a86f9ab1f8_1280.jpg",
-    "sha256": "8791b7d56010786135298cecb91f4f936af8f45f0703b099ffd24212b74bcf05",
-    "dhash": "1f27270f0f95170f",
-    "source": "pixabay",
-    "slug_hash": "f2a2c9",
-    "used_at": "2026-12-12T18:18:16Z"
-  },
-  {
-    "url": "https://images.unsplash.com/photo-1761472823286-9f6093ed6663?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8MXx8cmVzaWRlbnRpYWwlMjByb29mdG9wJTIwc29sYXIlMjBwYW5lbHN8ZW58MXwwfHx8MTc5NzA5OTUxMHww&ixlib=rb-4.1.0&q=80&w=1080",
-    "sha256": "bc173d53e374e98bf8e449b36d2d678e56b85e7f5d5078b193eb5ae991faaf50",
-    "dhash": "67678f162300b42e",
-    "source": "unsplash",
-    "slug_hash": "b91f1e",
-    "used_at": "2026-12-12T18:18:48Z"
-  },
-  {
-    "url": "https://images.unsplash.com/photo-1777034806830-a824c9d089a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8Mnx8TmV3JTIwWW9yayUyMENpdHklMjBzdWJ3YXklMjBzdGF0aW9uJTIwcGxhdGZvcm0lMjBldmVuaW5nfGVufDF8MHx8fDE3OTcxMDY2MzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "sha256": "f08605966a4b2bbfa595cfc6479cf8290f14cc15bf6de61314f93e8fd33967cf",
-    "dhash": "676667878c8c4220",
-    "source": "unsplash",
-    "slug_hash": "de4d8b",
-    "used_at": "2026-12-12T20:17:23Z"
-  },
-  {
-    "url": "https://images.unsplash.com/photo-1610994800421-af05d626cb4a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8NXx8Y296eSUyMHBldCUyMGhvbWUlMjBpbnRlcmlvcnxlbnwxfDB8fHwxNzk3MTA2NjY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "sha256": "29da648a8f2ee4d25891b6b8641e32497695886788072319a9b8ec9f492ae056",
-    "dhash": "b696ade5e8dcd68a",
-    "source": "unsplash",
-    "slug_hash": "03b771",
-    "used_at": "2026-12-12T20:17:59Z"
-  },
-  {
-    "url": "https://images.unsplash.com/photo-1742229669219-6bc10922ff76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8M3x8Y2xlYXIlMjByaXZlciUyMGZsb3dpbmclMjBzdG9uZXN8ZW58MXwwfHx8MTc5NzEwNjY5NHww&ixlib=rb-4.1.0&q=80&w=1080",
-    "sha256": "a79938d2cb6d03d31d41166aaa4538a02d79fb2509cace357709900b60bfcf0b",
-    "dhash": "fcb0ba2ca2698bc0",
-    "source": "unsplash",
-    "slug_hash": "fd6390",
-    "used_at": "2026-12-12T20:18:30Z"
+    "slug_hash": "9c40cf",
+    "used_at": "2026-12-12T21:23:26Z"
   }
 ]

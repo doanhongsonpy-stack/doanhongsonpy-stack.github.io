@@ -1,48 +1,78 @@
 [
   {
-    "article_id": "rss-6846e770",
-    "slug": "paris-protesters-demand-media-regulator-revoke-cnews-broadcasting-licens",
-    "hash6": "962e5f",
-    "title": "Paris Protesters Demand Media Regulator Revoke CNews Broadcasting License",
-    "category": "world",
+    "article_id": "rss-50383df5",
+    "slug": "hidden-sharks-and-seafood-safety-what-pet-parents-need-to-know",
+    "hash6": "5a593f",
+    "title": "Hidden Sharks and Seafood Safety: What Pet Parents Need to Know",
+    "category": "pet",
     "suggested_queries": [
-      "Paris city square aerial view",
-      "Paris Protesters Demand Media Regulator Revoke CNews Broadcasting License"
+      "ocean fishing boat sunset landscape",
+      "Hidden Sharks and Seafood Safety: What Pet Parents Need to Know"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-12T20:16:49Z",
-    "updated_at": "2026-12-12T20:16:49Z"
+    "created_at": "2026-12-12T21:27:23Z",
+    "updated_at": "2026-12-12T21:27:23Z"
   },
   {
-    "article_id": "rss-595fcafb",
-    "slug": "nicaraguan-president-daniel-ortega-reported-hospitalized-in-serious-cond",
-    "hash6": "467b79",
-    "title": "Nicaraguan President Daniel Ortega Reported Hospitalized in Serious Condition",
-    "category": "world",
+    "article_id": "rss-6bd0865c",
+    "slug": "hawai-i-wildlife-art-contest-a-chance-to-support-local-conservation-effo",
+    "hash6": "5f0d6f",
+    "title": "Hawai‘i Wildlife Art Contest: A Chance to Support Local Conservation Efforts",
+    "category": "pet",
     "suggested_queries": [
-      "Managua city skyline parliament building",
-      "Nicaraguan President Daniel Ortega Reported Hospitalized in Serious Condition"
+      "Hawaiian native bird forest landscape",
+      "Hawai‘i Wildlife Art Contest: A Chance to Support Local Conservation Efforts"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-12T18:17:10Z",
-    "updated_at": "2026-12-12T18:17:10Z"
+    "created_at": "2026-12-12T21:26:03Z",
+    "updated_at": "2026-12-12T21:26:03Z"
   },
   {
-    "article_id": "rss-9779c240",
-    "slug": "new-york-judge-orders-continued-detention-for-teen-in-fatal-subway-assau",
-    "hash6": "a403d4",
-    "title": "New York Judge Orders Continued Detention for Teen in Fatal Subway Assault Case",
-    "category": "world",
+    "article_id": "rss-4cf8d698",
+    "slug": "hawai-i-wildlife-art-contest-highlights-axis-deer-and-blue-pheasant",
+    "hash6": "f2a2c9",
+    "title": "Hawaiʻi Wildlife Art Contest Highlights Axis Deer and Blue Pheasant",
+    "category": "pet",
     "suggested_queries": [
-      "New York City subway station platform landscape",
-      "New York Judge Orders Continued Detention for Teen in Fatal Subway Assault Case"
+      "axis deer in hawaiian landscape",
+      "Hawaiʻi Wildlife Art Contest Highlights Axis Deer and Blue Pheasant"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-12T18:16:42Z",
-    "updated_at": "2026-12-12T18:16:42Z"
+    "created_at": "2026-12-12T21:24:51Z",
+    "updated_at": "2026-12-12T21:24:51Z"
+  },
+  {
+    "article_id": "rss-5f0cef42",
+    "slug": "italian-police-deploy-water-cannons-as-rome-protests-turn-violent",
+    "hash6": "dfb680",
+    "title": "Italian Police Deploy Water Cannons as Rome Protests Turn Violent",
+    "category": "world",
+    "suggested_queries": [
+      "Rome street protest riot police",
+      "Italian Police Deploy Water Cannons as Rome Protests Turn Violent"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-12T21:22:18Z",
+    "updated_at": "2026-12-12T21:22:18Z"
+  },
+  {
+    "article_id": "rss-3e590585",
+    "slug": "explosions-at-serbian-munitions-facility-result-in-multiple-fatalities",
+    "hash6": "f0b2e8",
+    "title": "Explosions at Serbian Munitions Facility Result in Multiple Fatalities",
+    "category": "world",
+    "suggested_queries": [
+      "Serbian industrial landscape factory skyline",
+      "Explosions at Serbian Munitions Facility Result in Multiple Fatalities"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-12T21:20:55Z",
+    "updated_at": "2026-12-12T21:20:55Z"
   },
   {
     "article_id": "rss-4d791522",
