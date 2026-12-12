@@ -125,7 +125,7 @@ def fulfill_auto(limit: int = 10, rebuild: bool = True) -> int:
     for req in pending[:limit]:
         article_id = req["article_id"]
         title = req.get("title") or "Cozy Home Story"
-        category = req.get("category") if req.get("category") in ("pet", "home") else "pet"
+        category = req.get("category") if req.get("category") in ("pet", "home", "world") else "pet"
         hash6 = req.get("hash6") or hashlib.sha256(
             f"{article_id}|{req.get('slug', '')}".encode("utf-8")
         ).hexdigest()[:6]
