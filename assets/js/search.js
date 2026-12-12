@@ -88,6 +88,27 @@
     box.hidden = false;
   }
 
+  function runQuery(box, rawQuery) {
+    var q = String(rawQuery || "").trim().toLowerCase();
+    if (q.length < 2) {
+      renderResults(box, [], q);
+      return;
+    }
+    loadIndex().then(function (articles) {
+      var matches = articles.filter(function (a) {
+        var hay = (
+          String(a.title || "") +
+          " " +
+          String(a.excerpt || "") +
+          " " +
+          String(a.sub_category || "")
+        ).toLowerCase();
+        return hay.indexOf(q) !== -1;
+      });
+      renderResults(box, matches, q);
+    });
+  }
+
   function initSearch() {
     var input = document.getElementById("site-search-input");
     var box = document.getElementById("site-search-results");
@@ -98,30 +119,19 @@
     });
 
     input.addEventListener("input", function () {
-      var q = String(input.value || "").trim().toLowerCase();
-      if (q.length < 2) {
-        renderResults(box, [], q);
-        return;
-      }
-      loadIndex().then(function (articles) {
-        var matches = articles.filter(function (a) {
-          var hay = (
-            String(a.title || "") +
-            " " +
-            String(a.excerpt || "") +
-            " " +
-            String(a.sub_category || "")
-          ).toLowerCase();
-          return hay.indexOf(q) !== -1;
-        });
-        renderResults(box, matches, q);
-      });
+      runQuery(box, input.value);
     });
 
     input.addEventListener("keydown", function (e) {
       if (e.key === "Escape") {
         box.hidden = true;
         input.blur();
+      } else if (e.key === "Enter" && !box.hidden) {
+        var firstItem = box.querySelector(".search-result-item");
+        if (firstItem && firstItem.getAttribute("href")) {
+          e.preventDefault();
+          window.location.href = firstItem.getAttribute("href");
+        }
       }
     });
 
@@ -130,6 +140,17 @@
         box.hidden = true;
       }
     });
+
+    try {
+      var params = new URLSearchParams(window.location.search || "");
+      var urlQ = params.get("q");
+      if (urlQ && urlQ.trim().length >= 2) {
+        input.value = urlQ.trim();
+        runQuery(box, urlQ);
+      }
+    } catch (_) {
+      /* ignore URLSearchParams errors on older browsers */
+    }
   }
 
   if (document.readyState === "loading") {

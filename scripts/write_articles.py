@@ -72,7 +72,7 @@ def _pick_persona(category: str, sub_category: str, index: int) -> Dict[str, str
 
     if sub_category == "kitchen":
         return EDITORIAL_PERSONAS[4]
-    if sub_category in ("home-cleaning", "eco", "lifestyle"):
+    if sub_category in ("home-cleaning", "eco", "lifestyle", "readiness"):
         return EDITORIAL_PERSONAS[3] if index % 2 == 0 else EDITORIAL_PERSONAS[4]
     home_pool = EDITORIAL_PERSONAS[3:5]
     return home_pool[index % len(home_pool)]
@@ -131,10 +131,20 @@ def _select_next_queued_item(
 
     has_core = any((a.get("tier") or "core") == "core" for _, a in candidates)
 
-    def _score(pair: Tuple[int, Dict[str, Any]]) -> Tuple[int, int, int, datetime]:
+    sub_counts: Dict[str, int] = {}
+    for art in articles:
+        if art.get("status") == "published":
+            sc = (art.get("sub_category") or "").strip().lower()
+            if sc:
+                sub_counts[sc] = sub_counts.get(sc, 0) + 1
+
+    def _score(pair: Tuple[int, Dict[str, Any]]) -> Tuple[int, int, int, int, int, datetime]:
         _, item = pair
         tier = (item.get("tier") or "core").lower()
         cat = item.get("category", "pet")
+        sub = (item.get("sub_category") or "").strip().lower()
+        sub_cnt = sub_counts.get(sub, 0)
+        sub_starved = 1 if (sub and sub_cnt < 4) else 0
 
         if not allow_extended and has_core:
             tier_ok = 1 if tier == "core" else 0
@@ -144,7 +154,7 @@ def _select_next_queued_item(
         tier_pref = 1 if (prefer_core and tier == "core") or (not prefer_core and tier == "extended") else 0
         cat_pref = 1 if cat == preferred_cat else 0
         pub_dt = _parse_iso(item.get("published_at", ""))
-        return (tier_ok, cat_pref, tier_pref, pub_dt)
+        return (tier_ok, sub_starved, cat_pref, tier_pref, -sub_cnt, pub_dt)
 
     best_idx, best_item = max(candidates, key=_score)
     return best_idx, best_item

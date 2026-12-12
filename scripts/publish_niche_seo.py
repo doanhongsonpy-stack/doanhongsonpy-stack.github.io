@@ -88,6 +88,13 @@ EVERGREEN_TOPICS: List[Dict[str, str]] = [
         "topic": "Washing Machine, Dishwasher, and Refrigerator Coil Maintenance Checklist to Prevent Odor",
         "query": "clean laundry room folded towels home",
     },
+    {
+        "category": "home",
+        "sub_category": "readiness",
+        "season": "winter",
+        "topic": "Winter Storm & Power Outage Home and Pet Readiness Checklist for U.S. Families",
+        "query": "cozy home emergency flashlight candles winter evening",
+    },
 ]
 
 
@@ -116,6 +123,13 @@ def publish_daily_evergreen() -> bool:
         return False
 
     current_season = _current_us_season()
+    published_sub_counts: Dict[str, int] = {}
+    for art in articles:
+        if art.get("status") == "published":
+            sc = str(art.get("sub_category", "")).strip().lower()
+            if sc:
+                published_sub_counts[sc] = published_sub_counts.get(sc, 0) + 1
+
     backlog: List[Dict[str, Any]] = []
     selected_backlog_idx: int | None = None
     if SEO_BACKLOG_JSON.exists():
@@ -132,6 +146,13 @@ def publish_daily_evergreen() -> bool:
                             score += 5.0
                         elif entry_season == "all":
                             score += 1.5
+                        entry_sub = str(entry.get("sub_category", "")).strip().lower()
+                        if entry_sub:
+                            sub_cnt = published_sub_counts.get(entry_sub, 0)
+                            if sub_cnt < 4:
+                                score += 4.0
+                            elif sub_cnt < 6:
+                                score += 2.0
                         if selected_backlog_idx is None or score > best_score:
                             best_score = score
                             selected_backlog_idx = idx
