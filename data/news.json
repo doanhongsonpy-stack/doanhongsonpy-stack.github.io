@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-12T21:27:36Z",
-  "count": 78,
+  "generated_at": "2026-12-12T22:21:28Z",
+  "count": 82,
   "articles": [
+    {
+      "id": "rss-6eb39adb",
+      "title": "Milwaukee Muslim Leaders Condemn Rhetoric Following Local Shooting Incident",
+      "excerpt": "Community leaders in Milwaukee link a recent shooting to rising anti-Muslim sentiment, calling on elected officials to address safety concerns for religious groups.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/milwaukee-muslim-leaders-condemn-rhetoric-following-local-shooting-incid-90e126.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/90e126.jpg",
+      "published_at": "2026-12-12T22:19:28Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-064964ff",
+      "title": "Freshwater Recovery Trends: What Cleaner Rivers Mean for Your Sustainable Kitchen",
+      "excerpt": "Recent data shows a significant rise in freshwater fish populations, offering a blueprint for how mindful household habits can support local ecosystem restoration.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/freshwater-recovery-trends-what-cleaner-rivers-mean-for-your-sustainable-b6eb90.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b6eb90.jpg",
+      "published_at": "2026-12-12T22:18:43Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-fc587199",
+      "title": "Ancient Arctic DNA Discovery: What Fossilized Droppings Teach Us About Pet Safety",
+      "excerpt": "A 700,000-year-old discovery in Canada’s permafrost reveals how ancient ecosystems functioned and why modern pet owners must remain vigilant about environmental health.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/ancient-arctic-dna-discovery-what-fossilized-droppings-teach-us-about-pe-16cdae.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/16cdae.jpg",
+      "published_at": "2026-12-12T22:17:56Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-e8d56778",
       "title": "Poverty Rates Surge in Argentina Despite Declining Inflation Under Milei",
@@ -408,6 +447,19 @@
       "persona": "Smart Kitchen & Living Editor"
     },
     {
+      "id": "rss-eac99368",
+      "title": "Escaped Tiger Evades Capture: Safety Lessons for Rural Pet Owners",
+      "excerpt": "A high-stakes search for an escaped tiger in India highlights the critical importance of secure enclosures and emergency wildlife protocols for domestic pet safety.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/escaped-tiger-evades-capture-safety-lessons-for-rural-pet-owners-29e073.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/29e073.jpg",
+      "published_at": "2026-12-11T20:50:48Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
       "id": "rss-801e61d3",
       "title": "Eritrean Authorities Intensify Military Call-Up as Citizens Flee to Mountains",
       "excerpt": "Eritrea has expanded its mandatory military recruitment to include school dropouts and elderly citizens, prompting many to flee into remote mountainous regions to avoid service.",
@@ -731,58 +783,6 @@
       "published_at": "2026-12-11T09:31:38Z",
       "is_evergreen": false,
       "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "evergreen-2026-12-11-seo-dog-002",
-      "title": "How to Stop Senior Dogs From Slipping on Hardwood and Tile Floors",
-      "excerpt": "Protect your aging dog from slips and falls with this practical guide to traction solutions, paw maintenance, and home modifications for hardwood and tile floors.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/how-to-stop-senior-dogs-from-slipping-on-hardwood-and-tile-floors-57d1fd.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/57d1fd.jpg",
-      "published_at": "2026-12-11T09:25:28Z",
-      "is_evergreen": true,
-      "persona": "Cozy Home Dispatch Evergreen Desk"
-    },
-    {
-      "id": "rss-39107b8d",
-      "title": "Protecting Your Pet and Property During Extreme El Niño Rain Events",
-      "excerpt": "Learn how to safeguard your home and pets from sudden atmospheric rivers and heavy rainfall with practical, time-boxed maintenance tips for high-moisture weather.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-your-pet-and-property-during-extreme-el-ni-o-rain-events-6dc66a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/6dc66a.jpg",
-      "published_at": "2026-12-11T09:22:16Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-30d1589a",
-      "title": "Protecting Local Ecosystems: What New Wildlife Policies Mean for Your Backyard",
-      "excerpt": "Recent shifts in Endangered Species Act enforcement, highlighted by the pupfish case study, signal a new era for local wildlife management and household conservation efforts.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-local-ecosystems-what-new-wildlife-policies-mean-for-your-bac-0a1f77.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0a1f77.jpg",
-      "published_at": "2026-12-11T09:21:44Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-5b2f1bcb",
-      "title": "The Staffy 'Off Switch': Why Belly Rubs Are Essential for High-Energy Breeds",
-      "excerpt": "Discover how a simple belly rub routine can help calm high-energy dogs like Staffordshire Bull Terriers while strengthening the bond between pet and parent.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-staffy-off-switch-why-belly-rubs-are-essential-for-high-energy-breed-dedcb1.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/dedcb1.jpg",
-      "published_at": "2026-12-11T09:12:36Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
     }
   ]
 }
