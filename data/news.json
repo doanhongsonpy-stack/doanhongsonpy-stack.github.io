@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-13T12:18:27Z",
-  "count": 105,
+  "generated_at": "2026-12-13T14:18:56Z",
+  "count": 108,
   "articles": [
+    {
+      "id": "rss-d4ba0ee1",
+      "title": "How to Become a Lifesaving Foster Parent for Los Angeles Pets",
+      "excerpt": "Discover how you can support the ASPCA’s mission in Los Angeles by opening your home to kittens in need through a simple, guided foster program.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/how-to-become-a-lifesaving-foster-parent-for-los-angeles-pets-69e62c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/69e62c.jpg",
+      "published_at": "2026-12-13T14:17:38Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-ec448e44",
+      "title": "BBC Leadership Defends Universal Funding Model Amid UK Government Review",
+      "excerpt": "The BBC Director General argues for a collective funding structure as the UK government prepares a white paper to potentially overhaul the annual license fee system.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/bbc-leadership-defends-universal-funding-model-amid-uk-government-review-4efec4.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4efec4.jpg",
+      "published_at": "2026-12-13T14:16:51Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-a036e87b",
+      "title": "Maintaining a Dust-Free Nursery: Why High-End Air Purification Matters",
+      "excerpt": "Learn how to integrate professional-grade air filtration into your nursery routine to manage pet dander and household dust for a healthier home environment.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/maintaining-a-dust-free-nursery-why-high-end-air-purification-matters-bda6b2.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/bda6b2.jpg",
+      "published_at": "2026-12-13T14:16:28Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
     {
       "id": "rss-164f56df",
       "title": "Protecting Local Habitats: The Endangered Species Act Under Pressure",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/eritrean-authorities-intensify-military-call-up-as-citizens-flee-to-moun-3d884e.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/3d884e.jpg",
       "published_at": "2026-12-11T16:19:27Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-48a18847",
-      "title": "Market Shifts and Your Home: Practical Steps for Financial Peace of Mind",
-      "excerpt": "As market volatility rises, focus on the stability of your household. We share practical tips to secure your home environment and manage your pet care budget.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/market-shifts-and-your-home-practical-steps-for-financial-peace-of-mind-e7f964.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e7f964.jpg",
-      "published_at": "2026-12-11T15:50:34Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-137c4f49",
-      "title": "When Your Dog Needs Extra Attention: Managing Jealousy During Baby Cuddle Time",
-      "excerpt": "Is your dog competing for your attention when the baby is around? Here is how to navigate the transition and keep your pup feeling like part of the pack.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/when-your-dog-needs-extra-attention-managing-jealousy-during-baby-cuddle-5abc4b.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/5abc4b.jpg",
-      "published_at": "2026-12-11T15:47:29Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-42c7b6ae",
-      "title": "Ghana President Declares End to Colonial Era, Urges African Resource Control",
-      "excerpt": "Ghanaian President John Mahama has called for African nations to assert sovereignty over their mineral wealth, signaling a shift away from colonial-era economic models.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/ghana-president-declares-end-to-colonial-era-urges-african-resource-cont-2f666a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2f666a.jpg",
-      "published_at": "2026-12-11T15:45:55Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }
