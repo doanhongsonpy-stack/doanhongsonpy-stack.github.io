@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-13T00:19:27Z",
-  "count": 87,
+  "generated_at": "2026-12-13T02:22:51Z",
+  "count": 89,
   "articles": [
+    {
+      "id": "rss-1a42e2d8",
+      "title": "Adapting Your Home for Shifting Winters: A Practical Guide for Pet Parents",
+      "excerpt": "As climate shifts impact mountain regions like Utah, homeowners must prepare for wetter, unpredictable winters. Here is how to keep your space clean and safe.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/adapting-your-home-for-shifting-winters-a-practical-guide-for-pet-parent-d98c4a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d98c4a.jpg",
+      "published_at": "2026-12-13T02:17:44Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-ae57f323",
+      "title": "Kind Keeper Animal Rescue Expands to Longs Amid Capacity Crisis",
+      "excerpt": "Kind Keeper Animal Rescue is opening a new facility in Longs, South Carolina, to address severe overcrowding at its North Myrtle Beach location.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/kind-keeper-animal-rescue-expands-to-longs-amid-capacity-crisis-083f68.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/083f68.jpg",
+      "published_at": "2026-12-13T02:16:50Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-f5f55044",
       "title": "British Museums Shift Strategy Toward Experiential Retail and Social Spaces",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-11T12:01:56Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-ceb163fe",
-      "title": "New U.S. Infrastructure Laws and Your Monthly Electricity Bill",
-      "excerpt": "Recent shifts in how the U.S. builds energy infrastructure could impact your utility costs. Learn what this means for your budget and how to optimize your home efficiency today.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/new-u-s-infrastructure-laws-and-your-monthly-electricity-bill-757b0c.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/757b0c.jpg",
-      "published_at": "2026-12-11T12:00:00Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-a4fbe0f8",
-      "title": "Choosing the Right Pottery Barn Bed Frame for Long-Term Durability",
-      "excerpt": "A deep dive into selecting high-quality bed frames that prioritize structural integrity, material care, and seamless integration into a busy, pet-friendly household.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/choosing-the-right-pottery-barn-bed-frame-for-long-term-durability-4a61ce.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/4a61ce.jpg",
-      "published_at": "2026-12-11T10:17:08Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }

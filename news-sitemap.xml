@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/adapting-your-home-for-shifting-winters-a-practical-guide-for-pet-parent-d98c4a.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T02:17:44Z</news:publication_date>
+      <news:title>Adapting Your Home for Shifting Winters: A Practical Guide for Pet Parents</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/kind-keeper-animal-rescue-expands-to-longs-amid-capacity-crisis-083f68.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T02:16:50Z</news:publication_date>
+      <news:title>Kind Keeper Animal Rescue Expands to Longs Amid Capacity Crisis</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/british-museums-shift-strategy-toward-experiential-retail-and-social-spa-c6cddd.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T14:17:19Z</news:publication_date>
       <news:title>Golden Retriever Pilot Finds Holiday Bliss in a New Christmas Blanket</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/smart-household-budgeting-protecting-your-home-during-economic-shifts-da96a9.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T14:16:43Z</news:publication_date>
-      <news:title>Smart Household Budgeting: Protecting Your Home During Economic Shifts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/indonesia-elects-new-vice-president-amidst-internal-security-investigati-7578ec.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:55:39Z</news:publication_date>
-      <news:title>Indonesia Elects New Vice President Amidst Internal Security Investigation</news:title>
     </news:news>
   </url>
 </urlset>
