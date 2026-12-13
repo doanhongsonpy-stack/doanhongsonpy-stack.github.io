@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-13T04:20:42Z",
-  "count": 92,
+  "generated_at": "2026-12-13T06:19:44Z",
+  "count": 95,
   "articles": [
+    {
+      "id": "rss-8637be3c",
+      "title": "Torani’s 2027 Flavor of the Year: A New Way to Sweeten Your Morning Brew",
+      "excerpt": "Torani has announced its 2027 flavor of the year. We break down how to integrate this new syrup into your coffee routine while keeping your kitchen organized.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/torani-s-2027-flavor-of-the-year-a-new-way-to-sweeten-your-morning-brew-1bff85.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1bff85.jpg",
+      "published_at": "2026-12-13T06:17:56Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-29056448",
+      "title": "Holiday Baking Alert: Keeping Your Pets Safe During Cinnamon Roll Season",
+      "excerpt": "As you prepare holiday cinnamon rolls, ensure your kitchen remains a safe zone for pets. Learn the hidden risks of common baking ingredients and how to protect your dog.",
+      "category": "pet",
+      "sub_category": "pet-alerts",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/holiday-baking-alert-keeping-your-pets-safe-during-cinnamon-roll-season-0c1f88.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/0c1f88.jpg",
+      "published_at": "2026-12-13T06:17:25Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-6e816a71",
+      "title": "US Ambassador Huckabee Claims Palestinians Drive West Bank Violence",
+      "excerpt": "US Ambassador to Israel Mike Huckabee has stated that Palestinians are responsible for more violence in the West Bank than Israeli settlers, sparking debate.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/us-ambassador-huckabee-claims-palestinians-drive-west-bank-violence-714d59.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/714d59.jpg",
+      "published_at": "2026-12-13T06:16:29Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-92a81d9b",
       "title": "The Art of Household Resilience: Finding Calm in Domestic Chaos",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-11T13:26:39Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-a613cf51",
-      "title": "Netanyahu Shifts to Opposition Role as Political Rebound Strategy Takes Shape",
-      "excerpt": "Following his removal from office, Benjamin Netanyahu leverages decades of political experience to organize a parliamentary opposition aimed at reclaiming Israeli leadership.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/netanyahu-shifts-to-opposition-role-as-political-rebound-strategy-takes-59f0e7.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/59f0e7.jpg",
-      "published_at": "2026-12-11T13:18:53Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-959640d6",
-      "title": "Kyiv Car Bomb Attack Triggers Emergency Response Amid Ongoing Air Raid Alerts",
-      "excerpt": "A car explosion in Kyiv prompted an immediate emergency response, forcing journalists and civilians to seek shelter as air raid sirens remained silent.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/kyiv-car-bomb-attack-triggers-emergency-response-amid-ongoing-air-raid-a-5be555.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/5be555.jpg",
-      "published_at": "2026-12-11T12:20:40Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-578348df",
-      "title": "Nurturing the Bond Between Rescue Kittens and Infants Safely",
-      "excerpt": "A heartwarming viral video captures a rescue kitten and baby bonding, highlighting the importance of supervised, gentle introductions for a harmonious household.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/nurturing-the-bond-between-rescue-kittens-and-infants-safely-c7e5e5.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/c7e5e5.jpg",
-      "published_at": "2026-12-11T12:19:19Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
     }
   ]
 }
