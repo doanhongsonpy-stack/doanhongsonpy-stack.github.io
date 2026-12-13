@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-13T20:22:03Z",
-  "count": 118,
+  "generated_at": "2026-12-13T22:22:31Z",
+  "count": 121,
   "articles": [
+    {
+      "id": "rss-f9d2d0f6",
+      "title": "Santa Paws Portraits: How to Keep Your Pet Safe During Holiday Photo Shoots",
+      "excerpt": "Local animal rescue events offer festive photos with Santa, but preparation is key. Here is how to ensure your pet stays calm, safe, and healthy during the visit.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/santa-paws-portraits-how-to-keep-your-pet-safe-during-holiday-photo-shoo-2d14dc.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2d14dc.jpg",
+      "published_at": "2026-12-13T22:20:57Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-76a361fc",
+      "title": "Philadelphia Homicide Rates Hit 60-Year Low Amid Shift to Forensic Technology",
+      "excerpt": "Philadelphia records its lowest homicide rate in six decades, as investigators increasingly rely on advanced digital tools to solve violent crimes.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/philadelphia-homicide-rates-hit-60-year-low-amid-shift-to-forensic-techn-5e80bc.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/5e80bc.jpg",
+      "published_at": "2026-12-13T22:20:24Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-5dd5bd94",
+      "title": "Reducing Your Household Carbon Footprint: A Practical Guide for Pet Parents",
+      "excerpt": "New data shows rising global carbon emissions. Here is how you can audit your home energy use and make small, meaningful shifts to lower your environmental impact.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/reducing-your-household-carbon-footprint-a-practical-guide-for-pet-paren-5e3b95.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/5e3b95.jpg",
+      "published_at": "2026-12-13T22:17:00Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-feca4769",
       "title": "The Royal Treatment: Creating a Secure Home Base for Your Indoor Cat",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-12T05:42:42Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-4d8b5d03",
-      "title": "Russia and Ukraine Agree to Holiday Ceasefires Mediated by President Trump",
-      "excerpt": "President Donald Trump has announced that Russia and Ukraine have reached an agreement for two separate holiday ceasefires, marking a shift in diplomatic efforts.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/russia-and-ukraine-agree-to-holiday-ceasefires-mediated-by-president-tru-2581ea.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2581ea.jpg",
-      "published_at": "2026-12-12T05:41:20Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-d69bb36d",
-      "title": "Myanmar Nationals Return via Sea Repatriation as Malaysia Continues Transfers",
-      "excerpt": "A second large-scale sea-based repatriation has brought 1,450 Myanmar nationals to Yangon amid ongoing cooperation between the two nations.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/myanmar-nationals-return-via-sea-repatriation-as-malaysia-continues-tran-d45347.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d45347.jpg",
-      "published_at": "2026-12-12T05:28:53Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-4e40e1f6",
-      "title": "Syrian Human Rights Activist Returns to Site of Former Imprisonment",
-      "excerpt": "Omar Alshogre, a prominent Syrian activist, has returned to his home country for the first time since fleeing to Europe to revisit the site of his detention.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/syrian-human-rights-activist-returns-to-site-of-former-imprisonment-820027.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/820027.jpg",
-      "published_at": "2026-12-12T05:28:50Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
