@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/the-royal-treatment-creating-a-secure-home-base-for-your-indoor-cat-252f88.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T20:19:32Z</news:publication_date>
+      <news:title>The Royal Treatment: Creating a Secure Home Base for Your Indoor Cat</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/shift-in-diplomatic-allegiances-impacts-trajectory-of-russia-ukraine-con-4ea152.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T20:18:36Z</news:publication_date>
+      <news:title>Shift in Diplomatic Allegiances Impacts Trajectory of Russia-Ukraine Conflict</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/wildlife-safety-at-home-lessons-from-california-s-new-wildlife-crossing-abddb8.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T20:17:05Z</news:publication_date>
+      <news:title>Wildlife Safety at Home: Lessons from California’s New Wildlife Crossing</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/sustainable-innovation-how-agricultural-waste-is-shaping-the-future-of-c-323f53.html</loc>
     <news:news>
       <news:publication>
@@ -31,6 +64,17 @@
       </news:publication>
       <news:publication_date>2026-12-13T18:16:56Z</news:publication_date>
       <news:title>The Rise of the Curbless Shower: Why High-End Hotels Are Inspiring Home Renovations</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/republicans-secure-final-congressional-seats-to-finalize-u-s-house-major-f0fde5.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T17:29:40Z</news:publication_date>
+      <news:title>Republicans Secure Final Congressional Seats to Finalize U.S. House Majority</news:title>
     </news:news>
   </url>
   <url>
@@ -504,50 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T12:50:42Z</news:publication_date>
       <news:title>European Budget Airlines Report Data Breach Affecting 500,000 Passengers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/protecting-your-household-stability-during-financial-service-outages-719b1f.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T09:27:37Z</news:publication_date>
-      <news:title>Protecting Your Household Stability During Financial Service Outages</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/fatal-explosion-at-serbian-explosives-plant-triggers-mass-evacuations-ne-9c5f13.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T09:18:01Z</news:publication_date>
-      <news:title>Fatal Explosion at Serbian Explosives Plant Triggers Mass Evacuations Near Belgrade</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/indian-comedy-scene-faces-increasing-scrutiny-amid-shifting-cultural-bou-7ba874.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T08:51:23Z</news:publication_date>
-      <news:title>Indian Comedy Scene Faces Increasing Scrutiny Amid Shifting Cultural Boundaries</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/fatal-explosion-at-serbian-explosives-factory-triggers-mass-casualties-13e592.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T08:50:06Z</news:publication_date>
-      <news:title>Fatal Explosion at Serbian Explosives Factory Triggers Mass Casualties</news:title>
     </news:news>
   </url>
 </urlset>
