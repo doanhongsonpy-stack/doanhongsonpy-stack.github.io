@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-13T02:22:51Z",
-  "count": 89,
+  "generated_at": "2026-12-13T04:20:42Z",
+  "count": 92,
   "articles": [
+    {
+      "id": "rss-92a81d9b",
+      "title": "The Art of Household Resilience: Finding Calm in Domestic Chaos",
+      "excerpt": "When home systems fail or beauty fades, poetry offers a practical framework for maintaining composure and finding creative solutions to everyday household emergencies.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/the-art-of-household-resilience-finding-calm-in-domestic-chaos-fff46d.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/fff46d.jpg",
+      "published_at": "2026-12-13T04:18:36Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-ebb7cd26",
+      "title": "Wildlife Smuggling Trends: Why U.S. Pet Owners Must Stay Vigilant",
+      "excerpt": "New investigations into international wildlife syndicates reveal how digital trade impacts local pet safety and what households can do to avoid illegal markets.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/wildlife-smuggling-trends-why-u-s-pet-owners-must-stay-vigilant-a8e40c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a8e40c.jpg",
+      "published_at": "2026-12-13T04:18:02Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-8c1d8de4",
+      "title": "Vice President Vance Warns Business Leaders of Rising Socialist Sentiment",
+      "excerpt": "U.S. Vice President Vance cautioned that a failure to distribute economic prosperity among the workforce could accelerate the domestic rise of socialist ideologies.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/vice-president-vance-warns-business-leaders-of-rising-socialist-sentimen-e3447d.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e3447d.jpg",
+      "published_at": "2026-12-13T04:16:53Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-1a42e2d8",
       "title": "Adapting Your Home for Shifting Winters: A Practical Guide for Pet Parents",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-11T12:19:19Z",
       "is_evergreen": false,
       "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-7ff464e9",
-      "title": "Amazon Super Saturday Sales: Last-Minute Kitchen and Home Upgrades",
-      "excerpt": "Amazon's final holiday shipping window is closing. Learn how to leverage Super Saturday and Sunday deals to organize your pantry and refresh your kitchen tools.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/amazon-super-saturday-sales-last-minute-kitchen-and-home-upgrades-5812a3.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/5812a3.jpg",
-      "published_at": "2026-12-11T12:18:36Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-c805c8f0",
-      "title": "Why Kittens Overestimate Their Jumps and How to Support Their Growth",
-      "excerpt": "Watching a kitten miscalculate a leap is adorable, but it also reveals a critical stage of feline development. Learn how to safely guide your cat through their clumsy phase.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-kittens-overestimate-their-jumps-and-how-to-support-their-growth-1ae578.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1ae578.jpg",
-      "published_at": "2026-12-11T12:17:43Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-20d13795",
-      "title": "Managing a High-Cost Household: Smart Maintenance for California Homeowners",
-      "excerpt": "With California regions topping the list of the most expensive U.S. places to live, protecting your home investment through efficient, pet-safe maintenance is more vital than ever.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/managing-a-high-cost-household-smart-maintenance-for-california-homeowne-b84d51.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/b84d51.jpg",
-      "published_at": "2026-12-11T12:01:56Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
     }
   ]
 }
