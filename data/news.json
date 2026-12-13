@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-13T14:18:56Z",
-  "count": 108,
+  "generated_at": "2026-12-13T16:19:41Z",
+  "count": 111,
   "articles": [
+    {
+      "id": "rss-c8900916",
+      "title": "Protecting Backyard Wildlife: Navigating Tech Shifts and Habitat Safety",
+      "excerpt": "As digital landscapes shift, the physical safety of local wildlife remains a priority for U.S. homeowners and pet parents protecting their outdoor spaces.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-backyard-wildlife-navigating-tech-shifts-and-habitat-safety-0ebdaf.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/0ebdaf.jpg",
+      "published_at": "2026-12-13T16:17:34Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-bbeb09ae",
+      "title": "Iraqi Foreign Minister Outlines Shift Toward Sovereign Decision-Making",
+      "excerpt": "Foreign Minister Fuad Hussein emphasizes Iraq's strategic autonomy and the necessity of balancing relations between Washington and Tehran to ensure regional stability.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/iraqi-foreign-minister-outlines-shift-toward-sovereign-decision-making-439488.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/439488.jpg",
+      "published_at": "2026-12-13T16:17:09Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-af39fbb6",
+      "title": "Baking Jennifer Garner’s Cloud Cookies Without the Kitchen Chaos",
+      "excerpt": "Learn how to master these airy, chocolate-filled treats while keeping your kitchen counters pristine and your pet-friendly home free of sticky flour dust.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/baking-jennifer-garner-s-cloud-cookies-without-the-kitchen-chaos-248fe9.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/248fe9.jpg",
+      "published_at": "2026-12-13T16:16:33Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
     {
       "id": "rss-d4ba0ee1",
       "title": "How to Become a Lifesaving Foster Parent for Los Angeles Pets",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-11T23:23:14Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-3e60ba4a",
-      "title": "How to Transform a Generic Condo Bathroom with High-Impact Paint",
-      "excerpt": "A dated 2014 bathroom needs more than just a deep clean. Discover how a coat of bold teal paint can turn a builder-grade space into a serene, stylish retreat.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/how-to-transform-a-generic-condo-bathroom-with-high-impact-paint-f6fad5.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/f6fad5.jpg",
-      "published_at": "2026-12-11T23:00:00Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-eac99368",
-      "title": "Escaped Tiger Evades Capture: Safety Lessons for Rural Pet Owners",
-      "excerpt": "A high-stakes search for an escaped tiger in India highlights the critical importance of secure enclosures and emergency wildlife protocols for domestic pet safety.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/escaped-tiger-evades-capture-safety-lessons-for-rural-pet-owners-29e073.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/29e073.jpg",
-      "published_at": "2026-12-11T20:50:48Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-801e61d3",
-      "title": "Eritrean Authorities Intensify Military Call-Up as Citizens Flee to Mountains",
-      "excerpt": "Eritrea has expanded its mandatory military recruitment to include school dropouts and elderly citizens, prompting many to flee into remote mountainous regions to avoid service.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/eritrean-authorities-intensify-military-call-up-as-citizens-flee-to-moun-3d884e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/3d884e.jpg",
-      "published_at": "2026-12-11T16:19:27Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }

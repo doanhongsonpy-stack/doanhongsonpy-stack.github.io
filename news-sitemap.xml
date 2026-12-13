@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/protecting-backyard-wildlife-navigating-tech-shifts-and-habitat-safety-0ebdaf.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T16:17:34Z</news:publication_date>
+      <news:title>Protecting Backyard Wildlife: Navigating Tech Shifts and Habitat Safety</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/iraqi-foreign-minister-outlines-shift-toward-sovereign-decision-making-439488.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T16:17:09Z</news:publication_date>
+      <news:title>Iraqi Foreign Minister Outlines Shift Toward Sovereign Decision-Making</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/baking-jennifer-garner-s-cloud-cookies-without-the-kitchen-chaos-248fe9.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T16:16:33Z</news:publication_date>
+      <news:title>Baking Jennifer Garner’s Cloud Cookies Without the Kitchen Chaos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/how-to-become-a-lifesaving-foster-parent-for-los-angeles-pets-69e62c.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T05:42:42Z</news:publication_date>
       <news:title>What Benin’s Nature Success Teaches U.S. Pet Owners About Safety</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/russia-and-ukraine-agree-to-holiday-ceasefires-mediated-by-president-tru-2581ea.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T05:41:20Z</news:publication_date>
-      <news:title>Russia and Ukraine Agree to Holiday Ceasefires Mediated by President Trump</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/myanmar-nationals-return-via-sea-repatriation-as-malaysia-continues-tran-d45347.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T05:28:53Z</news:publication_date>
-      <news:title>Myanmar Nationals Return via Sea Repatriation as Malaysia Continues Transfers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/syrian-human-rights-activist-returns-to-site-of-former-imprisonment-820027.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T05:28:50Z</news:publication_date>
-      <news:title>Syrian Human Rights Activist Returns to Site of Former Imprisonment</news:title>
     </news:news>
   </url>
 </urlset>
