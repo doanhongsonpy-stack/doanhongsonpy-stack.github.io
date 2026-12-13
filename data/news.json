@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-13T16:19:41Z",
-  "count": 111,
+  "generated_at": "2026-12-13T18:21:50Z",
+  "count": 114,
   "articles": [
+    {
+      "id": "rss-70e3714c",
+      "title": "Sustainable Innovation: How Agricultural Waste is Shaping the Future of Cat Litter",
+      "excerpt": "Discover how new breakthroughs in clumping technology and farm-sourced materials are creating a cleaner, more sustainable litter box experience for indoor cats.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/sustainable-innovation-how-agricultural-waste-is-shaping-the-future-of-c-323f53.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/323f53.jpg",
+      "published_at": "2026-12-13T18:19:00Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-4ed7244c",
+      "title": "Somalia Relaunches National Airline After Three-Decade Aviation Hiatus",
+      "excerpt": "Somalia has officially resumed national airline operations after a 35-year absence, aiming to revitalize its economy and reconnect with its global diaspora.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/somalia-relaunches-national-airline-after-three-decade-aviation-hiatus-7a4819.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/7a4819.jpg",
+      "published_at": "2026-12-13T18:18:28Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-b301b1a3",
+      "title": "The Rise of the Curbless Shower: Why High-End Hotels Are Inspiring Home Renovations",
+      "excerpt": "Discover how the barrier-free shower trend combines sophisticated hotel aesthetics with long-term household utility and easier maintenance for busy homeowners.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-rise-of-the-curbless-shower-why-high-end-hotels-are-inspiring-home-r-ce153a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ce153a.jpg",
+      "published_at": "2026-12-13T18:16:56Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-c8900916",
       "title": "Protecting Backyard Wildlife: Navigating Tech Shifts and Habitat Safety",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-12T02:41:09Z",
       "is_evergreen": false,
       "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-bf8c7a58",
-      "title": "Ryanair Confirms Data Breach Impacting 500,000 Customers Across Network",
-      "excerpt": "Irish carrier Ryanair confirms a significant cyberattack affecting half a million customers, though officials state no financial payment data was compromised.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/ryanair-confirms-data-breach-impacting-500-000-customers-across-network-38fb46.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/38fb46.jpg",
-      "published_at": "2026-12-12T02:05:27Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-cb757d34",
-      "title": "Security Researchers Uncover Global Passport Data Exposure Affecting Millions",
-      "excerpt": "A security investigation has identified critical vulnerabilities across six nations, exposing millions of sensitive passport records, including high-profile figures.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/security-researchers-uncover-global-passport-data-exposure-affecting-mil-05338b.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/05338b.jpg",
-      "published_at": "2026-12-12T01:41:48Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-6bd0865c",
-      "title": "Hawai‘i Wildlife Art Contest: A Chance to Support Local Conservation Efforts",
-      "excerpt": "The Hawai‘i Department of Land and Natural Resources has opened its annual wildlife stamp art contest, inviting artists to help support native species protection.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/hawai-i-wildlife-art-contest-a-chance-to-support-local-conservation-effo-5f0d6f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/5f0d6f.jpg",
-      "published_at": "2026-12-11T23:23:14Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
