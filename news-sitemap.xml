@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/protecting-local-habitats-the-endangered-species-act-under-pressure-625367.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T12:17:33Z</news:publication_date>
+      <news:title>Protecting Local Habitats: The Endangered Species Act Under Pressure</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/federal-judge-halts-trump-administration-renovation-of-historic-d-c-golf-4f7af2.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T12:16:49Z</news:publication_date>
+      <news:title>Federal Judge Halts Trump Administration Renovation of Historic D.C. Golf Course</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/the-science-of-memory-foam-how-to-choose-and-maintain-a-high-performance-26747e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T12:16:28Z</news:publication_date>
+      <news:title>The Science of Memory Foam: How to Choose and Maintain a High-Performance Mattress</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/finding-your-perfect-match-at-the-aspca-recovery-center-in-pawling-3d0356.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T02:44:20Z</news:publication_date>
       <news:title>Is the Bilt Rewards Credit Card a Smart Addition to Your Household Budget?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/are-dogs-carnivores-or-omnivores-the-nutritional-reality-for-your-pet-0628b1.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T02:41:09Z</news:publication_date>
-      <news:title>Are Dogs Carnivores or Omnivores? The Nutritional Reality for Your Pet</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/ryanair-confirms-data-breach-impacting-500-000-customers-across-network-38fb46.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T02:05:27Z</news:publication_date>
-      <news:title>Ryanair Confirms Data Breach Impacting 500,000 Customers Across Network</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/security-researchers-uncover-global-passport-data-exposure-affecting-mil-05338b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T01:41:48Z</news:publication_date>
-      <news:title>Security Researchers Uncover Global Passport Data Exposure Affecting Millions</news:title>
     </news:news>
   </url>
 </urlset>
