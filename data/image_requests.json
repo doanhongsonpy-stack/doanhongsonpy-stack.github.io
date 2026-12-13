@@ -1,5 +1,22 @@
 [
   {
+    "article_id": "rss-c806b392",
+    "slug": "streamlined-kitchen-maintenance-why-a-personal-blender-simplifies-your-h",
+    "hash6": "040633",
+    "title": "Streamlined Kitchen Maintenance: Why a Personal Blender Simplifies Your Home Routine",
+    "category": "home",
+    "suggested_queries": [
+      "minimalist kitchen counter blender",
+      "Streamlined Kitchen Maintenance: Why a Personal Blender Simplifies Your Home Routine"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-13T10:16:25Z",
+    "updated_at": "2026-12-13T10:17:39Z",
+    "image_local": "/assets/images/040633.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@adam24lsk?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">sangsang pic</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
     "article_id": "rss-5c0cd04a",
     "slug": "from-poachers-to-protectors-lessons-in-global-turtle-conservation",
     "hash6": "48c083",
@@ -9,10 +26,12 @@
       "river turtle nesting on sandbank",
       "From Poachers to Protectors: Lessons in Global Turtle Conservation"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-13T08:17:45Z",
-    "updated_at": "2026-12-13T08:17:45Z"
+    "updated_at": "2026-12-13T10:17:57Z",
+    "image_local": "/assets/images/48c083.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@txprphan85?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Bryan Dickerson</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-2cbe3e1e",

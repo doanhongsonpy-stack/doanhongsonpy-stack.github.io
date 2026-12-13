@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-13T08:18:28Z",
-  "count": 97,
+  "generated_at": "2026-12-13T10:18:12Z",
+  "count": 102,
   "articles": [
+    {
+      "id": "rss-d5385c84",
+      "title": "Finding Your Perfect Match at the ASPCA Recovery Center in Pawling",
+      "excerpt": "Discover how to adopt a resilient canine companion from the ASPCA’s Pawling facility and prepare your home for a successful transition.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/finding-your-perfect-match-at-the-aspca-recovery-center-in-pawling-3d0356.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/3d0356.jpg",
+      "published_at": "2026-12-13T10:17:16Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-2e24adc6",
+      "title": "Indian Nun Launches Independent Path Following High-Profile Clerical Legal Battle",
+      "excerpt": "After a court acquitted a bishop of rape charges, the accusing nun has established a self-sustaining clothing brand to navigate her expulsion from her religious order.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/indian-nun-launches-independent-path-following-high-profile-clerical-leg-8996a4.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/8996a4.jpg",
+      "published_at": "2026-12-13T10:16:59Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-0fad1da8",
+      "title": "Hosting the Holidays: How to Prep Your Kitchen for a Mail-Order Christmas Ham",
+      "excerpt": "Streamline your holiday dinner by ordering a chef-recommended ham online. Learn how to manage fridge space and keep your pet-friendly home clean during the festive rush.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/hosting-the-holidays-how-to-prep-your-kitchen-for-a-mail-order-christmas-57d848.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/57d848.jpg",
+      "published_at": "2026-12-13T10:16:40Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
     {
       "id": "rss-32ef5c4a",
       "title": "Adopting Maple: Essential Health Checklists for New Rescue Pet Parents",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/three-senior-ukrainian-military-officers-killed-in-kyiv-car-bombing-ab7a29.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/ab7a29.jpg",
       "published_at": "2026-12-11T14:22:47Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-d631fd61",
-      "title": "Golden Retriever Pilot Finds Holiday Bliss in a New Christmas Blanket",
-      "excerpt": "When a Golden Retriever named Pilot received a festive new blanket, he claimed the couch as his ultimate holiday nesting spot, proving comfort is king this season.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/golden-retriever-pilot-finds-holiday-bliss-in-a-new-christmas-blanket-ee0c85.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ee0c85.jpg",
-      "published_at": "2026-12-11T14:17:19Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-93295e4c",
-      "title": "Smart Household Budgeting: Protecting Your Home During Economic Shifts",
-      "excerpt": "Learn how to recession-proof your household maintenance and pet care routines using historical financial lessons to keep your living space stable and cozy.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-household-budgeting-protecting-your-home-during-economic-shifts-da96a9.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/da96a9.jpg",
-      "published_at": "2026-12-11T14:16:43Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-c1f70204",
-      "title": "Indonesia Elects New Vice President Amidst Internal Security Investigation",
-      "excerpt": "Indonesia has confirmed a new vice president as authorities investigate allegations of espionage involving senior allies of the outgoing administration.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/indonesia-elects-new-vice-president-amidst-internal-security-investigati-7578ec.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/7578ec.jpg",
-      "published_at": "2026-12-11T13:55:39Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }
