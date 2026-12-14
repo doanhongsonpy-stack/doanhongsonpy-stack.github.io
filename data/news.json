@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-14T14:29:14Z",
-  "count": 145,
+  "generated_at": "2026-12-14T16:33:53Z",
+  "count": 147,
   "articles": [
+    {
+      "id": "rss-d0c3ef56",
+      "title": "Ask Dr. Paola: Engaging and Enriching Play for Blind Cats",
+      "excerpt": "Living with a visually impaired cat doesn't mean playtime has to end. Dr. Paola Cuevas shares how to stimulate your cat's other senses for a happy life.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/ask-dr-paola-engaging-and-enriching-play-for-blind-cats-1f67fd.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1f67fd.jpg",
+      "published_at": "2026-12-14T16:30:12Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-dce7fa23",
+      "title": "British Lawmakers Urge Home Secretary to Reassess Prince Harry’s Security Status",
+      "excerpt": "A group of British MPs has formally requested that Home Secretary Shabana Mahmood review the previous decision to deny Prince Harry state-funded police protection.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/british-lawmakers-urge-home-secretary-to-reassess-prince-harry-s-securit-ccb165.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ccb165.jpg",
+      "published_at": "2026-12-14T16:29:26Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-2a82a9a5",
       "title": "Your December 2026 Homekeeping Guide: Stress-Free Holiday Prep",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-13T00:17:24Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-0450c7d4",
-      "title": "Supporting Local Animal Rescues: How to Safely Vet Community Events",
-      "excerpt": "Attending local rescue fundraisers is a great way to help animals in need. Here is how to ensure these community events remain safe and productive for your pets.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/supporting-local-animal-rescues-how-to-safely-vet-community-events-b856ca.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/b856ca.jpg",
-      "published_at": "2026-12-13T00:17:01Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-6eb39adb",
-      "title": "Milwaukee Muslim Leaders Condemn Rhetoric Following Local Shooting Incident",
-      "excerpt": "Community leaders in Milwaukee link a recent shooting to rising anti-Muslim sentiment, calling on elected officials to address safety concerns for religious groups.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/milwaukee-muslim-leaders-condemn-rhetoric-following-local-shooting-incid-90e126.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/90e126.jpg",
-      "published_at": "2026-12-12T22:19:28Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }

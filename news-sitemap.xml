@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/ask-dr-paola-engaging-and-enriching-play-for-blind-cats-1f67fd.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T16:30:12Z</news:publication_date>
+      <news:title>Ask Dr. Paola: Engaging and Enriching Play for Blind Cats</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/british-lawmakers-urge-home-secretary-to-reassess-prince-harry-s-securit-ccb165.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T16:29:26Z</news:publication_date>
+      <news:title>British Lawmakers Urge Home Secretary to Reassess Prince Harry’s Security Status</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/your-december-2026-homekeeping-guide-stress-free-holiday-prep-e3f819.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T08:17:23Z</news:publication_date>
       <news:title>Buckingham Palace Alerts Foreign Officials Over Prince Andrew Business Ties</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/torani-s-2027-flavor-of-the-year-a-new-way-to-sweeten-your-morning-brew-1bff85.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T06:17:56Z</news:publication_date>
-      <news:title>Torani’s 2027 Flavor of the Year: A New Way to Sweeten Your Morning Brew</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/holiday-baking-alert-keeping-your-pets-safe-during-cinnamon-roll-season-0c1f88.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T06:17:25Z</news:publication_date>
-      <news:title>Holiday Baking Alert: Keeping Your Pets Safe During Cinnamon Roll Season</news:title>
     </news:news>
   </url>
 </urlset>
