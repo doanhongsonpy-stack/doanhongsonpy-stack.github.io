@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-14T06:21:14Z",
-  "count": 131,
+  "generated_at": "2026-12-14T08:18:03Z",
+  "count": 135,
   "articles": [
+    {
+      "id": "rss-8a8a546c",
+      "title": "Why the Chaos Method is the Secret to a Truly Clean Pet-Friendly Home",
+      "excerpt": "Ditch the rigid schedules and embrace the Chaos Method for a realistic, pet-safe way to maintain a tidy household without the usual weekend-long deep clean.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-the-chaos-method-is-the-secret-to-a-truly-clean-pet-friendly-home-eaead1.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/eaead1.jpg",
+      "published_at": "2026-12-14T08:17:15Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-2e58f15c",
+      "title": "Why Some Indoor Cats Crave Winter Play and How to Keep Them Safe",
+      "excerpt": "While most felines prefer a warm radiator, some adventurous cats find comfort in the snow. Learn how to manage cold-weather enrichment without risking your pet's health.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-some-indoor-cats-crave-winter-play-and-how-to-keep-them-safe-2371a0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2371a0.jpg",
+      "published_at": "2026-12-14T08:16:55Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-5fa89df1",
+      "title": "Japanese National Released from Chinese Prison Following Espionage Sentence",
+      "excerpt": "A Japanese citizen convicted of spying in China has returned home after completing a multi-year prison sentence, highlighting ongoing diplomatic tensions between the two nations.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/japanese-national-released-from-chinese-prison-following-espionage-sente-98c68f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/98c68f.jpg",
+      "published_at": "2026-12-14T08:16:37Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-22fd4d7c",
       "title": "Cycling Into Wellness: How to Commute Sustainably with Your Household",
@@ -29,6 +68,19 @@
       "published_at": "2026-12-14T06:17:08Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-36e69321",
+      "title": "Iran’s IRGC Claims Drone Strike Targeting Kuwaiti Airbase Used by U.S. Forces",
+      "excerpt": "The Iranian Revolutionary Guard Corps has claimed responsibility for a drone strike on Kuwait's Ali Al Salem airbase, citing its role in supporting U.S. drone operations.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/iran-s-irgc-claims-drone-strike-targeting-kuwaiti-airbase-used-by-u-s-fo-07f3d0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/07f3d0.jpg",
+      "published_at": "2026-12-14T05:35:32Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
     },
     {
       "id": "rss-238bd875",
@@ -729,58 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/canada-signals-shift-toward-india-trade-deal-amid-global-market-volatili-08806e.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/08806e.jpg",
       "published_at": "2026-12-12T14:18:03Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-f84c0558",
-      "title": "Catalan Leader Carles Puigdemont Returns to Spain Following Years of Exile",
-      "excerpt": "Former Catalan President Carles Puigdemont has returned to Spain after seven years in Belgium, defying an active arrest warrant to address supporters in Barcelona.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/catalan-leader-carles-puigdemont-returns-to-spain-following-years-of-exi-5a78c6.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/5a78c6.jpg",
-      "published_at": "2026-12-12T14:05:15Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-aa8d3174",
-      "title": "The Hotel-Inspired Trick to Create Zones in Your Small Home",
-      "excerpt": "Borrowing a design strategy from The Warbler Hotel, you can use simple room-dividing techniques to maximize your studio or small apartment layout.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-hotel-inspired-trick-to-create-zones-in-your-small-home-806550.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/806550.jpg",
-      "published_at": "2026-12-12T13:45:41Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-6bd6faab",
-      "title": "Washington Animal Rescue Highlights Need for Vigilant Pet Welfare Reporting",
-      "excerpt": "A massive rescue operation in Washington state involving 194 animals serves as a stark reminder of the importance of recognizing signs of animal neglect.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/washington-animal-rescue-highlights-need-for-vigilant-pet-welfare-report-42980c.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/42980c.jpg",
-      "published_at": "2026-12-12T13:44:31Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-9013dc73",
-      "title": "Belgian Prime Minister Set to Resubmit Resignation to King Philippe",
-      "excerpt": "Prime Minister Alexander De Croo is expected to tender his resignation to King Philippe following a collapse in critical government austerity and budget talks.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/belgian-prime-minister-set-to-resubmit-resignation-to-king-philippe-638c5d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/638c5d.jpg",
-      "published_at": "2026-12-12T13:42:36Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }

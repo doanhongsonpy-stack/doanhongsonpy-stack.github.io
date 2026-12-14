@@ -9,10 +9,12 @@
       "Middle East desert military airbase landscape",
       "Iran’s IRGC Claims Drone Strike Targeting Kuwaiti Airbase Used by U.S. Forces"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-14T06:19:41Z",
-    "updated_at": "2026-12-14T06:19:41Z"
+    "updated_at": "2026-12-14T08:17:34Z",
+    "image_local": "/assets/images/07f3d0.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@atifaabd?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">atefeh abdollahi</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-1ac57dc3",
