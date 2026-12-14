@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-13T22:22:31Z",
-  "count": 121,
+  "generated_at": "2026-12-14T00:20:30Z",
+  "count": 123,
   "articles": [
+    {
+      "id": "rss-83e37670",
+      "title": "AI Market Valuations Stabilize as 2027 Approaches Amid Persistent Bubble Concerns",
+      "excerpt": "Global markets show signs of cooling as artificial intelligence stocks retreat from 2026 peaks, though analysts warn that historical valuation premiums remain high.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/ai-market-valuations-stabilize-as-2027-approaches-amid-persistent-bubble-e59ec6.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e59ec6.jpg",
+      "published_at": "2026-12-14T00:17:09Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-9419dc77",
+      "title": "Protecting Your Household Privacy as California Increases Data Fines",
+      "excerpt": "Learn how California’s 7% increase in privacy violation fines impacts your household data security and discover practical steps to keep your family’s digital life clean.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-your-household-privacy-as-california-increases-data-fines-399c1d.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/399c1d.jpg",
+      "published_at": "2026-12-14T00:16:24Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
     {
       "id": "rss-f9d2d0f6",
       "title": "Santa Paws Portraits: How to Keep Your Pet Safe During Holiday Photo Shoots",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-12T08:38:21Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-c1ea5c0f",
-      "title": "Massive Explosion at Serbian Defense Facility Leaves Hundreds Injured",
-      "excerpt": "A major blast at a military installation in Serbia has resulted in 700 injuries and fears of fatalities, prompting an urgent emergency response in the small town.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/massive-explosion-at-serbian-defense-facility-leaves-hundreds-injured-6bf8d4.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/6bf8d4.jpg",
-      "published_at": "2026-12-12T08:35:15Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-c156e88e",
-      "title": "What Benin’s Nature Success Teaches U.S. Pet Owners About Safety",
-      "excerpt": "Benin’s top-tier ranking in the Nature Relationship Index offers a blueprint for U.S. households to improve local biodiversity and pet safety at home.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/what-benin-s-nature-success-teaches-u-s-pet-owners-about-safety-0d4c5d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0d4c5d.jpg",
-      "published_at": "2026-12-12T05:42:42Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }

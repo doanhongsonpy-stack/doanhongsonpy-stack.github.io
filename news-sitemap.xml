@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/ai-market-valuations-stabilize-as-2027-approaches-amid-persistent-bubble-e59ec6.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T00:17:09Z</news:publication_date>
+      <news:title>AI Market Valuations Stabilize as 2027 Approaches Amid Persistent Bubble Concerns</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/protecting-your-household-privacy-as-california-increases-data-fines-399c1d.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T00:16:24Z</news:publication_date>
+      <news:title>Protecting Your Household Privacy as California Increases Data Fines</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/santa-paws-portraits-how-to-keep-your-pet-safe-during-holiday-photo-shoo-2d14dc.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T13:45:41Z</news:publication_date>
       <news:title>The Hotel-Inspired Trick to Create Zones in Your Small Home</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/washington-animal-rescue-highlights-need-for-vigilant-pet-welfare-report-42980c.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T13:44:31Z</news:publication_date>
-      <news:title>Washington Animal Rescue Highlights Need for Vigilant Pet Welfare Reporting</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/belgian-prime-minister-set-to-resubmit-resignation-to-king-philippe-638c5d.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T13:42:36Z</news:publication_date>
-      <news:title>Belgian Prime Minister Set to Resubmit Resignation to King Philippe</news:title>
     </news:news>
   </url>
 </urlset>
