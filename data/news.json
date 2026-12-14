@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-14T04:22:23Z",
-  "count": 129,
+  "generated_at": "2026-12-14T06:21:14Z",
+  "count": 131,
   "articles": [
+    {
+      "id": "rss-22fd4d7c",
+      "title": "Cycling Into Wellness: How to Commute Sustainably with Your Household",
+      "excerpt": "Embrace a lower-carbon lifestyle by integrating cycling into your daily routine, improving local air quality and household health for both humans and pets.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/cycling-into-wellness-how-to-commute-sustainably-with-your-household-272fd5.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/272fd5.jpg",
+      "published_at": "2026-12-14T06:17:39Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-6c2b5fae",
+      "title": "Is Your RV's Plywood Harming Wildlife? What Pet Owners Need to Know",
+      "excerpt": "A new investigation links U.S. RV manufacturing to deforestation in Borneo. Learn how to identify sustainable materials for your next pet-friendly road trip.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/is-your-rv-s-plywood-harming-wildlife-what-pet-owners-need-to-know-4f306b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4f306b.jpg",
+      "published_at": "2026-12-14T06:17:08Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-238bd875",
       "title": "Bank of Japan Tankan Survey Reveals Growing Optimism Among Domestic Businesses",
@@ -755,32 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/belgian-prime-minister-set-to-resubmit-resignation-to-king-philippe-638c5d.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/638c5d.jpg",
       "published_at": "2026-12-12T13:42:36Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-848dc1d3",
-      "title": "Palestinian Triathlete Abdelrahman Tantish Targets 2028 Olympic Qualification",
-      "excerpt": "Gaza-born triathlete Abdelrahman Tantish shifts focus toward the 2028 Olympic Games, prioritizing athletic achievement over public recognition despite regional challenges.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/palestinian-triathlete-abdelrahman-tantish-targets-2028-olympic-qualific-06994a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/06994a.jpg",
-      "published_at": "2026-12-12T13:25:42Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-f101628f",
-      "title": "Tunisian Protesters Stage Multi-Regional Rallies Demanding Economic Reform",
-      "excerpt": "Demonstrators across four Tunisian regions have mobilized to demand increased employment opportunities and an end to the perceived targeting of political critics.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/tunisian-protesters-stage-multi-regional-rallies-demanding-economic-refo-0f7ded.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0f7ded.jpg",
-      "published_at": "2026-12-12T13:03:08Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }

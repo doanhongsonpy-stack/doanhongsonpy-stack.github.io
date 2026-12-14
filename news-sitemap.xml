@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/cycling-into-wellness-how-to-commute-sustainably-with-your-household-272fd5.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T06:17:39Z</news:publication_date>
+      <news:title>Cycling Into Wellness: How to Commute Sustainably with Your Household</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/is-your-rv-s-plywood-harming-wildlife-what-pet-owners-need-to-know-4f306b.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T06:17:08Z</news:publication_date>
+      <news:title>Is Your RV's Plywood Harming Wildlife? What Pet Owners Need to Know</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/bank-of-japan-tankan-survey-reveals-growing-optimism-among-domestic-busi-c50096.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T17:22:58Z</news:publication_date>
       <news:title>The Thrift-mas Guide: Sustainable Gifting for the Smart Kitchen and Home</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/urgent-recall-oc-raw-dog-treats-pulled-over-salmonella-concerns-8c897b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:22:03Z</news:publication_date>
-      <news:title>Urgent Recall: OC Raw Dog Treats Pulled Over Salmonella Concerns</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/the-art-of-the-braise-mastering-chuck-roast-for-cozy-weeknight-dinners-84b514.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:21:08Z</news:publication_date>
-      <news:title>The Art of the Braise: Mastering Chuck Roast for Cozy Weeknight Dinners</news:title>
     </news:news>
   </url>
 </urlset>
