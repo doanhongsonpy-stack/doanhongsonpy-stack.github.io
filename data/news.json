@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-14T00:20:30Z",
-  "count": 123,
+  "generated_at": "2026-12-14T02:21:45Z",
+  "count": 126,
   "articles": [
+    {
+      "id": "rss-f25cdef5",
+      "title": "Public Hearings Commence for National Inquiry Into Grooming Gangs",
+      "excerpt": "A national inquiry into grooming gangs begins a week of public hearings, though skepticism remains among victims who have declined to participate.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/public-hearings-commence-for-national-inquiry-into-grooming-gangs-ac991f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ac991f.jpg",
+      "published_at": "2026-12-14T02:20:01Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-1a6d3ca1",
+      "title": "Low-Impact Living: Lessons from the Nallagandla Community Cyclothon",
+      "excerpt": "Discover how community-driven cycling events inspire sustainable home habits and smarter, eco-friendly kitchen systems for a healthier household.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/low-impact-living-lessons-from-the-nallagandla-community-cyclothon-71383d.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/71383d.jpg",
+      "published_at": "2026-12-14T02:17:22Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-22f169fe",
+      "title": "Arizona Butterfly Faces Federal Protection: How Local Households Can Help",
+      "excerpt": "The U.S. Fish and Wildlife Service proposes threatened status for a rare Arizona butterfly, prompting new conservation steps for Southwestern pet owners and gardeners.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/arizona-butterfly-faces-federal-protection-how-local-households-can-help-e8c833.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e8c833.jpg",
+      "published_at": "2026-12-14T02:16:46Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-83e37670",
       "title": "AI Market Valuations Stabilize as 2027 Approaches Amid Persistent Bubble Concerns",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/fatal-explosion-at-serbian-explosives-plant-triggers-mass-evacuations-ne-9c5f13.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/9c5f13.jpg",
       "published_at": "2026-12-12T09:18:01Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-d474846e",
-      "title": "Indian Comedy Scene Faces Increasing Scrutiny Amid Shifting Cultural Boundaries",
-      "excerpt": "India's rapidly expanding stand-up comedy industry navigates a complex landscape of commercial success and heightening legal and social pressures over sensitive content.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/indian-comedy-scene-faces-increasing-scrutiny-amid-shifting-cultural-bou-7ba874.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/7ba874.jpg",
-      "published_at": "2026-12-12T08:51:23Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-896a1784",
-      "title": "Fatal Explosion at Serbian Explosives Factory Triggers Mass Casualties",
-      "excerpt": "A massive blast at a Serbian munitions facility has resulted in multiple fatalities and hundreds of injuries, prompting a large-scale emergency response in the region.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/fatal-explosion-at-serbian-explosives-factory-triggers-mass-casualties-13e592.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/13e592.jpg",
-      "published_at": "2026-12-12T08:50:06Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-e0b73964",
-      "title": "Explosions Rock Prva Iskra Industrial Complex Near Belgrade, Serbia",
-      "excerpt": "A series of powerful blasts at a major explosives manufacturing facility near the Serbian capital has triggered an emergency response and industrial safety concerns.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/explosions-rock-prva-iskra-industrial-complex-near-belgrade-serbia-0aade8.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0aade8.jpg",
-      "published_at": "2026-12-12T08:38:21Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }

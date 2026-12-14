@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/public-hearings-commence-for-national-inquiry-into-grooming-gangs-ac991f.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T02:20:01Z</news:publication_date>
+      <news:title>Public Hearings Commence for National Inquiry Into Grooming Gangs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/low-impact-living-lessons-from-the-nallagandla-community-cyclothon-71383d.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T02:17:22Z</news:publication_date>
+      <news:title>Low-Impact Living: Lessons from the Nallagandla Community Cyclothon</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/arizona-butterfly-faces-federal-protection-how-local-households-can-help-e8c833.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T02:16:46Z</news:publication_date>
+      <news:title>Arizona Butterfly Faces Federal Protection: How Local Households Can Help</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/ai-market-valuations-stabilize-as-2027-approaches-amid-persistent-bubble-e59ec6.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T16:16:23Z</news:publication_date>
       <news:title>Dechra Veterinary Products Recalls 18 Lots of Tzed Vials for Pets</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/canada-signals-shift-toward-india-trade-deal-amid-global-market-volatili-08806e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T14:18:03Z</news:publication_date>
-      <news:title>Canada Signals Shift Toward India Trade Deal Amid Global Market Volatility</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/catalan-leader-carles-puigdemont-returns-to-spain-following-years-of-exi-5a78c6.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T14:05:15Z</news:publication_date>
-      <news:title>Catalan Leader Carles Puigdemont Returns to Spain Following Years of Exile</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/the-hotel-inspired-trick-to-create-zones-in-your-small-home-806550.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T13:45:41Z</news:publication_date>
-      <news:title>The Hotel-Inspired Trick to Create Zones in Your Small Home</news:title>
     </news:news>
   </url>
 </urlset>
