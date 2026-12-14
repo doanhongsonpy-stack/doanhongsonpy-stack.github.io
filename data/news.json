@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-14T08:18:03Z",
-  "count": 135,
+  "generated_at": "2026-12-14T10:19:40Z",
+  "count": 138,
   "articles": [
+    {
+      "id": "rss-e6e9b48a",
+      "title": "The Renter-Friendly Tension Rod Hack for Awkward Window Frames",
+      "excerpt": "Discover how to hang seasonal curtains in tricky rental spaces using a clever tension rod method that avoids wall damage and keeps your home pet-safe.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-renter-friendly-tension-rod-hack-for-awkward-window-frames-0a9607.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/0a9607.jpg",
+      "published_at": "2026-12-14T10:18:16Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-56e77d79",
+      "title": "Mangrove Crab Rediscovery: What Coastal Pet Owners Need to Know",
+      "excerpt": "A rare fiddler crab sighting in South Africa highlights the importance of ecosystem health for coastal pet parents and the safety of local shorelines.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/mangrove-crab-rediscovery-what-coastal-pet-owners-need-to-know-8d2df9.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/8d2df9.jpg",
+      "published_at": "2026-12-14T10:17:39Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-d1a0bc96",
+      "title": "United Kingdom Sanctions Russian Intelligence Unit Over Energy Grid Cyberattacks",
+      "excerpt": "The British government has formally accused Russia of targeting its energy infrastructure and responded by sanctioning a specialized unit of the Russian intelligence services.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/united-kingdom-sanctions-russian-intelligence-unit-over-energy-grid-cybe-88494c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/88494c.jpg",
+      "published_at": "2026-12-14T10:16:48Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-8a8a546c",
       "title": "Why the Chaos Method is the Secret to a Truly Clean Pet-Friendly Home",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-12T16:17:15Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-ce3ffdac",
-      "title": "Protecting Your Home Water Supply After Major Mississippi River Chemical Release",
-      "excerpt": "Recent reports of massive 1,4-dioxane discharges into the Mississippi River highlight the need for robust home water filtration and proactive safety measures for families.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-your-home-water-supply-after-major-mississippi-river-chemical-3dc844.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/3dc844.jpg",
-      "published_at": "2026-12-12T16:16:49Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-eb62cb0e",
-      "title": "Dechra Veterinary Products Recalls 18 Lots of Tzed Vials for Pets",
-      "excerpt": "Pet owners and clinics are urged to check their supplies as Dechra Veterinary Products issues a voluntary recall for Tzed vials due to potential sterility concerns.",
-      "category": "pet",
-      "sub_category": "pet-alerts",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/dechra-veterinary-products-recalls-18-lots-of-tzed-vials-for-pets-2032b9.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2032b9.jpg",
-      "published_at": "2026-12-12T16:16:23Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-50916837",
-      "title": "Canada Signals Shift Toward India Trade Deal Amid Global Market Volatility",
-      "excerpt": "Canadian leadership moves to finalize a trade agreement with India, pivoting away from previous diplomatic approaches as U.S. trade policy shifts toward protectionism.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/canada-signals-shift-toward-india-trade-deal-amid-global-market-volatili-08806e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/08806e.jpg",
-      "published_at": "2026-12-12T14:18:03Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
