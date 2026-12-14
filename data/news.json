@@ -1,9 +1,61 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-14T12:17:51Z",
-  "count": 141,
+  "generated_at": "2026-12-14T14:29:14Z",
+  "count": 145,
   "articles": [
+    {
+      "id": "rss-2a82a9a5",
+      "title": "Your December 2026 Homekeeping Guide: Stress-Free Holiday Prep",
+      "excerpt": "Streamline your December cleaning with a pet-safe, time-boxed calendar designed to handle holiday guests and winter grime without the seasonal burnout.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/your-december-2026-homekeeping-guide-stress-free-holiday-prep-e3f819.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e3f819.jpg",
+      "published_at": "2026-12-14T14:23:41Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-15c54f7e",
+      "title": "Wildlife Encroachment and Pet Safety: Lessons from Global Tiger Incidents",
+      "excerpt": "Recent tiger escapes in India highlight the growing tension between humans and wildlife, offering critical safety reminders for U.S. households near wildland interfaces.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/wildlife-encroachment-and-pet-safety-lessons-from-global-tiger-incidents-e96976.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e96976.jpg",
+      "published_at": "2026-12-14T14:18:18Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-1fce5145",
+      "title": "Israel Launches Independent Inquiry Into October 7 Intelligence Failures",
+      "excerpt": "Prime Minister Gadi Eisenkot initiates a long-delayed investigation into the security lapses surrounding the Hamas attacks, marking a significant policy shift from the previous administration.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/israel-launches-independent-inquiry-into-october-7-intelligence-failures-6a12b3.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/6a12b3.jpg",
+      "published_at": "2026-12-14T14:17:01Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-d3df4a61",
+      "title": "EPA Finalizes New Strategy to Shield Endangered Wildlife from Fungicides",
+      "excerpt": "The EPA's latest fungicide strategy introduces critical protections for endangered species, offering new safety benchmarks for pet owners and rural households.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/epa-finalizes-new-strategy-to-shield-endangered-wildlife-from-fungicides-cd5fc0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/cd5fc0.jpg",
+      "published_at": "2026-12-14T13:37:48Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-15e924a9",
       "title": "How to Build a Permanent Paper Management System for Your Home",
@@ -731,58 +783,6 @@
       "published_at": "2026-12-12T22:19:28Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-064964ff",
-      "title": "Freshwater Recovery Trends: What Cleaner Rivers Mean for Your Sustainable Kitchen",
-      "excerpt": "Recent data shows a significant rise in freshwater fish populations, offering a blueprint for how mindful household habits can support local ecosystem restoration.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/freshwater-recovery-trends-what-cleaner-rivers-mean-for-your-sustainable-b6eb90.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/b6eb90.jpg",
-      "published_at": "2026-12-12T22:18:43Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-fc587199",
-      "title": "Ancient Arctic DNA Discovery: What Fossilized Droppings Teach Us About Pet Safety",
-      "excerpt": "A 700,000-year-old discovery in Canada’s permafrost reveals how ancient ecosystems functioned and why modern pet owners must remain vigilant about environmental health.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/ancient-arctic-dna-discovery-what-fossilized-droppings-teach-us-about-pe-16cdae.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/16cdae.jpg",
-      "published_at": "2026-12-12T22:17:56Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-e8d56778",
-      "title": "Poverty Rates Surge in Argentina Despite Declining Inflation Under Milei",
-      "excerpt": "Official data indicates that Argentina’s poverty rate is rising even as President Javier Milei’s administration reports a downward trend in national inflation.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/poverty-rates-surge-in-argentina-despite-declining-inflation-under-milei-9c40cf.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/9c40cf.jpg",
-      "published_at": "2026-12-12T21:23:26Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-4a3c168d",
-      "title": "The Thrift-mas Guide: Sustainable Gifting for the Smart Kitchen and Home",
-      "excerpt": "Transform your holiday traditions with these four practical strategies for sourcing high-quality, pre-loved kitchenware and eco-friendly gifts that last a lifetime.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/the-thrift-mas-guide-sustainable-gifting-for-the-smart-kitchen-and-home-01464a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/01464a.jpg",
-      "published_at": "2026-12-12T17:22:58Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }
