@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-14T16:33:53Z",
-  "count": 147,
+  "generated_at": "2026-12-14T18:25:24Z",
+  "count": 150,
   "articles": [
+    {
+      "id": "rss-38470d7b",
+      "title": "Beyond the Breed: Understanding the Five Core Dog Personality Types",
+      "excerpt": "New research identifies five distinct canine personality types that transcend breed, offering pet parents a better way to tailor training and home life.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/beyond-the-breed-understanding-the-five-core-dog-personality-types-cd776c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/cd776c.jpg",
+      "published_at": "2026-12-14T18:22:03Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-661000f2",
+      "title": "Speculation Mounts Following Deadly Explosion at Serbian Munitions Facility",
+      "excerpt": "Authorities in Serbia are investigating the cause of a fatal explosion at the Prva Iskra plant, as public uncertainty fuels widespread speculation.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/speculation-mounts-following-deadly-explosion-at-serbian-munitions-facil-4c71b7.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4c71b7.jpg",
+      "published_at": "2026-12-14T18:21:22Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-89e6032b",
+      "title": "Winter Living Room Reset: Practical Steps for a Warmer Home",
+      "excerpt": "Transform your main living space into a functional winter sanctuary with expert tips on textile rotation, lighting adjustments, and seasonal air quality maintenance.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/winter-living-room-reset-practical-steps-for-a-warmer-home-7e3a55.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/7e3a55.jpg",
+      "published_at": "2026-12-14T18:17:39Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-d0c3ef56",
       "title": "Ask Dr. Paola: Engaging and Enriching Play for Blind Cats",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/adapting-your-home-for-shifting-winters-a-practical-guide-for-pet-parent-d98c4a.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/d98c4a.jpg",
       "published_at": "2026-12-13T02:17:44Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-ae57f323",
-      "title": "Kind Keeper Animal Rescue Expands to Longs Amid Capacity Crisis",
-      "excerpt": "Kind Keeper Animal Rescue is opening a new facility in Longs, South Carolina, to address severe overcrowding at its North Myrtle Beach location.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/kind-keeper-animal-rescue-expands-to-longs-amid-capacity-crisis-083f68.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/083f68.jpg",
-      "published_at": "2026-12-13T02:16:50Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-f5f55044",
-      "title": "British Museums Shift Strategy Toward Experiential Retail and Social Spaces",
-      "excerpt": "UK museums are increasingly prioritizing social experiences and retail offerings, exemplified by the popularity of niche merchandise like pigeon-themed apparel.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/british-museums-shift-strategy-toward-experiential-retail-and-social-spa-c6cddd.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/c6cddd.jpg",
-      "published_at": "2026-12-13T00:17:52Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-fad06cb0",
-      "title": "Harnessing Sunlight: A Pet-Safe Guide to Home Solar Efficiency",
-      "excerpt": "Maximize your home's solar potential while keeping your pets safe and comfortable. Learn practical steps to integrate eco-friendly energy into your daily routine.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/harnessing-sunlight-a-pet-safe-guide-to-home-solar-efficiency-03b2c8.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/03b2c8.jpg",
-      "published_at": "2026-12-13T00:17:24Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
     }
