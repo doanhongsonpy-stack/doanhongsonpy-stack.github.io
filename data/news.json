@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-14T10:19:40Z",
-  "count": 138,
+  "generated_at": "2026-12-14T12:17:51Z",
+  "count": 141,
   "articles": [
+    {
+      "id": "rss-15e924a9",
+      "title": "How to Build a Permanent Paper Management System for Your Home",
+      "excerpt": "Stop the paper pile-up before it starts by shifting from an organizing mindset to a decision-based workflow that keeps your kitchen counters clear.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/how-to-build-a-permanent-paper-management-system-for-your-home-110599.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/110599.jpg",
+      "published_at": "2026-12-14T12:17:03Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-37dfb979",
+      "title": "Understanding Feline Boundaries: Why Your Cat Rebuffs Physical Affection",
+      "excerpt": "Learn how to read subtle feline body language and respect your cat's personal space to build a stronger, more trusting bond in your home.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/understanding-feline-boundaries-why-your-cat-rebuffs-physical-affection-cb0415.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/cb0415.jpg",
+      "published_at": "2026-12-14T12:16:42Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-46193ffc",
+      "title": "Trump Convenes G20 Summit in Florida; White House Conducts Lisa Cook Hearing",
+      "excerpt": "World leaders gather in Florida to discuss artificial intelligence and global policy as the White House reviews mortgage fraud allegations involving Lisa Cook.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/trump-convenes-g20-summit-in-florida-white-house-conducts-lisa-cook-hear-555470.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/555470.jpg",
+      "published_at": "2026-12-14T12:16:27Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-e6e9b48a",
       "title": "The Renter-Friendly Tension Rod Hack for Awkward Window Frames",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/the-thrift-mas-guide-sustainable-gifting-for-the-smart-kitchen-and-home-01464a.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/01464a.jpg",
       "published_at": "2026-12-12T17:22:58Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-dd94ab21",
-      "title": "Urgent Recall: OC Raw Dog Treats Pulled Over Salmonella Concerns",
-      "excerpt": "A voluntary recall has been issued for specific batches of OC Raw Dog Chicken Hearts due to potential Salmonella contamination. Check your pantry immediately.",
-      "category": "pet",
-      "sub_category": "pet-alerts",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/urgent-recall-oc-raw-dog-treats-pulled-over-salmonella-concerns-8c897b.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/8c897b.jpg",
-      "published_at": "2026-12-12T17:22:03Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-34183ac9",
-      "title": "The Art of the Braise: Mastering Chuck Roast for Cozy Weeknight Dinners",
-      "excerpt": "Transform affordable cuts into restaurant-quality comfort food with our guide to perfecting the slow-braised beef roast in your own kitchen.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-art-of-the-braise-mastering-chuck-roast-for-cozy-weeknight-dinners-84b514.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/84b514.jpg",
-      "published_at": "2026-12-12T17:21:08Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-5e3595f3",
-      "title": "Why Martha Stewart’s Favorite $49 Kitchen Staple Belongs on Your Countertop",
-      "excerpt": "Discover the timeless utility of a marble salt cellar, a durable kitchen essential that organizes your workspace while keeping seasonings fresh for years.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-martha-stewart-s-favorite-49-kitchen-staple-belongs-on-your-countert-bb92e9.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/bb92e9.jpg",
-      "published_at": "2026-12-12T16:17:15Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
     }
