@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-14T02:21:45Z",
-  "count": 126,
+  "generated_at": "2026-12-14T04:22:23Z",
+  "count": 129,
   "articles": [
+    {
+      "id": "rss-238bd875",
+      "title": "Bank of Japan Tankan Survey Reveals Growing Optimism Among Domestic Businesses",
+      "excerpt": "The Bank of Japan's latest quarterly 'tankan' survey indicates a positive shift in business sentiment, suggesting increased confidence in the nation's economic trajectory.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/bank-of-japan-tankan-survey-reveals-growing-optimism-among-domestic-busi-c50096.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c50096.jpg",
+      "published_at": "2026-12-14T04:20:33Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-d55986cd",
+      "title": "Managing Household Costs: Practical Cleaning Strategies for Pet Parents",
+      "excerpt": "Rising costs require smarter home maintenance. Learn how to keep your space clean and pet-safe while maximizing your budget with these efficient, time-boxed methods.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/managing-household-costs-practical-cleaning-strategies-for-pet-parents-514dba.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/514dba.jpg",
+      "published_at": "2026-12-14T04:17:29Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-043f1f10",
+      "title": "Climate Shifts and Your Pet: Protecting Wildlife and Domestic Safety",
+      "excerpt": "As global climate patterns shift, U.S. pet owners face new environmental hazards. Learn how to monitor local wildlife risks and safeguard your home ecosystem.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/climate-shifts-and-your-pet-protecting-wildlife-and-domestic-safety-d0ad24.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d0ad24.jpg",
+      "published_at": "2026-12-14T04:16:42Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-f25cdef5",
       "title": "Public Hearings Commence for National Inquiry Into Grooming Gangs",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/tunisian-protesters-stage-multi-regional-rallies-demanding-economic-refo-0f7ded.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/0f7ded.jpg",
       "published_at": "2026-12-12T13:03:08Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-4d791522",
-      "title": "European Budget Airlines Report Data Breach Affecting 500,000 Passengers",
-      "excerpt": "Three major European low-cost carriers confirm a significant security incident, exposing the personal information of over half a million customers across the continent.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/european-budget-airlines-report-data-breach-affecting-500-000-passengers-2e083f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2e083f.jpg",
-      "published_at": "2026-12-12T12:50:42Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-9fdfad7a",
-      "title": "Protecting Your Household Stability During Financial Service Outages",
-      "excerpt": "When major financial institutions face service disruptions, keeping your home running smoothly requires a proactive backup plan for your family and pets.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-your-household-stability-during-financial-service-outages-719b1f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/719b1f.jpg",
-      "published_at": "2026-12-12T09:27:37Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-2e2fea1f",
-      "title": "Fatal Explosion at Serbian Explosives Plant Triggers Mass Evacuations Near Belgrade",
-      "excerpt": "A massive blast at a munitions factory near Serbia's capital has resulted in fatalities and hundreds of injuries, causing widespread structural damage and emergency evacuations.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/fatal-explosion-at-serbian-explosives-plant-triggers-mass-evacuations-ne-9c5f13.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/9c5f13.jpg",
-      "published_at": "2026-12-12T09:18:01Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }

@@ -1,5 +1,50 @@
 [
   {
+    "article_id": "rss-1eef54e0",
+    "slug": "earthquake-strikes-northwest-china-at-least-39-confirmed-dead-in-gansu",
+    "hash6": "04888e",
+    "title": "Earthquake Strikes Northwest China: At Least 39 Confirmed Dead in Gansu",
+    "category": "world",
+    "suggested_queries": [
+      "Gansu province mountain landscape",
+      "Earthquake Strikes Northwest China: At Least 39 Confirmed Dead in Gansu"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-14T04:19:55Z",
+    "updated_at": "2026-12-14T04:19:55Z"
+  },
+  {
+    "article_id": "rss-825bf0e0",
+    "slug": "australia-s-albanese-calls-for-human-oversight-as-cyberattacks-surge",
+    "hash6": "1ab814",
+    "title": "Australia’s Albanese Calls for Human Oversight as Cyberattacks Surge",
+    "category": "world",
+    "suggested_queries": [
+      "Canberra Parliament House exterior",
+      "Australia’s Albanese Calls for Human Oversight as Cyberattacks Surge"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-14T04:19:07Z",
+    "updated_at": "2026-12-14T04:19:07Z"
+  },
+  {
+    "article_id": "rss-804a698b",
+    "slug": "trump-expresses-dissatisfaction-over-houthi-attacks-targeting-saudi-arab",
+    "hash6": "be25fd",
+    "title": "Trump Expresses Dissatisfaction Over Houthi Attacks Targeting Saudi Arabia",
+    "category": "world",
+    "suggested_queries": [
+      "Middle East desert landscape sunset",
+      "Trump Expresses Dissatisfaction Over Houthi Attacks Targeting Saudi Arabia"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-14T04:18:12Z",
+    "updated_at": "2026-12-14T04:18:12Z"
+  },
+  {
     "article_id": "rss-40db87ac",
     "slug": "marine-le-pen-targets-undocumented-migration-during-campaign-visit-to-ma",
     "hash6": "84cadf",
