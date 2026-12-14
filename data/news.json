@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-14T18:25:24Z",
-  "count": 150,
+  "generated_at": "2026-12-14T20:24:13Z",
+  "count": 151,
   "articles": [
+    {
+      "id": "rss-f892aebe",
+      "title": "Natural Holiday Scent Recipes for a Fresh and Pet-Safe Home",
+      "excerpt": "Ditch the synthetic sprays this season. Learn how to use simmer pots and dried botanicals to create a cozy, festive atmosphere that is safe for your household and pets.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/natural-holiday-scent-recipes-for-a-fresh-and-pet-safe-home-baa531.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/baa531.jpg",
+      "published_at": "2026-12-14T20:17:17Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
     {
       "id": "rss-38470d7b",
       "title": "Beyond the Breed: Understanding the Five Core Dog Personality Types",
@@ -770,19 +783,6 @@
       "published_at": "2026-12-13T04:16:53Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-1a42e2d8",
-      "title": "Adapting Your Home for Shifting Winters: A Practical Guide for Pet Parents",
-      "excerpt": "As climate shifts impact mountain regions like Utah, homeowners must prepare for wetter, unpredictable winters. Here is how to keep your space clean and safe.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/adapting-your-home-for-shifting-winters-a-practical-guide-for-pet-parent-d98c4a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d98c4a.jpg",
-      "published_at": "2026-12-13T02:17:44Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
     }
   ]
 }

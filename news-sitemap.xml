@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/natural-holiday-scent-recipes-for-a-fresh-and-pet-safe-home-baa531.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T20:17:17Z</news:publication_date>
+      <news:title>Natural Holiday Scent Recipes for a Fresh and Pet-Safe Home</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/beyond-the-breed-understanding-the-five-core-dog-personality-types-cd776c.html</loc>
     <news:news>
       <news:publication>
@@ -537,17 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T10:17:16Z</news:publication_date>
       <news:title>Finding Your Perfect Match at the ASPCA Recovery Center in Pawling</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/indian-nun-launches-independent-path-following-high-profile-clerical-leg-8996a4.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T10:16:59Z</news:publication_date>
-      <news:title>Indian Nun Launches Independent Path Following High-Profile Clerical Legal Battle</news:title>
     </news:news>
   </url>
 </urlset>
