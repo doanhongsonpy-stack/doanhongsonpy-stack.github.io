@@ -1,5 +1,50 @@
 [
   {
+    "article_id": "rss-7d317ac6",
+    "slug": "conservation-ethics-why-global-habitat-shifts-matter-for-animal-welfare",
+    "hash6": "648668",
+    "title": "Conservation Ethics: Why Global Habitat Shifts Matter for Animal Welfare",
+    "category": "pet",
+    "suggested_queries": [
+      "wildlife habitat conservation landscape",
+      "Conservation Ethics: Why Global Habitat Shifts Matter for Animal Welfare"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-14T22:21:50Z",
+    "updated_at": "2026-12-14T22:21:50Z"
+  },
+  {
+    "article_id": "rss-4a4956fd",
+    "slug": "what-vultures-eat-why-scavenger-habits-matter-for-your-pet-s-safety",
+    "hash6": "9c8f53",
+    "title": "What Vultures Eat: Why Scavenger Habits Matter for Your Pet’s Safety",
+    "category": "pet",
+    "suggested_queries": [
+      "vultures circling over coastal landscape",
+      "What Vultures Eat: Why Scavenger Habits Matter for Your Pet’s Safety"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-14T22:20:15Z",
+    "updated_at": "2026-12-14T22:20:15Z"
+  },
+  {
+    "article_id": "rss-101658e8",
+    "slug": "world-monkey-day-why-primate-conservation-matters-for-u-s-households",
+    "hash6": "73bbd1",
+    "title": "World Monkey Day: Why Primate Conservation Matters for U.S. Households",
+    "category": "pet",
+    "suggested_queries": [
+      "wild capuchin monkey forest",
+      "World Monkey Day: Why Primate Conservation Matters for U.S. Households"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-14T22:18:57Z",
+    "updated_at": "2026-12-14T22:18:57Z"
+  },
+  {
     "article_id": "rss-a1c70552",
     "slug": "meta-platforms-restore-services-following-widespread-global-connectivity",
     "hash6": "894d60",

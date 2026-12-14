@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-14T20:24:13Z",
-  "count": 151,
+  "generated_at": "2026-12-14T22:26:02Z",
+  "count": 153,
   "articles": [
+    {
+      "id": "rss-04a25423",
+      "title": "Protecting Oregon’s Rare Flora: What Pet Owners Need to Know",
+      "excerpt": "A rare Oregon flower is seeking endangered species status. Learn how local wildlife conservation impacts your backyard safety and pet health.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-oregon-s-rare-flora-what-pet-owners-need-to-know-365137.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/365137.jpg",
+      "published_at": "2026-12-14T22:23:09Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-efb25b89",
+      "title": "Supreme Court Declines to Block State Laws Mandating Ten Commandments in Schools",
+      "excerpt": "The U.S. Supreme Court has opted not to intervene in legal challenges against laws in Texas and Louisiana that require the display of the Ten Commandments in classrooms.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/supreme-court-declines-to-block-state-laws-mandating-ten-commandments-in-f7e1c3.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/f7e1c3.jpg",
+      "published_at": "2026-12-14T22:17:42Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-f892aebe",
       "title": "Natural Holiday Scent Recipes for a Fresh and Pet-Safe Home",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-13T04:18:36Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-ebb7cd26",
-      "title": "Wildlife Smuggling Trends: Why U.S. Pet Owners Must Stay Vigilant",
-      "excerpt": "New investigations into international wildlife syndicates reveal how digital trade impacts local pet safety and what households can do to avoid illegal markets.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/wildlife-smuggling-trends-why-u-s-pet-owners-must-stay-vigilant-a8e40c.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/a8e40c.jpg",
-      "published_at": "2026-12-13T04:18:02Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-8c1d8de4",
-      "title": "Vice President Vance Warns Business Leaders of Rising Socialist Sentiment",
-      "excerpt": "U.S. Vice President Vance cautioned that a failure to distribute economic prosperity among the workforce could accelerate the domestic rise of socialist ideologies.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/vice-president-vance-warns-business-leaders-of-rising-socialist-sentimen-e3447d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e3447d.jpg",
-      "published_at": "2026-12-13T04:16:53Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
