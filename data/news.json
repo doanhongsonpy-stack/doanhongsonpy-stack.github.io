@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-15T12:22:12Z",
-  "count": 174,
+  "generated_at": "2026-12-15T14:22:34Z",
+  "count": 177,
   "articles": [
+    {
+      "id": "rss-5da86848",
+      "title": "Amazon Indigenous Leader and Environmental Guardian Dies in Brazil",
+      "excerpt": "A prominent Brazilian Indigenous chief known for his tireless defense of the Amazon rainforest and tribal land rights has passed away, marking a significant loss for global conservation.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/amazon-indigenous-leader-and-environmental-guardian-dies-in-brazil-ceec59.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ceec59.jpg",
+      "published_at": "2026-12-15T14:18:27Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-0236734b",
+      "title": "Why Your Early Career Habits Are the Best Tools for Home Business Success",
+      "excerpt": "New research suggests that professional experience outweighs startup capital. Here is how to apply your past workplace skills to your home-based venture.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/why-your-early-career-habits-are-the-best-tools-for-home-business-succes-66e0dc.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/66e0dc.jpg",
+      "published_at": "2026-12-15T14:17:34Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-d0dbc3e1",
+      "title": "Teaching Your Golden Retriever Puppy to Spin: Safety Tips for Clumsy Stages",
+      "excerpt": "A viral Golden Retriever puppy reminds us that mastering new tricks takes time, patience, and a little bit of coordination as young dogs find their footing.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/teaching-your-golden-retriever-puppy-to-spin-safety-tips-for-clumsy-stag-8a96df.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/8a96df.jpg",
+      "published_at": "2026-12-15T14:16:54Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
     {
       "id": "rss-ec230b0c",
       "title": "UK Maintains Ukraine Policy Stance Following Johnson Criticism of Burnham",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/the-royal-treatment-creating-a-secure-home-base-for-your-indoor-cat-252f88.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/252f88.jpg",
       "published_at": "2026-12-13T20:19:32Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-79e8ee52",
-      "title": "Shift in Diplomatic Allegiances Impacts Trajectory of Russia-Ukraine Conflict",
-      "excerpt": "Evolving diplomatic relations between the United States, Russia, and Ukraine are reshaping the geopolitical landscape as international alliances face new pressures.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/shift-in-diplomatic-allegiances-impacts-trajectory-of-russia-ukraine-con-4ea152.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/4ea152.jpg",
-      "published_at": "2026-12-13T20:18:36Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-220cfa89",
-      "title": "Wildlife Safety at Home: Lessons from California’s New Wildlife Crossing",
-      "excerpt": "California launches the world’s largest wildlife overpass, offering a blueprint for how U.S. homeowners can better manage natural boundaries and local ecosystems.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/wildlife-safety-at-home-lessons-from-california-s-new-wildlife-crossing-abddb8.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/abddb8.jpg",
-      "published_at": "2026-12-13T20:17:05Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-70e3714c",
-      "title": "Sustainable Innovation: How Agricultural Waste is Shaping the Future of Cat Litter",
-      "excerpt": "Discover how new breakthroughs in clumping technology and farm-sourced materials are creating a cleaner, more sustainable litter box experience for indoor cats.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/sustainable-innovation-how-agricultural-waste-is-shaping-the-future-of-c-323f53.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/323f53.jpg",
-      "published_at": "2026-12-13T18:19:00Z",
       "is_evergreen": false,
       "persona": "Feline Behavior Editor"
     }
