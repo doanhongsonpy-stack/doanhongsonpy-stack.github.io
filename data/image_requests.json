@@ -1,5 +1,67 @@
 [
   {
+    "article_id": "rss-3ca14c80",
+    "slug": "sustainable-shifts-how-crop-based-litter-innovations-support-indoor-cat",
+    "hash6": "dd8f66",
+    "title": "Sustainable Shifts: How Crop-Based Litter Innovations Support Indoor Cat Health",
+    "category": "pet",
+    "suggested_queries": [
+      "domestic cat using litter box",
+      "Sustainable Shifts: How Crop-Based Litter Innovations Support Indoor Cat Health"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-15T08:19:34Z",
+    "updated_at": "2026-12-15T08:20:49Z",
+    "image_local": "/assets/images/dd8f66.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@amyjoyhumphries?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Amy Humphries</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
+    "article_id": "rss-ebbca98f",
+    "slug": "managing-indoor-air-quality-and-feline-stress-through-litter-box-hygiene",
+    "hash6": "8f4de0",
+    "title": "Managing Indoor Air Quality and Feline Stress Through Litter Box Hygiene",
+    "category": "pet",
+    "suggested_queries": [
+      "clean modern cat litter box",
+      "Managing Indoor Air Quality and Feline Stress Through Litter Box Hygiene"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-15T08:18:58Z",
+    "updated_at": "2026-12-15T08:18:58Z"
+  },
+  {
+    "article_id": "rss-d66518e1",
+    "slug": "african-union-criticizes-south-africa-s-exclusion-from-recent-g20-summit",
+    "hash6": "8e2294",
+    "title": "African Union Criticizes South Africa’s Exclusion from Recent G20 Summit",
+    "category": "world",
+    "suggested_queries": [
+      "international summit flags diplomacy building",
+      "African Union Criticizes South Africa’s Exclusion from Recent G20 Summit"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-15T08:17:38Z",
+    "updated_at": "2026-12-15T08:17:38Z"
+  },
+  {
+    "article_id": "rss-4aa52057",
+    "slug": "hezbollah-maintains-regional-influence-amid-domestic-pressure-and-beirut",
+    "hash6": "e03add",
+    "title": "Hezbollah Maintains Regional Influence Amid Domestic Pressure and Beirut Protests",
+    "category": "world",
+    "suggested_queries": [
+      "Beirut city skyline parliament building",
+      "Hezbollah Maintains Regional Influence Amid Domestic Pressure and Beirut Protests"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-15T08:16:56Z",
+    "updated_at": "2026-12-15T08:16:56Z"
+  },
+  {
     "article_id": "rss-3bd1107a",
     "slug": "wildlife-displacement-lessons-protecting-your-home-from-primate-conflict",
     "hash6": "16c3b6",

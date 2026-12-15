@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-15T06:21:21Z",
-  "count": 164,
+  "generated_at": "2026-12-15T08:21:17Z",
+  "count": 167,
   "articles": [
+    {
+      "id": "rss-36013154",
+      "title": "Managing Multi-Cat Mealtime: Teaching Kittens Table Manners for a Calm Home",
+      "excerpt": "When a new kitten disrupts the dinner routine, senior cats often lose their patience. Learn how to structure feedings to reduce stress and maintain household harmony.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/managing-multi-cat-mealtime-teaching-kittens-table-manners-for-a-calm-ho-d094e4.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d094e4.jpg",
+      "published_at": "2026-12-15T08:19:57Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-f684524c",
+      "title": "French Political Establishment Employs Smear Tactics Against Rising Leftist Coalition",
+      "excerpt": "France's centrist leadership faces scrutiny for utilizing aggressive rhetoric to marginalize left-wing opposition as domestic approval ratings for the current administration decline.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/french-political-establishment-employs-smear-tactics-against-rising-left-b171a2.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b171a2.jpg",
+      "published_at": "2026-12-15T08:18:06Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-883783dc",
       "title": "Holding Industry Accountable: What Reclamation Bonds Mean for Our Land",
@@ -341,6 +367,19 @@
       "published_at": "2026-12-14T12:16:27Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-3ca14c80",
+      "title": "Sustainable Shifts: How Crop-Based Litter Innovations Support Indoor Cat Health",
+      "excerpt": "New developments in agricultural-waste cat litter offer a sustainable, low-dust alternative for households looking to reduce respiratory irritants and environmental impact.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/sustainable-shifts-how-crop-based-litter-innovations-support-indoor-cat-dd8f66.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/dd8f66.jpg",
+      "published_at": "2026-12-14T11:41:42Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
     },
     {
       "id": "rss-e6e9b48a",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-13T14:17:38Z",
       "is_evergreen": false,
       "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-ec448e44",
-      "title": "BBC Leadership Defends Universal Funding Model Amid UK Government Review",
-      "excerpt": "The BBC Director General argues for a collective funding structure as the UK government prepares a white paper to potentially overhaul the annual license fee system.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/bbc-leadership-defends-universal-funding-model-amid-uk-government-review-4efec4.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/4efec4.jpg",
-      "published_at": "2026-12-13T14:16:51Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-a036e87b",
-      "title": "Maintaining a Dust-Free Nursery: Why High-End Air Purification Matters",
-      "excerpt": "Learn how to integrate professional-grade air filtration into your nursery routine to manage pet dander and household dust for a healthier home environment.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/maintaining-a-dust-free-nursery-why-high-end-air-purification-matters-bda6b2.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/bda6b2.jpg",
-      "published_at": "2026-12-13T14:16:28Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-164f56df",
-      "title": "Protecting Local Habitats: The Endangered Species Act Under Pressure",
-      "excerpt": "New legislative shifts threaten the Endangered Species Act. Learn how these changes impact U.S. wildlife and what pet parents can do to support local ecosystems.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-local-habitats-the-endangered-species-act-under-pressure-625367.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/625367.jpg",
-      "published_at": "2026-12-13T12:17:33Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
