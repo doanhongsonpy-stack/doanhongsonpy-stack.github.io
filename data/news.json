@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-14T22:26:02Z",
-  "count": 153,
+  "generated_at": "2026-12-15T00:24:47Z",
+  "count": 156,
   "articles": [
+    {
+      "id": "rss-dfedd13b",
+      "title": "Lebanese Judge Escalates Legal Action in Stalled Beirut Port Blast Probe",
+      "excerpt": "A Lebanese judge has issued new summonses in the ongoing investigation into the 2018 Beirut port explosion, reigniting debates over accountability and justice.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/lebanese-judge-escalates-legal-action-in-stalled-beirut-port-blast-probe-56f506.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/56f506.jpg",
+      "published_at": "2026-12-15T00:22:47Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-f01b9ebf",
+      "title": "Rare Earth Magnets and Your Kitchen: Why Supply Chain News Matters",
+      "excerpt": "Recent federal investments in domestic magnet production highlight the essential role rare earth materials play in your home appliances and smart kitchen systems.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/rare-earth-magnets-and-your-kitchen-why-supply-chain-news-matters-4c12b8.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4c12b8.jpg",
+      "published_at": "2026-12-15T00:16:53Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-298c4714",
+      "title": "Authorities Dismantle 48-Million-Euro Cryptocurrency Fraud Operation in Cyprus",
+      "excerpt": "French prosecutors have dismantled a sophisticated cryptocurrency scam based in Cyprus that defrauded 2,600 victims across Europe of 48 million euros.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/authorities-dismantle-48-million-euro-cryptocurrency-fraud-operation-in-7ccf17.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/7ccf17.jpg",
+      "published_at": "2026-12-14T23:01:09Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-04a25423",
       "title": "Protecting Oregon’s Rare Flora: What Pet Owners Need to Know",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/torani-s-2027-flavor-of-the-year-a-new-way-to-sweeten-your-morning-brew-1bff85.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/1bff85.jpg",
       "published_at": "2026-12-13T06:17:56Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-29056448",
-      "title": "Holiday Baking Alert: Keeping Your Pets Safe During Cinnamon Roll Season",
-      "excerpt": "As you prepare holiday cinnamon rolls, ensure your kitchen remains a safe zone for pets. Learn the hidden risks of common baking ingredients and how to protect your dog.",
-      "category": "pet",
-      "sub_category": "pet-alerts",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/holiday-baking-alert-keeping-your-pets-safe-during-cinnamon-roll-season-0c1f88.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0c1f88.jpg",
-      "published_at": "2026-12-13T06:17:25Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-6e816a71",
-      "title": "US Ambassador Huckabee Claims Palestinians Drive West Bank Violence",
-      "excerpt": "US Ambassador to Israel Mike Huckabee has stated that Palestinians are responsible for more violence in the West Bank than Israeli settlers, sparking debate.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/us-ambassador-huckabee-claims-palestinians-drive-west-bank-violence-714d59.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/714d59.jpg",
-      "published_at": "2026-12-13T06:16:29Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-92a81d9b",
-      "title": "The Art of Household Resilience: Finding Calm in Domestic Chaos",
-      "excerpt": "When home systems fail or beauty fades, poetry offers a practical framework for maintaining composure and finding creative solutions to everyday household emergencies.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/the-art-of-household-resilience-finding-calm-in-domestic-chaos-fff46d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/fff46d.jpg",
-      "published_at": "2026-12-13T04:18:36Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
     }

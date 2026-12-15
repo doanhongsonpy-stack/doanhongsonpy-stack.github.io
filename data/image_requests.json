@@ -1,5 +1,67 @@
 [
   {
+    "article_id": "rss-50e0abe7",
+    "slug": "u-s-and-india-finalize-major-trade-agreement-during-g20-summit-proceedin",
+    "hash6": "af0d3e",
+    "title": "U.S. and India Finalize Major Trade Agreement During G20 Summit Proceedings",
+    "category": "world",
+    "suggested_queries": [
+      "G20 summit diplomatic meeting hall",
+      "U.S. and India Finalize Major Trade Agreement During G20 Summit Proceedings"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-15T00:22:02Z",
+    "updated_at": "2026-12-15T00:22:02Z"
+  },
+  {
+    "article_id": "rss-298c4714",
+    "slug": "authorities-dismantle-48-million-euro-cryptocurrency-fraud-operation-in",
+    "hash6": "7ccf17",
+    "title": "Authorities Dismantle 48-Million-Euro Cryptocurrency Fraud Operation in Cyprus",
+    "category": "world",
+    "suggested_queries": [
+      "Cyprus government building architecture",
+      "Authorities Dismantle 48-Million-Euro Cryptocurrency Fraud Operation in Cyprus"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-15T00:20:57Z",
+    "updated_at": "2026-12-15T00:24:08Z",
+    "image_local": "/assets/images/7ccf17.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@official_umoh?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Emediong Umoh</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
+    "article_id": "rss-cc7ece27",
+    "slug": "federal-judge-dismisses-classified-documents-case-against-former-fbi-dir",
+    "hash6": "d435d9",
+    "title": "Federal Judge Dismisses Classified Documents Case Against Former FBI Director Comey",
+    "category": "world",
+    "suggested_queries": [
+      "federal courthouse building exterior",
+      "Federal Judge Dismisses Classified Documents Case Against Former FBI Director Comey"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-15T00:19:42Z",
+    "updated_at": "2026-12-15T00:19:42Z"
+  },
+  {
+    "article_id": "rss-efeecd06",
+    "slug": "iran-issues-direct-threat-against-u-s-assets-amid-strait-of-hormuz-tensi",
+    "hash6": "2fef04",
+    "title": "Iran Issues Direct Threat Against U.S. Assets Amid Strait of Hormuz Tensions",
+    "category": "world",
+    "suggested_queries": [
+      "Strait of Hormuz aerial view",
+      "Iran Issues Direct Threat Against U.S. Assets Amid Strait of Hormuz Tensions"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-15T00:17:59Z",
+    "updated_at": "2026-12-15T00:17:59Z"
+  },
+  {
     "article_id": "rss-7d317ac6",
     "slug": "conservation-ethics-why-global-habitat-shifts-matter-for-animal-welfare",
     "hash6": "648668",
