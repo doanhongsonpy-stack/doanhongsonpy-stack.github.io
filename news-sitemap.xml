@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/uk-maintains-ukraine-policy-stance-following-johnson-criticism-of-burnha-14a2e1.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:18:40Z</news:publication_date>
+      <news:title>UK Maintains Ukraine Policy Stance Following Johnson Criticism of Burnham</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/november-2026-homekeeping-guide-preparing-your-kitchen-and-living-spaces-78e620.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:16:41Z</news:publication_date>
+      <news:title>November 2026 Homekeeping Guide: Preparing Your Kitchen and Living Spaces</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/the-neighborhood-watch-teaching-your-dog-and-toddler-to-walk-together-d2e5ab.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T11:27:26Z</news:publication_date>
+      <news:title>The Neighborhood Watch: Teaching Your Dog and Toddler to Walk Together</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/wildlife-monitoring-lessons-what-mexico-s-jaguar-trackers-teach-us-about-c60b6a.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T02:17:22Z</news:publication_date>
       <news:title>Low-Impact Living: Lessons from the Nallagandla Community Cyclothon</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/arizona-butterfly-faces-federal-protection-how-local-households-can-help-e8c833.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T02:16:46Z</news:publication_date>
-      <news:title>Arizona Butterfly Faces Federal Protection: How Local Households Can Help</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/ai-market-valuations-stabilize-as-2027-approaches-amid-persistent-bubble-e59ec6.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T00:17:09Z</news:publication_date>
-      <news:title>AI Market Valuations Stabilize as 2027 Approaches Amid Persistent Bubble Concerns</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/protecting-your-household-privacy-as-california-increases-data-fines-399c1d.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T00:16:24Z</news:publication_date>
-      <news:title>Protecting Your Household Privacy as California Increases Data Fines</news:title>
     </news:news>
   </url>
 </urlset>

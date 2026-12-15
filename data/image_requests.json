@@ -1,5 +1,67 @@
 [
   {
+    "article_id": "rss-49fa0883",
+    "slug": "the-neighborhood-watch-teaching-your-dog-and-toddler-to-walk-together",
+    "hash6": "d2e5ab",
+    "title": "The Neighborhood Watch: Teaching Your Dog and Toddler to Walk Together",
+    "category": "pet",
+    "suggested_queries": [
+      "toddler in stroller with retriever",
+      "The Neighborhood Watch: Teaching Your Dog and Toddler to Walk Together"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-15T12:20:25Z",
+    "updated_at": "2026-12-15T12:20:58Z",
+    "image_local": "/assets/images/d2e5ab.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@jam1leoi5?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">XINLEI YANG</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
+    "article_id": "rss-642b6892",
+    "slug": "why-your-dog-craves-warmth-lessons-from-a-tiny-greyhound-s-blanket-tantr",
+    "hash6": "73b3dd",
+    "title": "Why Your Dog Craves Warmth: Lessons from a Tiny Greyhound’s Blanket Tantrum",
+    "category": "pet",
+    "suggested_queries": [
+      "dog curled up in blanket",
+      "Why Your Dog Craves Warmth: Lessons from a Tiny Greyhound’s Blanket Tantrum"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-15T12:19:38Z",
+    "updated_at": "2026-12-15T12:19:38Z"
+  },
+  {
+    "article_id": "rss-0e4ac0c8",
+    "slug": "trump-and-xi-prepare-for-fourth-summit-amid-stalled-trade-negotiations",
+    "hash6": "0eebad",
+    "title": "Trump and Xi Prepare for Fourth Summit Amid Stalled Trade Negotiations",
+    "category": "world",
+    "suggested_queries": [
+      "international summit flags diplomacy skyline",
+      "Trump and Xi Prepare for Fourth Summit Amid Stalled Trade Negotiations"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-15T12:18:00Z",
+    "updated_at": "2026-12-15T12:18:00Z"
+  },
+  {
+    "article_id": "rss-a9fa875f",
+    "slug": "major-prisoner-exchange-between-russia-and-ukraine-underway-via-belarus",
+    "hash6": "1750c5",
+    "title": "Major Prisoner Exchange Between Russia and Ukraine Underway via Belarus",
+    "category": "world",
+    "suggested_queries": [
+      "diplomatic border crossing landscape",
+      "Major Prisoner Exchange Between Russia and Ukraine Underway via Belarus"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-15T12:17:12Z",
+    "updated_at": "2026-12-15T12:17:12Z"
+  },
+  {
     "article_id": "rss-3ca14c80",
     "slug": "sustainable-shifts-how-crop-based-litter-innovations-support-indoor-cat",
     "hash6": "dd8f66",

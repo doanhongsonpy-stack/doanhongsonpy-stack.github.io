@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-15T10:19:54Z",
-  "count": 171,
+  "generated_at": "2026-12-15T12:22:12Z",
+  "count": 174,
   "articles": [
+    {
+      "id": "rss-ec230b0c",
+      "title": "UK Maintains Ukraine Policy Stance Following Johnson Criticism of Burnham",
+      "excerpt": "Greater Manchester Mayor Andy Burnham defends the UK's strategic position on Ukraine after former Prime Minister Boris Johnson criticized his recent diplomatic phrasing.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/uk-maintains-ukraine-policy-stance-following-johnson-criticism-of-burnha-14a2e1.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/14a2e1.jpg",
+      "published_at": "2026-12-15T12:18:40Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-217696c6",
+      "title": "November 2026 Homekeeping Guide: Preparing Your Kitchen and Living Spaces",
+      "excerpt": "Master the transition from autumn to the holiday rush with a methodical approach to pantry organization, appliance maintenance, and seasonal deep cleaning.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/november-2026-homekeeping-guide-preparing-your-kitchen-and-living-spaces-78e620.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/78e620.jpg",
+      "published_at": "2026-12-15T12:16:41Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-49fa0883",
+      "title": "The Neighborhood Watch: Teaching Your Dog and Toddler to Walk Together",
+      "excerpt": "A viral video of a Golden Retriever and a toddler on patrol highlights the joy of canine-child bonding. Here is how to keep your own neighborhood walks safe.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-neighborhood-watch-teaching-your-dog-and-toddler-to-walk-together-d2e5ab.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d2e5ab.jpg",
+      "published_at": "2026-12-15T11:27:26Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
     {
       "id": "rss-cf36a0d5",
       "title": "Wildlife Monitoring Lessons: What Mexico’s Jaguar Trackers Teach Us About Pet Safety",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-13T18:19:00Z",
       "is_evergreen": false,
       "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-4ed7244c",
-      "title": "Somalia Relaunches National Airline After Three-Decade Aviation Hiatus",
-      "excerpt": "Somalia has officially resumed national airline operations after a 35-year absence, aiming to revitalize its economy and reconnect with its global diaspora.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/somalia-relaunches-national-airline-after-three-decade-aviation-hiatus-7a4819.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/7a4819.jpg",
-      "published_at": "2026-12-13T18:18:28Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-b301b1a3",
-      "title": "The Rise of the Curbless Shower: Why High-End Hotels Are Inspiring Home Renovations",
-      "excerpt": "Discover how the barrier-free shower trend combines sophisticated hotel aesthetics with long-term household utility and easier maintenance for busy homeowners.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-rise-of-the-curbless-shower-why-high-end-hotels-are-inspiring-home-r-ce153a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ce153a.jpg",
-      "published_at": "2026-12-13T18:16:56Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-af63d006",
-      "title": "Republicans Secure Final Congressional Seats to Finalize U.S. House Majority",
-      "excerpt": "The Republican Party has officially clinched the remaining two congressional runoff seats, concluding the 2024 election cycle and solidifying their legislative control.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/republicans-secure-final-congressional-seats-to-finalize-u-s-house-major-f0fde5.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/f0fde5.jpg",
-      "published_at": "2026-12-13T17:29:40Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
