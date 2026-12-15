@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-15T02:22:12Z",
-  "count": 158,
+  "generated_at": "2026-12-15T04:20:09Z",
+  "count": 161,
   "articles": [
+    {
+      "id": "rss-7ffe50a5",
+      "title": "Energy Shifts and Your Home: Navigating Complex Market News",
+      "excerpt": "When unconventional corporate mergers hit the headlines, it is easy to feel overwhelmed. Here is how to keep your household focus on what matters: stability.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/energy-shifts-and-your-home-navigating-complex-market-news-1e08f1.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1e08f1.jpg",
+      "published_at": "2026-12-15T04:18:05Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-61d55efa",
+      "title": "The Hidden Link Between Conflict Minerals and Your Pet's Metal Accessories",
+      "excerpt": "New reports link cross-border tin mining to environmental degradation. Learn how to audit your pet's gear for responsible sourcing and safety.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/the-hidden-link-between-conflict-minerals-and-your-pet-s-metal-accessori-1473b8.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1473b8.jpg",
+      "published_at": "2026-12-15T04:17:37Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-9bc07c11",
+      "title": "Marsh Shifts to PSL as Player Movement Sparks Global Cricket Debate",
+      "excerpt": "Australia captain Mitchell Marsh's decision to withdraw from the IPL for the Pakistan Super League has ignited a discussion over player autonomy and league competition.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/marsh-shifts-to-psl-as-player-movement-sparks-global-cricket-debate-e911c3.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e911c3.jpg",
+      "published_at": "2026-12-15T04:16:26Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-7c32c2bc",
       "title": "Preserving Paradise: What Hawaii’s New Coastal Land Trust Means for Eco-Friendly Living",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-13T10:17:16Z",
       "is_evergreen": false,
       "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-2e24adc6",
-      "title": "Indian Nun Launches Independent Path Following High-Profile Clerical Legal Battle",
-      "excerpt": "After a court acquitted a bishop of rape charges, the accusing nun has established a self-sustaining clothing brand to navigate her expulsion from her religious order.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/indian-nun-launches-independent-path-following-high-profile-clerical-leg-8996a4.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/8996a4.jpg",
-      "published_at": "2026-12-13T10:16:59Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-0fad1da8",
-      "title": "Hosting the Holidays: How to Prep Your Kitchen for a Mail-Order Christmas Ham",
-      "excerpt": "Streamline your holiday dinner by ordering a chef-recommended ham online. Learn how to manage fridge space and keep your pet-friendly home clean during the festive rush.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/hosting-the-holidays-how-to-prep-your-kitchen-for-a-mail-order-christmas-57d848.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/57d848.jpg",
-      "published_at": "2026-12-13T10:16:40Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-32ef5c4a",
-      "title": "Adopting Maple: Essential Health Checklists for New Rescue Pet Parents",
-      "excerpt": "Freedom Bridge Animal Rescue introduces Maple, a pup ready for a home. Learn the vital veterinary and safety steps every household must take when adopting a new dog.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/adopting-maple-essential-health-checklists-for-new-rescue-pet-parents-a18c6f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/a18c6f.jpg",
-      "published_at": "2026-12-13T08:17:57Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
