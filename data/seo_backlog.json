@@ -75,7 +75,8 @@
       }
     ],
     "is_pillar": true,
-    "season": "summer"
+    "season": "summer",
+    "priority_score": 0.0
   },
   {
     "id": "seo-dog-004",
@@ -101,7 +102,8 @@
       }
     ],
     "is_pillar": true,
-    "season": "spring"
+    "season": "spring",
+    "priority_score": 0.0
   },
   {
     "id": "seo-dog-005",
@@ -127,7 +129,8 @@
       }
     ],
     "is_pillar": true,
-    "season": "all"
+    "season": "all",
+    "priority_score": 0.0
   },
   {
     "id": "seo-cat-001",
@@ -153,7 +156,8 @@
       }
     ],
     "is_pillar": true,
-    "season": "all"
+    "season": "all",
+    "priority_score": 0.0
   },
   {
     "id": "seo-cat-002",
@@ -179,7 +183,8 @@
       }
     ],
     "is_pillar": true,
-    "season": "all"
+    "season": "all",
+    "priority_score": 0.0
   },
   {
     "id": "seo-cat-003",
@@ -205,7 +210,8 @@
       }
     ],
     "is_pillar": true,
-    "season": "all"
+    "season": "all",
+    "priority_score": 0.0
   },
   {
     "id": "seo-cat-004",
@@ -231,7 +237,8 @@
       }
     ],
     "is_pillar": true,
-    "season": "all"
+    "season": "all",
+    "priority_score": 0.0
   },
   {
     "id": "seo-cat-005",
@@ -257,7 +264,8 @@
       }
     ],
     "is_pillar": true,
-    "season": "all"
+    "season": "all",
+    "priority_score": 0.0
   },
   {
     "id": "seo-clean-001",
@@ -283,7 +291,8 @@
       }
     ],
     "is_pillar": true,
-    "season": "all"
+    "season": "all",
+    "priority_score": 0.0
   },
   {
     "id": "seo-clean-002",
@@ -309,7 +318,8 @@
       }
     ],
     "is_pillar": true,
-    "season": "all"
+    "season": "all",
+    "priority_score": 0.0
   },
   {
     "id": "seo-clean-003",
@@ -335,7 +345,8 @@
       }
     ],
     "is_pillar": true,
-    "season": "all"
+    "season": "all",
+    "priority_score": 0.0
   },
   {
     "id": "seo-clean-004",
@@ -361,7 +372,8 @@
       }
     ],
     "is_pillar": true,
-    "season": "all"
+    "season": "all",
+    "priority_score": 0.0
   },
   {
     "id": "seo-clean-005",
@@ -387,7 +399,8 @@
       }
     ],
     "is_pillar": true,
-    "season": "spring"
+    "season": "spring",
+    "priority_score": 0.0
   },
   {
     "id": "seo-home-001",
@@ -413,7 +426,8 @@
       }
     ],
     "is_pillar": true,
-    "season": "all"
+    "season": "all",
+    "priority_score": 0.0
   },
   {
     "id": "seo-home-002",
@@ -439,7 +453,8 @@
       }
     ],
     "is_pillar": true,
-    "season": "all"
+    "season": "all",
+    "priority_score": 0.0
   },
   {
     "id": "seo-home-003",
@@ -465,7 +480,8 @@
       }
     ],
     "is_pillar": true,
-    "season": "summer"
+    "season": "summer",
+    "priority_score": 0.0
   },
   {
     "id": "seo-home-004",
@@ -491,7 +507,8 @@
       }
     ],
     "is_pillar": true,
-    "season": "all"
+    "season": "all",
+    "priority_score": 0.0
   },
   {
     "id": "seo-home-005",
@@ -517,7 +534,8 @@
       }
     ],
     "is_pillar": true,
-    "season": "winter"
+    "season": "winter",
+    "priority_score": 0.0
   },
   {
     "id": "seo-winter-001",
@@ -525,7 +543,7 @@
     "sub_category": "pet-alerts",
     "season": "winter",
     "is_pillar": true,
-    "priority_score": 10.0,
+    "priority_score": 0.0,
     "topic": "Winter Sidewalk Salt, Antifreeze & Holiday Toxic Foods Safety Checklist for U.S. Pets",
     "target_keyword": "winter sidewalk salt pet safety holiday toxic foods checklist",
     "query": "dog wearing winter sweater walking snowy sidewalk",
@@ -552,7 +570,7 @@
     "sub_category": "pet-alerts",
     "season": "fall",
     "is_pillar": true,
-    "priority_score": 8.0,
+    "priority_score": 0.0,
     "topic": "Thanksgiving & Fall Kitchen Hazard Checklist: Turkey Bones, Onions, and Compost Risks for Pets",
     "target_keyword": "thanksgiving foods toxic to dogs cats kitchen safety",
     "query": "golden retriever resting near cozy autumn kitchen",
@@ -575,7 +593,7 @@
     "sub_category": "readiness",
     "season": "winter",
     "is_pillar": true,
-    "priority_score": 9.5,
+    "priority_score": 0.0,
     "topic": "Winter Power Outage, Frozen Pipe & Pet Warmth Emergency Checklist for U.S. Homes",
     "target_keyword": "winter power outage frozen pipe pet emergency checklist",
     "query": "cozy living room fireplace winter snow window",
@@ -598,7 +616,7 @@
     "sub_category": "readiness",
     "season": "summer",
     "is_pillar": true,
-    "priority_score": 8.5,
+    "priority_score": 0.0,
     "topic": "Hurricane & Wildfire Evacuation Go-Bag Checklist for U.S. Households With Dogs and Cats",
     "target_keyword": "pet evacuation go bag checklist wildfire hurricane us",
     "query": "dog carrier leash emergency kit modern entryway",
