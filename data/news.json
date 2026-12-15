@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-15T14:22:34Z",
-  "count": 177,
+  "generated_at": "2026-12-15T16:21:17Z",
+  "count": 179,
   "articles": [
+    {
+      "id": "rss-7f20cae7",
+      "title": "Future-Proofing Your Pantry: Strategic Home Systems for 2027 Budgeting",
+      "excerpt": "With cost of living concerns rising, learn how to optimize your kitchen systems and household maintenance to protect your wallet and your home's longevity.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/future-proofing-your-pantry-strategic-home-systems-for-2027-budgeting-efd264.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/efd264.jpg",
+      "published_at": "2026-12-15T16:17:27Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-60ff7e68",
+      "title": "Why Your Staffy Loves Muddy Creeks but Hates the Bathtub",
+      "excerpt": "Is your dog a beach lover who turns into a statue at bath time? Learn why Staffordshire Bull Terriers resist the tub and how to make home grooming stress-free.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-your-staffy-loves-muddy-creeks-but-hates-the-bathtub-0837d3.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/0837d3.jpg",
+      "published_at": "2026-12-15T16:16:57Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
     {
       "id": "rss-5da86848",
       "title": "Amazon Indigenous Leader and Environmental Guardian Dies in Brazil",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-13T22:20:24Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-5dd5bd94",
-      "title": "Reducing Your Household Carbon Footprint: A Practical Guide for Pet Parents",
-      "excerpt": "New data shows rising global carbon emissions. Here is how you can audit your home energy use and make small, meaningful shifts to lower your environmental impact.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/reducing-your-household-carbon-footprint-a-practical-guide-for-pet-paren-5e3b95.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/5e3b95.jpg",
-      "published_at": "2026-12-13T22:17:00Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-feca4769",
-      "title": "The Royal Treatment: Creating a Secure Home Base for Your Indoor Cat",
-      "excerpt": "Learn how to transform your living space into a feline sanctuary that honors your cat’s natural instincts for security, elevation, and environmental enrichment.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-royal-treatment-creating-a-secure-home-base-for-your-indoor-cat-252f88.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/252f88.jpg",
-      "published_at": "2026-12-13T20:19:32Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
     }
   ]
 }

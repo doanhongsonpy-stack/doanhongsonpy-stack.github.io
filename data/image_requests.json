@@ -1,5 +1,35 @@
 [
   {
+    "article_id": "rss-e8be8f5b",
+    "slug": "israeli-security-forces-detain-100-palestinians-in-west-bank-operations",
+    "hash6": "c13700",
+    "title": "Israeli Security Forces Detain 100 Palestinians in West Bank Operations",
+    "category": "world",
+    "suggested_queries": [
+      "Jerusalem old city stone walls landscape",
+      "Israeli Security Forces Detain 100 Palestinians in West Bank Operations"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-15T16:18:51Z",
+    "updated_at": "2026-12-15T16:18:51Z"
+  },
+  {
+    "article_id": "rss-0317c944",
+    "slug": "three-injured-following-aircraft-tail-collision-at-jfk-international-air",
+    "hash6": "e7a358",
+    "title": "Three Injured Following Aircraft Tail Collision at JFK International Airport",
+    "category": "world",
+    "suggested_queries": [
+      "busy international airport tarmac",
+      "Three Injured Following Aircraft Tail Collision at JFK International Airport"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-15T16:18:00Z",
+    "updated_at": "2026-12-15T16:18:00Z"
+  },
+  {
     "article_id": "rss-49fa0883",
     "slug": "the-neighborhood-watch-teaching-your-dog-and-toddler-to-walk-together",
     "hash6": "d2e5ab",
