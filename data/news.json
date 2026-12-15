@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-15T00:24:47Z",
-  "count": 156,
+  "generated_at": "2026-12-15T02:22:12Z",
+  "count": 158,
   "articles": [
+    {
+      "id": "rss-7c32c2bc",
+      "title": "Preserving Paradise: What Hawaii’s New Coastal Land Trust Means for Eco-Friendly Living",
+      "excerpt": "A historic ridge above Hanalei Bay is now a permanent preserve, protecting ancient fishponds and endangered birds while inspiring sustainable home habits for pet owners.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/preserving-paradise-what-hawaii-s-new-coastal-land-trust-means-for-eco-f-e4ca11.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e4ca11.jpg",
+      "published_at": "2026-12-15T02:18:34Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-4f5e0087",
+      "title": "Essential Vaccine Access: Finding Forever Rescue Hosts Low-Cost Clinic",
+      "excerpt": "Finding Forever Animal Rescue & Thrift Store announces a critical community vaccine clinic to help local pet owners maintain preventative health standards.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/essential-vaccine-access-finding-forever-rescue-hosts-low-cost-clinic-bec248.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/bec248.jpg",
+      "published_at": "2026-12-15T02:17:41Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-dfedd13b",
       "title": "Lebanese Judge Escalates Legal Action in Stalled Beirut Port Blast Probe",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-13T08:17:57Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-747cdf06",
-      "title": "Buckingham Palace Alerts Foreign Officials Over Prince Andrew Business Ties",
-      "excerpt": "Buckingham Palace has reportedly shared information with a foreign government regarding business associates of Prince Andrew and their alleged connections to North Korea.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/buckingham-palace-alerts-foreign-officials-over-prince-andrew-business-t-f369fd.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/f369fd.jpg",
-      "published_at": "2026-12-13T08:17:23Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-8637be3c",
-      "title": "Torani’s 2027 Flavor of the Year: A New Way to Sweeten Your Morning Brew",
-      "excerpt": "Torani has announced its 2027 flavor of the year. We break down how to integrate this new syrup into your coffee routine while keeping your kitchen organized.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/torani-s-2027-flavor-of-the-year-a-new-way-to-sweeten-your-morning-brew-1bff85.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1bff85.jpg",
-      "published_at": "2026-12-13T06:17:56Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }

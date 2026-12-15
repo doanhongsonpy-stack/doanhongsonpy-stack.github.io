@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/preserving-paradise-what-hawaii-s-new-coastal-land-trust-means-for-eco-f-e4ca11.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T02:18:34Z</news:publication_date>
+      <news:title>Preserving Paradise: What Hawaii’s New Coastal Land Trust Means for Eco-Friendly Living</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/essential-vaccine-access-finding-forever-rescue-hosts-low-cost-clinic-bec248.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T02:17:41Z</news:publication_date>
+      <news:title>Essential Vaccine Access: Finding Forever Rescue Hosts Low-Cost Clinic</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/lebanese-judge-escalates-legal-action-in-stalled-beirut-port-blast-probe-56f506.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T16:16:33Z</news:publication_date>
       <news:title>Baking Jennifer Garner’s Cloud Cookies Without the Kitchen Chaos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/how-to-become-a-lifesaving-foster-parent-for-los-angeles-pets-69e62c.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T14:17:38Z</news:publication_date>
-      <news:title>How to Become a Lifesaving Foster Parent for Los Angeles Pets</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/bbc-leadership-defends-universal-funding-model-amid-uk-government-review-4efec4.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T14:16:51Z</news:publication_date>
-      <news:title>BBC Leadership Defends Universal Funding Model Amid UK Government Review</news:title>
     </news:news>
   </url>
 </urlset>
