@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-15T08:21:17Z",
-  "count": 167,
+  "generated_at": "2026-12-15T10:19:54Z",
+  "count": 171,
   "articles": [
+    {
+      "id": "rss-cf36a0d5",
+      "title": "Wildlife Monitoring Lessons: What Mexico’s Jaguar Trackers Teach Us About Pet Safety",
+      "excerpt": "Indigenous women in Mexico are using camera traps to monitor apex predators. Learn how their tracking methods can help U.S. pet owners secure their homes against local wildlife.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/wildlife-monitoring-lessons-what-mexico-s-jaguar-trackers-teach-us-about-c60b6a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c60b6a.jpg",
+      "published_at": "2026-12-15T10:18:39Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-89003601",
+      "title": "UK Car Finance Compensation Scheme Canceled as Millions Face Payment Delays",
+      "excerpt": "A major compensation program for mis-sold vehicle finance agreements has been axed, potentially delaying payouts for 19 million claims across the United Kingdom.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/uk-car-finance-compensation-scheme-canceled-as-millions-face-payment-del-a37a5f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a37a5f.jpg",
+      "published_at": "2026-12-15T10:17:47Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-0ab1652c",
+      "title": "Protecting Your Home Water Quality Amid Shifts in Great Lakes Research",
+      "excerpt": "As federal scientific staffing changes impact Great Lakes monitoring, learn how to safeguard your household water supply and maintain pantry longevity with expert systems.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-your-home-water-quality-amid-shifts-in-great-lakes-research-8d86ca.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/8d86ca.jpg",
+      "published_at": "2026-12-15T10:17:18Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-36013154",
       "title": "Managing Multi-Cat Mealtime: Teaching Kittens Table Manners for a Calm Home",
@@ -211,6 +250,19 @@
       "published_at": "2026-12-14T20:17:17Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-ebbca98f",
+      "title": "Managing Indoor Air Quality and Feline Stress Through Litter Box Hygiene",
+      "excerpt": "New wholesale options for litter deodorizers highlight the importance of maintaining a neutral-smelling home for both human comfort and feline behavioral health.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/managing-indoor-air-quality-and-feline-stress-through-litter-box-hygiene-8f4de0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/8f4de0.jpg",
+      "published_at": "2026-12-14T19:05:37Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
     },
     {
       "id": "rss-38470d7b",
@@ -731,58 +783,6 @@
       "published_at": "2026-12-13T17:29:40Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-c8900916",
-      "title": "Protecting Backyard Wildlife: Navigating Tech Shifts and Habitat Safety",
-      "excerpt": "As digital landscapes shift, the physical safety of local wildlife remains a priority for U.S. homeowners and pet parents protecting their outdoor spaces.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-backyard-wildlife-navigating-tech-shifts-and-habitat-safety-0ebdaf.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0ebdaf.jpg",
-      "published_at": "2026-12-13T16:17:34Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-bbeb09ae",
-      "title": "Iraqi Foreign Minister Outlines Shift Toward Sovereign Decision-Making",
-      "excerpt": "Foreign Minister Fuad Hussein emphasizes Iraq's strategic autonomy and the necessity of balancing relations between Washington and Tehran to ensure regional stability.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/iraqi-foreign-minister-outlines-shift-toward-sovereign-decision-making-439488.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/439488.jpg",
-      "published_at": "2026-12-13T16:17:09Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-af39fbb6",
-      "title": "Baking Jennifer Garner’s Cloud Cookies Without the Kitchen Chaos",
-      "excerpt": "Learn how to master these airy, chocolate-filled treats while keeping your kitchen counters pristine and your pet-friendly home free of sticky flour dust.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/baking-jennifer-garner-s-cloud-cookies-without-the-kitchen-chaos-248fe9.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/248fe9.jpg",
-      "published_at": "2026-12-13T16:16:33Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-d4ba0ee1",
-      "title": "How to Become a Lifesaving Foster Parent for Los Angeles Pets",
-      "excerpt": "Discover how you can support the ASPCA’s mission in Los Angeles by opening your home to kittens in need through a simple, guided foster program.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/how-to-become-a-lifesaving-foster-parent-for-los-angeles-pets-69e62c.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/69e62c.jpg",
-      "published_at": "2026-12-13T14:17:38Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
     }
   ]
 }

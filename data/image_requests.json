@@ -26,10 +26,12 @@
       "clean modern cat litter box",
       "Managing Indoor Air Quality and Feline Stress Through Litter Box Hygiene"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-15T08:18:58Z",
-    "updated_at": "2026-12-15T08:18:58Z"
+    "updated_at": "2026-12-15T10:19:14Z",
+    "image_local": "/assets/images/8f4de0.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@rlburton?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Rebecca Burton</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-d66518e1",
