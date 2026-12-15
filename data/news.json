@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-15T20:19:56Z",
-  "count": 185,
+  "generated_at": "2026-12-15T22:20:09Z",
+  "count": 188,
   "articles": [
+    {
+      "id": "rss-863b3d63",
+      "title": "How to Master the Perfect French Toast for Your Holiday Morning",
+      "excerpt": "Stop settling for soggy bread. Achieve café-quality French toast at home with these precise techniques for the perfect golden-brown crust and custard center.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/how-to-master-the-perfect-french-toast-for-your-holiday-morning-babfff.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/babfff.jpg",
+      "published_at": "2026-12-15T22:18:27Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-fcad596b",
+      "title": "Understanding Your Dog’s Elevated Liver Enzymes: A Practical Guide",
+      "excerpt": "Receiving unexpected bloodwork results can be stressful. Learn what elevated liver enzymes actually mean for your dog and the steps you should take next.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/understanding-your-dog-s-elevated-liver-enzymes-a-practical-guide-8e696a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/8e696a.jpg",
+      "published_at": "2026-12-15T22:17:52Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-b02ba539",
+      "title": "Israel Establishes Commission to Investigate Security Failures Surrounding October 7",
+      "excerpt": "A new Israeli commission of inquiry will examine the systemic security and intelligence lapses leading up to and following the Hamas-led attacks on October 7.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/israel-establishes-commission-to-investigate-security-failures-surroundi-706549.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/706549.jpg",
+      "published_at": "2026-12-15T22:17:11Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-e8c068b6",
       "title": "3 Reliable Frozen Dinners to Streamline Your Busy Holiday Kitchen",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/bank-of-japan-tankan-survey-reveals-growing-optimism-among-domestic-busi-c50096.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/c50096.jpg",
       "published_at": "2026-12-14T04:20:33Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-d55986cd",
-      "title": "Managing Household Costs: Practical Cleaning Strategies for Pet Parents",
-      "excerpt": "Rising costs require smarter home maintenance. Learn how to keep your space clean and pet-safe while maximizing your budget with these efficient, time-boxed methods.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/managing-household-costs-practical-cleaning-strategies-for-pet-parents-514dba.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/514dba.jpg",
-      "published_at": "2026-12-14T04:17:29Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-043f1f10",
-      "title": "Climate Shifts and Your Pet: Protecting Wildlife and Domestic Safety",
-      "excerpt": "As global climate patterns shift, U.S. pet owners face new environmental hazards. Learn how to monitor local wildlife risks and safeguard your home ecosystem.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/climate-shifts-and-your-pet-protecting-wildlife-and-domestic-safety-d0ad24.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d0ad24.jpg",
-      "published_at": "2026-12-14T04:16:42Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-f25cdef5",
-      "title": "Public Hearings Commence for National Inquiry Into Grooming Gangs",
-      "excerpt": "A national inquiry into grooming gangs begins a week of public hearings, though skepticism remains among victims who have declined to participate.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/public-hearings-commence-for-national-inquiry-into-grooming-gangs-ac991f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ac991f.jpg",
-      "published_at": "2026-12-14T02:20:01Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }
