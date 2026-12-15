@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-15T04:20:09Z",
-  "count": 161,
+  "generated_at": "2026-12-15T06:21:21Z",
+  "count": 164,
   "articles": [
+    {
+      "id": "rss-883783dc",
+      "title": "Holding Industry Accountable: What Reclamation Bonds Mean for Our Land",
+      "excerpt": "When mining companies face cleanup costs, the environment suffers. Here is why reclamation bonds are vital to keeping our local ecosystems safe for our families.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/holding-industry-accountable-what-reclamation-bonds-mean-for-our-land-2e647a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2e647a.jpg",
+      "published_at": "2026-12-15T06:18:43Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-2d000a3d",
+      "title": "Protecting Biodiversity: Why Amazon Conservation Matters for U.S. Pets",
+      "excerpt": "The passing of Chief Raoni Metuktire reminds us that the health of the Amazon rainforest is directly linked to the safety and resources of our own households.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-biodiversity-why-amazon-conservation-matters-for-u-s-pets-e019e7.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e019e7.jpg",
+      "published_at": "2026-12-15T06:17:58Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-7e002b7f",
+      "title": "UK Political Figures Clash Over Strategic Stance Regarding Ukraine Conflict",
+      "excerpt": "Former Prime Minister Boris Johnson and current political figures engage in a public dispute over the United Kingdom's ongoing diplomatic and military policy.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/uk-political-figures-clash-over-strategic-stance-regarding-ukraine-confl-62c590.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/62c590.jpg",
+      "published_at": "2026-12-15T06:17:00Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-7ffe50a5",
       "title": "Energy Shifts and Your Home: Navigating Complex Market News",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-13T12:17:33Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-70f739ee",
-      "title": "Federal Judge Halts Trump Administration Renovation of Historic D.C. Golf Course",
-      "excerpt": "A federal injunction has paused planned redevelopment at East Potomac Park, marking a significant legal setback for the administration's efforts to overhaul the landmark site.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/federal-judge-halts-trump-administration-renovation-of-historic-d-c-golf-4f7af2.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/4f7af2.jpg",
-      "published_at": "2026-12-13T12:16:49Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-8133888d",
-      "title": "The Science of Memory Foam: How to Choose and Maintain a High-Performance Mattress",
-      "excerpt": "Upgrade your sleep system with expert tips on selecting high-density memory foam and maintaining a hygienic, supportive mattress for a healthier home environment.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-science-of-memory-foam-how-to-choose-and-maintain-a-high-performance-26747e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/26747e.jpg",
-      "published_at": "2026-12-13T12:16:28Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-d5385c84",
-      "title": "Finding Your Perfect Match at the ASPCA Recovery Center in Pawling",
-      "excerpt": "Discover how to adopt a resilient canine companion from the ASPCA’s Pawling facility and prepare your home for a successful transition.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/finding-your-perfect-match-at-the-aspca-recovery-center-in-pawling-3d0356.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/3d0356.jpg",
-      "published_at": "2026-12-13T10:17:16Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
     }
   ]
 }
