@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-16T14:22:17Z",
-  "count": 212,
+  "generated_at": "2026-12-16T16:19:34Z",
+  "count": 215,
   "articles": [
+    {
+      "id": "rss-08b023d7",
+      "title": "Global Conservation Wins: How to Create a Wildlife Sanctuary in Your Own Backyard",
+      "excerpt": "A massive Australian ranch is becoming a wildlife sanctuary, inspiring U.S. homeowners to adopt eco-friendly, pet-safe habits that protect local biodiversity.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/global-conservation-wins-how-to-create-a-wildlife-sanctuary-in-your-own-74a974.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/74a974.jpg",
+      "published_at": "2026-12-16T16:18:31Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-c5b4baa3",
+      "title": "Protecting the Tiny Ecosystems in Your Pet’s Backyard Space",
+      "excerpt": "Learn why preserving native insects matters for your pet's environment and how to safely manage your yard without using toxic chemicals that harm beneficial bugs.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-the-tiny-ecosystems-in-your-pet-s-backyard-space-631a5c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/631a5c.jpg",
+      "published_at": "2026-12-16T16:18:09Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-7e4d9f1c",
+      "title": "Winter Storms Submerge Displacement Camps in Gaza as Humanitarian Crisis Deepens",
+      "excerpt": "Severe winter rains have flooded makeshift displacement tents across Gaza, leaving thousands of families without shelter as infrastructure collapses under seasonal pressure.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/winter-storms-submerge-displacement-camps-in-gaza-as-humanitarian-crisis-cbbd8f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/cbbd8f.jpg",
+      "published_at": "2026-12-16T16:17:50Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-06e8726f",
       "title": "The Case for Gifting Dishwasher Pods: A Practical Guide for Modern Hosts",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-14T23:01:09Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-04a25423",
-      "title": "Protecting Oregon’s Rare Flora: What Pet Owners Need to Know",
-      "excerpt": "A rare Oregon flower is seeking endangered species status. Learn how local wildlife conservation impacts your backyard safety and pet health.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-oregon-s-rare-flora-what-pet-owners-need-to-know-365137.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/365137.jpg",
-      "published_at": "2026-12-14T22:23:09Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-efb25b89",
-      "title": "Supreme Court Declines to Block State Laws Mandating Ten Commandments in Schools",
-      "excerpt": "The U.S. Supreme Court has opted not to intervene in legal challenges against laws in Texas and Louisiana that require the display of the Ten Commandments in classrooms.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/supreme-court-declines-to-block-state-laws-mandating-ten-commandments-in-f7e1c3.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/f7e1c3.jpg",
-      "published_at": "2026-12-14T22:17:42Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-f892aebe",
-      "title": "Natural Holiday Scent Recipes for a Fresh and Pet-Safe Home",
-      "excerpt": "Ditch the synthetic sprays this season. Learn how to use simmer pots and dried botanicals to create a cozy, festive atmosphere that is safe for your household and pets.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/natural-holiday-scent-recipes-for-a-fresh-and-pet-safe-home-baa531.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/baa531.jpg",
-      "published_at": "2026-12-14T20:17:17Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
     }
   ]
 }

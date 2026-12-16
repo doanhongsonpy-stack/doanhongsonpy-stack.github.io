@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/global-conservation-wins-how-to-create-a-wildlife-sanctuary-in-your-own-74a974.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:18:31Z</news:publication_date>
+      <news:title>Global Conservation Wins: How to Create a Wildlife Sanctuary in Your Own Backyard</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/protecting-the-tiny-ecosystems-in-your-pet-s-backyard-space-631a5c.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:18:09Z</news:publication_date>
+      <news:title>Protecting the Tiny Ecosystems in Your Pet’s Backyard Space</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/winter-storms-submerge-displacement-camps-in-gaza-as-humanitarian-crisis-cbbd8f.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:17:50Z</news:publication_date>
+      <news:title>Winter Storms Submerge Displacement Camps in Gaza as Humanitarian Crisis Deepens</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/the-case-for-gifting-dishwasher-pods-a-practical-guide-for-modern-hosts-dc65c6.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T06:18:43Z</news:publication_date>
       <news:title>Holding Industry Accountable: What Reclamation Bonds Mean for Our Land</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/protecting-biodiversity-why-amazon-conservation-matters-for-u-s-pets-e019e7.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T06:17:58Z</news:publication_date>
-      <news:title>Protecting Biodiversity: Why Amazon Conservation Matters for U.S. Pets</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/uk-political-figures-clash-over-strategic-stance-regarding-ukraine-confl-62c590.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T06:17:00Z</news:publication_date>
-      <news:title>UK Political Figures Clash Over Strategic Stance Regarding Ukraine Conflict</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/energy-shifts-and-your-home-navigating-complex-market-news-1e08f1.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T04:18:05Z</news:publication_date>
-      <news:title>Energy Shifts and Your Home: Navigating Complex Market News</news:title>
     </news:news>
   </url>
 </urlset>
