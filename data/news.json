@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-16T10:18:10Z",
-  "count": 206,
+  "generated_at": "2026-12-16T12:18:37Z",
+  "count": 209,
   "articles": [
+    {
+      "id": "rss-c94e3372",
+      "title": "Sustainable Heritage: 5 Traditional Materials for a Pet-Safe Modern Home",
+      "excerpt": "Upgrade your living space with timeless, eco-friendly materials like brass and cane that offer durability, pet-safety, and a reduced environmental footprint.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/sustainable-heritage-5-traditional-materials-for-a-pet-safe-modern-home-60c023.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/60c023.jpg",
+      "published_at": "2026-12-16T12:18:03Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-a143aec2",
+      "title": "Protecting Marine Life: New Data Reveals Fishing Risks for Caribbean Manta Rays",
+      "excerpt": "A 12-year study highlights the physical toll of vessel strikes and fishing gear on manta rays, prompting a call for safer consumer habits and marine awareness.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-marine-life-new-data-reveals-fishing-risks-for-caribbean-mant-dc9a11.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/dc9a11.jpg",
+      "published_at": "2026-12-16T12:17:45Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-5bcd81ed",
+      "title": "EU and India Advance Trade Negotiations Targeting Lower Luxury Goods Tariffs",
+      "excerpt": "A developing trade agreement between the European Union and India aims to slash import duties on European chocolate and Indian diamonds, signaling a shift in global trade.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/eu-and-india-advance-trade-negotiations-targeting-lower-luxury-goods-tar-a9bec2.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a9bec2.jpg",
+      "published_at": "2026-12-16T12:17:30Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-84c282bf",
       "title": "How to Revive a Greasy Beige Kitchen Without a Full Renovation",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/speculation-mounts-following-deadly-explosion-at-serbian-munitions-facil-4c71b7.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/4c71b7.jpg",
       "published_at": "2026-12-14T18:21:22Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-89e6032b",
-      "title": "Winter Living Room Reset: Practical Steps for a Warmer Home",
-      "excerpt": "Transform your main living space into a functional winter sanctuary with expert tips on textile rotation, lighting adjustments, and seasonal air quality maintenance.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/winter-living-room-reset-practical-steps-for-a-warmer-home-7e3a55.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/7e3a55.jpg",
-      "published_at": "2026-12-14T18:17:39Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-d0c3ef56",
-      "title": "Ask Dr. Paola: Engaging and Enriching Play for Blind Cats",
-      "excerpt": "Living with a visually impaired cat doesn't mean playtime has to end. Dr. Paola Cuevas shares how to stimulate your cat's other senses for a happy life.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/ask-dr-paola-engaging-and-enriching-play-for-blind-cats-1f67fd.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1f67fd.jpg",
-      "published_at": "2026-12-14T16:30:12Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-dce7fa23",
-      "title": "British Lawmakers Urge Home Secretary to Reassess Prince Harry’s Security Status",
-      "excerpt": "A group of British MPs has formally requested that Home Secretary Shabana Mahmood review the previous decision to deny Prince Harry state-funded police protection.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/british-lawmakers-urge-home-secretary-to-reassess-prince-harry-s-securit-ccb165.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ccb165.jpg",
-      "published_at": "2026-12-14T16:29:26Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }
