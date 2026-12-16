@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-15T22:20:09Z",
-  "count": 188,
+  "generated_at": "2026-12-16T00:22:24Z",
+  "count": 191,
   "articles": [
+    {
+      "id": "rss-d7bff10e",
+      "title": "Eco-Friendly Home Maintenance: Aligning Your Chores with 2027 Standards",
+      "excerpt": "Update your household cleaning routine with sustainable, pet-safe practices that reflect the latest environmental priorities for a healthier, non-toxic living space.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/eco-friendly-home-maintenance-aligning-your-chores-with-2027-standards-ad0244.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ad0244.jpg",
+      "published_at": "2026-12-16T00:20:24Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-0e39361d",
+      "title": "Amazon Infrastructure Risks: What Pet Owners Should Know About Global Trade",
+      "excerpt": "New developments in the Amazon bioceanic railway project highlight how global infrastructure shifts can impact the safety and supply chains of pet products.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/amazon-infrastructure-risks-what-pet-owners-should-know-about-global-tra-3b5875.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/3b5875.jpg",
+      "published_at": "2026-12-16T00:19:48Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-649acece",
+      "title": "U.S. Agricultural Sector Demands Long-Term Stability in New Five-Year Farm Bill",
+      "excerpt": "American farmers are urging Congress to finalize a comprehensive Farm Bill to replace temporary bailouts with sustainable economic policy and market security.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/u-s-agricultural-sector-demands-long-term-stability-in-new-five-year-far-294d27.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/294d27.jpg",
+      "published_at": "2026-12-16T00:18:58Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-863b3d63",
       "title": "How to Master the Perfect French Toast for Your Holiday Morning",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-14T06:17:39Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-6c2b5fae",
-      "title": "Is Your RV's Plywood Harming Wildlife? What Pet Owners Need to Know",
-      "excerpt": "A new investigation links U.S. RV manufacturing to deforestation in Borneo. Learn how to identify sustainable materials for your next pet-friendly road trip.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/is-your-rv-s-plywood-harming-wildlife-what-pet-owners-need-to-know-4f306b.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/4f306b.jpg",
-      "published_at": "2026-12-14T06:17:08Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-36e69321",
-      "title": "Iran’s IRGC Claims Drone Strike Targeting Kuwaiti Airbase Used by U.S. Forces",
-      "excerpt": "The Iranian Revolutionary Guard Corps has claimed responsibility for a drone strike on Kuwait's Ali Al Salem airbase, citing its role in supporting U.S. drone operations.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/iran-s-irgc-claims-drone-strike-targeting-kuwaiti-airbase-used-by-u-s-fo-07f3d0.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/07f3d0.jpg",
-      "published_at": "2026-12-14T05:35:32Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-238bd875",
-      "title": "Bank of Japan Tankan Survey Reveals Growing Optimism Among Domestic Businesses",
-      "excerpt": "The Bank of Japan's latest quarterly 'tankan' survey indicates a positive shift in business sentiment, suggesting increased confidence in the nation's economic trajectory.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/bank-of-japan-tankan-survey-reveals-growing-optimism-among-domestic-busi-c50096.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/c50096.jpg",
-      "published_at": "2026-12-14T04:20:33Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }

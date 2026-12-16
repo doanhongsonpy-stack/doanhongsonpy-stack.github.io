@@ -1,5 +1,35 @@
 [
   {
+    "article_id": "rss-b69ef38e",
+    "slug": "iran-security-official-announces-strategic-move-to-bypass-u-s-blockade",
+    "hash6": "f152ef",
+    "title": "Iran Security Official Announces Strategic Move to Bypass U.S. Blockade",
+    "category": "world",
+    "suggested_queries": [
+      "Persian Gulf naval patrol",
+      "Iran Security Official Announces Strategic Move to Bypass U.S. Blockade"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-16T00:18:03Z",
+    "updated_at": "2026-12-16T00:18:03Z"
+  },
+  {
+    "article_id": "rss-eba151a9",
+    "slug": "berlin-police-clashes-erupt-following-court-ordered-apartment-evictions",
+    "hash6": "7d0b7c",
+    "title": "Berlin Police Clashes Erupt Following Court-Ordered Apartment Evictions",
+    "category": "world",
+    "suggested_queries": [
+      "berlin city street landscape architecture",
+      "Berlin Police Clashes Erupt Following Court-Ordered Apartment Evictions"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-16T00:17:09Z",
+    "updated_at": "2026-12-16T00:17:09Z"
+  },
+  {
     "article_id": "rss-0fc3a1fa",
     "slug": "trump-agrees-to-sworn-deposition-in-ongoing-bbc-defamation-litigation",
     "hash6": "0be4ee",
