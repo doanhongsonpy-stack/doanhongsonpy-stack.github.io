@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-16T12:18:37Z",
-  "count": 209,
+  "generated_at": "2026-12-16T14:22:17Z",
+  "count": 212,
   "articles": [
+    {
+      "id": "rss-06e8726f",
+      "title": "The Case for Gifting Dishwasher Pods: A Practical Guide for Modern Hosts",
+      "excerpt": "Move over bouquets and wine. High-quality dishwasher pods are the ultimate utility gift that simplifies post-party cleanup and supports a well-oiled household system.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-case-for-gifting-dishwasher-pods-a-practical-guide-for-modern-hosts-dc65c6.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/dc65c6.jpg",
+      "published_at": "2026-12-16T14:20:23Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-aa12c5a7",
+      "title": "Why Some Cats Obsess Over Curtains and How to Manage Fabric Fixations",
+      "excerpt": "When a Scottish Fold mix starts bringing curtains to the dinner bowl, it signals a unique blend of comfort-seeking and sensory play that owners should understand.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-some-cats-obsess-over-curtains-and-how-to-manage-fabric-fixations-abe38d.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/abe38d.jpg",
+      "published_at": "2026-12-16T14:19:23Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-ffcd1331",
+      "title": "Rise of Himalayan Ghost Houses Signals Demographic Shift Near India-China Border",
+      "excerpt": "Vast clusters of uninhabited concrete structures emerge in India's high-altitude border regions as economic migration leaves traditional Himalayan villages largely deserted.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/rise-of-himalayan-ghost-houses-signals-demographic-shift-near-india-chin-7f30d8.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/7f30d8.jpg",
+      "published_at": "2026-12-16T14:17:15Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-c94e3372",
       "title": "Sustainable Heritage: 5 Traditional Materials for a Pet-Safe Modern Home",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-14T20:17:17Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-ebbca98f",
-      "title": "Managing Indoor Air Quality and Feline Stress Through Litter Box Hygiene",
-      "excerpt": "New wholesale options for litter deodorizers highlight the importance of maintaining a neutral-smelling home for both human comfort and feline behavioral health.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/managing-indoor-air-quality-and-feline-stress-through-litter-box-hygiene-8f4de0.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/8f4de0.jpg",
-      "published_at": "2026-12-14T19:05:37Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-38470d7b",
-      "title": "Beyond the Breed: Understanding the Five Core Dog Personality Types",
-      "excerpt": "New research identifies five distinct canine personality types that transcend breed, offering pet parents a better way to tailor training and home life.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/beyond-the-breed-understanding-the-five-core-dog-personality-types-cd776c.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/cd776c.jpg",
-      "published_at": "2026-12-14T18:22:03Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-661000f2",
-      "title": "Speculation Mounts Following Deadly Explosion at Serbian Munitions Facility",
-      "excerpt": "Authorities in Serbia are investigating the cause of a fatal explosion at the Prva Iskra plant, as public uncertainty fuels widespread speculation.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/speculation-mounts-following-deadly-explosion-at-serbian-munitions-facil-4c71b7.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/4c71b7.jpg",
-      "published_at": "2026-12-14T18:21:22Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
