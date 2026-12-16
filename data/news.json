@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-16T08:18:14Z",
-  "count": 203,
+  "generated_at": "2026-12-16T10:18:10Z",
+  "count": 206,
   "articles": [
+    {
+      "id": "rss-84c282bf",
+      "title": "How to Revive a Greasy Beige Kitchen Without a Full Renovation",
+      "excerpt": "Discover the methodical steps to transform a dated, oil-filmed kitchen into a bright, modern space using surface restoration and smart hardware updates.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/how-to-revive-a-greasy-beige-kitchen-without-a-full-renovation-c350d3.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c350d3.jpg",
+      "published_at": "2026-12-16T10:17:28Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-9a7c245f",
+      "title": "Why Your Golden Retriever Acts Like a Puppy Around Grandma and Grandpa",
+      "excerpt": "When Bentley the Golden Retriever refuses to pick up his own toy, he isn't being lazy—he's masterfully managing his human audience for maximum spoiling.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-your-golden-retriever-acts-like-a-puppy-around-grandma-and-grandpa-de68b1.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/de68b1.jpg",
+      "published_at": "2026-12-16T10:17:00Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-ebd17480",
+      "title": "Japanese Yen Plummets Toward 40-Year Lows Amid Renewed Intervention Concerns",
+      "excerpt": "The Japanese yen has breached the 162 per dollar threshold, approaching historic lows that previously triggered coordinated market interventions by global financial authorities.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/japanese-yen-plummets-toward-40-year-lows-amid-renewed-intervention-conc-afa393.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/afa393.jpg",
+      "published_at": "2026-12-16T10:16:43Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "evergreen-2026-12-16-seo-ready-001",
       "title": "Winter Power Outage, Frozen Pipe & Pet Emergency Checklist for U.S. Homes",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/british-lawmakers-urge-home-secretary-to-reassess-prince-harry-s-securit-ccb165.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/ccb165.jpg",
       "published_at": "2026-12-14T16:29:26Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-2a82a9a5",
-      "title": "Your December 2026 Homekeeping Guide: Stress-Free Holiday Prep",
-      "excerpt": "Streamline your December cleaning with a pet-safe, time-boxed calendar designed to handle holiday guests and winter grime without the seasonal burnout.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/your-december-2026-homekeeping-guide-stress-free-holiday-prep-e3f819.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e3f819.jpg",
-      "published_at": "2026-12-14T14:23:41Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-15c54f7e",
-      "title": "Wildlife Encroachment and Pet Safety: Lessons from Global Tiger Incidents",
-      "excerpt": "Recent tiger escapes in India highlight the growing tension between humans and wildlife, offering critical safety reminders for U.S. households near wildland interfaces.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/wildlife-encroachment-and-pet-safety-lessons-from-global-tiger-incidents-e96976.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e96976.jpg",
-      "published_at": "2026-12-14T14:18:18Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-1fce5145",
-      "title": "Israel Launches Independent Inquiry Into October 7 Intelligence Failures",
-      "excerpt": "Prime Minister Gadi Eisenkot initiates a long-delayed investigation into the security lapses surrounding the Hamas attacks, marking a significant policy shift from the previous administration.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/israel-launches-independent-inquiry-into-october-7-intelligence-failures-6a12b3.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/6a12b3.jpg",
-      "published_at": "2026-12-14T14:17:01Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }
