@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-16T17:33:42Z",
-  "count": 81,
+  "generated_at": "2026-12-16T18:26:05Z",
+  "count": 84,
   "articles": [
+    {
+      "id": "rss-6f1d25a2",
+      "title": "U.S. Maternity Care Billing Shifts to À La Carte Model Starting January 1",
+      "excerpt": "A transition to unbundled maternity billing takes effect on January 1, potentially increasing out-of-pocket expenses and copayments for expecting families.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/u-s-maternity-care-billing-shifts-to-la-carte-model-starting-january-1-c11a28.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c11a28.jpg",
+      "published_at": "2026-12-16T18:23:53Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-8637be3c",
+      "title": "The 2027 Coffee Trend That Might Just Change Your Morning Routine",
+      "excerpt": "Torani has announced its 2027 flavor of the year, sparking a new wave of home brewing. Here is how to incorporate it safely while keeping your home tidy.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-2027-coffee-trend-that-might-just-change-your-morning-routine-191fc5.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/191fc5.jpg",
+      "published_at": "2026-12-16T18:19:50Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-8ce3f175",
+      "title": "Wildlife Without Borders: Protecting Your Pets During Seasonal Migrations",
+      "excerpt": "As European conservationists track deer across Alpine borders, U.S. pet owners must prepare for the seasonal movement of local wildlife and the health risks they carry.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/wildlife-without-borders-protecting-your-pets-during-seasonal-migrations-bfbd2e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/bfbd2e.jpg",
+      "published_at": "2026-12-16T18:18:14Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-20f02d50",
       "title": "US Supreme Court Agrees to Review Trump Appeal in E. Jean Carroll Defamation Case",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-11T10:00:00Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-3c670e46",
-      "title": "How the BAAJA Permitting Reform Impacts Your Home Energy and Air Quality",
-      "excerpt": "The Bipartisan American Affordability and Jobs Act is changing U.S. energy infrastructure. Learn how these federal shifts affect your household’s eco-footprint and air quality.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/how-the-baaja-permitting-reform-impacts-your-home-energy-and-air-quality-6d06ae.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/6d06ae.jpg",
-      "published_at": "2026-12-11T09:45:00Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-07b6ee0f",
-      "title": "Why High-Flying Orange Cats Love the Leap: Managing Your Feline’s Diving Habit",
-      "excerpt": "When indoor cats treat the bedroom furniture like a high-dive platform, it’s a sign of high confidence and a need for vertical enrichment. Here is how to keep them safe.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-high-flying-orange-cats-love-the-leap-managing-your-feline-s-diving-2a6eb2.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2a6eb2.jpg",
-      "published_at": "2026-12-11T09:31:38Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "evergreen-2026-12-11-seo-dog-002",
-      "title": "How to Stop Senior Dogs From Slipping on Hardwood and Tile Floors",
-      "excerpt": "Protect your aging dog from slips and falls with this practical guide to traction solutions, paw maintenance, and home modifications for hardwood and tile floors.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/how-to-stop-senior-dogs-from-slipping-on-hardwood-and-tile-floors-57d1fd.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/57d1fd.jpg",
-      "published_at": "2026-12-11T09:25:28Z",
-      "is_evergreen": true,
-      "persona": "Cozy Home Dispatch Evergreen Desk"
     }
   ]
 }

@@ -1,5 +1,35 @@
 [
   {
+    "article_id": "rss-4f216db0",
+    "slug": "conjoined-twins-die-in-gaza-following-urgent-medical-transfer-appeals",
+    "hash6": "584052",
+    "title": "Conjoined Twins Die in Gaza Following Urgent Medical Transfer Appeals",
+    "category": "world",
+    "suggested_queries": [
+      "Gaza hospital exterior architecture",
+      "Conjoined Twins Die in Gaza Following Urgent Medical Transfer Appeals"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-16T18:22:59Z",
+    "updated_at": "2026-12-16T18:22:59Z"
+  },
+  {
+    "article_id": "rss-26c198d2",
+    "slug": "two-un-peacekeepers-killed-by-israeli-artillery-fire-in-southern-syria",
+    "hash6": "e91270",
+    "title": "Two UN Peacekeepers Killed by Israeli Artillery Fire in Southern Syria",
+    "category": "world",
+    "suggested_queries": [
+      "UN peacekeeping observation post landscape",
+      "Two UN Peacekeepers Killed by Israeli Artillery Fire in Southern Syria"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-16T18:22:01Z",
+    "updated_at": "2026-12-16T18:22:01Z"
+  },
+  {
     "article_id": "rss-cfc5890b",
     "slug": "ilyas-akhtar-sentenced-to-20-years-for-advanced-terror-plot-preparations",
     "hash6": "dcb24a",
