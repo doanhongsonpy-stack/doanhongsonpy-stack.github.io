@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-16T02:22:18Z",
-  "count": 193,
+  "generated_at": "2026-12-16T04:23:07Z",
+  "count": 195,
   "articles": [
+    {
+      "id": "rss-0a8779d1",
+      "title": "Cuban Government Announces Pardon for 709 Individuals Ahead of Holidays",
+      "excerpt": "The Cuban government has confirmed plans to release 709 prisoners as part of a traditional holiday gesture, marking a significant administrative action.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/cuban-government-announces-pardon-for-709-individuals-ahead-of-holidays-21f79a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/21f79a.jpg",
+      "published_at": "2026-12-16T04:21:15Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-f79d1b23",
+      "title": "Keeping Your Home Pristine When You Have Pets and a Busy Schedule",
+      "excerpt": "Maintaining a clean home doesn't require hours of scrubbing. Learn efficient, pet-safe habits to keep your living space fresh and stress-free.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/keeping-your-home-pristine-when-you-have-pets-and-a-busy-schedule-7c24d0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/7c24d0.jpg",
+      "published_at": "2026-12-16T04:16:59Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
     {
       "id": "rss-96b825d0",
       "title": "Pacific Climate Crisis: Why U.S. Pet Parents Should Monitor Global Weather",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-14T10:16:48Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-8a8a546c",
-      "title": "Why the Chaos Method is the Secret to a Truly Clean Pet-Friendly Home",
-      "excerpt": "Ditch the rigid schedules and embrace the Chaos Method for a realistic, pet-safe way to maintain a tidy household without the usual weekend-long deep clean.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-the-chaos-method-is-the-secret-to-a-truly-clean-pet-friendly-home-eaead1.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/eaead1.jpg",
-      "published_at": "2026-12-14T08:17:15Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-2e58f15c",
-      "title": "Why Some Indoor Cats Crave Winter Play and How to Keep Them Safe",
-      "excerpt": "While most felines prefer a warm radiator, some adventurous cats find comfort in the snow. Learn how to manage cold-weather enrichment without risking your pet's health.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-some-indoor-cats-crave-winter-play-and-how-to-keep-them-safe-2371a0.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2371a0.jpg",
-      "published_at": "2026-12-14T08:16:55Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
     }
   ]
 }

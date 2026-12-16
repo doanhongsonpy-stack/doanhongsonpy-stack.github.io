@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/cuban-government-announces-pardon-for-709-individuals-ahead-of-holidays-21f79a.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T04:21:15Z</news:publication_date>
+      <news:title>Cuban Government Announces Pardon for 709 Individuals Ahead of Holidays</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/keeping-your-home-pristine-when-you-have-pets-and-a-busy-schedule-7c24d0.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T04:16:59Z</news:publication_date>
+      <news:title>Keeping Your Home Pristine When You Have Pets and a Busy Schedule</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/pacific-climate-crisis-why-u-s-pet-parents-should-monitor-global-weather-5e08ea.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T14:23:41Z</news:publication_date>
       <news:title>Your December 2026 Homekeeping Guide: Stress-Free Holiday Prep</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/wildlife-encroachment-and-pet-safety-lessons-from-global-tiger-incidents-e96976.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T14:18:18Z</news:publication_date>
-      <news:title>Wildlife Encroachment and Pet Safety: Lessons from Global Tiger Incidents</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/israel-launches-independent-inquiry-into-october-7-intelligence-failures-6a12b3.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T14:17:01Z</news:publication_date>
-      <news:title>Israel Launches Independent Inquiry Into October 7 Intelligence Failures</news:title>
     </news:news>
   </url>
 </urlset>
