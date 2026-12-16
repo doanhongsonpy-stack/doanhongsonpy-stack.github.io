@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-16T20:20:33Z",
-  "count": 87,
+  "generated_at": "2026-12-16T22:19:52Z",
+  "count": 90,
   "articles": [
+    {
+      "id": "rss-4322f2f4",
+      "title": "Google Reaches $1 Billion Settlement Over AI Implementation in U.S. Schools",
+      "excerpt": "Google has finalized a $1 billion settlement regarding the use of AI in classrooms, marking a significant shift in regulatory oversight of educational technology.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/google-reaches-1-billion-settlement-over-ai-implementation-in-u-s-school-a49c8c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a49c8c.jpg",
+      "published_at": "2026-12-16T22:18:00Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-c806b392",
+      "title": "Upgrade Your Morning Routine: The Best Personal Blenders Are Now On Sale",
+      "excerpt": "Streamline your kitchen prep with these editor-tested personal blenders, currently discounted by 15% for a limited time during this sitewide event.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/upgrade-your-morning-routine-the-best-personal-blenders-are-now-on-sale-1e277f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1e277f.jpg",
+      "published_at": "2026-12-16T22:17:11Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-d4ba0ee1",
+      "title": "Open Your Home: How Fostering Kittens Saves Lives in Los Angeles",
+      "excerpt": "Ready to make a difference? Learn how becoming a foster parent for local kittens helps reduce shelter stress and provides a vital bridge to their forever homes.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/open-your-home-how-fostering-kittens-saves-lives-in-los-angeles-81b205.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/81b205.jpg",
+      "published_at": "2026-12-16T22:16:41Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
     {
       "id": "rss-1cc6b8a7",
       "title": "UK Culture Secretary Proposes Universal BBC Licence Fee Reform",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-11T12:17:43Z",
       "is_evergreen": false,
       "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-20d13795",
-      "title": "Managing a High-Cost Household: Smart Maintenance for California Homeowners",
-      "excerpt": "With California regions topping the list of the most expensive U.S. places to live, protecting your home investment through efficient, pet-safe maintenance is more vital than ever.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/managing-a-high-cost-household-smart-maintenance-for-california-homeowne-b84d51.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/b84d51.jpg",
-      "published_at": "2026-12-11T12:01:56Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-ceb163fe",
-      "title": "New U.S. Infrastructure Laws and Your Monthly Electricity Bill",
-      "excerpt": "Recent shifts in how the U.S. builds energy infrastructure could impact your utility costs. Learn what this means for your budget and how to optimize your home efficiency today.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/new-u-s-infrastructure-laws-and-your-monthly-electricity-bill-757b0c.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/757b0c.jpg",
-      "published_at": "2026-12-11T12:00:00Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-a4fbe0f8",
-      "title": "Choosing the Right Pottery Barn Bed Frame for Long-Term Durability",
-      "excerpt": "A deep dive into selecting high-quality bed frames that prioritize structural integrity, material care, and seamless integration into a busy, pet-friendly household.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/choosing-the-right-pottery-barn-bed-frame-for-long-term-durability-4a61ce.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/4a61ce.jpg",
-      "published_at": "2026-12-11T10:17:08Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }
