@@ -1,9 +1,61 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-16T06:21:00Z",
-  "count": 198,
+  "generated_at": "2026-12-16T08:18:14Z",
+  "count": 203,
   "articles": [
+    {
+      "id": "evergreen-2026-12-16-seo-ready-001",
+      "title": "Winter Power Outage, Frozen Pipe & Pet Emergency Checklist for U.S. Homes",
+      "excerpt": "A practical, no-fluff guide to protecting your plumbing and keeping pets safe during a winter blackout. Essential steps for every American household.",
+      "category": "home",
+      "sub_category": "readiness",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/winter-power-outage-frozen-pipe-pet-emergency-checklist-for-u-s-homes-0c2b49.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/0c2b49.jpg",
+      "published_at": "2026-12-16T08:17:37Z",
+      "is_evergreen": true,
+      "persona": "Cozy Home Dispatch Evergreen Desk"
+    },
+    {
+      "id": "rss-f20e8224",
+      "title": "South Korea Reports North Korean Projectile Launch Toward Eastern Waters",
+      "excerpt": "South Korean military officials confirmed a new projectile launch from North Korea on Wednesday, marking the latest escalation in regional tensions across the peninsula.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/south-korea-reports-north-korean-projectile-launch-toward-eastern-waters-e27ab0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e27ab0.jpg",
+      "published_at": "2026-12-16T08:17:07Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-186f2d4c",
+      "title": "Heart Health at Home: Creating a Low-Stress Sanctuary for You and Your Pets",
+      "excerpt": "Discover how managing household stress, sleep hygiene, and emotional well-being can protect your heart, inspired by insights from cardiologist Dr. Sandeep Jauhar.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/heart-health-at-home-creating-a-low-stress-sanctuary-for-you-and-your-pe-84bb4c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/84bb4c.jpg",
+      "published_at": "2026-12-16T08:16:47Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-ec781b4e",
+      "title": "Wildlife Safety Lessons: Protecting Your Home and Pets from Large Animal Encounters",
+      "excerpt": "Global wildlife conflicts offer vital safety reminders for U.S. pet owners living near wilderness borders. Learn how to secure your property and keep pets safe from large intruders.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/wildlife-safety-lessons-protecting-your-home-and-pets-from-large-animal-1e9aff.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1e9aff.jpg",
+      "published_at": "2026-12-16T08:16:26Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-02afdb07",
       "title": "UK Government Proposes Mandatory £150 Household Levy to Fund BBC Operations",
@@ -68,6 +120,19 @@
       "published_at": "2026-12-16T04:16:59Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-1ae5b6eb",
+      "title": "Smart Wetlands: Lessons for U.S. Pet Owners on Flood Preparedness",
+      "excerpt": "As Hong Kong transforms shrimp ponds into flood-resilient wetlands, U.S. pet parents can learn vital safety strategies to protect their homes and animals.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/smart-wetlands-lessons-for-u-s-pet-owners-on-flood-preparedness-d6c907.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d6c907.jpg",
+      "published_at": "2026-12-16T03:50:49Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
     },
     {
       "id": "rss-96b825d0",
@@ -718,71 +783,6 @@
       "published_at": "2026-12-14T14:17:01Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-d3df4a61",
-      "title": "EPA Finalizes New Strategy to Shield Endangered Wildlife from Fungicides",
-      "excerpt": "The EPA's latest fungicide strategy introduces critical protections for endangered species, offering new safety benchmarks for pet owners and rural households.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/epa-finalizes-new-strategy-to-shield-endangered-wildlife-from-fungicides-cd5fc0.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/cd5fc0.jpg",
-      "published_at": "2026-12-14T13:37:48Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-15e924a9",
-      "title": "How to Build a Permanent Paper Management System for Your Home",
-      "excerpt": "Stop the paper pile-up before it starts by shifting from an organizing mindset to a decision-based workflow that keeps your kitchen counters clear.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/how-to-build-a-permanent-paper-management-system-for-your-home-110599.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/110599.jpg",
-      "published_at": "2026-12-14T12:17:03Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-37dfb979",
-      "title": "Understanding Feline Boundaries: Why Your Cat Rebuffs Physical Affection",
-      "excerpt": "Learn how to read subtle feline body language and respect your cat's personal space to build a stronger, more trusting bond in your home.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/understanding-feline-boundaries-why-your-cat-rebuffs-physical-affection-cb0415.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/cb0415.jpg",
-      "published_at": "2026-12-14T12:16:42Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-46193ffc",
-      "title": "Trump Convenes G20 Summit in Florida; White House Conducts Lisa Cook Hearing",
-      "excerpt": "World leaders gather in Florida to discuss artificial intelligence and global policy as the White House reviews mortgage fraud allegations involving Lisa Cook.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/trump-convenes-g20-summit-in-florida-white-house-conducts-lisa-cook-hear-555470.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/555470.jpg",
-      "published_at": "2026-12-14T12:16:27Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-3ca14c80",
-      "title": "Sustainable Shifts: How Crop-Based Litter Innovations Support Indoor Cat Health",
-      "excerpt": "New developments in agricultural-waste cat litter offer a sustainable, low-dust alternative for households looking to reduce respiratory irritants and environmental impact.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/sustainable-shifts-how-crop-based-litter-innovations-support-indoor-cat-dd8f66.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/dd8f66.jpg",
-      "published_at": "2026-12-14T11:41:42Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
     }
   ]
 }
