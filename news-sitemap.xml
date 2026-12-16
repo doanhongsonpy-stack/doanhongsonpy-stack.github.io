@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/pacific-climate-crisis-why-u-s-pet-parents-should-monitor-global-weather-5e08ea.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T02:20:39Z</news:publication_date>
+      <news:title>Pacific Climate Crisis: Why U.S. Pet Parents Should Monitor Global Weather</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/activists-target-tt-electronics-office-over-alleged-links-to-israeli-arm-ab17e4.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T02:19:47Z</news:publication_date>
+      <news:title>Activists Target TT Electronics Office Over Alleged Links to Israeli Arms Firm</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/eco-friendly-home-maintenance-aligning-your-chores-with-2027-standards-ad0244.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T14:17:01Z</news:publication_date>
       <news:title>Israel Launches Independent Inquiry Into October 7 Intelligence Failures</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/epa-finalizes-new-strategy-to-shield-endangered-wildlife-from-fungicides-cd5fc0.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T13:37:48Z</news:publication_date>
-      <news:title>EPA Finalizes New Strategy to Shield Endangered Wildlife from Fungicides</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/how-to-build-a-permanent-paper-management-system-for-your-home-110599.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T12:17:03Z</news:publication_date>
-      <news:title>How to Build a Permanent Paper Management System for Your Home</news:title>
     </news:news>
   </url>
 </urlset>
