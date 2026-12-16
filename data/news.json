@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-16T18:26:05Z",
-  "count": 84,
+  "generated_at": "2026-12-16T20:20:33Z",
+  "count": 87,
   "articles": [
+    {
+      "id": "rss-1cc6b8a7",
+      "title": "UK Culture Secretary Proposes Universal BBC Licence Fee Reform",
+      "excerpt": "The UK government has unveiled a new proposal for the BBC licence fee, prompting leadership to call for a strategic reinvention of public service broadcasting.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/uk-culture-secretary-proposes-universal-bbc-licence-fee-reform-7ac863.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/7ac863.jpg",
+      "published_at": "2026-12-16T20:18:39Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-dd7fcf09",
+      "title": "Sustainable Holiday Systems: A Guide to Low-Waste Festive Hosting",
+      "excerpt": "Streamline your holiday season with practical strategies for eco-friendly gifting, durable kitchen management, and non-toxic home decor that respects your budget.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/sustainable-holiday-systems-a-guide-to-low-waste-festive-hosting-a9c74e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a9c74e.jpg",
+      "published_at": "2026-12-16T20:18:06Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-d5385c84",
+      "title": "Finding Your Match: A Guide to Adopting Dogs from the ASPCA R&R Center",
+      "excerpt": "Considering a new canine companion? Learn how to navigate the adoption process at the ASPCA’s specialized Recovery & Rehabilitation Center in Pawling, New York.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/finding-your-match-a-guide-to-adopting-dogs-from-the-aspca-r-r-center-a85c80.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a85c80.jpg",
+      "published_at": "2026-12-16T20:17:35Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
     {
       "id": "rss-6f1d25a2",
       "title": "U.S. Maternity Care Billing Shifts to À La Carte Model Starting January 1",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/choosing-the-right-pottery-barn-bed-frame-for-long-term-durability-4a61ce.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/4a61ce.jpg",
       "published_at": "2026-12-11T10:17:08Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-8572c3a3",
-      "title": "Finding the Hidden Heart in Shelter Dogs: A Lesson from a Patient Pit Bull",
-      "excerpt": "A shelter dog’s third search for a home highlights why we must look past breed labels to discover the unique, gentle temperaments waiting behind the kennel door.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/finding-the-hidden-heart-in-shelter-dogs-a-lesson-from-a-patient-pit-bul-b30e81.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/b30e81.jpg",
-      "published_at": "2026-12-11T10:16:53Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-9c759160",
-      "title": "Smart Year-End Home Upgrades: How to Source Lasting Quality on a Budget",
-      "excerpt": "Maximize your home budget with strategic year-end savings. Learn how to identify durable kitchen tools and textiles while prices drop by up to 75 percent.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/smart-year-end-home-upgrades-how-to-source-lasting-quality-on-a-budget-bc4da3.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/bc4da3.jpg",
-      "published_at": "2026-12-11T10:16:18Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-0b75031b",
-      "title": "Navigating the Federal Hemp-Derived THC Ban in Your Home Pantry",
-      "excerpt": "New federal regulations are closing the hemp loophole, impacting how households source and store cannabis-infused beverages and pantry staples.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/navigating-the-federal-hemp-derived-thc-ban-in-your-home-pantry-8aeb3d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/8aeb3d.jpg",
-      "published_at": "2026-12-11T10:00:00Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
     }
