@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-16T04:23:07Z",
-  "count": 195,
+  "generated_at": "2026-12-16T06:21:00Z",
+  "count": 198,
   "articles": [
+    {
+      "id": "rss-02afdb07",
+      "title": "UK Government Proposes Mandatory £150 Household Levy to Fund BBC Operations",
+      "excerpt": "The UK government is moving to replace the current television licence fee with a mandatory £150 household charge to secure long-term funding for the BBC.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/uk-government-proposes-mandatory-150-household-levy-to-fund-bbc-operatio-15b7bf.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/15b7bf.jpg",
+      "published_at": "2026-12-16T06:18:57Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-f1bd3b96",
+      "title": "Creating a Sanctuary: Safety Lessons from Global Living Standards",
+      "excerpt": "While Canada earns top marks for global safety, you can bring that same sense of security into your own home with these practical, pet-safe maintenance habits.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/creating-a-sanctuary-safety-lessons-from-global-living-standards-945180.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/945180.jpg",
+      "published_at": "2026-12-16T06:18:18Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-ca661cc6",
+      "title": "Supporting Local Rescue: How to Vet Charities Before You Donate",
+      "excerpt": "Community fundraisers like Laurel's Paws & Claus provide vital aid to shelters, but donors should always verify where their contributions go to ensure pet safety.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/supporting-local-rescue-how-to-vet-charities-before-you-donate-154a56.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/154a56.jpg",
+      "published_at": "2026-12-16T06:17:43Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-0a8779d1",
       "title": "Cuban Government Announces Pardon for 709 Individuals Ahead of Holidays",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-14T11:41:42Z",
       "is_evergreen": false,
       "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-e6e9b48a",
-      "title": "The Renter-Friendly Tension Rod Hack for Awkward Window Frames",
-      "excerpt": "Discover how to hang seasonal curtains in tricky rental spaces using a clever tension rod method that avoids wall damage and keeps your home pet-safe.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-renter-friendly-tension-rod-hack-for-awkward-window-frames-0a9607.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0a9607.jpg",
-      "published_at": "2026-12-14T10:18:16Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-56e77d79",
-      "title": "Mangrove Crab Rediscovery: What Coastal Pet Owners Need to Know",
-      "excerpt": "A rare fiddler crab sighting in South Africa highlights the importance of ecosystem health for coastal pet parents and the safety of local shorelines.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/mangrove-crab-rediscovery-what-coastal-pet-owners-need-to-know-8d2df9.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/8d2df9.jpg",
-      "published_at": "2026-12-14T10:17:39Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-d1a0bc96",
-      "title": "United Kingdom Sanctions Russian Intelligence Unit Over Energy Grid Cyberattacks",
-      "excerpt": "The British government has formally accused Russia of targeting its energy infrastructure and responded by sanctioning a specialized unit of the Russian intelligence services.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/united-kingdom-sanctions-russian-intelligence-unit-over-energy-grid-cybe-88494c.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/88494c.jpg",
-      "published_at": "2026-12-14T10:16:48Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
