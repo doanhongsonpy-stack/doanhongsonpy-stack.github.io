@@ -9,10 +9,12 @@
       "sunny tidy living room dog",
       "Smart Budgeting for U.S. Pet Households: Navigating 2025 Living Costs"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-17T14:16:38Z",
-    "updated_at": "2026-12-17T14:16:38Z"
+    "updated_at": "2026-12-17T16:19:23Z",
+    "image_local": "/assets/images/9ad383.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@bgoodpic?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Barney Goodman</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-0f5e07fa",
@@ -39,10 +41,12 @@
       "modern office building glass reflection",
       "U.S. Policy Experts Weigh Lessons of China Shock for Looming AI Workforce Shifts"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-17T10:18:04Z",
-    "updated_at": "2026-12-17T10:18:04Z"
+    "updated_at": "2026-12-17T16:21:35Z",
+    "image_local": "/assets/images/a179be.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/facade-glass-facade-building-modern-7868160/\" target=\"_blank\" rel=\"noopener noreferrer\">wal_172619</a> via Pixabay"
   },
   {
     "article_id": "rss-9ee0b1ac",

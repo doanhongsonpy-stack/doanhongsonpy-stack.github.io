@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-17T14:18:41Z",
-  "count": 113,
+  "generated_at": "2026-12-17T16:21:35Z",
+  "count": 118,
   "articles": [
+    {
+      "id": "rss-808d1067",
+      "title": "Holiday Decorating With Cats: Managing the Urge to Knead and Play",
+      "excerpt": "A viral video of a cat 'fluffing' faux snow shows how holiday decor can trigger feline instincts. Here is how to keep your cat safe and your village intact.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/holiday-decorating-with-cats-managing-the-urge-to-knead-and-play-cb1440.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/cb1440.jpg",
+      "published_at": "2026-12-17T16:18:34Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-d2c275d5",
+      "title": "Study Finds Most Telemedicine Abortion Patients Seek Follow-Up Care for Efficacy",
+      "excerpt": "A new study reveals that the majority of patients using abortion pills via telemedicine seek follow-up medical care primarily to confirm the procedure was successful.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/study-finds-most-telemedicine-abortion-patients-seek-follow-up-care-for-cb920d.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/cb920d.jpg",
+      "published_at": "2026-12-17T16:17:59Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-f4c627c9",
+      "title": "Preparing Your Home for the Future: A Practical Guide to Sustainable Living",
+      "excerpt": "As we look toward the future of our planet, here is how to maintain a clean, pet-safe home using sustainable, time-efficient methods that respect your space.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/preparing-your-home-for-the-future-a-practical-guide-to-sustainable-livi-907aab.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/907aab.jpg",
+      "published_at": "2026-12-17T16:17:09Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
     {
       "id": "rss-0fb54ff9",
       "title": "From Political Stunts to Practical Care: Lessons in Feline Welfare",
@@ -40,6 +79,19 @@
       "url": "https://cozyhomedispatch.com/articles/small-town-living-balancing-low-costs-with-a-clean-pet-friendly-home-b6a93a.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/b6a93a.jpg",
       "published_at": "2026-12-17T14:17:02Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-9f7005e9",
+      "title": "Smart Budgeting for U.S. Pet Households: Navigating 2025 Living Costs",
+      "excerpt": "Manage rising household expenses with practical, pet-safe cleaning hacks and strategic spending tips tailored for the 2025 economic landscape.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/smart-budgeting-for-u-s-pet-households-navigating-2025-living-costs-9ad383.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9ad383.jpg",
+      "published_at": "2026-12-17T14:12:46Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
     },
@@ -120,6 +172,19 @@
       "published_at": "2026-12-17T10:16:26Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-74bae011",
+      "title": "U.S. Policy Experts Weigh Lessons of China Shock for Looming AI Workforce Shifts",
+      "excerpt": "Economists analyze how the 2000s offshoring era provides a blueprint for mitigating potential labor market disruptions caused by the rapid integration of artificial intelligence.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/u-s-policy-experts-weigh-lessons-of-china-shock-for-looming-ai-workforce-a179be.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a179be.jpg",
+      "published_at": "2026-12-17T10:00:00Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
     },
     {
       "id": "rss-5947d4eb",
@@ -716,71 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/explosions-rock-prva-iskra-industrial-complex-near-belgrade-serbia-0aade8.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/0aade8.jpg",
       "published_at": "2026-12-12T08:38:21Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-c1ea5c0f",
-      "title": "Massive Explosion at Serbian Defense Facility Leaves Hundreds Injured",
-      "excerpt": "A major blast at a military installation in Serbia has resulted in 700 injuries and fears of fatalities, prompting an urgent emergency response in the small town.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/massive-explosion-at-serbian-defense-facility-leaves-hundreds-injured-6bf8d4.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/6bf8d4.jpg",
-      "published_at": "2026-12-12T08:35:15Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-c156e88e",
-      "title": "What Benin’s Nature Success Teaches U.S. Pet Owners About Safety",
-      "excerpt": "Benin’s top-tier ranking in the Nature Relationship Index offers a blueprint for U.S. households to improve local biodiversity and pet safety at home.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/what-benin-s-nature-success-teaches-u-s-pet-owners-about-safety-0d4c5d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0d4c5d.jpg",
-      "published_at": "2026-12-12T05:42:42Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-4d8b5d03",
-      "title": "Russia and Ukraine Agree to Holiday Ceasefires Mediated by President Trump",
-      "excerpt": "President Donald Trump has announced that Russia and Ukraine have reached an agreement for two separate holiday ceasefires, marking a shift in diplomatic efforts.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/russia-and-ukraine-agree-to-holiday-ceasefires-mediated-by-president-tru-2581ea.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2581ea.jpg",
-      "published_at": "2026-12-12T05:41:20Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-d69bb36d",
-      "title": "Myanmar Nationals Return via Sea Repatriation as Malaysia Continues Transfers",
-      "excerpt": "A second large-scale sea-based repatriation has brought 1,450 Myanmar nationals to Yangon amid ongoing cooperation between the two nations.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/myanmar-nationals-return-via-sea-repatriation-as-malaysia-continues-tran-d45347.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d45347.jpg",
-      "published_at": "2026-12-12T05:28:53Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-4e40e1f6",
-      "title": "Syrian Human Rights Activist Returns to Site of Former Imprisonment",
-      "excerpt": "Omar Alshogre, a prominent Syrian activist, has returned to his home country for the first time since fleeing to Europe to revisit the site of his detention.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/syrian-human-rights-activist-returns-to-site-of-former-imprisonment-820027.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/820027.jpg",
-      "published_at": "2026-12-12T05:28:50Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }
