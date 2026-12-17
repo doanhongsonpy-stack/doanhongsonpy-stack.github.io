@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-17T12:21:12Z",
-  "count": 110,
+  "generated_at": "2026-12-17T14:18:41Z",
+  "count": 113,
   "articles": [
+    {
+      "id": "rss-0fb54ff9",
+      "title": "From Political Stunts to Practical Care: Lessons in Feline Welfare",
+      "excerpt": "Discover how a famous Canadian feline movement highlights the essential needs of indoor cats and the importance of community-driven spay and neuter programs.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/from-political-stunts-to-practical-care-lessons-in-feline-welfare-0257bf.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/0257bf.jpg",
+      "published_at": "2026-12-17T14:17:41Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-6dd64734",
+      "title": "United Kingdom Prime Minister Unveils Comprehensive Ten-Year National Vision",
+      "excerpt": "The UK government has launched a decade-long strategic roadmap focusing on critical infrastructure, housing, and water management to stabilize the national economy.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/united-kingdom-prime-minister-unveils-comprehensive-ten-year-national-vi-f42d77.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/f42d77.jpg",
+      "published_at": "2026-12-17T14:17:20Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-f562acfb",
+      "title": "Small Town Living: Balancing Low Costs with a Clean, Pet-Friendly Home",
+      "excerpt": "Discover how relocating to affordable waterfront towns can lower your cost of living while providing more space for a tidy, pet-safe household environment.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/small-town-living-balancing-low-costs-with-a-clean-pet-friendly-home-b6a93a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b6a93a.jpg",
+      "published_at": "2026-12-17T14:17:02Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
     {
       "id": "rss-5c604c55",
       "title": "Why Your Cat Might Be Bringing Home Nature’s Seasonal Trinkets",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-12T05:28:50Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-2b193dfe",
-      "title": "Israel Maintains Closure of UNRWA Schools in East Jerusalem Despite UN Pressure",
-      "excerpt": "Israel continues to block the operation of six UNRWA schools in East Jerusalem, defying international calls to restore educational services for Palestinian youth.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/israel-maintains-closure-of-unrwa-schools-in-east-jerusalem-despite-un-p-8d1365.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/8d1365.jpg",
-      "published_at": "2026-12-12T04:48:51Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-14cb9c49",
-      "title": "Is the Bilt Rewards Credit Card a Smart Addition to Your Household Budget?",
-      "excerpt": "Earning points on your largest monthly expense sounds ideal, but how does the Bilt card actually function for renters and homeowners? Here is the breakdown.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/is-the-bilt-rewards-credit-card-a-smart-addition-to-your-household-budge-044cda.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/044cda.jpg",
-      "published_at": "2026-12-12T02:44:20Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-4061bbe9",
-      "title": "Are Dogs Carnivores or Omnivores? The Nutritional Reality for Your Pet",
-      "excerpt": "Sorting through the debate on dog diets requires looking past labels. Here is what science says about feeding your canine companion a balanced, healthy meal.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/are-dogs-carnivores-or-omnivores-the-nutritional-reality-for-your-pet-0628b1.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0628b1.jpg",
-      "published_at": "2026-12-12T02:41:09Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
     }
   ]
 }
