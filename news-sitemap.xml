@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/tracking-the-unseen-how-dna-science-protects-our-wildlife-and-pets-1510b6.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T22:19:48Z</news:publication_date>
+      <news:title>Tracking the Unseen: How DNA Science Protects Our Wildlife and Pets</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/haiti-police-report-gains-against-gangs-amid-rising-human-rights-concern-86b68e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T22:19:04Z</news:publication_date>
+      <news:title>Haiti Police Report Gains Against Gangs Amid Rising Human Rights Concerns</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/the-best-mail-order-christmas-hams-for-a-stress-free-holiday-feast-1a6354.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T15:03:03Z</news:publication_date>
       <news:title>Four Killed in Suspected Car Bombing Targeting Military Officials in Kyiv</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/dr-congo-ebola-outbreak-surpasses-13-000-cases-amid-security-crisis-2521cd.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T15:02:33Z</news:publication_date>
-      <news:title>DR Congo Ebola Outbreak Surpasses 13,000 Cases Amid Security Crisis</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/three-senior-ukrainian-military-officers-killed-in-kyiv-car-bombing-ab7a29.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T14:22:47Z</news:publication_date>
-      <news:title>Three Senior Ukrainian Military Officers Killed in Kyiv Car Bombing</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-17T20:23:27Z",
-  "count": 90,
+  "generated_at": "2026-12-17T22:21:32Z",
+  "count": 92,
   "articles": [
+    {
+      "id": "rss-ca6cf3ad",
+      "title": "Tracking the Unseen: How DNA Science Protects Our Wildlife and Pets",
+      "excerpt": "Australian researchers are using environmental DNA to track the elusive, giant cassowary. Here is what this breakthrough means for U.S. pet safety and conservation.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/tracking-the-unseen-how-dna-science-protects-our-wildlife-and-pets-1510b6.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1510b6.jpg",
+      "published_at": "2026-12-17T22:19:48Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-e3e8fff3",
+      "title": "Haiti Police Report Gains Against Gangs Amid Rising Human Rights Concerns",
+      "excerpt": "Haiti's National Police report efforts to secure gang-cleared areas as the United Nations warns of a massive displacement crisis affecting over 30,000 residents.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/haiti-police-report-gains-against-gangs-amid-rising-human-rights-concern-86b68e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/86b68e.jpg",
+      "published_at": "2026-12-17T22:19:04Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-0fad1da8",
       "title": "The Best Mail-Order Christmas Hams for a Stress-Free Holiday Feast",
@@ -755,32 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/nurturing-the-bond-between-rescue-kittens-and-infants-safely-c7e5e5.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/c7e5e5.jpg",
       "published_at": "2026-12-11T12:19:19Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-7ff464e9",
-      "title": "Amazon Super Saturday Sales: Last-Minute Kitchen and Home Upgrades",
-      "excerpt": "Amazon's final holiday shipping window is closing. Learn how to leverage Super Saturday and Sunday deals to organize your pantry and refresh your kitchen tools.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/amazon-super-saturday-sales-last-minute-kitchen-and-home-upgrades-5812a3.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/5812a3.jpg",
-      "published_at": "2026-12-11T12:18:36Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-c805c8f0",
-      "title": "Why Kittens Overestimate Their Jumps and How to Support Their Growth",
-      "excerpt": "Watching a kitten miscalculate a leap is adorable, but it also reveals a critical stage of feline development. Learn how to safely guide your cat through their clumsy phase.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-kittens-overestimate-their-jumps-and-how-to-support-their-growth-1ae578.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1ae578.jpg",
-      "published_at": "2026-12-11T12:17:43Z",
       "is_evergreen": false,
       "persona": "Feline Behavior Editor"
     }
