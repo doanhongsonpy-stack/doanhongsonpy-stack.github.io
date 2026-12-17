@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-17T02:21:07Z",
-  "count": 95,
+  "generated_at": "2026-12-17T04:20:54Z",
+  "count": 98,
   "articles": [
+    {
+      "id": "rss-af39fbb6",
+      "title": "Baking Jennifer Garner’s Cloud Cookies: A Mess-Free Guide for Pet Parents",
+      "excerpt": "Jennifer Garner’s famous cloud cookies are a delight, but baking with pets nearby requires strategy. Here is how to keep your kitchen clean and your pets safe.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/baking-jennifer-garner-s-cloud-cookies-a-mess-free-guide-for-pet-parents-ca0217.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ca0217.jpg",
+      "published_at": "2026-12-17T04:18:39Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-f7978364",
+      "title": "Letting Nature Heal: What Borneo’s Forests Teach Us About Backyard Habitats",
+      "excerpt": "New research suggests passive restoration may be the best path for biodiversity. Learn how to apply these 'hands-off' conservation principles to your own yard.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/letting-nature-heal-what-borneo-s-forests-teach-us-about-backyard-habita-4d4fa7.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4d4fa7.jpg",
+      "published_at": "2026-12-17T04:18:00Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-d06fb26d",
+      "title": "India and European Union Finalize Landmark Free Trade Agreement",
+      "excerpt": "India and the European Union have officially signed a comprehensive free trade agreement, linking two of the world's largest markets in a pact covering two billion people.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/india-and-european-union-finalize-landmark-free-trade-agreement-ef7b19.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ef7b19.jpg",
+      "published_at": "2026-12-17T04:17:09Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-a036e87b",
       "title": "Maintaining a Pet-Safe Nursery: How High-End Air Purifiers Protect Your New Arrival",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/smart-household-budgeting-protecting-your-home-during-economic-shifts-da96a9.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/da96a9.jpg",
       "published_at": "2026-12-11T14:16:43Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-c1f70204",
-      "title": "Indonesia Elects New Vice President Amidst Internal Security Investigation",
-      "excerpt": "Indonesia has confirmed a new vice president as authorities investigate allegations of espionage involving senior allies of the outgoing administration.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/indonesia-elects-new-vice-president-amidst-internal-security-investigati-7578ec.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/7578ec.jpg",
-      "published_at": "2026-12-11T13:55:39Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-7923cf34",
-      "title": "5 Simple Tricks to Build a Stronger Bond With Your Dog Today",
-      "excerpt": "Transform your training routine with these five beginner-friendly tricks that focus on positive reinforcement and practical communication for every U.S. household.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/5-simple-tricks-to-build-a-stronger-bond-with-your-dog-today-aa95be.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/aa95be.jpg",
-      "published_at": "2026-12-11T13:27:14Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-ecea556e",
-      "title": "Amazon Slashing DeWalt Prices: Smart Tool Upgrades for a Cleaner Home",
-      "excerpt": "Save up to 59% on DeWalt drills, saws, and batteries to tackle home repairs and pet-proofing projects with professional-grade efficiency.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/amazon-slashing-dewalt-prices-smart-tool-upgrades-for-a-cleaner-home-7181ed.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/7181ed.jpg",
-      "published_at": "2026-12-11T13:26:39Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
     }
