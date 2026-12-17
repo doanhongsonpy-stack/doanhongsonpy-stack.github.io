@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-17T18:20:19Z",
-  "count": 88,
+  "generated_at": "2026-12-17T20:23:27Z",
+  "count": 90,
   "articles": [
+    {
+      "id": "rss-0fad1da8",
+      "title": "The Best Mail-Order Christmas Hams for a Stress-Free Holiday Feast",
+      "excerpt": "Simplify your holiday hosting by ordering a premium Christmas ham online. Here is how to select, store, and serve the perfect centerpiece for your table.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-best-mail-order-christmas-hams-for-a-stress-free-holiday-feast-1a6354.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1a6354.jpg",
+      "published_at": "2026-12-17T20:18:31Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-d5385c84",
+      "title": "Finding Your New Best Friend: A Guide to Adopting from the ASPCA in Pawling",
+      "excerpt": "Ready to welcome a rescue dog into your home? Learn how to navigate the ASPCA's adoption process in Pawling, New York, and prepare for your new companion.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/finding-your-new-best-friend-a-guide-to-adopting-from-the-aspca-in-pawli-dbab8c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/dbab8c.jpg",
+      "published_at": "2026-12-17T20:17:14Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
     {
       "id": "rss-7da62071",
       "title": "Paris Trial Opens Into Alleged Corruption Involving French Billionaire",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-11T12:17:43Z",
       "is_evergreen": false,
       "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-20d13795",
-      "title": "Managing a High-Cost Household: Smart Maintenance for California Homeowners",
-      "excerpt": "With California regions topping the list of the most expensive U.S. places to live, protecting your home investment through efficient, pet-safe maintenance is more vital than ever.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/managing-a-high-cost-household-smart-maintenance-for-california-homeowne-b84d51.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/b84d51.jpg",
-      "published_at": "2026-12-11T12:01:56Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-ceb163fe",
-      "title": "New U.S. Infrastructure Laws and Your Monthly Electricity Bill",
-      "excerpt": "Recent shifts in how the U.S. builds energy infrastructure could impact your utility costs. Learn what this means for your budget and how to optimize your home efficiency today.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/new-u-s-infrastructure-laws-and-your-monthly-electricity-bill-757b0c.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/757b0c.jpg",
-      "published_at": "2026-12-11T12:00:00Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
     }
   ]
 }
