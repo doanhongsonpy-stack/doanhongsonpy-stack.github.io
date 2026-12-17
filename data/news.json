@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-16T22:19:52Z",
-  "count": 90,
+  "generated_at": "2026-12-17T00:23:48Z",
+  "count": 92,
   "articles": [
+    {
+      "id": "rss-8133888d",
+      "title": "The Smart Guide to Selecting and Maintaining Your Next Memory Foam Mattress",
+      "excerpt": "Upgrading your sleep surface requires more than just comfort. Here is how to choose the right memory foam mattress and keep it pristine for years to come.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-smart-guide-to-selecting-and-maintaining-your-next-memory-foam-mattr-aa14e0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/aa14e0.jpg",
+      "published_at": "2026-12-17T00:18:28Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-485feacb",
+      "title": "Emergency Response: What to Do When You Find an Injured Animal",
+      "excerpt": "When you encounter an animal in distress, knowing how to react safely can save a life. Follow these expert steps to provide help while protecting yourself.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/emergency-response-what-to-do-when-you-find-an-injured-animal-d3a0b0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d3a0b0.jpg",
+      "published_at": "2026-12-17T00:17:03Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-4322f2f4",
       "title": "Google Reaches $1 Billion Settlement Over AI Implementation in U.S. Schools",
@@ -755,32 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/nurturing-the-bond-between-rescue-kittens-and-infants-safely-c7e5e5.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/c7e5e5.jpg",
       "published_at": "2026-12-11T12:19:19Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-7ff464e9",
-      "title": "Amazon Super Saturday Sales: Last-Minute Kitchen and Home Upgrades",
-      "excerpt": "Amazon's final holiday shipping window is closing. Learn how to leverage Super Saturday and Sunday deals to organize your pantry and refresh your kitchen tools.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/amazon-super-saturday-sales-last-minute-kitchen-and-home-upgrades-5812a3.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/5812a3.jpg",
-      "published_at": "2026-12-11T12:18:36Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-c805c8f0",
-      "title": "Why Kittens Overestimate Their Jumps and How to Support Their Growth",
-      "excerpt": "Watching a kitten miscalculate a leap is adorable, but it also reveals a critical stage of feline development. Learn how to safely guide your cat through their clumsy phase.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-kittens-overestimate-their-jumps-and-how-to-support-their-growth-1ae578.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1ae578.jpg",
-      "published_at": "2026-12-11T12:17:43Z",
       "is_evergreen": false,
       "persona": "Feline Behavior Editor"
     }
