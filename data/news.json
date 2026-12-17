@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-17T08:19:22Z",
-  "count": 104,
+  "generated_at": "2026-12-17T10:19:44Z",
+  "count": 107,
   "articles": [
+    {
+      "id": "rss-09911cc9",
+      "title": "Beyond the Orange Myth: Managing High-Energy Chaos in Indoor Cats",
+      "excerpt": "A viral white cat’s refrigerator raid proves that high-energy behavior isn't just for orange tabbies. Learn how to manage feline curiosity and secure your kitchen.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/beyond-the-orange-myth-managing-high-energy-chaos-in-indoor-cats-337773.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/337773.jpg",
+      "published_at": "2026-12-17T10:18:47Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-4f381881",
+      "title": "Algeria Withdraws Bids for AFCON Hosting, Intensifying CAF Selection Pressure",
+      "excerpt": "Algeria has officially ruled out hosting the 2028 Africa Cup of Nations and the women’s tournament, leaving the Confederation of African Football to seek alternative venues.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/algeria-withdraws-bids-for-afcon-hosting-intensifying-caf-selection-pres-1ad983.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1ad983.jpg",
+      "published_at": "2026-12-17T10:18:22Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-8a8a546c",
+      "title": "Why the Chaos Method is the Secret to a Truly Clean Pet-Friendly Home",
+      "excerpt": "Forget rigid cleaning schedules. Embracing the 'Chaos Method' helps busy pet parents tackle household messes with efficiency and realistic, time-boxed results.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-the-chaos-method-is-the-secret-to-a-truly-clean-pet-friendly-home-eaead1.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/eaead1.jpg",
+      "published_at": "2026-12-17T10:16:26Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
     {
       "id": "rss-5947d4eb",
       "title": "Amazon Dredging Risks: What U.S. Exotic Pet Owners Need to Know",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-11T23:00:00Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-801e61d3",
-      "title": "Eritrean Authorities Intensify Military Call-Up as Citizens Flee to Mountains",
-      "excerpt": "Eritrea has expanded its mandatory military recruitment to include school dropouts and elderly citizens, prompting many to flee into remote mountainous regions to avoid service.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/eritrean-authorities-intensify-military-call-up-as-citizens-flee-to-moun-3d884e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/3d884e.jpg",
-      "published_at": "2026-12-11T16:19:27Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-48a18847",
-      "title": "Market Shifts and Your Home: Practical Steps for Financial Peace of Mind",
-      "excerpt": "As market volatility rises, focus on the stability of your household. We share practical tips to secure your home environment and manage your pet care budget.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/market-shifts-and-your-home-practical-steps-for-financial-peace-of-mind-e7f964.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e7f964.jpg",
-      "published_at": "2026-12-11T15:50:34Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-137c4f49",
-      "title": "When Your Dog Needs Extra Attention: Managing Jealousy During Baby Cuddle Time",
-      "excerpt": "Is your dog competing for your attention when the baby is around? Here is how to navigate the transition and keep your pup feeling like part of the pack.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/when-your-dog-needs-extra-attention-managing-jealousy-during-baby-cuddle-5abc4b.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/5abc4b.jpg",
-      "published_at": "2026-12-11T15:47:29Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
     }
   ]
 }
