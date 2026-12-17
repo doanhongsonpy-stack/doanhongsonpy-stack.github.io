@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-17T06:21:43Z",
-  "count": 101,
+  "generated_at": "2026-12-17T08:19:22Z",
+  "count": 104,
   "articles": [
+    {
+      "id": "rss-5947d4eb",
+      "title": "Amazon Dredging Risks: What U.S. Exotic Pet Owners Need to Know",
+      "excerpt": "As Peru revives controversial dredging projects in the Amazon, U.S. households with exotic aquatic pets must prioritize ethical sourcing and water safety protocols.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/amazon-dredging-risks-what-u-s-exotic-pet-owners-need-to-know-49ec26.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/49ec26.jpg",
+      "published_at": "2026-12-17T08:18:43Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-e12b9593",
+      "title": "Death Toll Reaches 33 Following Major Coal Mine Explosion in India",
+      "excerpt": "Rescue operations continue in India as the confirmed death toll rises to 33 following a devastating coal mine explosion, leaving families waiting for news of the missing.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/death-toll-reaches-33-following-major-coal-mine-explosion-in-india-c42f31.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c42f31.jpg",
+      "published_at": "2026-12-17T08:17:57Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-b301b1a3",
       "title": "The Hotel-Inspired Bathroom Upgrade That Makes Cleaning Simple",
@@ -81,6 +107,19 @@
       "published_at": "2026-12-17T04:17:09Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-a740b94a",
+      "title": "Global Rainforest Recovery: What Declining Deforestation Means for Your Pets",
+      "excerpt": "New 2026 data shows a 15% drop in global deforestation. Learn how these environmental shifts impact pet safety and the exotic wildlife in our local ecosystems.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/global-rainforest-recovery-what-declining-deforestation-means-for-your-p-61d705.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/61d705.jpg",
+      "published_at": "2026-12-17T03:07:19Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
     },
     {
       "id": "rss-a036e87b",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-11T15:47:29Z",
       "is_evergreen": false,
       "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-42c7b6ae",
-      "title": "Ghana President Declares End to Colonial Era, Urges African Resource Control",
-      "excerpt": "Ghanaian President John Mahama has called for African nations to assert sovereignty over their mineral wealth, signaling a shift away from colonial-era economic models.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/ghana-president-declares-end-to-colonial-era-urges-african-resource-cont-2f666a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2f666a.jpg",
-      "published_at": "2026-12-11T15:45:55Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-9c57df8f",
-      "title": "Four Killed in Suspected Car Bombing Targeting Military Officials in Kyiv",
-      "excerpt": "An explosion in Kyiv has resulted in four deaths, including three senior military personnel, as authorities investigate a suspected targeted vehicle bombing.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/four-killed-in-suspected-car-bombing-targeting-military-officials-in-kyi-bbcd15.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/bbcd15.jpg",
-      "published_at": "2026-12-11T15:03:03Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-c1c356e9",
-      "title": "DR Congo Ebola Outbreak Surpasses 13,000 Cases Amid Security Crisis",
-      "excerpt": "Health officials report over 13,000 Ebola cases in the Democratic Republic of Congo as violence and vaccine shortages hinder containment efforts.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/dr-congo-ebola-outbreak-surpasses-13-000-cases-amid-security-crisis-2521cd.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2521cd.jpg",
-      "published_at": "2026-12-11T15:02:33Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }

@@ -1,5 +1,67 @@
 [
   {
+    "article_id": "rss-a740b94a",
+    "slug": "global-rainforest-recovery-what-declining-deforestation-means-for-your-p",
+    "hash6": "61d705",
+    "title": "Global Rainforest Recovery: What Declining Deforestation Means for Your Pets",
+    "category": "pet",
+    "suggested_queries": [
+      "lush tropical rainforest canopy sunlight",
+      "Global Rainforest Recovery: What Declining Deforestation Means for Your Pets"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-17T08:18:18Z",
+    "updated_at": "2026-12-17T08:19:05Z",
+    "image_local": "/assets/images/61d705.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@shvedkriss?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kris Shved</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
+    "article_id": "rss-94deddea",
+    "slug": "egypt-s-alexandria-university-hosts-adaptive-soccer-tournament-for-blind",
+    "hash6": "341733",
+    "title": "Egypt’s Alexandria University Hosts Adaptive Soccer Tournament for Blind Athletes",
+    "category": "world",
+    "suggested_queries": [
+      "Alexandria University campus architecture landscape",
+      "Egypt’s Alexandria University Hosts Adaptive Soccer Tournament for Blind Athletes"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-17T08:17:24Z",
+    "updated_at": "2026-12-17T08:17:24Z"
+  },
+  {
+    "article_id": "rss-aa69108a",
+    "slug": "japan-authorities-arrest-five-military-personnel-over-hazing-death",
+    "hash6": "6e4959",
+    "title": "Japan Authorities Arrest Five Military Personnel Over Hazing Death",
+    "category": "world",
+    "suggested_queries": [
+      "Tokyo Ministry of Defense building landscape",
+      "Japan Authorities Arrest Five Military Personnel Over Hazing Death"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-17T08:17:01Z",
+    "updated_at": "2026-12-17T08:17:01Z"
+  },
+  {
+    "article_id": "rss-220b4634",
+    "slug": "poundland-secured-in-last-minute-acquisition-to-protect-10-000-retail-jo",
+    "hash6": "94b857",
+    "title": "Poundland Secured in Last-Minute Acquisition to Protect 10,000 Retail Jobs",
+    "category": "world",
+    "suggested_queries": [
+      "busy metropolitan high street shopping district",
+      "Poundland Secured in Last-Minute Acquisition to Protect 10,000 Retail Jobs"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-17T08:16:34Z",
+    "updated_at": "2026-12-17T08:16:34Z"
+  },
+  {
     "article_id": "rss-597d8c7a",
     "slug": "un-security-council-deadlock-persists-over-selection-of-next-secretary-g",
     "hash6": "f0fc36",
