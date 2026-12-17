@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-17T17:31:06Z",
-  "count": 85,
+  "generated_at": "2026-12-17T18:20:19Z",
+  "count": 88,
   "articles": [
+    {
+      "id": "rss-7da62071",
+      "title": "Paris Trial Opens Into Alleged Corruption Involving French Billionaire",
+      "excerpt": "A Paris court is hearing a case against billionaire Vincent Bolloré regarding allegations of corruption to secure port concessions in Togo and Guinea.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/paris-trial-opens-into-alleged-corruption-involving-french-billionaire-dc9130.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/dc9130.jpg",
+      "published_at": "2026-12-17T18:18:12Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-b8850381",
+      "title": "Creating an Eco-Friendly Sanctuary for Your Pet and Home",
+      "excerpt": "Transform your living space into a sustainable, non-toxic haven with these practical, pet-safe cleaning routines designed for the modern household.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/creating-an-eco-friendly-sanctuary-for-your-pet-and-home-b64002.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b64002.jpg",
+      "published_at": "2026-12-17T18:17:36Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-29056448",
+      "title": "Baking Cinnamon Rolls Safely While Keeping Your Indoor Cat Calm and Content",
+      "excerpt": "Baking holiday treats is a joy, but it requires careful planning to keep your indoor cat safe and stress-free during the busy kitchen process.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/baking-cinnamon-rolls-safely-while-keeping-your-indoor-cat-calm-and-cont-a89138.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a89138.jpg",
+      "published_at": "2026-12-17T18:16:52Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
     {
       "id": "rss-951b48ae",
       "title": "Nigeria Faces Nationwide Power Grid Collapse Following Dual Failures",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-11T12:00:00Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-a4fbe0f8",
-      "title": "Choosing the Right Pottery Barn Bed Frame for Long-Term Durability",
-      "excerpt": "A deep dive into selecting high-quality bed frames that prioritize structural integrity, material care, and seamless integration into a busy, pet-friendly household.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/choosing-the-right-pottery-barn-bed-frame-for-long-term-durability-4a61ce.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/4a61ce.jpg",
-      "published_at": "2026-12-11T10:17:08Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-8572c3a3",
-      "title": "Finding the Hidden Heart in Shelter Dogs: A Lesson from a Patient Pit Bull",
-      "excerpt": "A shelter dog’s third search for a home highlights why we must look past breed labels to discover the unique, gentle temperaments waiting behind the kennel door.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/finding-the-hidden-heart-in-shelter-dogs-a-lesson-from-a-patient-pit-bul-b30e81.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/b30e81.jpg",
-      "published_at": "2026-12-11T10:16:53Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-9c759160",
-      "title": "Smart Year-End Home Upgrades: How to Source Lasting Quality on a Budget",
-      "excerpt": "Maximize your home budget with strategic year-end savings. Learn how to identify durable kitchen tools and textiles while prices drop by up to 75 percent.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/smart-year-end-home-upgrades-how-to-source-lasting-quality-on-a-budget-bc4da3.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/bc4da3.jpg",
-      "published_at": "2026-12-11T10:16:18Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }

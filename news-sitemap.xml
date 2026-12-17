@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/paris-trial-opens-into-alleged-corruption-involving-french-billionaire-dc9130.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:18:12Z</news:publication_date>
+      <news:title>Paris Trial Opens Into Alleged Corruption Involving French Billionaire</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/creating-an-eco-friendly-sanctuary-for-your-pet-and-home-b64002.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:17:36Z</news:publication_date>
+      <news:title>Creating an Eco-Friendly Sanctuary for Your Pet and Home</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/baking-cinnamon-rolls-safely-while-keeping-your-indoor-cat-calm-and-cont-a89138.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:16:52Z</news:publication_date>
+      <news:title>Baking Cinnamon Rolls Safely While Keeping Your Indoor Cat Calm and Content</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/nigeria-faces-nationwide-power-grid-collapse-following-dual-failures-8be1c5.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T14:16:43Z</news:publication_date>
       <news:title>Smart Household Budgeting: Protecting Your Home During Economic Shifts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/indonesia-elects-new-vice-president-amidst-internal-security-investigati-7578ec.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:55:39Z</news:publication_date>
-      <news:title>Indonesia Elects New Vice President Amidst Internal Security Investigation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/5-simple-tricks-to-build-a-stronger-bond-with-your-dog-today-aa95be.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:27:14Z</news:publication_date>
-      <news:title>5 Simple Tricks to Build a Stronger Bond With Your Dog Today</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/amazon-slashing-dewalt-prices-smart-tool-upgrades-for-a-cleaner-home-7181ed.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:26:39Z</news:publication_date>
-      <news:title>Amazon Slashing DeWalt Prices: Smart Tool Upgrades for a Cleaner Home</news:title>
     </news:news>
   </url>
 </urlset>
