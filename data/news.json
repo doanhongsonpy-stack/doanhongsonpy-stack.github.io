@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-17T10:19:44Z",
-  "count": 107,
+  "generated_at": "2026-12-17T12:21:12Z",
+  "count": 110,
   "articles": [
+    {
+      "id": "rss-5c604c55",
+      "title": "Why Your Cat Might Be Bringing Home Nature’s Seasonal Trinkets",
+      "excerpt": "When a Tuxedo cat named Benito turned leaf-collecting into a home decor project, he sparked a conversation about feline foraging instincts and indoor enrichment.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-your-cat-might-be-bringing-home-nature-s-seasonal-trinkets-f1830c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/f1830c.jpg",
+      "published_at": "2026-12-17T12:19:11Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-3b95b3be",
+      "title": "US-Iran Diplomatic Channels Scrutinized Following Alleged Impersonation Case",
+      "excerpt": "Investigations reveal how Gaurav Srivastava allegedly posed as a CIA operative to influence high-level backchannel negotiations between Washington and Tehran.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/us-iran-diplomatic-channels-scrutinized-following-alleged-impersonation-a837ed.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a837ed.jpg",
+      "published_at": "2026-12-17T12:18:43Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-b6f0594b",
+      "title": "Securing Your Kitchen Pantry: A Guide to Household Self-Reliance",
+      "excerpt": "As federal emergency structures face shifting political landscapes, learn how to audit your home systems and build a resilient pantry for long-term food security.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/securing-your-kitchen-pantry-a-guide-to-household-self-reliance-0a06a4.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/0a06a4.jpg",
+      "published_at": "2026-12-17T12:17:01Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-09911cc9",
       "title": "Beyond the Orange Myth: Managing High-Energy Chaos in Indoor Cats",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-12T02:41:09Z",
       "is_evergreen": false,
       "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-bf8c7a58",
-      "title": "Ryanair Confirms Data Breach Impacting 500,000 Customers Across Network",
-      "excerpt": "Irish carrier Ryanair confirms a significant cyberattack affecting half a million customers, though officials state no financial payment data was compromised.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/ryanair-confirms-data-breach-impacting-500-000-customers-across-network-38fb46.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/38fb46.jpg",
-      "published_at": "2026-12-12T02:05:27Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-cb757d34",
-      "title": "Security Researchers Uncover Global Passport Data Exposure Affecting Millions",
-      "excerpt": "A security investigation has identified critical vulnerabilities across six nations, exposing millions of sensitive passport records, including high-profile figures.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/security-researchers-uncover-global-passport-data-exposure-affecting-mil-05338b.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/05338b.jpg",
-      "published_at": "2026-12-12T01:41:48Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-3e60ba4a",
-      "title": "How to Transform a Generic Condo Bathroom with High-Impact Paint",
-      "excerpt": "A dated 2014 bathroom needs more than just a deep clean. Discover how a coat of bold teal paint can turn a builder-grade space into a serene, stylish retreat.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/how-to-transform-a-generic-condo-bathroom-with-high-impact-paint-f6fad5.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/f6fad5.jpg",
-      "published_at": "2026-12-11T23:00:00Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }

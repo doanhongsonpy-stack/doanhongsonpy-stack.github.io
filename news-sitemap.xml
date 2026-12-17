@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/why-your-cat-might-be-bringing-home-nature-s-seasonal-trinkets-f1830c.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T12:19:11Z</news:publication_date>
+      <news:title>Why Your Cat Might Be Bringing Home Nature’s Seasonal Trinkets</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/us-iran-diplomatic-channels-scrutinized-following-alleged-impersonation-a837ed.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T12:18:43Z</news:publication_date>
+      <news:title>US-Iran Diplomatic Channels Scrutinized Following Alleged Impersonation Case</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/securing-your-kitchen-pantry-a-guide-to-household-self-reliance-0a06a4.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T12:17:01Z</news:publication_date>
+      <news:title>Securing Your Kitchen Pantry: A Guide to Household Self-Reliance</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/beyond-the-orange-myth-managing-high-energy-chaos-in-indoor-cats-337773.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T08:51:23Z</news:publication_date>
       <news:title>Indian Comedy Scene Faces Increasing Scrutiny Amid Shifting Cultural Boundaries</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/fatal-explosion-at-serbian-explosives-factory-triggers-mass-casualties-13e592.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T08:50:06Z</news:publication_date>
-      <news:title>Fatal Explosion at Serbian Explosives Factory Triggers Mass Casualties</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/explosions-rock-prva-iskra-industrial-complex-near-belgrade-serbia-0aade8.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T08:38:21Z</news:publication_date>
-      <news:title>Explosions Rock Prva Iskra Industrial Complex Near Belgrade, Serbia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/massive-explosion-at-serbian-defense-facility-leaves-hundreds-injured-6bf8d4.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T08:35:15Z</news:publication_date>
-      <news:title>Massive Explosion at Serbian Defense Facility Leaves Hundreds Injured</news:title>
     </news:news>
   </url>
 </urlset>
