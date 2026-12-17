@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-17T00:23:48Z",
-  "count": 92,
+  "generated_at": "2026-12-17T02:21:07Z",
+  "count": 95,
   "articles": [
+    {
+      "id": "rss-a036e87b",
+      "title": "Maintaining a Pet-Safe Nursery: How High-End Air Purifiers Protect Your New Arrival",
+      "excerpt": "Welcoming a new baby means upgrading your home's air quality. Learn how to manage pet dander and household dust for a cleaner, safer nursery environment.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/maintaining-a-pet-safe-nursery-how-high-end-air-purifiers-protect-your-n-60c63a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/60c63a.jpg",
+      "published_at": "2026-12-17T02:18:46Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-88f8f444",
+      "title": "Kind Keeper Animal Rescue Announces Expansion to New Longs Facility",
+      "excerpt": "South Carolina’s Kind Keeper Animal Rescue is moving to a larger facility in Longs to improve safety standards and provide better care for local animals in need.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/kind-keeper-animal-rescue-announces-expansion-to-new-longs-facility-0d174f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/0d174f.jpg",
+      "published_at": "2026-12-17T02:18:13Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-c8c0b7dc",
+      "title": "Argentina Suspends 2027 Primary Elections Amid Milei Reform Push",
+      "excerpt": "The Argentine government has officially suspended the 2027 mandatory primary elections, a move critics suggest will shield President Javier Milei from early voter backlash.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/argentina-suspends-2027-primary-elections-amid-milei-reform-push-e1a57d.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e1a57d.jpg",
+      "published_at": "2026-12-17T02:17:26Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-8133888d",
       "title": "The Smart Guide to Selecting and Maintaining Your Next Memory Foam Mattress",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-11T13:26:39Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-a613cf51",
-      "title": "Netanyahu Shifts to Opposition Role as Political Rebound Strategy Takes Shape",
-      "excerpt": "Following his removal from office, Benjamin Netanyahu leverages decades of political experience to organize a parliamentary opposition aimed at reclaiming Israeli leadership.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/netanyahu-shifts-to-opposition-role-as-political-rebound-strategy-takes-59f0e7.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/59f0e7.jpg",
-      "published_at": "2026-12-11T13:18:53Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-959640d6",
-      "title": "Kyiv Car Bomb Attack Triggers Emergency Response Amid Ongoing Air Raid Alerts",
-      "excerpt": "A car explosion in Kyiv prompted an immediate emergency response, forcing journalists and civilians to seek shelter as air raid sirens remained silent.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/kyiv-car-bomb-attack-triggers-emergency-response-amid-ongoing-air-raid-a-5be555.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/5be555.jpg",
-      "published_at": "2026-12-11T12:20:40Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-578348df",
-      "title": "Nurturing the Bond Between Rescue Kittens and Infants Safely",
-      "excerpt": "A heartwarming viral video captures a rescue kitten and baby bonding, highlighting the importance of supervised, gentle introductions for a harmonious household.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/nurturing-the-bond-between-rescue-kittens-and-infants-safely-c7e5e5.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/c7e5e5.jpg",
-      "published_at": "2026-12-11T12:19:19Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
     }
   ]
 }
