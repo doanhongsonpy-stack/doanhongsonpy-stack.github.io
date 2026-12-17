@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-17T04:20:54Z",
-  "count": 98,
+  "generated_at": "2026-12-17T06:21:43Z",
+  "count": 101,
   "articles": [
+    {
+      "id": "rss-b301b1a3",
+      "title": "The Hotel-Inspired Bathroom Upgrade That Makes Cleaning Simple",
+      "excerpt": "Designers are bringing high-end hotel aesthetics home with a focus on open storage and elevated materials that prioritize both function and effortless maintenance.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-hotel-inspired-bathroom-upgrade-that-makes-cleaning-simple-8ef2ef.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/8ef2ef.jpg",
+      "published_at": "2026-12-17T06:19:04Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-b96f0418",
+      "title": "Wildlife Social Disruptions: Why Elephant Habitat Loss Matters to Global Pet Safety",
+      "excerpt": "A decade-long study in Sri Lanka reveals how habitat loss destroys elephant social networks, offering a stark warning about ecosystem health and domestic pet safety.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/wildlife-social-disruptions-why-elephant-habitat-loss-matters-to-global-6dba3a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/6dba3a.jpg",
+      "published_at": "2026-12-17T06:18:20Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-1d62149a",
+      "title": "Trump Vetoes Legislation Mandating Release of Epstein Records Before Deadline",
+      "excerpt": "President Trump has issued a veto against a bill that would have required the federal government to declassify additional files related to the late sex offender Jeffrey Epstein.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/trump-vetoes-legislation-mandating-release-of-epstein-records-before-dea-479b7d.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/479b7d.jpg",
+      "published_at": "2026-12-17T06:17:05Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-af39fbb6",
       "title": "Baking Jennifer Garner’s Cloud Cookies: A Mess-Free Guide for Pet Parents",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-11T15:02:33Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-72478cf7",
-      "title": "Three Senior Ukrainian Military Officers Killed in Kyiv Car Bombing",
-      "excerpt": "A car bomb in central Kyiv has killed three senior Ukrainian military figures, including Brigadier General Serhiy Sirchenko, marking a major security breach.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/three-senior-ukrainian-military-officers-killed-in-kyiv-car-bombing-ab7a29.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ab7a29.jpg",
-      "published_at": "2026-12-11T14:22:47Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-d631fd61",
-      "title": "Golden Retriever Pilot Finds Holiday Bliss in a New Christmas Blanket",
-      "excerpt": "When a Golden Retriever named Pilot received a festive new blanket, he claimed the couch as his ultimate holiday nesting spot, proving comfort is king this season.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/golden-retriever-pilot-finds-holiday-bliss-in-a-new-christmas-blanket-ee0c85.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ee0c85.jpg",
-      "published_at": "2026-12-11T14:17:19Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-93295e4c",
-      "title": "Smart Household Budgeting: Protecting Your Home During Economic Shifts",
-      "excerpt": "Learn how to recession-proof your household maintenance and pet care routines using historical financial lessons to keep your living space stable and cozy.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-household-budgeting-protecting-your-home-during-economic-shifts-da96a9.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/da96a9.jpg",
-      "published_at": "2026-12-11T14:16:43Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
     }
   ]
 }

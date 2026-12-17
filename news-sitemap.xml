@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/the-hotel-inspired-bathroom-upgrade-that-makes-cleaning-simple-8ef2ef.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T06:19:04Z</news:publication_date>
+      <news:title>The Hotel-Inspired Bathroom Upgrade That Makes Cleaning Simple</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/wildlife-social-disruptions-why-elephant-habitat-loss-matters-to-global-6dba3a.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T06:18:20Z</news:publication_date>
+      <news:title>Wildlife Social Disruptions: Why Elephant Habitat Loss Matters to Global Pet Safety</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/trump-vetoes-legislation-mandating-release-of-epstein-records-before-dea-479b7d.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T06:17:05Z</news:publication_date>
+      <news:title>Trump Vetoes Legislation Mandating Release of Epstein Records Before Deadline</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/baking-jennifer-garner-s-cloud-cookies-a-mess-free-guide-for-pet-parents-ca0217.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T02:44:20Z</news:publication_date>
       <news:title>Is the Bilt Rewards Credit Card a Smart Addition to Your Household Budget?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/are-dogs-carnivores-or-omnivores-the-nutritional-reality-for-your-pet-0628b1.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T02:41:09Z</news:publication_date>
-      <news:title>Are Dogs Carnivores or Omnivores? The Nutritional Reality for Your Pet</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/ryanair-confirms-data-breach-impacting-500-000-customers-across-network-38fb46.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T02:05:27Z</news:publication_date>
-      <news:title>Ryanair Confirms Data Breach Impacting 500,000 Customers Across Network</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/security-researchers-uncover-global-passport-data-exposure-affecting-mil-05338b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T01:41:48Z</news:publication_date>
-      <news:title>Security Researchers Uncover Global Passport Data Exposure Affecting Millions</news:title>
     </news:news>
   </url>
 </urlset>
