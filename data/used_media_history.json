@@ -752,51 +752,11 @@
     "used_at": "2026-12-18T01:31:16Z"
   },
   {
-    "url": "https://pixabay.com/get/gbb3c0ce2ad547e92c3eb43f866649f35e74c6ec674195fe0c4f5f7a5df14db012e002b9fedb812691fc89154bb30f00b46f192e09258d906a928115cc9a920ab_1280.jpg",
-    "sha256": "67e0724b182e091263df5620a12880f5ac55796a416e30642f303a2bf8a14f54",
-    "dhash": "58c8696e6c1d3131",
-    "source": "pixabay",
-    "slug_hash": "a9b2e7",
-    "used_at": "2026-12-18T02:16:55Z"
-  },
-  {
-    "url": "https://pixabay.com/get/g69ef3a70ffd2aeed8e5b89ba7d581dbd56a940d3bc0e4b17600a0317cdaabf84a8537220afd4a2ab5e2e84485f9bcae97b8ec41d44c943973944f34d9ad34865_1280.jpg",
-    "sha256": "c1864845a436a384182ac987d10edf4a6c496178f8060495b47784e1633225b6",
-    "dhash": "7c6d1a1331593933",
-    "source": "pixabay",
-    "slug_hash": "2d9dd0",
-    "used_at": "2026-12-18T02:17:27Z"
-  },
-  {
-    "url": "https://pixabay.com/get/g6fb7821d2d5f79a7eb16ea7e60fb92d151c15a217e4c06b52b03c4f25ea661bee22c0712edb98f3358c0945e43bc155f4673d1cceb7e64d83810405882b5d08b_1280.jpg",
-    "sha256": "3c5881434597229e9dcf35956a93742f9d04b7adebd8b21fbf993eae3ab918f8",
-    "dhash": "8228e4061b535d6d",
-    "source": "pixabay",
-    "slug_hash": "74d8fb",
-    "used_at": "2026-12-18T02:19:31Z"
-  },
-  {
-    "url": "https://images.unsplash.com/photo-1672413154065-9e48461bd1a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8M3x8YmxhY2slMjBhbmQlMjB3aGl0ZSUyMHR1eGVkbyUyMGNhdCUyMHNpdHRpbmd8ZW58MXwwfHx8MTc5NzU2NzM5NXww&ixlib=rb-4.1.0&q=80&w=1080",
-    "sha256": "f89586917c069f4a3d545c32ef5d235bed44d9e48f19f32261e2a82bb93d5f2d",
-    "dhash": "d2d068eccce6e479",
-    "source": "unsplash",
-    "slug_hash": "c65e62",
-    "used_at": "2026-12-18T04:16:50Z"
-  },
-  {
-    "url": "https://images.unsplash.com/photo-1550581190-9c1c48d21d6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8MXx8Y2xlYW4lMjBvcmdhbml6ZWQlMjBsaXZpbmclMjByb29tJTIwd2l0aCUyMHBldHxlbnwxfDB8fHwxNzk3NTY3NDI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "sha256": "d07bef442aad404ab5b65b9bc9d5068fda287f82dd2843206fdd447cfb2388cb",
-    "dhash": "9292d2e0ac8c9c62",
-    "source": "unsplash",
-    "slug_hash": "4af148",
-    "used_at": "2026-12-18T04:17:20Z"
-  },
-  {
-    "url": "https://images.unsplash.com/photo-1790501028059-a1732835934f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8MXx8QnVjaGFyZXN0JTIwZ292ZXJubWVudCUyMGJ1aWxkaW5nJTIwYXJjaGl0ZWN0dXJlfGVufDF8MHx8fDE3OTc1Njc1MzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "sha256": "99730b26ec2b5343ecd1b0a300a3922aef897047ca6351eb0d7260f57aa94196",
-    "dhash": "019c0f03109c8f9a",
-    "source": "unsplash",
-    "slug_hash": "dd3854",
-    "used_at": "2026-12-18T04:19:06Z"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Neko_by_the_window.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sha256": "2ee1f62f802a895d717a6edce60852ca60683804b110d98bb94fe11045d13409",
+    "dhash": "67676de3f3373737",
+    "source": "wikimedia",
+    "slug_hash": "a0f2e3",
+    "used_at": "2026-12-18T05:40:31Z"
   }
 ]
