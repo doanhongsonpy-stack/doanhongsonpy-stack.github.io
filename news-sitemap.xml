@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/the-hotel-inspired-bathroom-upgrade-that-makes-cleaning-simple-8ef2ef.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T18:18:11Z</news:publication_date>
+      <news:title>The Hotel-Inspired Bathroom Upgrade That Makes Cleaning Simple</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/golden-years-6-gentle-activities-your-senior-dog-still-loves-57a549.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T18:17:40Z</news:publication_date>
+      <news:title>Golden Years: 6 Gentle Activities Your Senior Dog Still Loves</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/infant-mortality-reported-in-gaza-amid-severe-winter-conditions-2b83d3.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T18:17:10Z</news:publication_date>
+      <news:title>Infant Mortality Reported in Gaza Amid Severe Winter Conditions</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/baking-jennifer-garner-s-cloud-cookies-without-the-kitchen-chaos-248fe9.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T13:44:31Z</news:publication_date>
       <news:title>Washington Animal Rescue Highlights Need for Vigilant Pet Welfare Reporting</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/belgian-prime-minister-set-to-resubmit-resignation-to-king-philippe-638c5d.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T13:42:36Z</news:publication_date>
-      <news:title>Belgian Prime Minister Set to Resubmit Resignation to King Philippe</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/palestinian-triathlete-abdelrahman-tantish-targets-2028-olympic-qualific-06994a.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T13:25:42Z</news:publication_date>
-      <news:title>Palestinian Triathlete Abdelrahman Tantish Targets 2028 Olympic Qualification</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/tunisian-protesters-stage-multi-regional-rallies-demanding-economic-refo-0f7ded.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T13:03:08Z</news:publication_date>
-      <news:title>Tunisian Protesters Stage Multi-Regional Rallies Demanding Economic Reform</news:title>
     </news:news>
   </url>
 </urlset>

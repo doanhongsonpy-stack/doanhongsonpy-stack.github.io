@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-18T17:38:36Z",
-  "count": 117,
+  "generated_at": "2026-12-18T18:20:05Z",
+  "count": 120,
   "articles": [
+    {
+      "id": "rss-b301b1a3",
+      "title": "The Hotel-Inspired Bathroom Upgrade That Makes Cleaning Simple",
+      "excerpt": "Borrowing a high-end hotel design trick can make your bathroom feel luxurious while simplifying your daily cleaning routine for a more organized home.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-hotel-inspired-bathroom-upgrade-that-makes-cleaning-simple-8ef2ef.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/8ef2ef.jpg",
+      "published_at": "2026-12-18T18:18:11Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-fe7fa099",
+      "title": "Golden Years: 6 Gentle Activities Your Senior Dog Still Loves",
+      "excerpt": "Aging doesn't mean your dog has to stop having fun. Discover how to adapt your daily routine to keep your senior pup happy, engaged, and comfortable at home.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/golden-years-6-gentle-activities-your-senior-dog-still-loves-57a549.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/57a549.jpg",
+      "published_at": "2026-12-18T18:17:40Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-59283b4c",
+      "title": "Infant Mortality Reported in Gaza Amid Severe Winter Conditions",
+      "excerpt": "A 33-day-old infant has died in Gaza due to extreme cold, highlighting the critical humanitarian conditions currently facing the region's displaced population.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/infant-mortality-reported-in-gaza-amid-severe-winter-conditions-2b83d3.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2b83d3.jpg",
+      "published_at": "2026-12-18T18:17:10Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-af39fbb6",
       "title": "Baking Jennifer Garner’s Cloud Cookies Without the Kitchen Chaos",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/massive-explosion-at-serbian-defense-facility-leaves-hundreds-injured-6bf8d4.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/6bf8d4.jpg",
       "published_at": "2026-12-12T08:35:15Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-c156e88e",
-      "title": "What Benin’s Nature Success Teaches U.S. Pet Owners About Safety",
-      "excerpt": "Benin’s top-tier ranking in the Nature Relationship Index offers a blueprint for U.S. households to improve local biodiversity and pet safety at home.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/what-benin-s-nature-success-teaches-u-s-pet-owners-about-safety-0d4c5d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0d4c5d.jpg",
-      "published_at": "2026-12-12T05:42:42Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-4d8b5d03",
-      "title": "Russia and Ukraine Agree to Holiday Ceasefires Mediated by President Trump",
-      "excerpt": "President Donald Trump has announced that Russia and Ukraine have reached an agreement for two separate holiday ceasefires, marking a shift in diplomatic efforts.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/russia-and-ukraine-agree-to-holiday-ceasefires-mediated-by-president-tru-2581ea.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2581ea.jpg",
-      "published_at": "2026-12-12T05:41:20Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-d69bb36d",
-      "title": "Myanmar Nationals Return via Sea Repatriation as Malaysia Continues Transfers",
-      "excerpt": "A second large-scale sea-based repatriation has brought 1,450 Myanmar nationals to Yangon amid ongoing cooperation between the two nations.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/myanmar-nationals-return-via-sea-repatriation-as-malaysia-continues-tran-d45347.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d45347.jpg",
-      "published_at": "2026-12-12T05:28:53Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }
