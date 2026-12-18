@@ -73,10 +73,12 @@
       "lush urban park trees",
       "Sacred Groves: What Urban Green Spaces Mean for Your Pet’s Safety"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-18T13:31:11Z",
-    "updated_at": "2026-12-18T13:31:11Z"
+    "updated_at": "2026-12-18T16:21:25Z",
+    "image_local": "/assets/images/e84893.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@pieterbouwer?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Pieter Bouwer</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-97f57e3a",
