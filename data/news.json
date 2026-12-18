@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-18T06:21:04Z",
-  "count": 99,
+  "generated_at": "2026-12-18T08:17:43Z",
+  "count": 104,
   "articles": [
+    {
+      "id": "rss-0d5a9d56",
+      "title": "Legal Experts Challenge Trump Position on Withholding Epstein Case Records",
+      "excerpt": "Legal analysts scrutinize Donald Trump's stated rationale for potentially blocking the release of Jeffrey Epstein files, citing transparency concerns and executive authority.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/legal-experts-challenge-trump-position-on-withholding-epstein-case-recor-3bac41.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/3bac41.jpg",
+      "published_at": "2026-12-18T08:17:08Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-369e044b",
+      "title": "The Science of Domestic Joy: How to Engineer a Happier Living Space",
+      "excerpt": "Transform your home into a sanctuary of well-being by applying designer Ingrid Fetell Lee’s principles of color, light, and natural awe to your daily household systems.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/the-science-of-domestic-joy-how-to-engineer-a-happier-living-space-03238f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/03238f.jpg",
+      "published_at": "2026-12-18T08:16:41Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-373ee9ab",
+      "title": "Safe Holiday Feasting: A Guide to Sharing Christmas Dinner With Your Cat",
+      "excerpt": "Learn how to safely include your feline companion in holiday celebrations with vet-approved food choices and essential kitchen safety tips for a stress-free season.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/safe-holiday-feasting-a-guide-to-sharing-christmas-dinner-with-your-cat-5193b2.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/5193b2.jpg",
+      "published_at": "2026-12-18T08:16:27Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
     {
       "id": "rss-5ec25edc",
       "title": "Debate Over NHS Efficacy Intensifies Following Recent Political Commentary",
@@ -29,6 +68,19 @@
       "published_at": "2026-12-18T06:17:21Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-454403c3",
+      "title": "FIFA Awards US Broadcasting Rights for 2030 and 2034 World Cups to Netflix",
+      "excerpt": "FIFA has officially awarded Netflix the exclusive U.S. broadcasting rights for the 2030 and 2034 men's World Cups, ending Fox's long-standing hold on the events.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/fifa-awards-us-broadcasting-rights-for-2030-and-2034-world-cups-to-netfl-dc7b67.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/dc7b67.jpg",
+      "published_at": "2026-12-18T06:07:13Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
     },
     {
       "id": "rss-9542b917",
@@ -263,6 +315,19 @@
       "published_at": "2026-12-16T17:28:45Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-b896f10f",
+      "title": "Why Your Kitten Might Be Using Her New Water Fountain All Wrong",
+      "excerpt": "New hydration gear often leads to unconventional behavior. Here is why your kitten might be experimenting with her fountain and how to ensure she stays hydrated.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-your-kitten-might-be-using-her-new-water-fountain-all-wrong-5907fe.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/5907fe.jpg",
+      "published_at": "2026-12-16T11:03:10Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
     },
     {
       "id": "rss-e8d56778",
@@ -716,71 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/when-your-dog-needs-extra-attention-managing-jealousy-during-baby-cuddle-5abc4b.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/5abc4b.jpg",
       "published_at": "2026-12-11T15:47:29Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-42c7b6ae",
-      "title": "Ghana President Declares End to Colonial Era, Urges African Resource Control",
-      "excerpt": "Ghanaian President John Mahama has called for African nations to assert sovereignty over their mineral wealth, signaling a shift away from colonial-era economic models.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/ghana-president-declares-end-to-colonial-era-urges-african-resource-cont-2f666a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2f666a.jpg",
-      "published_at": "2026-12-11T15:45:55Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-9c57df8f",
-      "title": "Four Killed in Suspected Car Bombing Targeting Military Officials in Kyiv",
-      "excerpt": "An explosion in Kyiv has resulted in four deaths, including three senior military personnel, as authorities investigate a suspected targeted vehicle bombing.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/four-killed-in-suspected-car-bombing-targeting-military-officials-in-kyi-bbcd15.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/bbcd15.jpg",
-      "published_at": "2026-12-11T15:03:03Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-c1c356e9",
-      "title": "DR Congo Ebola Outbreak Surpasses 13,000 Cases Amid Security Crisis",
-      "excerpt": "Health officials report over 13,000 Ebola cases in the Democratic Republic of Congo as violence and vaccine shortages hinder containment efforts.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/dr-congo-ebola-outbreak-surpasses-13-000-cases-amid-security-crisis-2521cd.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2521cd.jpg",
-      "published_at": "2026-12-11T15:02:33Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-72478cf7",
-      "title": "Three Senior Ukrainian Military Officers Killed in Kyiv Car Bombing",
-      "excerpt": "A car bomb in central Kyiv has killed three senior Ukrainian military figures, including Brigadier General Serhiy Sirchenko, marking a major security breach.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/three-senior-ukrainian-military-officers-killed-in-kyiv-car-bombing-ab7a29.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ab7a29.jpg",
-      "published_at": "2026-12-11T14:22:47Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-d631fd61",
-      "title": "Golden Retriever Pilot Finds Holiday Bliss in a New Christmas Blanket",
-      "excerpt": "When a Golden Retriever named Pilot received a festive new blanket, he claimed the couch as his ultimate holiday nesting spot, proving comfort is king this season.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/golden-retriever-pilot-finds-holiday-bliss-in-a-new-christmas-blanket-ee0c85.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ee0c85.jpg",
-      "published_at": "2026-12-11T14:17:19Z",
       "is_evergreen": false,
       "persona": "Canine Care & Training Editor"
     }
