@@ -5,7 +5,7 @@
     <link>https://cozyhomedispatch.com/</link>
     <description>Practical U.S. reporting on dog &amp; cat safety, veterinary recalls, and clean household living.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 18 Dec 2026 20:19:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:41:20 +0000</lastBuildDate>
     <atom:link href="https://cozyhomedispatch.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>New Medicare Proposals for Nursing Homes: What It Means for Your Family Budget</title>
@@ -76,6 +76,16 @@
       <category>home</category>
       <description>Jennifer Garner’s viral cloud cookies are a delight to bake, but they can leave behind a sticky mess. Here is how to whip them up while keeping your kitchen tidy.</description>
       <media:content url="https://cozyhomedispatch.com/assets/images/248fe9.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+    </item>
+    <item>
+      <title>Andy Burnham Faces Political Hurdles Over Proposed House of Lords Reform</title>
+      <link>https://cozyhomedispatch.com/articles/andy-burnham-faces-political-hurdles-over-proposed-house-of-lords-reform-627985.html</link>
+      <guid isPermaLink="true">https://cozyhomedispatch.com/articles/andy-burnham-faces-political-hurdles-over-proposed-house-of-lords-reform-627985.html</guid>
+      <pubDate>Fri, 18 Dec 2026 16:36:56 +0000</pubDate>
+      <dc:creator>World &amp; Breaking News Desk</dc:creator>
+      <category>world</category>
+      <description>Greater Manchester Mayor Andy Burnham has proposed a significant overhaul of the House of Lords, sparking debate over constitutional feasibility and royal relations.</description>
+      <media:content url="https://cozyhomedispatch.com/assets/images/627985.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
     </item>
     <item>
       <title>The Hidden Risks of Tropical Insects in Your Home and Garden</title>
@@ -296,16 +306,6 @@
       <category>world</category>
       <description>A Paris court is hearing a case against billionaire Vincent Bolloré regarding allegations of corruption to secure port concessions in Togo and Guinea.</description>
       <media:content url="https://cozyhomedispatch.com/assets/images/dc9130.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-    </item>
-    <item>
-      <title>Creating an Eco-Friendly Sanctuary for Your Pet and Home</title>
-      <link>https://cozyhomedispatch.com/articles/creating-an-eco-friendly-sanctuary-for-your-pet-and-home-b64002.html</link>
-      <guid isPermaLink="true">https://cozyhomedispatch.com/articles/creating-an-eco-friendly-sanctuary-for-your-pet-and-home-b64002.html</guid>
-      <pubDate>Thu, 17 Dec 2026 18:17:36 +0000</pubDate>
-      <dc:creator>Clean &amp; Cozy Home Desk</dc:creator>
-      <category>home</category>
-      <description>Transform your living space into a sustainable, non-toxic haven with these practical, pet-safe cleaning routines designed for the modern household.</description>
-      <media:content url="https://cozyhomedispatch.com/assets/images/b64002.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
     </item>
   </channel>
 </rss>

@@ -1,5 +1,95 @@
 [
   {
+    "article_id": "rss-227073a7",
+    "slug": "serbia-confirms-death-toll-rises-to-16-following-major-arms-factory-expl",
+    "hash6": "fe2882",
+    "title": "Serbia Confirms Death Toll Rises to 16 Following Major Arms Factory Explosions",
+    "category": "world",
+    "suggested_queries": [
+      "serbia industrial landscape factory",
+      "Serbia Confirms Death Toll Rises to 16 Following Major Arms Factory Explosions"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-18T21:40:57Z",
+    "updated_at": "2026-12-18T21:40:57Z"
+  },
+  {
+    "article_id": "rss-2c631a07",
+    "slug": "nyc-community-mourns-chinese-chef-killed-in-subway-transit-attack",
+    "hash6": "caa472",
+    "title": "NYC Community Mourns Chinese Chef Killed in Subway Transit Attack",
+    "category": "world",
+    "suggested_queries": [
+      "New York City subway station entrance",
+      "NYC Community Mourns Chinese Chef Killed in Subway Transit Attack"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-18T21:39:58Z",
+    "updated_at": "2026-12-18T21:39:58Z"
+  },
+  {
+    "article_id": "rss-ce4f5c93",
+    "slug": "rihanna-recounts-security-breach-at-beverly-hills-residence-in-court-tes",
+    "hash6": "989f74",
+    "title": "Rihanna Recounts Security Breach at Beverly Hills Residence in Court Testimony",
+    "category": "world",
+    "suggested_queries": [
+      "Beverly Hills residential street",
+      "Rihanna Recounts Security Breach at Beverly Hills Residence in Court Testimony"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-18T21:38:34Z",
+    "updated_at": "2026-12-18T21:38:34Z"
+  },
+  {
+    "article_id": "rss-5ce4338d",
+    "slug": "un-warns-of-escalating-humanitarian-crisis-as-sudan-refugees-flood-into",
+    "hash6": "685c1f",
+    "title": "UN Warns of Escalating Humanitarian Crisis as Sudan Refugees Flood Into Chad",
+    "category": "world",
+    "suggested_queries": [
+      "refugee camp landscape desert",
+      "UN Warns of Escalating Humanitarian Crisis as Sudan Refugees Flood Into Chad"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-18T21:36:50Z",
+    "updated_at": "2026-12-18T21:36:50Z"
+  },
+  {
+    "article_id": "rss-1992cf58",
+    "slug": "japan-approves-major-defense-strategy-shift-amid-regional-security-conce",
+    "hash6": "4c84f7",
+    "title": "Japan Approves Major Defense Strategy Shift Amid Regional Security Concerns",
+    "category": "world",
+    "suggested_queries": [
+      "Tokyo parliament building architecture",
+      "Japan Approves Major Defense Strategy Shift Amid Regional Security Concerns"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-18T21:35:52Z",
+    "updated_at": "2026-12-18T21:35:52Z"
+  },
+  {
+    "article_id": "rss-38351120",
+    "slug": "us-adds-47-entities-to-trade-blacklist-including-megaspeed-indonesia-sub",
+    "hash6": "fceacc",
+    "title": "US Adds 47 Entities to Trade Blacklist, Including Megaspeed Indonesia Subsidiary",
+    "category": "world",
+    "suggested_queries": [
+      "modern shipping port container terminal",
+      "US Adds 47 Entities to Trade Blacklist, Including Megaspeed Indonesia Subsidiary"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-18T21:34:42Z",
+    "updated_at": "2026-12-18T21:34:42Z"
+  },
+  {
     "article_id": "rss-44b89b06",
     "slug": "protecting-coastal-wildlife-lessons-from-offshore-wind-development",
     "hash6": "478b6d",
@@ -99,10 +189,12 @@
       "London parliament building architecture",
       "Andy Burnham Faces Political Hurdles Over Proposed House of Lords Reform"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-18T17:33:43Z",
-    "updated_at": "2026-12-18T17:33:43Z"
+    "updated_at": "2026-12-18T21:28:40Z",
+    "image_local": "/assets/images/627985.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@cinemanu?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Manuele Sangalli</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-a036e87b",

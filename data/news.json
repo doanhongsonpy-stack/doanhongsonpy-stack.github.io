@@ -1,8 +1,8 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-18T20:19:43Z",
-  "count": 123,
+  "generated_at": "2026-12-18T21:41:20Z",
+  "count": 124,
   "articles": [
     {
       "id": "rss-870feb28",
@@ -94,6 +94,19 @@
       "published_at": "2026-12-18T17:32:44Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-6f8e2b3f",
+      "title": "Andy Burnham Faces Political Hurdles Over Proposed House of Lords Reform",
+      "excerpt": "Greater Manchester Mayor Andy Burnham has proposed a significant overhaul of the House of Lords, sparking debate over constitutional feasibility and royal relations.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/andy-burnham-faces-political-hurdles-over-proposed-house-of-lords-reform-627985.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/627985.jpg",
+      "published_at": "2026-12-18T16:36:56Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
     },
     {
       "id": "rss-5ae0ae34",
@@ -768,19 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/fatal-explosion-at-serbian-explosives-plant-triggers-mass-evacuations-ne-9c5f13.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/9c5f13.jpg",
       "published_at": "2026-12-12T09:18:01Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-d474846e",
-      "title": "Indian Comedy Scene Faces Increasing Scrutiny Amid Shifting Cultural Boundaries",
-      "excerpt": "India's rapidly expanding stand-up comedy industry navigates a complex landscape of commercial success and heightening legal and social pressures over sensitive content.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/indian-comedy-scene-faces-increasing-scrutiny-amid-shifting-cultural-bou-7ba874.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/7ba874.jpg",
-      "published_at": "2026-12-12T08:51:23Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }
