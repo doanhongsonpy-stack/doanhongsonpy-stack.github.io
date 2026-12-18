@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-18T10:20:16Z",
-  "count": 111,
+  "generated_at": "2026-12-18T12:19:25Z",
+  "count": 116,
   "articles": [
+    {
+      "id": "rss-bdf42758",
+      "title": "Historical Analysis Reveals Rarity of U.S. Presidential Veto Overrides",
+      "excerpt": "A historical review of U.S. governance highlights the infrequent and high-stakes nature of congressional veto overrides, occurring only 112 times across multiple presidencies.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/historical-analysis-reveals-rarity-of-u-s-presidential-veto-overrides-4ce0c0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4ce0c0.jpg",
+      "published_at": "2026-12-18T12:17:51Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-8133888d",
+      "title": "How to Maintain a Memory Foam Mattress for a Cleaner, Healthier Home",
+      "excerpt": "Keep your memory foam mattress in peak condition with these professional cleaning tips designed for pet parents and busy households seeking a better night's sleep.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/how-to-maintain-a-memory-foam-mattress-for-a-cleaner-healthier-home-590f5f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/590f5f.jpg",
+      "published_at": "2026-12-18T12:17:20Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-be8a8356",
+      "title": "Helping Senior Dogs Stay Mobile: Lessons from a Toddler and His Golden Retriever",
+      "excerpt": "When a 12-year-old Golden Retriever needed a boost, his toddler friend stepped in. Discover practical ways to support your aging dog's mobility and comfort at home.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/helping-senior-dogs-stay-mobile-lessons-from-a-toddler-and-his-golden-re-9be8b4.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9be8b4.jpg",
+      "published_at": "2026-12-18T12:16:41Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
     {
       "id": "rss-2c2322d5",
       "title": "Brazil Data Center Expansion Sparks Climate Concerns Amid Fossil Fuel Tax Proposals",
@@ -57,6 +96,19 @@
       "persona": "Pet Safety & Recall Desk"
     },
     {
+      "id": "rss-4a3609f3",
+      "title": "Sustainable Living for Pet Parents: Small Shifts for a Cleaner Home",
+      "excerpt": "Discover how to transition your household to non-toxic, eco-friendly practices that protect your pets and the planet without sacrificing your weekend free time.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/sustainable-living-for-pet-parents-small-shifts-for-a-cleaner-home-448cee.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/448cee.jpg",
+      "published_at": "2026-12-18T09:48:00Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
       "id": "rss-bcaf1294",
       "title": "U.S. Consumers Increasingly Use Installment Loans to Finance Grocery Purchases",
       "excerpt": "Rising food costs and financial pressure drive American shoppers toward 'buy now, pay later' services to manage essential household grocery expenses through installments.",
@@ -81,6 +133,19 @@
       "published_at": "2026-12-18T09:26:42Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-842abb6e",
+      "title": "Texas Immigration Policy Faces Shift as Democratic Leadership Prepares for January",
+      "excerpt": "Incoming Democratic officials in Texas signal a potential pivot in state immigration enforcement, questioning the future of the multi-billion dollar Operation Lone Star.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/texas-immigration-policy-faces-shift-as-democratic-leadership-prepares-f-200808.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/200808.jpg",
+      "published_at": "2026-12-18T09:16:00Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
     },
     {
       "id": "rss-4692e77d",
@@ -718,71 +783,6 @@
       "published_at": "2026-12-12T05:41:20Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-d69bb36d",
-      "title": "Myanmar Nationals Return via Sea Repatriation as Malaysia Continues Transfers",
-      "excerpt": "A second large-scale sea-based repatriation has brought 1,450 Myanmar nationals to Yangon amid ongoing cooperation between the two nations.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/myanmar-nationals-return-via-sea-repatriation-as-malaysia-continues-tran-d45347.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d45347.jpg",
-      "published_at": "2026-12-12T05:28:53Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-4e40e1f6",
-      "title": "Syrian Human Rights Activist Returns to Site of Former Imprisonment",
-      "excerpt": "Omar Alshogre, a prominent Syrian activist, has returned to his home country for the first time since fleeing to Europe to revisit the site of his detention.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/syrian-human-rights-activist-returns-to-site-of-former-imprisonment-820027.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/820027.jpg",
-      "published_at": "2026-12-12T05:28:50Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-2b193dfe",
-      "title": "Israel Maintains Closure of UNRWA Schools in East Jerusalem Despite UN Pressure",
-      "excerpt": "Israel continues to block the operation of six UNRWA schools in East Jerusalem, defying international calls to restore educational services for Palestinian youth.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/israel-maintains-closure-of-unrwa-schools-in-east-jerusalem-despite-un-p-8d1365.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/8d1365.jpg",
-      "published_at": "2026-12-12T04:48:51Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-14cb9c49",
-      "title": "Is the Bilt Rewards Credit Card a Smart Addition to Your Household Budget?",
-      "excerpt": "Earning points on your largest monthly expense sounds ideal, but how does the Bilt card actually function for renters and homeowners? Here is the breakdown.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/is-the-bilt-rewards-credit-card-a-smart-addition-to-your-household-budge-044cda.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/044cda.jpg",
-      "published_at": "2026-12-12T02:44:20Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-4061bbe9",
-      "title": "Are Dogs Carnivores or Omnivores? The Nutritional Reality for Your Pet",
-      "excerpt": "Sorting through the debate on dog diets requires looking past labels. Here is what science says about feeding your canine companion a balanced, healthy meal.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/are-dogs-carnivores-or-omnivores-the-nutritional-reality-for-your-pet-0628b1.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0628b1.jpg",
-      "published_at": "2026-12-12T02:41:09Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
     }
   ]
 }

@@ -9,10 +9,12 @@
       "sunny modern living room plants",
       "Sustainable Living for Pet Parents: Small Shifts for a Cleaner Home"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-18T10:18:09Z",
-    "updated_at": "2026-12-18T10:18:09Z"
+    "updated_at": "2026-12-18T12:18:30Z",
+    "image_local": "/assets/images/448cee.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@perloov?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Per Lööv</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-98e80fa5",
@@ -73,10 +75,12 @@
       "texas state capitol building landscape",
       "Texas Immigration Policy Faces Shift as Democratic Leadership Prepares for January"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-18T09:28:28Z",
-    "updated_at": "2026-12-18T09:28:28Z"
+    "updated_at": "2026-12-18T12:19:25Z",
+    "image_local": "/assets/images/200808.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/texas-state-capitol-austin-america-4066441/\" target=\"_blank\" rel=\"noopener noreferrer\">1778011</a> via Pixabay"
   },
   {
     "article_id": "rss-e948707b",
