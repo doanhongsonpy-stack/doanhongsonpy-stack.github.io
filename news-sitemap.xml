@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/romania-reports-foiling-multiple-russian-linked-sabotage-operations-dd3854.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T04:19:06Z</news:publication_date>
+      <news:title>Romania Reports Foiling Multiple Russian-Linked Sabotage Operations</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/smart-household-maintenance-when-every-dollar-counts-4af148.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T04:17:20Z</news:publication_date>
+      <news:title>Smart Household Maintenance When Every Dollar Counts</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/the-tuxedo-cat-effect-how-advocacy-groups-are-changing-feline-welfare-c65e62.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T04:16:50Z</news:publication_date>
+      <news:title>The Tuxedo Cat Effect: How Advocacy Groups Are Changing Feline Welfare</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/board-of-peace-and-cairo-finalize-accord-to-train-new-gaza-police-force-74d8fb.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T02:44:20Z</news:publication_date>
       <news:title>Is the Bilt Rewards Credit Card a Smart Addition to Your Household Budget?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/are-dogs-carnivores-or-omnivores-the-nutritional-reality-for-your-pet-0628b1.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T02:41:09Z</news:publication_date>
-      <news:title>Are Dogs Carnivores or Omnivores? The Nutritional Reality for Your Pet</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/ryanair-confirms-data-breach-impacting-500-000-customers-across-network-38fb46.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T02:05:27Z</news:publication_date>
-      <news:title>Ryanair Confirms Data Breach Impacting 500,000 Customers Across Network</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/security-researchers-uncover-global-passport-data-exposure-affecting-mil-05338b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T01:41:48Z</news:publication_date>
-      <news:title>Security Researchers Uncover Global Passport Data Exposure Affecting Millions</news:title>
     </news:news>
   </url>
 </urlset>
