@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-18T01:33:23Z",
-  "count": 96,
+  "generated_at": "2026-12-18T02:22:47Z",
+  "count": 99,
   "articles": [
+    {
+      "id": "rss-c3b3de30",
+      "title": "Board of Peace and Cairo Finalize Accord to Train New Gaza Police Force",
+      "excerpt": "The Board of Peace and Egyptian officials have signed an agreement to train a new civilian police force intended to govern Gaza following a transition from Hamas.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/board-of-peace-and-cairo-finalize-accord-to-train-new-gaza-police-force-74d8fb.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/74d8fb.jpg",
+      "published_at": "2026-12-18T02:19:31Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-cffbf96a",
+      "title": "TikTok Fined $2 Billion: How to Reclaim Your Kitchen Focus and Home Routine",
+      "excerpt": "As EU regulators penalize TikTok for addictive design features, learn how to audit your digital habits to ensure a more mindful, efficient household environment.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/tiktok-fined-2-billion-how-to-reclaim-your-kitchen-focus-and-home-routin-2d9dd0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2d9dd0.jpg",
+      "published_at": "2026-12-18T02:17:27Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-5c604c55",
+      "title": "The Science of Foraging: Why Your Cat Brings Outdoor Treasures Inside",
+      "excerpt": "When a tuxedo cat named Benito started decorating his home with fallen leaves, he revealed a deep-seated feline instinct for environmental enrichment and hunting.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-science-of-foraging-why-your-cat-brings-outdoor-treasures-inside-a9b2e7.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a9b2e7.jpg",
+      "published_at": "2026-12-18T02:16:55Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
     {
       "id": "rss-460e07b5",
       "title": "U.S. Lawmakers Override Presidential Veto to Mandate Release of Epstein Files",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/golden-retriever-pilot-finds-holiday-bliss-in-a-new-christmas-blanket-ee0c85.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/ee0c85.jpg",
       "published_at": "2026-12-11T14:17:19Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-93295e4c",
-      "title": "Smart Household Budgeting: Protecting Your Home During Economic Shifts",
-      "excerpt": "Learn how to recession-proof your household maintenance and pet care routines using historical financial lessons to keep your living space stable and cozy.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-household-budgeting-protecting-your-home-during-economic-shifts-da96a9.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/da96a9.jpg",
-      "published_at": "2026-12-11T14:16:43Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-c1f70204",
-      "title": "Indonesia Elects New Vice President Amidst Internal Security Investigation",
-      "excerpt": "Indonesia has confirmed a new vice president as authorities investigate allegations of espionage involving senior allies of the outgoing administration.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/indonesia-elects-new-vice-president-amidst-internal-security-investigati-7578ec.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/7578ec.jpg",
-      "published_at": "2026-12-11T13:55:39Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-7923cf34",
-      "title": "5 Simple Tricks to Build a Stronger Bond With Your Dog Today",
-      "excerpt": "Transform your training routine with these five beginner-friendly tricks that focus on positive reinforcement and practical communication for every U.S. household.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/5-simple-tricks-to-build-a-stronger-bond-with-your-dog-today-aa95be.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/aa95be.jpg",
-      "published_at": "2026-12-11T13:27:14Z",
       "is_evergreen": false,
       "persona": "Canine Care & Training Editor"
     }
