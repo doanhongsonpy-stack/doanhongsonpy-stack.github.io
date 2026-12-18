@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-18T00:21:52Z",
-  "count": 93,
+  "generated_at": "2026-12-18T01:33:23Z",
+  "count": 96,
   "articles": [
+    {
+      "id": "rss-460e07b5",
+      "title": "U.S. Lawmakers Override Presidential Veto to Mandate Release of Epstein Files",
+      "excerpt": "A bipartisan coalition in Congress has successfully overridden a presidential veto, forcing the public disclosure of additional documents related to Jeffrey Epstein.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/u-s-lawmakers-override-presidential-veto-to-mandate-release-of-epstein-f-db1ca0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/db1ca0.jpg",
+      "published_at": "2026-12-18T01:31:16Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-5f129d88",
+      "title": "How Protecting Distant Habitats Supports Your Own Eco-Conscious Household",
+      "excerpt": "Connecting 8.6 million acres of jaguar habitat in Brazil offers a lesson in how small, strategic changes create massive, long-term stability for our ecosystems.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/how-protecting-distant-habitats-supports-your-own-eco-conscious-househol-2ebf13.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2ebf13.jpg",
+      "published_at": "2026-12-18T01:30:07Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-d4ba0ee1",
+      "title": "Open Your Heart and Home: How to Become a Foster Parent for LA Kittens",
+      "excerpt": "Ready to make a life-saving impact? Learn how to start your journey as a foster volunteer for kittens in Los Angeles with this simple, step-by-step guide.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/open-your-heart-and-home-how-to-become-a-foster-parent-for-la-kittens-53fc19.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/53fc19.jpg",
+      "published_at": "2026-12-18T01:29:04Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
     {
       "id": "rss-b6f0594b",
       "title": "Emergency Preparedness: Building a Pet-Safe Disaster Kit at Home",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-11T13:27:14Z",
       "is_evergreen": false,
       "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-ecea556e",
-      "title": "Amazon Slashing DeWalt Prices: Smart Tool Upgrades for a Cleaner Home",
-      "excerpt": "Save up to 59% on DeWalt drills, saws, and batteries to tackle home repairs and pet-proofing projects with professional-grade efficiency.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/amazon-slashing-dewalt-prices-smart-tool-upgrades-for-a-cleaner-home-7181ed.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/7181ed.jpg",
-      "published_at": "2026-12-11T13:26:39Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-a613cf51",
-      "title": "Netanyahu Shifts to Opposition Role as Political Rebound Strategy Takes Shape",
-      "excerpt": "Following his removal from office, Benjamin Netanyahu leverages decades of political experience to organize a parliamentary opposition aimed at reclaiming Israeli leadership.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/netanyahu-shifts-to-opposition-role-as-political-rebound-strategy-takes-59f0e7.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/59f0e7.jpg",
-      "published_at": "2026-12-11T13:18:53Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-959640d6",
-      "title": "Kyiv Car Bomb Attack Triggers Emergency Response Amid Ongoing Air Raid Alerts",
-      "excerpt": "A car explosion in Kyiv prompted an immediate emergency response, forcing journalists and civilians to seek shelter as air raid sirens remained silent.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/kyiv-car-bomb-attack-triggers-emergency-response-amid-ongoing-air-raid-a-5be555.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/5be555.jpg",
-      "published_at": "2026-12-11T12:20:40Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }

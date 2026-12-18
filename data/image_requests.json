@@ -69,10 +69,12 @@
       "jaguar in wild wetland",
       "A Massive Win for Conservation: The Jaguar Corridor Expansion"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-18T00:17:22Z",
-    "updated_at": "2026-12-18T00:17:22Z"
+    "updated_at": "2026-12-18T01:33:10Z",
+    "image_local": "/assets/images/2ebf13.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@eelco_bohtlingk?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Eelco Böhtlingk</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-49bb492c",
@@ -252,7 +254,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-12T21:26:03Z",
-    "updated_at": "2026-12-17T17:21:12Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/5f0d6f.jpg",
     "media_credit_html": "\"The Feral Chickens of Kaua&#x27;i -- Kilauea Point Lighthouse Kaua&#x27;i (HI) October 2014\" by Ron Cogswell &middot; <a href=\"https://www.flickr.com/photos/22711505@N05/15853855782\" target=\"_blank\" rel=\"noopener noreferrer\">Openverse</a> (<a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noopener noreferrer\">BY</a>)"
   },
@@ -314,7 +316,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-12T14:17:42Z",
-    "updated_at": "2026-12-12T16:19:45Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/2e083f.jpg",
     "media_credit_html": "\"Le hall d&#x27;accueil du Louvre Lens\" by dalbera &middot; <a href=\"https://www.flickr.com/photos/72746018@N00/8540784674\" target=\"_blank\" rel=\"noopener noreferrer\">Openverse</a> (<a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noopener noreferrer\">BY</a>)"
   },
@@ -331,7 +333,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-12T14:17:14Z",
-    "updated_at": "2026-12-12T16:19:50Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/06994a.jpg",
     "media_credit_html": "\"Swim at Ironman Wales 2011\" by David Dixon &middot; <a href=\"https://commons.wikimedia.org/wiki/File:Swim_at_Ironman_Wales_2011.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by-sa/2.0\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 2.0</a>)"
   },
@@ -348,7 +350,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-12T14:16:31Z",
-    "updated_at": "2026-12-12T16:20:00Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/5a78c6.jpg",
     "media_credit_html": "\"075 Palau del Parlament de Catalunya, parc de la Ciutadella (Barcelona)\" by Enric &middot; <a href=\"https://commons.wikimedia.org/wiki/File:075_Palau_del_Parlament_de_Catalunya,_parc_de_la_Ciutadella_(Barcelona).jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a>)"
   },
@@ -365,7 +367,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-12T13:40:30Z",
-    "updated_at": "2026-12-12T16:20:05Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/0f7ded.jpg",
     "media_credit_html": "\"01996 030 Avenue Habib Bourguiba of Tunis\" by Silar &middot; <a href=\"https://commons.wikimedia.org/wiki/File:01996_030_Avenue_Habib_Bourguiba_of_Tunis.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a>)"
   },
@@ -382,7 +384,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-12T09:31:07Z",
-    "updated_at": "2026-12-12T16:20:15Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/6bf8d4.jpg",
     "media_credit_html": "\"Belgrade, Serbia. Industrial railroad along the Sava river to the Donau port. Foreground, \" by Maarten Sepp &middot; <a href=\"https://commons.wikimedia.org/wiki/File:Belgrade,_Serbia._Industrial_railroad_along_the_Sava_river_to_the_Donau_port._Foreground,_old_railway_bridge_(Stari_%C5%BEelezni%C4%8Dki_most)_over_the_Sava_river._In_the_background_the_Gazela_bridge._-_panoramio.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 3.0</a>)"
   },
@@ -399,7 +401,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-12T09:30:30Z",
-    "updated_at": "2026-12-12T16:20:25Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/0aade8.jpg",
     "media_credit_html": "\"ISS034-E-061717 Belgrade-lrg\" by NASA &middot; <a href=\"https://commons.wikimedia.org/wiki/File:ISS034-E-061717_Belgrade-lrg.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons</a> (Public domain)"
   },
@@ -416,7 +418,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-12T09:29:48Z",
-    "updated_at": "2026-12-12T16:20:36Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/13e592.jpg",
     "media_credit_html": "\"&#x27;House of National Assembly&#x27; of Serbia.\" by Rudolph.A.furtado &middot; <a href=\"https://commons.wikimedia.org/wiki/File:%27House_of_National_Assembly%27_of_Serbia..JPG\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons</a> (<a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\" target=\"_blank\" rel=\"noopener noreferrer\">CC0</a>)"
   },
@@ -433,7 +435,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-12T09:29:09Z",
-    "updated_at": "2026-12-12T16:20:40Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/7ba874.jpg",
     "media_credit_html": "\"Mumbai, India, Bombay, Mumbai skyline at sunset\" by Vyacheslav Argenberg &middot; <a href=\"https://commons.wikimedia.org/wiki/File:Mumbai,_India,_Bombay,_Mumbai_skyline_at_sunset.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by/4.0\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>)"
   },
@@ -450,7 +452,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-12T09:28:25Z",
-    "updated_at": "2026-12-12T16:20:45Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/9c5f13.jpg",
     "media_credit_html": "\"bridge\" by Jeff Attaway &middot; <a href=\"https://www.flickr.com/photos/33398364@N08/5022869310\" target=\"_blank\" rel=\"noopener noreferrer\">Openverse</a> (<a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noopener noreferrer\">BY</a>)"
   },
@@ -467,7 +469,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-12T05:39:22Z",
-    "updated_at": "2026-12-12T16:21:02Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/8d1365.jpg",
     "media_credit_html": "\"Churches in the Old City of Jerusalem\" by zeevveez &middot; <a href=\"https://commons.wikimedia.org/wiki/File:Churches_in_the_Old_City_of_Jerusalem.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by/2.0\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 2.0</a>)"
   },
@@ -484,7 +486,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-12T05:38:00Z",
-    "updated_at": "2026-12-12T16:21:06Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/820027.jpg",
     "media_credit_html": "\"Damascus by night\" by Wikimedia Contributor &middot; <a href=\"https://commons.wikimedia.org/wiki/File:Damascus_by_night.JPG\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons</a> (<a href=\"http://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 3.0</a>)"
   },
@@ -501,7 +503,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-12T05:36:23Z",
-    "updated_at": "2026-12-12T16:21:15Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/d45347.jpg",
     "media_credit_html": "\"110826-N-XR557-083\" by Cooperation Afloat Readiness and Training (CARAT) &middot; <a href=\"https://www.flickr.com/photos/45638746@N04/6087150769\" target=\"_blank\" rel=\"noopener noreferrer\">Openverse</a> (<a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noopener noreferrer\">BY</a>)"
   },
@@ -518,7 +520,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-12T02:47:54Z",
-    "updated_at": "2026-12-12T16:21:19Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/05338b.jpg",
     "media_credit_html": "\"Eyes Towards Minefields\" by M1key.me &middot; <a href=\"https://www.flickr.com/photos/91418149@N03/15248360900\" target=\"_blank\" rel=\"noopener noreferrer\">Openverse</a> (<a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noopener noreferrer\">BY</a>)"
   },
@@ -535,7 +537,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-12T02:45:47Z",
-    "updated_at": "2026-12-12T16:21:23Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/38fb46.jpg",
     "media_credit_html": "\"Air Berlin 737, San Javier, Sept. 2011\" by In Memoriam: PhillipC &middot; <a href=\"https://www.flickr.com/photos/42033648@N00/6282570982\" target=\"_blank\" rel=\"noopener noreferrer\">Openverse</a> (<a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noopener noreferrer\">BY</a>)"
   },
@@ -552,7 +554,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-12T02:43:17Z",
-    "updated_at": "2026-12-12T09:23:07Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/f6fad5.jpg",
     "media_credit_html": "Photo by <a href=\"https://unsplash.com/@chastityco?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Chastity Cortijo</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
@@ -569,7 +571,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T15:58:01Z",
-    "updated_at": "2026-12-12T16:21:31Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/5be555.jpg",
     "media_credit_html": "\"Independence Square, Maidan Nezalezhnosti, Kiev (29826701728)\" by Andrew Milligan sumo &middot; <a href=\"https://commons.wikimedia.org/wiki/File:Independence_Square,_Maidan_Nezalezhnosti,_Kiev_(29826701728).jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by/2.0\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 2.0</a>)"
   },
@@ -586,7 +588,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T15:56:44Z",
-    "updated_at": "2026-12-12T16:21:36Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/59f0e7.jpg",
     "media_credit_html": "\"Entrance to the Israel Museum IMG 6021\" by deror_avi &middot; <a href=\"https://commons.wikimedia.org/wiki/File:Entrance_to_the_Israel_Museum_IMG_6021.JPG\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 3.0</a>)"
   },
@@ -603,7 +605,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T15:54:23Z",
-    "updated_at": "2026-12-12T16:21:41Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/7578ec.jpg",
     "media_credit_html": "\"Bundaran HI Transjakarta BRT station viewing balcony\" by RasyaAbhirama13 &middot; <a href=\"https://commons.wikimedia.org/wiki/File:Bundaran_HI_Transjakarta_BRT_station_viewing_balcony.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a>)"
   },
@@ -620,7 +622,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T15:52:43Z",
-    "updated_at": "2026-12-12T16:22:00Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/ab7a29.jpg",
     "media_credit_html": "\"80-391-0151 Kyiv St.Sophia&#x27;s Cathedral RB 18\" by Rbrechko &middot; <a href=\"https://commons.wikimedia.org/wiki/File:80-391-0151_Kyiv_St.Sophia%27s_Cathedral_RB_18.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a>)"
   },
@@ -637,7 +639,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T15:44:30Z",
-    "updated_at": "2026-12-12T16:22:03Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/2521cd.jpg",
     "media_credit_html": "\"A view of Congo River from Kinshasa, Democratic Republic of the Congo (DRC)\" by EdwinAlden.1995 &middot; <a href=\"https://commons.wikimedia.org/wiki/File:A_view_of_Congo_River_from_Kinshasa,_Democratic_Republic_of_the_Congo_(DRC).jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a>)"
   },
@@ -654,7 +656,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T15:42:53Z",
-    "updated_at": "2026-12-12T16:22:15Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/bbcd15.jpg",
     "media_credit_html": "\"Detail of the domes - St. Michaels Golden-Domed Monastery (8600670465)\" by Jorge Láscar from Australia &middot; <a href=\"https://commons.wikimedia.org/wiki/File:Detail_of_the_domes_-_St._Michaels_Golden-Domed_Monastery_(8600670465).jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by/2.0\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 2.0</a>)"
   },
@@ -671,7 +673,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T15:36:33Z",
-    "updated_at": "2026-12-12T02:34:51Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/dc73aa.jpg",
     "media_credit_html": "Photo by <a href=\"https://unsplash.com/@ajeetpanesarphotography?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Ajeet Panesar</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
@@ -688,7 +690,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T15:35:17Z",
-    "updated_at": "2026-12-12T02:36:01Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/8aeb3d.jpg",
     "media_credit_html": "Photo by <a href=\"https://unsplash.com/@steveungermann?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Steven Ungermann</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
@@ -705,7 +707,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T15:34:21Z",
-    "updated_at": "2026-12-12T02:36:47Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/b84d51.jpg",
     "media_credit_html": "Photo by <a href=\"https://unsplash.com/@brookecagle?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Brooke Cagle</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
@@ -722,7 +724,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T13:30:05Z",
-    "updated_at": "2026-12-12T02:39:07Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/6d06ae.jpg",
     "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/living-room-condo-house-apartment-2155353/\" target=\"_blank\" rel=\"noopener noreferrer\">ErikaWittlieb</a> via Pixabay"
   },
@@ -739,7 +741,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T13:28:44Z",
-    "updated_at": "2026-12-12T05:31:19Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/757b0c.jpg",
     "media_credit_html": "\"Cozy workspace with laptop and tea on vibrant teal couch in a well-lit living room\" by nenadstojkovicart &middot; <a href=\"https://www.flickr.com/photos/202846129@N03/54546249829\" target=\"_blank\" rel=\"noopener noreferrer\">Openverse</a> (<a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noopener noreferrer\">BY</a>)"
   },
@@ -756,7 +758,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T10:16:40Z",
-    "updated_at": "2026-12-11T13:21:52Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/2a6eb2.jpg",
     "media_credit_html": "Photo by <a href=\"https://unsplash.com/@onaka?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">osamu nakazawa</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
@@ -773,7 +775,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T09:24:51Z",
-    "updated_at": "2026-12-12T16:23:02Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/670797.jpg",
     "media_credit_html": "\"Tan cat looking out window from behind\" by D Coetzee &middot; <a href=\"https://www.flickr.com/photos/29507259@N02/5524799412\" target=\"_blank\" rel=\"noopener noreferrer\">Openverse</a> (<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC0</a>)"
   },
@@ -790,7 +792,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T09:23:55Z",
-    "updated_at": "2026-12-12T16:22:23Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/f01467.jpg",
     "media_credit_html": "\"Golden retriever lying on grass in a backyard with play equipment, looking relaxed and con\" by Anis &middot; <a href=\"https://wordpress.org/photos/photo/9646a0a987/\" target=\"_blank\" rel=\"noopener noreferrer\">Openverse</a> (<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC0</a>)"
   },
@@ -807,7 +809,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T09:23:06Z",
-    "updated_at": "2026-12-12T05:34:37Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/dedcb1.jpg",
     "media_credit_html": "\"Lola Loves Tummy Rubs\" by Furryscaly &middot; <a href=\"https://www.flickr.com/photos/98528214@N00/497325740\" target=\"_blank\" rel=\"noopener noreferrer\">Openverse</a> (<a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" target=\"_blank\" rel=\"noopener noreferrer\">BY-SA</a>)"
   },
@@ -824,8 +826,25 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-11T09:20:50Z",
-    "updated_at": "2026-12-11T09:28:14Z",
+    "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/91a44a.jpg",
     "media_credit_html": "\"Cigo puppy\" by GSmit1941 &middot; <a href=\"https://www.flickr.com/photos/64050619@N04/5835780663\" target=\"_blank\" rel=\"noopener noreferrer\">Openverse</a> (<a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noopener noreferrer\">BY</a>)"
+  },
+  {
+    "article_id": "rss-29056448",
+    "slug": "baking-cinnamon-rolls-safely-while-keeping-your-indoor-cat-calm-and-cont",
+    "hash6": "a89138",
+    "title": "Baking Cinnamon Rolls Safely While Keeping Your Indoor Cat Calm and Content",
+    "category": "pet",
+    "suggested_queries": [
+      "cat watching kitchen from distance",
+      "Baking Cinnamon Rolls Safely While Keeping Your Indoor Cat Calm and Content"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-18T01:27:44Z",
+    "updated_at": "2026-12-18T01:33:10Z",
+    "image_local": "/assets/images/a89138.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/simba-cat-portrait-cat-photography-8618301/\" target=\"_blank\" rel=\"noopener noreferrer\">jscreativelab</a> via Pixabay"
   }
 ]
