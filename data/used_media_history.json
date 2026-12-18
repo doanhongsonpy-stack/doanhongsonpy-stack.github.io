@@ -880,75 +880,43 @@
     "used_at": "2026-12-18T13:33:25Z"
   },
   {
-    "url": "https://pixabay.com/get/gbd102294630c1a1a268f6e7cdd6079f70e4bc3bc886265a8da6d612a956f9081988160d91fab66bacc46cf5d04257c30e37356a7eeb2d772bdd9bc11ff1b39bd_1280.jpg",
-    "sha256": "4f111f5090ef1f6e46789a20d6b9f0c9f28727309c4a27939eb861daed2f2daa",
-    "dhash": "0c4c4cce7979797c",
-    "source": "pixabay",
-    "slug_hash": "248fe9",
-    "used_at": "2026-12-18T14:16:58Z"
-  },
-  {
-    "url": "https://pixabay.com/get/g450169e709357612c0f83d709587c72e0fefc7fed91f61c9ed3be9b31e794f2beac76313b8d3f9d88c6ab4afed483aa701251aa657691bed608968a83da53956_1280.jpg",
-    "sha256": "fd23faf2874babc92a5400b51cd40902fd52a103c10509a6577a847560d00a0f",
-    "dhash": "0100089bd7010706",
-    "source": "pixabay",
-    "slug_hash": "514974",
-    "used_at": "2026-12-18T14:18:22Z"
-  },
-  {
-    "url": "https://images.unsplash.com/photo-1605774337646-71e7f5113b45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8MXx8Y296eSUyMGhvbWUlMjBwZXQlMjBpbnRlcmlvcnxlbnwxfDB8fHwxNzk3NjAzNjk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "sha256": "5013785fb9a6dd6474ad4f43784b393c74d2ff2dabafcb4f77081abc0a257b9c",
-    "dhash": "8e0c8db818d89919",
-    "source": "unsplash",
-    "slug_hash": "ae9ced",
-    "used_at": "2026-12-18T14:21:55Z"
-  },
-  {
-    "url": "https://images.unsplash.com/photo-1613685301918-59b1039422cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwbWluaW1hbGlzdCUyMG51cnNlcnklMjBhaXIlMjBwdXJpZmllcnxlbnwxfDB8fHwxNzk3NjAzNzg3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "url": "https://images.unsplash.com/photo-1613685301918-59b1039422cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwbWluaW1hbGlzdCUyMG51cnNlcnklMjBhaXIlMjBwdXJpZmllcnxlbnwxfDB8fHwxNzk3NjE0MzkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
     "sha256": "73a5b7556ba07c245c2d45e82a56d8d52823812f2cb561fbbdddcf0525d63406",
     "dhash": "d1727276f691cc0e",
     "source": "unsplash",
     "slug_hash": "ea94ca",
-    "used_at": "2026-12-18T14:23:23Z"
+    "used_at": "2026-12-18T17:20:34Z"
   },
   {
-    "url": "https://images.unsplash.com/photo-1696762932825-2737db830bbe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwbWluaW1hbGlzdCUyMGJlZHJvb20lMjBpbnRlcmlvcnxlbnwxfDB8fHwxNzk3NjAzODA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "url": "https://images.unsplash.com/photo-1696762932825-2737db830bbe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwbWluaW1hbGlzdCUyMGJlZHJvb20lMjBpbnRlcmlvcnxlbnwxfDB8fHwxNzk3NjE0NDQwfDA&ixlib=rb-4.1.0&q=80&w=1080",
     "sha256": "dbf91e63154a8e205029165e6d5561adcde4d00bd200be29b444a227357c79c5",
     "dhash": "bedefecef8f4d692",
     "source": "unsplash",
     "slug_hash": "d88369",
-    "used_at": "2026-12-18T14:23:44Z"
+    "used_at": "2026-12-18T17:21:23Z"
   },
   {
-    "url": "https://images.unsplash.com/photo-1596180738415-ef3b39bf6487?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8MXx8bW9kZXJuJTIwbWluaW1hbGlzdCUyMGZsb2F0aW5nJTIwYmF0aHJvb20lMjB2YW5pdHl8ZW58MXwwfHx8MTc5NzYxMDY1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
-    "sha256": "2a1e75350413c0a29e0cfd15b0cd92187af687def30576cfd3822aea759cc909",
-    "dhash": "232321a446889810",
-    "source": "unsplash",
-    "slug_hash": "12f78b",
-    "used_at": "2026-12-18T16:18:34Z"
-  },
-  {
-    "url": "https://images.unsplash.com/photo-1681407979872-0a4cbde28391?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8Mnx8TG9uZG9uJTIwV2VzdG1pbnN0ZXIlMjBQYWxhY2UlMjBQYXJsaWFtZW50fGVufDF8MHx8fDE3OTc2MTA3NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "sha256": "aeb9d2a7b300c946fbbf6c8b179bf869029dd61837fb786f4b1bce62001773dd",
-    "dhash": "c7476e928a4c6a62",
-    "source": "unsplash",
-    "slug_hash": "d914f0",
-    "used_at": "2026-12-18T16:19:20Z"
-  },
-  {
-    "url": "https://images.unsplash.com/photo-1762024731952-956d34d2295e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8M3x8ZG9nJTIwd2Fsa2luZyUyMGluJTIwcmFpbnklMjBwYXJrfGVufDF8MHx8fDE3OTc2MTA3NzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "sha256": "ed6b0e4075c949a54de10600512125c9e6868d04dd3dd10642256289f5a554aa",
-    "dhash": "21818584c1c444c3",
-    "source": "unsplash",
-    "slug_hash": "057977",
-    "used_at": "2026-12-18T16:19:45Z"
-  },
-  {
-    "url": "https://images.unsplash.com/photo-1597689047962-1718c756b55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8M3x8bHVzaCUyMHVyYmFuJTIwcGFyayUyMHRyZWVzfGVufDF8MHx8fDE3OTc2MTA4NjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "url": "https://images.unsplash.com/photo-1597689047962-1718c756b55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8M3x8bHVzaCUyMHVyYmFuJTIwcGFyayUyMHRyZWVzfGVufDF8MHx8fDE3OTc2MTQ1NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
     "sha256": "946a43a1038cb68a797f2b614361a1b3ddc1466bc522f64b927777e96bc5868c",
     "dhash": "2647b931392952c5",
     "source": "unsplash",
     "slug_hash": "e84893",
-    "used_at": "2026-12-18T16:21:25Z"
+    "used_at": "2026-12-18T17:23:35Z"
+  },
+  {
+    "url": "https://images.unsplash.com/photo-1605774337646-71e7f5113b45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8MXx8Y296eSUyMGhvbWUlMjBwZXQlMjBpbnRlcmlvcnxlbnwxfDB8fHwxNzk3NjE0NjQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "sha256": "5013785fb9a6dd6474ad4f43784b393c74d2ff2dabafcb4f77081abc0a257b9c",
+    "dhash": "8e0c8db818d89919",
+    "source": "unsplash",
+    "slug_hash": "04baaa",
+    "used_at": "2026-12-18T17:24:46Z"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Chocolate_chip_coooookies_on_parchment_paper%2C_cooling%2C_May_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sha256": "4de22f6f3cb991d87282f520530af62759fa170131c0decd3debf72f32b3ba97",
+    "dhash": "f0c6cf9a2766763e",
+    "source": "wikimedia",
+    "slug_hash": "248fe9",
+    "used_at": "2026-12-18T17:32:44Z"
   }
 ]
