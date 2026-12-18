@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/emergency-preparedness-building-a-pet-safe-disaster-kit-at-home-65101f.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T00:17:57Z</news:publication_date>
+      <news:title>Emergency Preparedness: Building a Pet-Safe Disaster Kit at Home</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/tracking-the-unseen-how-dna-science-protects-our-wildlife-and-pets-1510b6.html</loc>
     <news:news>
       <news:publication>
@@ -537,17 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T15:45:55Z</news:publication_date>
       <news:title>Ghana President Declares End to Colonial Era, Urges African Resource Control</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/four-killed-in-suspected-car-bombing-targeting-military-officials-in-kyi-bbcd15.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T15:03:03Z</news:publication_date>
-      <news:title>Four Killed in Suspected Car Bombing Targeting Military Officials in Kyiv</news:title>
     </news:news>
   </url>
 </urlset>

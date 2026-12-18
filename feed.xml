@@ -5,8 +5,18 @@
     <link>https://cozyhomedispatch.com/</link>
     <description>Practical U.S. reporting on dog &amp; cat safety, veterinary recalls, and clean household living.</description>
     <language>en-US</language>
-    <lastBuildDate>Thu, 17 Dec 2026 22:21:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:21:52 +0000</lastBuildDate>
     <atom:link href="https://cozyhomedispatch.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Emergency Preparedness: Building a Pet-Safe Disaster Kit at Home</title>
+      <link>https://cozyhomedispatch.com/articles/emergency-preparedness-building-a-pet-safe-disaster-kit-at-home-65101f.html</link>
+      <guid isPermaLink="true">https://cozyhomedispatch.com/articles/emergency-preparedness-building-a-pet-safe-disaster-kit-at-home-65101f.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:17:57 +0000</pubDate>
+      <dc:creator>Clean &amp; Cozy Home Desk</dc:creator>
+      <category>home</category>
+      <description>When federal resources are stretched thin, your home's resilience matters. Here is how to maintain a clean, pet-ready emergency plan for your household.</description>
+      <media:content url="https://cozyhomedispatch.com/assets/images/65101f.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+    </item>
     <item>
       <title>Tracking the Unseen: How DNA Science Protects Our Wildlife and Pets</title>
       <link>https://cozyhomedispatch.com/articles/tracking-the-unseen-how-dna-science-protects-our-wildlife-and-pets-1510b6.html</link>
@@ -296,16 +306,6 @@
       <category>home</category>
       <description>When major financial institutions face service disruptions, keeping your home running smoothly requires a proactive backup plan for your family and pets.</description>
       <media:content url="https://cozyhomedispatch.com/assets/images/719b1f.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-    </item>
-    <item>
-      <title>Fatal Explosion at Serbian Explosives Plant Triggers Mass Evacuations Near Belgrade</title>
-      <link>https://cozyhomedispatch.com/articles/fatal-explosion-at-serbian-explosives-plant-triggers-mass-evacuations-ne-9c5f13.html</link>
-      <guid isPermaLink="true">https://cozyhomedispatch.com/articles/fatal-explosion-at-serbian-explosives-plant-triggers-mass-evacuations-ne-9c5f13.html</guid>
-      <pubDate>Sat, 12 Dec 2026 09:18:01 +0000</pubDate>
-      <dc:creator>World &amp; Breaking News Desk</dc:creator>
-      <category>world</category>
-      <description>A massive blast at a munitions factory near Serbia's capital has resulted in fatalities and hundreds of injuries, causing widespread structural damage and emergency evacuations.</description>
-      <media:content url="https://cozyhomedispatch.com/assets/images/9c5f13.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
     </item>
   </channel>
 </rss>

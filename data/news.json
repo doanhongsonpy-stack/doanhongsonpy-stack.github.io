@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-17T22:21:32Z",
-  "count": 92,
+  "generated_at": "2026-12-18T00:21:52Z",
+  "count": 93,
   "articles": [
+    {
+      "id": "rss-b6f0594b",
+      "title": "Emergency Preparedness: Building a Pet-Safe Disaster Kit at Home",
+      "excerpt": "When federal resources are stretched thin, your home's resilience matters. Here is how to maintain a clean, pet-ready emergency plan for your household.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/emergency-preparedness-building-a-pet-safe-disaster-kit-at-home-65101f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/65101f.jpg",
+      "published_at": "2026-12-18T00:17:57Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
     {
       "id": "rss-ca6cf3ad",
       "title": "Tracking the Unseen: How DNA Science Protects Our Wildlife and Pets",
@@ -770,19 +783,6 @@
       "published_at": "2026-12-11T12:20:40Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-578348df",
-      "title": "Nurturing the Bond Between Rescue Kittens and Infants Safely",
-      "excerpt": "A heartwarming viral video captures a rescue kitten and baby bonding, highlighting the importance of supervised, gentle introductions for a harmonious household.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/nurturing-the-bond-between-rescue-kittens-and-infants-safely-c7e5e5.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/c7e5e5.jpg",
-      "published_at": "2026-12-11T12:19:19Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
     }
   ]
 }
