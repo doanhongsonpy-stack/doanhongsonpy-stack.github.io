@@ -1,67 +1,63 @@
 [
   {
-    "article_id": "rss-aa12c5a7",
-    "slug": "why-your-cat-might-be-obsessed-with-curtains-and-how-to-manage-it",
-    "hash6": "a50563",
-    "title": "Why Your Cat Might Be Obsessed With Curtains and How to Manage It",
+    "article_id": "rss-4692e77d",
+    "slug": "waste-management-lessons-from-pokhara-protecting-pets-from-refuse-hazard",
+    "hash6": "53b80d",
+    "title": "Waste Management Lessons from Pokhara: Protecting Pets from Refuse Hazards",
     "category": "pet",
     "suggested_queries": [
-      "cat hiding behind living room curtains",
-      "Why Your Cat Might Be Obsessed With Curtains and How to Manage It"
+      "clean mountain city landscape",
+      "Waste Management Lessons from Pokhara: Protecting Pets from Refuse Hazards"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-18T06:19:39Z",
-    "updated_at": "2026-12-18T06:19:39Z"
+    "created_at": "2026-12-18T09:31:03Z",
+    "updated_at": "2026-12-18T09:31:03Z"
   },
   {
-    "article_id": "rss-b896f10f",
-    "slug": "why-your-kitten-might-be-using-her-new-water-fountain-all-wrong",
-    "hash6": "5907fe",
-    "title": "Why Your Kitten Might Be Using Her New Water Fountain All Wrong",
+    "article_id": "rss-70f5401b",
+    "slug": "coral-ivf-and-your-home-aquarium-supporting-reef-conservation-efforts",
+    "hash6": "31f393",
+    "title": "Coral IVF and Your Home Aquarium: Supporting Reef Conservation Efforts",
     "category": "pet",
     "suggested_queries": [
-      "kitten playing with water fountain",
-      "Why Your Kitten Might Be Using Her New Water Fountain All Wrong"
+      "vibrant coral reef underwater",
+      "Coral IVF and Your Home Aquarium: Supporting Reef Conservation Efforts"
     ],
-    "status": "fulfilled",
+    "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-18T06:19:08Z",
-    "updated_at": "2026-12-18T08:17:33Z",
-    "image_local": "/assets/images/5907fe.jpg",
-    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@3eyedfatemi?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">SMA Fatemi</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    "created_at": "2026-12-18T09:29:45Z",
+    "updated_at": "2026-12-18T09:29:45Z"
   },
   {
-    "article_id": "rss-454403c3",
-    "slug": "fifa-awards-us-broadcasting-rights-for-2030-and-2034-world-cups-to-netfl",
-    "hash6": "dc7b67",
-    "title": "FIFA Awards US Broadcasting Rights for 2030 and 2034 World Cups to Netflix",
+    "article_id": "rss-842abb6e",
+    "slug": "texas-immigration-policy-faces-shift-as-democratic-leadership-prepares-f",
+    "hash6": "200808",
+    "title": "Texas Immigration Policy Faces Shift as Democratic Leadership Prepares for January",
     "category": "world",
     "suggested_queries": [
-      "modern stadium exterior sunset",
-      "FIFA Awards US Broadcasting Rights for 2030 and 2034 World Cups to Netflix"
-    ],
-    "status": "fulfilled",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-18T06:18:05Z",
-    "updated_at": "2026-12-18T08:17:43Z",
-    "image_local": "/assets/images/dc7b67.jpg",
-    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@jasont378?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Jay Alexander</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
-  },
-  {
-    "article_id": "rss-3805fafa",
-    "slug": "smart-household-maintenance-managing-costs-while-keeping-pets-safe",
-    "hash6": "083c70",
-    "title": "Smart Household Maintenance: Managing Costs While Keeping Pets Safe",
-    "category": "home",
-    "suggested_queries": [
-      "clean organized living room",
-      "Smart Household Maintenance: Managing Costs While Keeping Pets Safe"
+      "texas state capitol building landscape",
+      "Texas Immigration Policy Faces Shift as Democratic Leadership Prepares for January"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-18T06:16:53Z",
-    "updated_at": "2026-12-18T06:16:53Z"
+    "created_at": "2026-12-18T09:28:28Z",
+    "updated_at": "2026-12-18T09:28:28Z"
+  },
+  {
+    "article_id": "rss-e948707b",
+    "slug": "agricultural-groups-and-labor-unions-oppose-major-u-s-rail-merger-propos",
+    "hash6": "d960ee",
+    "title": "Agricultural Groups and Labor Unions Oppose Major U.S. Rail Merger Proposal",
+    "category": "world",
+    "suggested_queries": [
+      "freight train crossing rural landscape",
+      "Agricultural Groups and Labor Unions Oppose Major U.S. Rail Merger Proposal"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-18T09:27:25Z",
+    "updated_at": "2026-12-18T09:27:25Z"
   },
   {
     "article_id": "rss-acc2112c",
@@ -73,10 +69,12 @@
       "active bengal cat playing indoors",
       "Beyond the Nap: How to Unlock Your Bengal Cat’s High-Octane Intelligence"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-18T05:39:35Z",
-    "updated_at": "2026-12-18T05:39:35Z"
+    "updated_at": "2026-12-18T09:19:47Z",
+    "image_local": "/assets/images/425a32.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@azimbek?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Azimbek Assarov</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-09911cc9",
@@ -88,10 +86,12 @@
       "curious cat looking inside kitchen refrigerator",
       "Beyond the Orange Tabby: Why Your Cat Is Raiding the Fridge"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-18T05:38:33Z",
-    "updated_at": "2026-12-18T05:38:33Z"
+    "updated_at": "2026-12-18T09:20:20Z",
+    "image_local": "/assets/images/61893f.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@amberfoxfilm?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Daria K</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-808d1067",
@@ -103,10 +103,12 @@
       "cat sitting near christmas decorations",
       "Holiday Decorating With Cats: Managing Curiosity and Seasonal Stress"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-18T05:37:04Z",
-    "updated_at": "2026-12-18T05:37:04Z"
+    "updated_at": "2026-12-18T09:20:53Z",
+    "image_local": "/assets/images/76d72f.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@cameramandan83?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Dan Dennis</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-0fb54ff9",
@@ -118,10 +120,12 @@
       "tuxedo cat sitting on porch",
       "More Than Just a Tuxedo: Lessons in Feline Advocacy for Pet Parents"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-18T05:35:35Z",
-    "updated_at": "2026-12-18T05:35:35Z"
+    "updated_at": "2026-12-18T09:21:20Z",
+    "image_local": "/assets/images/793931.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@nadeto?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Nadia Hristova</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-5c604c55",
@@ -133,10 +137,12 @@
       "tuxedo cat playing with leaves",
       "Why Your Cat Might Be Bringing Nature Indoors: The Benito Effect"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-18T05:34:45Z",
-    "updated_at": "2026-12-18T05:34:45Z"
+    "updated_at": "2026-12-18T09:21:54Z",
+    "image_local": "/assets/images/b23ca6.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@desiree13?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Desiree M</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-75ca751c",
@@ -148,10 +154,12 @@
       "New York City subway station entrance",
       "Brooklyn Community Braces for Funeral of Jacky Liang Following Subway Attack"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-18T00:20:29Z",
-    "updated_at": "2026-12-18T00:20:29Z"
+    "updated_at": "2026-12-18T09:22:32Z",
+    "image_local": "/assets/images/0a7f2a.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@zoshuacolah?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Zoshua Colah</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-1948868c",
@@ -178,10 +186,12 @@
       "international climate summit architecture",
       "New Climate Fund Approves Initial $84 Million Disbursement for Five Nations"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-18T00:19:11Z",
-    "updated_at": "2026-12-18T00:19:11Z"
+    "updated_at": "2026-12-18T09:24:15Z",
+    "image_local": "/assets/images/ff6604.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@roninkgd?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Ronin</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-23e1750b",
