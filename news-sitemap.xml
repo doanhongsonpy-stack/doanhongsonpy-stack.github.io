@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/raw-dog-food-separating-nutritional-fact-from-marketing-fiction-094e69.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T22:20:23Z</news:publication_date>
+      <news:title>Raw Dog Food: Separating Nutritional Fact From Marketing Fiction</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/belgian-authorities-seize-thousands-of-counterfeit-artworks-in-major-rai-6f2200.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T22:19:50Z</news:publication_date>
+      <news:title>Belgian Authorities Seize Thousands of Counterfeit Artworks in Major Raid</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/china-deploys-new-remote-sensing-satellite-for-land-and-agricultural-mon-6ac2e0.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T22:02:14Z</news:publication_date>
+      <news:title>China Deploys New Remote Sensing Satellite for Land and Agricultural Monitoring</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/new-medicare-proposals-for-nursing-homes-what-it-means-for-your-family-b-1ba359.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T17:21:08Z</news:publication_date>
       <news:title>The Art of the Braise: Mastering Chuck Roast for Cozy Weeknight Dinners</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/why-martha-stewart-s-favorite-49-kitchen-staple-belongs-on-your-countert-bb92e9.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:17:15Z</news:publication_date>
-      <news:title>Why Martha Stewart’s Favorite $49 Kitchen Staple Belongs on Your Countertop</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/protecting-your-home-water-supply-after-major-mississippi-river-chemical-3dc844.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:16:49Z</news:publication_date>
-      <news:title>Protecting Your Home Water Supply After Major Mississippi River Chemical Release</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/dechra-veterinary-products-recalls-18-lots-of-tzed-vials-for-pets-2032b9.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:16:23Z</news:publication_date>
-      <news:title>Dechra Veterinary Products Recalls 18 Lots of Tzed Vials for Pets</news:title>
     </news:news>
   </url>
 </urlset>

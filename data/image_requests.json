@@ -1,5 +1,67 @@
 [
   {
+    "article_id": "rss-e38a1770",
+    "slug": "protesters-gather-outside-israeli-embassy-in-kathmandu-following-militar",
+    "hash6": "3894c2",
+    "title": "Protesters Gather Outside Israeli Embassy in Kathmandu Following Military Strike",
+    "category": "world",
+    "suggested_queries": [
+      "Kathmandu city street protest",
+      "Protesters Gather Outside Israeli Embassy in Kathmandu Following Military Strike"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-18T22:19:14Z",
+    "updated_at": "2026-12-18T22:19:14Z"
+  },
+  {
+    "article_id": "rss-001c0c3c",
+    "slug": "un-security-council-approves-resolution-for-unifil-withdrawal-from-leban",
+    "hash6": "600ea1",
+    "title": "UN Security Council Approves Resolution for UNIFIL Withdrawal from Lebanon",
+    "category": "world",
+    "suggested_queries": [
+      "United Nations headquarters building exterior",
+      "UN Security Council Approves Resolution for UNIFIL Withdrawal from Lebanon"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-18T22:18:39Z",
+    "updated_at": "2026-12-18T22:18:39Z"
+  },
+  {
+    "article_id": "rss-cb6fbca2",
+    "slug": "china-deploys-new-remote-sensing-satellite-for-land-and-agricultural-mon",
+    "hash6": "6ac2e0",
+    "title": "China Deploys New Remote Sensing Satellite for Land and Agricultural Monitoring",
+    "category": "world",
+    "suggested_queries": [
+      "satellite launch rocket trail",
+      "China Deploys New Remote Sensing Satellite for Land and Agricultural Monitoring"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-18T22:17:56Z",
+    "updated_at": "2026-12-18T22:21:42Z",
+    "image_local": "/assets/images/6ac2e0.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@spacex?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">SpaceX</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
+    "article_id": "rss-e4d376ca",
+    "slug": "emergence-of-orphines-synthetic-opioids-ten-times-more-potent-than-fenta",
+    "hash6": "9ca73d",
+    "title": "Emergence of Orphines: Synthetic Opioids Ten Times More Potent Than Fentanyl",
+    "category": "world",
+    "suggested_queries": [
+      "modern laboratory equipment sterile",
+      "Emergence of Orphines: Synthetic Opioids Ten Times More Potent Than Fentanyl"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-18T22:17:16Z",
+    "updated_at": "2026-12-18T22:17:16Z"
+  },
+  {
     "article_id": "rss-227073a7",
     "slug": "serbia-confirms-death-toll-rises-to-16-following-major-arms-factory-expl",
     "hash6": "fe2882",
