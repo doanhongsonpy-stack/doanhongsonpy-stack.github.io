@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-18T05:40:45Z",
-  "count": 97,
+  "generated_at": "2026-12-18T06:21:04Z",
+  "count": 99,
   "articles": [
+    {
+      "id": "rss-5ec25edc",
+      "title": "Debate Over NHS Efficacy Intensifies Following Recent Political Commentary",
+      "excerpt": "A recent critique of the UK's National Health Service by U.S. Senator JD Vance has sparked a broader international discussion regarding public healthcare models.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/debate-over-nhs-efficacy-intensifies-following-recent-political-commenta-ffe496.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ffe496.jpg",
+      "published_at": "2026-12-18T06:18:33Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-cffbf96a",
+      "title": "Breaking the Infinite Scroll: How to Reclaim Your Home Environment",
+      "excerpt": "European regulators recently fined TikTok for addictive design features. Here is how to audit your own digital habits to foster a more present home life.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/breaking-the-infinite-scroll-how-to-reclaim-your-home-environment-8bcbb3.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/8bcbb3.jpg",
+      "published_at": "2026-12-18T06:17:21Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-9542b917",
       "title": "George the Cat: Lessons in Recovery and Indoor Wellness",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-11T14:17:19Z",
       "is_evergreen": false,
       "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-93295e4c",
-      "title": "Smart Household Budgeting: Protecting Your Home During Economic Shifts",
-      "excerpt": "Learn how to recession-proof your household maintenance and pet care routines using historical financial lessons to keep your living space stable and cozy.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-household-budgeting-protecting-your-home-during-economic-shifts-da96a9.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/da96a9.jpg",
-      "published_at": "2026-12-11T14:16:43Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-c1f70204",
-      "title": "Indonesia Elects New Vice President Amidst Internal Security Investigation",
-      "excerpt": "Indonesia has confirmed a new vice president as authorities investigate allegations of espionage involving senior allies of the outgoing administration.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/indonesia-elects-new-vice-president-amidst-internal-security-investigati-7578ec.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/7578ec.jpg",
-      "published_at": "2026-12-11T13:55:39Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
