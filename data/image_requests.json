@@ -1,5 +1,37 @@
 [
   {
+    "article_id": "rss-4a3609f3",
+    "slug": "sustainable-living-for-pet-parents-small-shifts-for-a-cleaner-home",
+    "hash6": "448cee",
+    "title": "Sustainable Living for Pet Parents: Small Shifts for a Cleaner Home",
+    "category": "home",
+    "suggested_queries": [
+      "sunny modern living room plants",
+      "Sustainable Living for Pet Parents: Small Shifts for a Cleaner Home"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-18T10:18:09Z",
+    "updated_at": "2026-12-18T10:18:09Z"
+  },
+  {
+    "article_id": "rss-98e80fa5",
+    "slug": "urban-canopy-lessons-how-sacred-groves-protect-local-wildlife-and-pets",
+    "hash6": "70fd60",
+    "title": "Urban Canopy Lessons: How Sacred Groves Protect Local Wildlife and Pets",
+    "category": "pet",
+    "suggested_queries": [
+      "lush green urban garden trees",
+      "Urban Canopy Lessons: How Sacred Groves Protect Local Wildlife and Pets"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-18T10:17:02Z",
+    "updated_at": "2026-12-18T10:19:47Z",
+    "image_local": "/assets/images/70fd60.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@designbytholen?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">REGINE THOLEN</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
     "article_id": "rss-4692e77d",
     "slug": "waste-management-lessons-from-pokhara-protecting-pets-from-refuse-hazard",
     "hash6": "53b80d",
@@ -9,10 +41,12 @@
       "clean mountain city landscape",
       "Waste Management Lessons from Pokhara: Protecting Pets from Refuse Hazards"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-18T09:31:03Z",
-    "updated_at": "2026-12-18T09:31:03Z"
+    "updated_at": "2026-12-18T10:20:16Z",
+    "image_local": "/assets/images/53b80d.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@zlucerophoto?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Zach Lucero</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-70f5401b",

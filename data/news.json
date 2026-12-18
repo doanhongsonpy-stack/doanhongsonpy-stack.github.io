@@ -1,9 +1,61 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-18T09:31:15Z",
-  "count": 106,
+  "generated_at": "2026-12-18T10:20:16Z",
+  "count": 111,
   "articles": [
+    {
+      "id": "rss-2c2322d5",
+      "title": "Brazil Data Center Expansion Sparks Climate Concerns Amid Fossil Fuel Tax Proposals",
+      "excerpt": "As U.S. tech firms accelerate data center construction in Brazil, proposed tax incentives for fossil fuel power sources raise alarms regarding the nation's climate commitments.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/brazil-data-center-expansion-sparks-climate-concerns-amid-fossil-fuel-ta-4b24ec.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4b24ec.jpg",
+      "published_at": "2026-12-18T10:18:49Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-2b6707d6",
+      "title": "Data Center Energy Surges: How to Keep Your Eco-Friendly Home Efficient",
+      "excerpt": "As U.S. data centers drive a massive increase in natural gas power plant construction, learn how to audit your household energy use to maintain a sustainable, cozy home.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/data-center-energy-surges-how-to-keep-your-eco-friendly-home-efficient-46e701.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/46e701.jpg",
+      "published_at": "2026-12-18T10:18:32Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-1f0dc4aa",
+      "title": "Think Twice Before the Bow: The Holiday Pet Safety and Commitment Guide",
+      "excerpt": "Local rescues warn that holiday pet gifting often leads to post-season surrenders. Learn how to evaluate household readiness and follow safe adoption protocols this winter.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/think-twice-before-the-bow-the-holiday-pet-safety-and-commitment-guide-517b64.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/517b64.jpg",
+      "published_at": "2026-12-18T10:17:36Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-98e80fa5",
+      "title": "Urban Canopy Lessons: How Sacred Groves Protect Local Wildlife and Pets",
+      "excerpt": "Discover how Afro-Brazilian conservation practices offer a blueprint for cooling U.S. neighborhoods and protecting domestic pets from rising urban temperatures.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/urban-canopy-lessons-how-sacred-groves-protect-local-wildlife-and-pets-70fd60.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/70fd60.jpg",
+      "published_at": "2026-12-18T10:00:31Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-bcaf1294",
       "title": "U.S. Consumers Increasingly Use Installment Loans to Finance Grocery Purchases",
@@ -29,6 +81,19 @@
       "published_at": "2026-12-18T09:26:42Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-4692e77d",
+      "title": "Waste Management Lessons from Pokhara: Protecting Pets from Refuse Hazards",
+      "excerpt": "As international tourism hubs like Pokhara struggle with waste crises, U.S. pet owners can learn vital lessons on securing household trash to prevent toxic ingestion.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/waste-management-lessons-from-pokhara-protecting-pets-from-refuse-hazard-53b80d.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/53b80d.jpg",
+      "published_at": "2026-12-18T06:11:12Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
     },
     {
       "id": "rss-9542b917",
@@ -718,71 +783,6 @@
       "published_at": "2026-12-12T02:41:09Z",
       "is_evergreen": false,
       "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-bf8c7a58",
-      "title": "Ryanair Confirms Data Breach Impacting 500,000 Customers Across Network",
-      "excerpt": "Irish carrier Ryanair confirms a significant cyberattack affecting half a million customers, though officials state no financial payment data was compromised.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/ryanair-confirms-data-breach-impacting-500-000-customers-across-network-38fb46.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/38fb46.jpg",
-      "published_at": "2026-12-12T02:05:27Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-cb757d34",
-      "title": "Security Researchers Uncover Global Passport Data Exposure Affecting Millions",
-      "excerpt": "A security investigation has identified critical vulnerabilities across six nations, exposing millions of sensitive passport records, including high-profile figures.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/security-researchers-uncover-global-passport-data-exposure-affecting-mil-05338b.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/05338b.jpg",
-      "published_at": "2026-12-12T01:41:48Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-6bd0865c",
-      "title": "Hawai‘i Wildlife Art Contest: A Chance to Support Local Conservation Efforts",
-      "excerpt": "The Hawai‘i Department of Land and Natural Resources has opened its annual wildlife stamp art contest, inviting artists to help support native species protection.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/hawai-i-wildlife-art-contest-a-chance-to-support-local-conservation-effo-5f0d6f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/5f0d6f.jpg",
-      "published_at": "2026-12-11T23:23:14Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-3e60ba4a",
-      "title": "How to Transform a Generic Condo Bathroom with High-Impact Paint",
-      "excerpt": "A dated 2014 bathroom needs more than just a deep clean. Discover how a coat of bold teal paint can turn a builder-grade space into a serene, stylish retreat.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/how-to-transform-a-generic-condo-bathroom-with-high-impact-paint-f6fad5.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/f6fad5.jpg",
-      "published_at": "2026-12-11T23:00:00Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-801e61d3",
-      "title": "Eritrean Authorities Intensify Military Call-Up as Citizens Flee to Mountains",
-      "excerpt": "Eritrea has expanded its mandatory military recruitment to include school dropouts and elderly citizens, prompting many to flee into remote mountainous regions to avoid service.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/eritrean-authorities-intensify-military-call-up-as-citizens-flee-to-moun-3d884e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/3d884e.jpg",
-      "published_at": "2026-12-11T16:19:27Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
