@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-18T18:20:05Z",
-  "count": 120,
+  "generated_at": "2026-12-18T20:19:43Z",
+  "count": 123,
   "articles": [
+    {
+      "id": "rss-870feb28",
+      "title": "New Medicare Proposals for Nursing Homes: What It Means for Your Family Budget",
+      "excerpt": "Senators from Hawaiʻi and Alaska are pushing for Medicare cost-of-living adjustments to improve nursing home care. Here is how to prepare your household for long-term care shifts.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/new-medicare-proposals-for-nursing-homes-what-it-means-for-your-family-b-1ba359.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1ba359.jpg",
+      "published_at": "2026-12-18T20:18:21Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-95d7e04d",
+      "title": "Dog Mountain: A Vermont Sanctuary for Off-Leash Play and Healing",
+      "excerpt": "Discover the 150-acre St. Johnsbury retreat where dogs roam free and the famous Dog Chapel offers a unique space for remembering our beloved companions.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/dog-mountain-a-vermont-sanctuary-for-off-leash-play-and-healing-fa2617.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/fa2617.jpg",
+      "published_at": "2026-12-18T20:17:59Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-e6a36f58",
+      "title": "UN Experts Warn of Eritrean Man's Imminent Deportation from Equatorial Guinea",
+      "excerpt": "United Nations human rights experts are raising alarms as Filimon Ghirmay faces potential return to Eritrea despite previous judicial warnings regarding his safety.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/un-experts-warn-of-eritrean-man-s-imminent-deportation-from-equatorial-g-b742da.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b742da.jpg",
+      "published_at": "2026-12-18T20:17:10Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-b301b1a3",
       "title": "The Hotel-Inspired Bathroom Upgrade That Makes Cleaning Simple",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/indian-comedy-scene-faces-increasing-scrutiny-amid-shifting-cultural-bou-7ba874.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/7ba874.jpg",
       "published_at": "2026-12-12T08:51:23Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-896a1784",
-      "title": "Fatal Explosion at Serbian Explosives Factory Triggers Mass Casualties",
-      "excerpt": "A massive blast at a Serbian munitions facility has resulted in multiple fatalities and hundreds of injuries, prompting a large-scale emergency response in the region.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/fatal-explosion-at-serbian-explosives-factory-triggers-mass-casualties-13e592.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/13e592.jpg",
-      "published_at": "2026-12-12T08:50:06Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-e0b73964",
-      "title": "Explosions Rock Prva Iskra Industrial Complex Near Belgrade, Serbia",
-      "excerpt": "A series of powerful blasts at a major explosives manufacturing facility near the Serbian capital has triggered an emergency response and industrial safety concerns.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/explosions-rock-prva-iskra-industrial-complex-near-belgrade-serbia-0aade8.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0aade8.jpg",
-      "published_at": "2026-12-12T08:38:21Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-c1ea5c0f",
-      "title": "Massive Explosion at Serbian Defense Facility Leaves Hundreds Injured",
-      "excerpt": "A major blast at a military installation in Serbia has resulted in 700 injuries and fears of fatalities, prompting an urgent emergency response in the small town.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/massive-explosion-at-serbian-defense-facility-leaves-hundreds-injured-6bf8d4.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/6bf8d4.jpg",
-      "published_at": "2026-12-12T08:35:15Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }
