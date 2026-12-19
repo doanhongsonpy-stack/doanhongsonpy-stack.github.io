@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/fire-safety-lessons-for-pet-owners-insights-from-recent-rescue-crisis-b5619d.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T00:20:18Z</news:publication_date>
+      <news:title>Fire Safety Lessons for Pet Owners: Insights from Recent Rescue Crisis</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/iran-claims-seizure-of-us-supplied-weapons-amid-rising-regional-tensions-e18cbf.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T00:18:27Z</news:publication_date>
+      <news:title>Iran Claims Seizure of US-Supplied Weapons Amid Rising Regional Tensions</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/why-the-chaos-method-is-the-ultimate-reset-for-busy-pet-households-5717b6.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T00:17:09Z</news:publication_date>
+      <news:title>Why the Chaos Method Is the Ultimate Reset for Busy Pet Households</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/raw-dog-food-separating-nutritional-fact-from-marketing-fiction-094e69.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T21:23:26Z</news:publication_date>
       <news:title>Poverty Rates Surge in Argentina Despite Declining Inflation Under Milei</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/the-thrift-mas-guide-sustainable-gifting-for-the-smart-kitchen-and-home-01464a.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:22:58Z</news:publication_date>
-      <news:title>The Thrift-mas Guide: Sustainable Gifting for the Smart Kitchen and Home</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/urgent-recall-oc-raw-dog-treats-pulled-over-salmonella-concerns-8c897b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:22:03Z</news:publication_date>
-      <news:title>Urgent Recall: OC Raw Dog Treats Pulled Over Salmonella Concerns</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/the-art-of-the-braise-mastering-chuck-roast-for-cozy-weeknight-dinners-84b514.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:21:08Z</news:publication_date>
-      <news:title>The Art of the Braise: Mastering Chuck Roast for Cozy Weeknight Dinners</news:title>
     </news:news>
   </url>
 </urlset>
