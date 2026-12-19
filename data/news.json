@@ -1,9 +1,61 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-19T01:36:39Z",
-  "count": 125,
+  "generated_at": "2026-12-19T02:22:44Z",
+  "count": 129,
   "articles": [
+    {
+      "id": "rss-7ad38ec6",
+      "title": "Trump Issues Warning on U.S. Troop Presence During South Korean Meeting",
+      "excerpt": "Former President Donald Trump has signaled a potential withdrawal of U.S. military forces from South Korea during recent high-level diplomatic discussions.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/trump-issues-warning-on-u-s-troop-presence-during-south-korean-meeting-68ea48.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/68ea48.jpg",
+      "published_at": "2026-12-19T02:21:05Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-9b45491a",
+      "title": "Sustainable Habits: A Practical Guide to a Non-Toxic, Pet-Safe Home",
+      "excerpt": "Angela Pacheco’s approach to sustainable living offers a blueprint for pet parents looking to simplify their cleaning routines without compromising on safety.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/sustainable-habits-a-practical-guide-to-a-non-toxic-pet-safe-home-01310f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/01310f.jpg",
+      "published_at": "2026-12-19T02:18:25Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-5283179c",
+      "title": "Why Your Next Best Friend Might Be a Senior Shelter Dog",
+      "excerpt": "El Simpatico has spent 189 days waiting for a home. Here is why adopting a senior dog is a rewarding choice and how you can prepare your home for a golden-ager.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-your-next-best-friend-might-be-a-senior-shelter-dog-7701c6.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/7701c6.jpg",
+      "published_at": "2026-12-19T02:17:54Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-67ad3933",
+      "title": "Peruvian Andes Mudslide Death Toll Rises to 21 as Search Operations Continue",
+      "excerpt": "Rescue teams in Huancavelica are searching for 11 missing individuals after a massive mudslide struck the region, bringing the confirmed death toll to 21.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/peruvian-andes-mudslide-death-toll-rises-to-21-as-search-operations-cont-ba1b94.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ba1b94.jpg",
+      "published_at": "2026-12-19T01:08:07Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-1992cf58",
       "title": "Japan Approves Major Defense Strategy Shift Amid Regional Security Concerns",
@@ -731,58 +783,6 @@
       "published_at": "2026-12-12T13:42:36Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-848dc1d3",
-      "title": "Palestinian Triathlete Abdelrahman Tantish Targets 2028 Olympic Qualification",
-      "excerpt": "Gaza-born triathlete Abdelrahman Tantish shifts focus toward the 2028 Olympic Games, prioritizing athletic achievement over public recognition despite regional challenges.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/palestinian-triathlete-abdelrahman-tantish-targets-2028-olympic-qualific-06994a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/06994a.jpg",
-      "published_at": "2026-12-12T13:25:42Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-f101628f",
-      "title": "Tunisian Protesters Stage Multi-Regional Rallies Demanding Economic Reform",
-      "excerpt": "Demonstrators across four Tunisian regions have mobilized to demand increased employment opportunities and an end to the perceived targeting of political critics.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/tunisian-protesters-stage-multi-regional-rallies-demanding-economic-refo-0f7ded.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0f7ded.jpg",
-      "published_at": "2026-12-12T13:03:08Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-4d791522",
-      "title": "European Budget Airlines Report Data Breach Affecting 500,000 Passengers",
-      "excerpt": "Three major European low-cost carriers confirm a significant security incident, exposing the personal information of over half a million customers across the continent.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/european-budget-airlines-report-data-breach-affecting-500-000-passengers-2e083f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2e083f.jpg",
-      "published_at": "2026-12-12T12:50:42Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-9fdfad7a",
-      "title": "Protecting Your Household Stability During Financial Service Outages",
-      "excerpt": "When major financial institutions face service disruptions, keeping your home running smoothly requires a proactive backup plan for your family and pets.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-your-household-stability-during-financial-service-outages-719b1f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/719b1f.jpg",
-      "published_at": "2026-12-12T09:27:37Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
     }
   ]
 }
