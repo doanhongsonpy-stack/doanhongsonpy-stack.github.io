@@ -1216,19 +1216,27 @@
     "used_at": "2026-12-19T17:29:02Z"
   },
   {
-    "url": "https://pixabay.com/get/g87a7114676caf3140a31c273602f86a419b9ab351f1b1ce85590598ade5bdbe1a9b23cccf751f04ad7f4e9e31a8b89734ff7169a099152f79bede13089debdc8_1280.jpg",
-    "sha256": "66a8789eafc3dc65b062f4e474846aadbd2476afb0820cd2a5e9d92070ed8635",
-    "dhash": "1041094955b486f8",
-    "source": "pixabay",
-    "slug_hash": "55bde3",
-    "used_at": "2026-12-19T18:17:35Z"
+    "url": "https://images.unsplash.com/photo-1795873631832-5d1a5014d663?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8MXx8Y296eSUyMGhvbWUlMjBwZXQlMjBjYXJlfGVufDF8MHx8fDE3OTc3MTU2MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "sha256": "ab1db20a45fe9aab9a3a7be5b451f064cdae8da26bfcb9a41b47a4852ad83d06",
+    "dhash": "cec39b3739591c1f",
+    "source": "unsplash",
+    "slug_hash": "3f6617",
+    "used_at": "2026-12-19T21:27:34Z"
   },
   {
-    "url": "https://pixabay.com/get/g2d7d83307f97c7dfdc70ba5ac38f05cbb70dd4dd18b2a3e64c3463285ea99eaba2b7aa6013146adc20f17054bfacd4c6e3f2817ddad769e2071621bd3025c1cc_1280.jpg",
-    "sha256": "fa5264c1d0d948c18b2f621ac4da303b155c4826114fe07a21da21ef043012c4",
-    "dhash": "4f4f4e5656963e7f",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Tabby_Teddy_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sha256": "4f7e038b82188294b1105dfe33726c60d1753b8b38b404f2421a9edfc9dcb244",
+    "dhash": "a40c1b154f0b1d65",
+    "source": "wikimedia",
+    "slug_hash": "8bb48b",
+    "used_at": "2026-12-19T21:33:22Z"
+  },
+  {
+    "url": "https://pixabay.com/get/g19a6035a0ccbb8bef0a691873ea97a85eaeef7de94ff4c16d38b2936ba2a2ece8ace9cdd49a3d385187dfa1abe1acadf211ceb4d2f25e0d2fa5126a4d551b0cf_1280.jpg",
+    "sha256": "a4102b6801070fa9255139c9d947789feeaab9529a1b6debfab58ea042b33872",
+    "dhash": "1713131357134f49",
     "source": "pixabay",
-    "slug_hash": "57bbc2",
-    "used_at": "2026-12-19T18:18:04Z"
+    "slug_hash": "47f0b0",
+    "used_at": "2026-12-19T21:35:25Z"
   }
 ]
