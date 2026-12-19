@@ -1,5 +1,82 @@
 [
   {
+    "article_id": "rss-c2490b29",
+    "slug": "israel-imposes-sweeping-movement-restrictions-across-occupied-west-bank",
+    "hash6": "96fe75",
+    "title": "Israel Imposes Sweeping Movement Restrictions Across Occupied West Bank",
+    "category": "world",
+    "suggested_queries": [
+      "West Bank military checkpoint landscape",
+      "Israel Imposes Sweeping Movement Restrictions Across Occupied West Bank"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-19T22:20:09Z",
+    "updated_at": "2026-12-19T22:21:13Z",
+    "image_local": "/assets/images/96fe75.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@nourtayeh?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">nour tayeh</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
+    "article_id": "rss-389e8c75",
+    "slug": "brazilian-supreme-court-reduces-sentences-for-2023-pro-bolsonaro-rioters",
+    "hash6": "4c2dca",
+    "title": "Brazilian Supreme Court Reduces Sentences for 2023 Pro-Bolsonaro Rioters",
+    "category": "world",
+    "suggested_queries": [
+      "Brasilia Supreme Court building architecture",
+      "Brazilian Supreme Court Reduces Sentences for 2023 Pro-Bolsonaro Rioters"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-19T22:19:30Z",
+    "updated_at": "2026-12-19T22:19:30Z"
+  },
+  {
+    "article_id": "rss-d327b6b9",
+    "slug": "strictly-come-dancing-concludes-season-with-final-competition-performanc",
+    "hash6": "a33b2f",
+    "title": "Strictly Come Dancing Concludes Season With Final Competition Performance",
+    "category": "world",
+    "suggested_queries": [
+      "London television studio exterior",
+      "Strictly Come Dancing Concludes Season With Final Competition Performance"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-19T22:18:44Z",
+    "updated_at": "2026-12-19T22:18:44Z"
+  },
+  {
+    "article_id": "rss-d3a1d582",
+    "slug": "french-authorities-deploy-tear-gas-as-anti-government-protests-intensify",
+    "hash6": "5fd4c8",
+    "title": "French Authorities Deploy Tear Gas as Anti-Government Protests Intensify",
+    "category": "world",
+    "suggested_queries": [
+      "French police riot control",
+      "French Authorities Deploy Tear Gas as Anti-Government Protests Intensify"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-19T22:17:57Z",
+    "updated_at": "2026-12-19T22:17:57Z"
+  },
+  {
+    "article_id": "rss-6654d2e1",
+    "slug": "bangladeshi-security-forces-clash-with-pro-hasina-protesters-five-killed",
+    "hash6": "896d77",
+    "title": "Bangladeshi Security Forces Clash With Pro-Hasina Protesters; Five Killed",
+    "category": "world",
+    "suggested_queries": [
+      "Dhaka city street protest",
+      "Bangladeshi Security Forces Clash With Pro-Hasina Protesters; Five Killed"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-19T22:17:08Z",
+    "updated_at": "2026-12-19T22:17:08Z"
+  },
+  {
     "article_id": "rss-c6acee38",
     "slug": "cuban-president-diaz-canel-warns-of-conflict-amid-rising-us-havana-tensi",
     "hash6": "12a4d2",

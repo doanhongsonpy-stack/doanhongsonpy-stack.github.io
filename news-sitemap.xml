@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/melania-trump-denies-allegations-regarding-epstein-documents-939dec.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T22:20:43Z</news:publication_date>
+      <news:title>Melania Trump Denies Allegations Regarding Epstein Documents</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/the-december-2026-homekeeping-calendar-your-stress-free-holiday-guide-47f0b0.html</loc>
     <news:news>
       <news:publication>
@@ -20,6 +31,17 @@
       </news:publication>
       <news:publication_date>2026-12-19T21:33:22Z</news:publication_date>
       <news:title>Why Your Cat Needs a Dedicated Cuddle Buddy This Holiday Season</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/israel-imposes-sweeping-movement-restrictions-across-occupied-west-bank-96fe75.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T20:52:16Z</news:publication_date>
+      <news:title>Israel Imposes Sweeping Movement Restrictions Across Occupied West Bank</news:title>
     </news:news>
   </url>
   <url>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T08:41:03Z</news:publication_date>
       <news:title>Coral IVF and Your Home Aquarium: Supporting Reef Conservation Efforts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/waste-management-lessons-from-pokhara-protecting-pets-from-refuse-hazard-53b80d.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T06:11:12Z</news:publication_date>
-      <news:title>Waste Management Lessons from Pokhara: Protecting Pets from Refuse Hazards</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/george-the-cat-lessons-in-recovery-and-indoor-wellness-a0f2e3.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T05:40:31Z</news:publication_date>
-      <news:title>George the Cat: Lessons in Recovery and Indoor Wellness</news:title>
     </news:news>
   </url>
 </urlset>

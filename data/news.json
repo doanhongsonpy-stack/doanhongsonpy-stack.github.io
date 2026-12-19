@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-19T21:37:54Z",
-  "count": 156,
+  "generated_at": "2026-12-19T22:22:13Z",
+  "count": 158,
   "articles": [
+    {
+      "id": "rss-231f0c25",
+      "title": "Melania Trump Denies Allegations Regarding Epstein Documents",
+      "excerpt": "Former First Lady Melania Trump has publicly dismissed claims made by Representative Thomas Massie regarding her involvement in Epstein-related document releases.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/melania-trump-denies-allegations-regarding-epstein-documents-939dec.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/939dec.jpg",
+      "published_at": "2026-12-19T22:20:43Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-2a82a9a5",
       "title": "The December 2026 Homekeeping Calendar: Your Stress-Free Holiday Guide",
@@ -29,6 +42,19 @@
       "published_at": "2026-12-19T21:33:22Z",
       "is_evergreen": false,
       "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-c2490b29",
+      "title": "Israel Imposes Sweeping Movement Restrictions Across Occupied West Bank",
+      "excerpt": "Israeli forces have initiated a significant military operation in the West Bank, resulting in the closure of over 50 checkpoints and restricted civilian movement.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/israel-imposes-sweeping-movement-restrictions-across-occupied-west-bank-96fe75.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/96fe75.jpg",
+      "published_at": "2026-12-19T20:52:16Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
     },
     {
       "id": "rss-2478fc18",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-17T22:19:04Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-fc4eec59",
-      "title": "US Congress Overrides Presidential Veto to Enact New Epstein Records Law",
-      "excerpt": "Congress has successfully overridden a presidential veto to pass legislation mandating the public disclosure of previously sealed files related to Jeffrey Epstein.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/us-congress-overrides-presidential-veto-to-enact-new-epstein-records-law-d37660.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d37660.jpg",
-      "published_at": "2026-12-17T21:51:52Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-0fad1da8",
-      "title": "The Best Mail-Order Christmas Hams for a Stress-Free Holiday Feast",
-      "excerpt": "Simplify your holiday hosting by ordering a premium Christmas ham online. Here is how to select, store, and serve the perfect centerpiece for your table.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-best-mail-order-christmas-hams-for-a-stress-free-holiday-feast-1a6354.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1a6354.jpg",
-      "published_at": "2026-12-17T20:18:31Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }
