@@ -210,10 +210,12 @@
       "senior golden retriever sleeping on bed",
       "Helping Your Aging Dog Navigate Bedtime With Comfort and Ease"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-19T01:36:26Z",
-    "updated_at": "2026-12-19T01:36:26Z"
+    "updated_at": "2026-12-19T17:19:40Z",
+    "image_local": "/assets/images/7f0992.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@flo_raw?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Florian Schindler</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-d019262c",
@@ -225,10 +227,12 @@
       "senior dog resting on orthopedic bed",
       "A Second Chance: Caring for a Senior Dog in Your Golden Years Home"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-19T01:35:49Z",
-    "updated_at": "2026-12-19T01:35:49Z"
+    "updated_at": "2026-12-19T17:20:06Z",
+    "image_local": "/assets/images/0affde.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@itsboulderco?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Megan Dujardin</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-4e10a415",
@@ -255,10 +259,12 @@
       "dog eating from stainless bowl",
       "Raw Dog Food Diets: Separating Nutritional Fact From Marketing Fiction"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-19T01:34:04Z",
-    "updated_at": "2026-12-19T01:34:04Z"
+    "updated_at": "2026-12-19T17:21:02Z",
+    "image_local": "/assets/images/9c388b.jpg",
+    "media_credit_html": "\"Mmmmm!\" by OnyxDog86 &middot; <a href=\"https://www.flickr.com/photos/75471828@N03/6954797205\" target=\"_blank\" rel=\"noopener noreferrer\">Openverse</a> (<a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noopener noreferrer\">BY</a>)"
   },
   {
     "article_id": "rss-6e7ac610",
@@ -270,10 +276,12 @@
       "dog resting on blanket in kennel",
       "Beyond the Kennel: How Your Small Donations Change Shelter Dog Lives"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-19T01:33:12Z",
-    "updated_at": "2026-12-19T01:33:12Z"
+    "updated_at": "2026-12-19T17:21:53Z",
+    "image_local": "/assets/images/d92cb5.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/dog-puppy-golden-retriever-cute-10447393/\" target=\"_blank\" rel=\"noopener noreferrer\">ArtDreams92</a> via Pixabay"
   },
   {
     "article_id": "rss-98f48c22",
@@ -1578,5 +1586,50 @@
     "updated_at": "2026-12-18T01:33:10Z",
     "image_local": "/assets/images/a89138.jpg",
     "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/simba-cat-portrait-cat-photography-8618301/\" target=\"_blank\" rel=\"noopener noreferrer\">jscreativelab</a> via Pixabay"
+  },
+  {
+    "article_id": "rss-64173852",
+    "slug": "ukraine-identifies-suspect-in-targeted-car-bombing-of-senior-general",
+    "hash6": "0c4ff7",
+    "title": "Ukraine Identifies Suspect in Targeted Car Bombing of Senior General",
+    "category": "world",
+    "suggested_queries": [
+      "Kyiv city center government buildings",
+      "Ukraine Identifies Suspect in Targeted Car Bombing of Senior General"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-19T17:33:20Z",
+    "updated_at": "2026-12-19T17:33:20Z"
+  },
+  {
+    "article_id": "rss-fb4ebbf8",
+    "slug": "migrant-shipwreck-death-toll-rises-to-19-off-italy-s-lampedusa-coast",
+    "hash6": "82084f",
+    "title": "Migrant Shipwreck Death Toll Rises to 19 Off Italy's Lampedusa Coast",
+    "category": "world",
+    "suggested_queries": [
+      "Lampedusa coast Mediterranean Sea",
+      "Migrant Shipwreck Death Toll Rises to 19 Off Italy's Lampedusa Coast"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-19T17:31:59Z",
+    "updated_at": "2026-12-19T17:31:59Z"
+  },
+  {
+    "article_id": "rss-b8cb2601",
+    "slug": "protesters-gather-at-israeli-embassy-in-london-over-death-penalty-legisl",
+    "hash6": "f7a076",
+    "title": "Protesters Gather at Israeli Embassy in London Over Death Penalty Legislation",
+    "category": "world",
+    "suggested_queries": [
+      "Israeli embassy building London architecture",
+      "Protesters Gather at Israeli Embassy in London Over Death Penalty Legislation"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-19T17:30:24Z",
+    "updated_at": "2026-12-19T17:30:24Z"
   }
 ]
