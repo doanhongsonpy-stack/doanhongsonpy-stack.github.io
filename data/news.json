@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-19T12:18:30Z",
-  "count": 142,
+  "generated_at": "2026-12-19T14:19:46Z",
+  "count": 146,
   "articles": [
+    {
+      "id": "rss-68872242",
+      "title": "Nepal and Syria Demand Accountability Following Deaths of Peacekeepers in Israel",
+      "excerpt": "Nepal and Syria have issued formal demands for accountability from Israel following the deaths of four Nepali peacekeepers during recent military operations in the region.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/nepal-and-syria-demand-accountability-following-deaths-of-peacekeepers-i-357d53.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/357d53.jpg",
+      "published_at": "2026-12-19T14:17:46Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-28f7637d",
+      "title": "Climate Resilience at Home: Why Household Efficiency Matters Now",
+      "excerpt": "As global climate strategies shift toward large-scale solutions, learn how to maintain a resilient, eco-friendly home that protects your pets and reduces your carbon footprint.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/climate-resilience-at-home-why-household-efficiency-matters-now-290e13.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/290e13.jpg",
+      "published_at": "2026-12-19T14:17:13Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-878868d6",
+      "title": "Grizzly Bear Endangered Status Decision Delayed: What Pet Owners Need to Know",
+      "excerpt": "Federal officials have pushed the grizzly bear protection decision to 2027. Learn how this delay impacts safety protocols for households in wildlife-heavy regions.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/grizzly-bear-endangered-status-decision-delayed-what-pet-owners-need-to-a09c98.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a09c98.jpg",
+      "published_at": "2026-12-19T14:16:49Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-776dabb9",
       "title": "Global Advocacy Groups Launch Campaign to Protect Property Rights for Widows",
@@ -92,6 +131,19 @@
       "url": "https://cozyhomedispatch.com/articles/un-to-appoint-catherine-pollard-as-interim-chief-amid-leadership-deadloc-2ad843.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/2ad843.jpg",
       "published_at": "2026-12-19T08:17:57Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-9f1d4a64",
+      "title": "White House Faces Scrutiny Over $6 Billion Arms Sale to Israel",
+      "excerpt": "Senior Democratic lawmakers accuse the Trump administration of bypassing congressional oversight to expedite a major weapons deal during the holiday season.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/white-house-faces-scrutiny-over-6-billion-arms-sale-to-israel-2fc869.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2fc869.jpg",
+      "published_at": "2026-12-19T07:49:57Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     },
@@ -731,58 +783,6 @@
       "published_at": "2026-12-17T10:49:47Z",
       "is_evergreen": false,
       "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-09911cc9",
-      "title": "Beyond the Orange Tabby: Why Your Cat Is Raiding the Fridge",
-      "excerpt": "Viral videos of fridge-raiding cats are amusing, but they signal a need for environmental enrichment. Here is how to curb your cat's kitchen curiosity.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/beyond-the-orange-tabby-why-your-cat-is-raiding-the-fridge-61893f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/61893f.jpg",
-      "published_at": "2026-12-17T10:13:29Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-20f02d50",
-      "title": "US Supreme Court Agrees to Review Trump Appeal in E. Jean Carroll Defamation Case",
-      "excerpt": "The US Supreme Court has accepted an appeal from Donald Trump regarding the $83 million defamation judgment awarded to writer E. Jean Carroll in 2024.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/us-supreme-court-agrees-to-review-trump-appeal-in-e-jean-carroll-defamat-957fb3.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/957fb3.jpg",
-      "published_at": "2026-12-16T17:33:12Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-08b023d7",
-      "title": "From Ranch to Refuge: Lessons in Rewilding Your Own Backyard",
-      "excerpt": "A massive Australian conservation project offers a blueprint for how U.S. homeowners can support local biodiversity and create sustainable wildlife corridors.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/from-ranch-to-refuge-lessons-in-rewilding-your-own-backyard-d6bfc0.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d6bfc0.jpg",
-      "published_at": "2026-12-16T17:29:51Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-673a135b",
-      "title": "Protecting Backyard Wildlife and Pets During Extreme Heat Waves",
-      "excerpt": "As climate shifts trigger record-breaking temperatures, learn how to safeguard local wildlife and your own pets from the dangers of extreme heat.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-backyard-wildlife-and-pets-during-extreme-heat-waves-54c3e5.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/54c3e5.jpg",
-      "published_at": "2026-12-16T17:28:45Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }

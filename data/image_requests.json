@@ -24,10 +24,12 @@
       "United States Capitol building dusk landscape",
       "White House Faces Scrutiny Over $6 Billion Arms Sale to Israel"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-19T08:16:39Z",
-    "updated_at": "2026-12-19T08:16:39Z"
+    "updated_at": "2026-12-19T14:19:05Z",
+    "image_local": "/assets/images/2fc869.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@darren1303?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Darren Halstead</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-a7a9b6a9",
