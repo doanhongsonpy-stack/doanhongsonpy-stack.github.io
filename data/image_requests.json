@@ -1,5 +1,52 @@
 [
   {
+    "article_id": "rss-b319d099",
+    "slug": "west-virginia-rescue-crisis-how-foalc-is-protecting-local-wildlife",
+    "hash6": "3f6617",
+    "title": "West Virginia Rescue Crisis: How FOALC is Protecting Local Wildlife",
+    "category": "pet",
+    "suggested_queries": [
+      "appalachian mountain forest landscape",
+      "West Virginia Rescue Crisis: How FOALC is Protecting Local Wildlife"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-19T04:18:03Z",
+    "updated_at": "2026-12-19T04:18:03Z"
+  },
+  {
+    "article_id": "rss-997e8fcb",
+    "slug": "fire-safety-lessons-from-recent-animal-rescue-emergency",
+    "hash6": "78e23a",
+    "title": "Fire Safety Lessons from Recent Animal Rescue Emergency",
+    "category": "pet",
+    "suggested_queries": [
+      "pet safety emergency preparedness kit",
+      "Fire Safety Lessons from Recent Animal Rescue Emergency"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-19T04:17:29Z",
+    "updated_at": "2026-12-19T04:17:29Z"
+  },
+  {
+    "article_id": "rss-abe12cfd",
+    "slug": "protecting-your-pets-from-mosquito-borne-risks-amid-global-climate-shift",
+    "hash6": "28ff52",
+    "title": "Protecting Your Pets from Mosquito-Borne Risks Amid Global Climate Shifts",
+    "category": "pet",
+    "suggested_queries": [
+      "backyard garden with birdbath",
+      "Protecting Your Pets from Mosquito-Borne Risks Amid Global Climate Shifts"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-19T04:16:51Z",
+    "updated_at": "2026-12-19T04:20:52Z",
+    "image_local": "/assets/images/28ff52.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@giorgiotrovato?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Giorgio Trovato</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
     "article_id": "rss-8bacdd30",
     "slug": "hundreds-gather-in-gambia-to-commemorate-international-migrants-day",
     "hash6": "52f9ac",

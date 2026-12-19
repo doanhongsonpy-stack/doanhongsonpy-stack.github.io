@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-19T02:22:44Z",
-  "count": 129,
+  "generated_at": "2026-12-19T04:20:53Z",
+  "count": 132,
   "articles": [
+    {
+      "id": "rss-8a8a546c",
+      "title": "Why the Chaos Method Is the Best Way to Reset a Busy Pet-Friendly Home",
+      "excerpt": "Stop spending your entire weekend cleaning. The Chaos Method offers a realistic way to tackle household clutter in short, high-energy bursts that actually stick.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-the-chaos-method-is-the-best-way-to-reset-a-busy-pet-friendly-home-78aa21.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/78aa21.jpg",
+      "published_at": "2026-12-19T04:19:15Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-749972b7",
+      "title": "Protecting Backyard Biodiversity: Why Pet Parents Are Conservationists",
+      "excerpt": "Global biodiversity summits highlight the need for youth voices, but U.S. pet parents can take immediate action to protect local ecosystems right at home.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-backyard-biodiversity-why-pet-parents-are-conservationists-001c39.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/001c39.jpg",
+      "published_at": "2026-12-19T04:18:49Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-7ad38ec6",
       "title": "Trump Issues Warning on U.S. Troop Presence During South Korean Meeting",
@@ -55,6 +81,19 @@
       "published_at": "2026-12-19T01:08:07Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-abe12cfd",
+      "title": "Protecting Your Pets from Mosquito-Borne Risks Amid Global Climate Shifts",
+      "excerpt": "As dengue surges in South America due to extreme weather, U.S. pet owners should prioritize mosquito prevention to guard against domestic heartworm and West Nile risks.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-your-pets-from-mosquito-borne-risks-amid-global-climate-shift-28ff52.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/28ff52.jpg",
+      "published_at": "2026-12-18T21:14:22Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
     },
     {
       "id": "rss-1992cf58",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/catalan-leader-carles-puigdemont-returns-to-spain-following-years-of-exi-5a78c6.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/5a78c6.jpg",
       "published_at": "2026-12-12T14:05:15Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-aa8d3174",
-      "title": "The Hotel-Inspired Trick to Create Zones in Your Small Home",
-      "excerpt": "Borrowing a design strategy from The Warbler Hotel, you can use simple room-dividing techniques to maximize your studio or small apartment layout.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-hotel-inspired-trick-to-create-zones-in-your-small-home-806550.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/806550.jpg",
-      "published_at": "2026-12-12T13:45:41Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-6bd6faab",
-      "title": "Washington Animal Rescue Highlights Need for Vigilant Pet Welfare Reporting",
-      "excerpt": "A massive rescue operation in Washington state involving 194 animals serves as a stark reminder of the importance of recognizing signs of animal neglect.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/washington-animal-rescue-highlights-need-for-vigilant-pet-welfare-report-42980c.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/42980c.jpg",
-      "published_at": "2026-12-12T13:44:31Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-9013dc73",
-      "title": "Belgian Prime Minister Set to Resubmit Resignation to King Philippe",
-      "excerpt": "Prime Minister Alexander De Croo is expected to tender his resignation to King Philippe following a collapse in critical government austerity and budget talks.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/belgian-prime-minister-set-to-resubmit-resignation-to-king-philippe-638c5d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/638c5d.jpg",
-      "published_at": "2026-12-12T13:42:36Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }

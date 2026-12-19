@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/why-the-chaos-method-is-the-best-way-to-reset-a-busy-pet-friendly-home-78aa21.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T04:19:15Z</news:publication_date>
+      <news:title>Why the Chaos Method Is the Best Way to Reset a Busy Pet-Friendly Home</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/protecting-backyard-biodiversity-why-pet-parents-are-conservationists-001c39.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T04:18:49Z</news:publication_date>
+      <news:title>Protecting Backyard Biodiversity: Why Pet Parents Are Conservationists</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/trump-issues-warning-on-u-s-troop-presence-during-south-korean-meeting-68ea48.html</loc>
     <news:news>
       <news:publication>
@@ -42,6 +64,17 @@
       </news:publication>
       <news:publication_date>2026-12-19T01:08:07Z</news:publication_date>
       <news:title>Peruvian Andes Mudslide Death Toll Rises to 21 as Search Operations Continue</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/protecting-your-pets-from-mosquito-borne-risks-amid-global-climate-shift-28ff52.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T21:14:22Z</news:publication_date>
+      <news:title>Protecting Your Pets from Mosquito-Borne Risks Amid Global Climate Shifts</news:title>
     </news:news>
   </url>
   <url>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T17:28:45Z</news:publication_date>
       <news:title>Protecting Backyard Wildlife and Pets During Extreme Heat Waves</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/beyond-the-nap-how-to-unlock-your-bengal-cat-s-high-octane-intelligence-425a32.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T12:50:48Z</news:publication_date>
-      <news:title>Beyond the Nap: How to Unlock Your Bengal Cat’s High-Octane Intelligence</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/poverty-rates-surge-in-argentina-despite-declining-inflation-under-milei-9c40cf.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T21:23:26Z</news:publication_date>
-      <news:title>Poverty Rates Surge in Argentina Despite Declining Inflation Under Milei</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/the-thrift-mas-guide-sustainable-gifting-for-the-smart-kitchen-and-home-01464a.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:22:58Z</news:publication_date>
-      <news:title>The Thrift-mas Guide: Sustainable Gifting for the Smart Kitchen and Home</news:title>
     </news:news>
   </url>
 </urlset>
