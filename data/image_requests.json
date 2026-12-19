@@ -1,5 +1,35 @@
 [
   {
+    "article_id": "rss-a7a9b6a9",
+    "slug": "yemeni-women-enter-workforce-amid-economic-crisis-and-wartime-hardship",
+    "hash6": "29f1fc",
+    "title": "Yemeni Women Enter Workforce Amid Economic Crisis and Wartime Hardship",
+    "category": "world",
+    "suggested_queries": [
+      "Yemeni city street market",
+      "Yemeni Women Enter Workforce Amid Economic Crisis and Wartime Hardship"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-19T06:17:37Z",
+    "updated_at": "2026-12-19T06:17:37Z"
+  },
+  {
+    "article_id": "rss-ba631e75",
+    "slug": "russian-drone-operations-transform-kramatorsk-into-high-risk-kill-zone",
+    "hash6": "6903a3",
+    "title": "Russian Drone Operations Transform Kramatorsk Into High-Risk Kill Zone",
+    "category": "world",
+    "suggested_queries": [
+      "Kramatorsk urban landscape drone view",
+      "Russian Drone Operations Transform Kramatorsk Into High-Risk Kill Zone"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-19T06:17:00Z",
+    "updated_at": "2026-12-19T06:17:00Z"
+  },
+  {
     "article_id": "rss-b319d099",
     "slug": "west-virginia-rescue-crisis-how-foalc-is-protecting-local-wildlife",
     "hash6": "3f6617",

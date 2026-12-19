@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-19T04:20:53Z",
-  "count": 132,
+  "generated_at": "2026-12-19T06:20:21Z",
+  "count": 135,
   "articles": [
+    {
+      "id": "rss-7ab28192",
+      "title": "Managing Your Household Budget Amid 2027 Social Security Adjustments",
+      "excerpt": "As Social Security adjustments arrive in 2027, learn how to balance your household maintenance costs and pet care expenses with a realistic, proactive budget.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/managing-your-household-budget-amid-2027-social-security-adjustments-b23dac.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b23dac.jpg",
+      "published_at": "2026-12-19T06:19:03Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-f88c66ea",
+      "title": "Why Local Veterinary Infrastructure Matters for Your Dog’s Long-Term Health",
+      "excerpt": "When regional healthcare systems like Guthrie expand, your pet benefits from better access to specialized care. Here is how to navigate your local vet network.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-local-veterinary-infrastructure-matters-for-your-dog-s-long-term-hea-a79ca4.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a79ca4.jpg",
+      "published_at": "2026-12-19T06:18:35Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-9d8389b4",
+      "title": "Defense Secretary Hegseth Distances Himself from Traditional Conservative Faction",
+      "excerpt": "U.S. Defense Secretary Pete Hegseth addressed AmericaFest, positioning his political identity as distinct from conventional conservative norms.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/defense-secretary-hegseth-distances-himself-from-traditional-conservativ-132925.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/132925.jpg",
+      "published_at": "2026-12-19T06:18:07Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-8a8a546c",
       "title": "Why the Chaos Method Is the Best Way to Reset a Busy Pet-Friendly Home",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-12T16:16:49Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-eb62cb0e",
-      "title": "Dechra Veterinary Products Recalls 18 Lots of Tzed Vials for Pets",
-      "excerpt": "Pet owners and clinics are urged to check their supplies as Dechra Veterinary Products issues a voluntary recall for Tzed vials due to potential sterility concerns.",
-      "category": "pet",
-      "sub_category": "pet-alerts",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/dechra-veterinary-products-recalls-18-lots-of-tzed-vials-for-pets-2032b9.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2032b9.jpg",
-      "published_at": "2026-12-12T16:16:23Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-50916837",
-      "title": "Canada Signals Shift Toward India Trade Deal Amid Global Market Volatility",
-      "excerpt": "Canadian leadership moves to finalize a trade agreement with India, pivoting away from previous diplomatic approaches as U.S. trade policy shifts toward protectionism.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/canada-signals-shift-toward-india-trade-deal-amid-global-market-volatili-08806e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/08806e.jpg",
-      "published_at": "2026-12-12T14:18:03Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-f84c0558",
-      "title": "Catalan Leader Carles Puigdemont Returns to Spain Following Years of Exile",
-      "excerpt": "Former Catalan President Carles Puigdemont has returned to Spain after seven years in Belgium, defying an active arrest warrant to address supporters in Barcelona.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/catalan-leader-carles-puigdemont-returns-to-spain-following-years-of-exi-5a78c6.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/5a78c6.jpg",
-      "published_at": "2026-12-12T14:05:15Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
