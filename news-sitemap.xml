@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/un-to-appoint-catherine-pollard-as-interim-chief-amid-leadership-deadloc-2ad843.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:17:57Z</news:publication_date>
+      <news:title>UN to Appoint Catherine Pollard as Interim Chief Amid Leadership Deadlock</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/managing-your-household-budget-amid-2027-social-security-adjustments-b23dac.html</loc>
     <news:news>
       <news:publication>
@@ -537,17 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T10:49:47Z</news:publication_date>
       <news:title>Holiday Decorating With Cats: Managing Curiosity and Seasonal Stress</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/beyond-the-orange-tabby-why-your-cat-is-raiding-the-fridge-61893f.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T10:13:29Z</news:publication_date>
-      <news:title>Beyond the Orange Tabby: Why Your Cat Is Raiding the Fridge</news:title>
     </news:news>
   </url>
 </urlset>
