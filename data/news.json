@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-19T17:49:12Z",
-  "count": 153,
+  "generated_at": "2026-12-19T18:21:00Z",
+  "count": 155,
   "articles": [
+    {
+      "id": "rss-15e924a9",
+      "title": "Stop the Paper Pile-Up: A Simple System for a Tidy U.S. Home",
+      "excerpt": "Paper clutter is a decision problem, not an organizing one. Learn how to process mail and documents instantly to keep your surfaces clear and your home calm.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/stop-the-paper-pile-up-a-simple-system-for-a-tidy-u-s-home-57bbc2.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/57bbc2.jpg",
+      "published_at": "2026-12-19T18:18:04Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-bf64d698",
+      "title": "Wildlife Conservation Partnerships: What U.S. Pet Parents Should Know",
+      "excerpt": "A new international conservation deal in Madagascar raises questions about oversight. Here is how to evaluate wildlife rehabilitation transparency from home.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/wildlife-conservation-partnerships-what-u-s-pet-parents-should-know-55bde3.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/55bde3.jpg",
+      "published_at": "2026-12-19T18:17:35Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-2478fc18",
       "title": "US Soldier Convicted of Wire Fraud Over Polymarket Bets on Maduro",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-17T20:17:14Z",
       "is_evergreen": false,
       "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-7da62071",
-      "title": "Paris Trial Opens Into Alleged Corruption Involving French Billionaire",
-      "excerpt": "A Paris court is hearing a case against billionaire Vincent Bolloré regarding allegations of corruption to secure port concessions in Togo and Guinea.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/paris-trial-opens-into-alleged-corruption-involving-french-billionaire-dc9130.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/dc9130.jpg",
-      "published_at": "2026-12-17T18:18:12Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-b8850381",
-      "title": "Creating an Eco-Friendly Sanctuary for Your Pet and Home",
-      "excerpt": "Transform your living space into a sustainable, non-toxic haven with these practical, pet-safe cleaning routines designed for the modern household.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/creating-an-eco-friendly-sanctuary-for-your-pet-and-home-b64002.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/b64002.jpg",
-      "published_at": "2026-12-17T18:17:36Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
     }
   ]
 }

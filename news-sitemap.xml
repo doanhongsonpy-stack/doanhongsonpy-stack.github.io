@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/stop-the-paper-pile-up-a-simple-system-for-a-tidy-u-s-home-57bbc2.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T18:18:04Z</news:publication_date>
+      <news:title>Stop the Paper Pile-Up: A Simple System for a Tidy U.S. Home</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/wildlife-conservation-partnerships-what-u-s-pet-parents-should-know-55bde3.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T18:17:35Z</news:publication_date>
+      <news:title>Wildlife Conservation Partnerships: What U.S. Pet Parents Should Know</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/us-soldier-convicted-of-wire-fraud-over-polymarket-bets-on-maduro-651e21.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T01:31:16Z</news:publication_date>
       <news:title>U.S. Lawmakers Override Presidential Veto to Mandate Release of Epstein Files</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/how-protecting-distant-habitats-supports-your-own-eco-conscious-househol-2ebf13.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T01:30:07Z</news:publication_date>
-      <news:title>How Protecting Distant Habitats Supports Your Own Eco-Conscious Household</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/open-your-heart-and-home-how-to-become-a-foster-parent-for-la-kittens-53fc19.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T01:29:04Z</news:publication_date>
-      <news:title>Open Your Heart and Home: How to Become a Foster Parent for LA Kittens</news:title>
     </news:news>
   </url>
 </urlset>

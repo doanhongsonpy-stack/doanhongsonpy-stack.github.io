@@ -1,5 +1,35 @@
 [
   {
+    "article_id": "rss-dc9853b3",
+    "slug": "palestinian-mother-and-daughter-reported-killed-in-gaza-residential-stri",
+    "hash6": "d665c7",
+    "title": "Palestinian Mother and Daughter Reported Killed in Gaza Residential Strike",
+    "category": "world",
+    "suggested_queries": [
+      "Gaza residential area ruins",
+      "Palestinian Mother and Daughter Reported Killed in Gaza Residential Strike"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-19T18:19:27Z",
+    "updated_at": "2026-12-19T18:19:27Z"
+  },
+  {
+    "article_id": "rss-ed660e6d",
+    "slug": "explosion-at-nipco-gas-station-in-lagos-results-in-injuries-and-property",
+    "hash6": "4369b1",
+    "title": "Explosion at NIPCO Gas Station in Lagos Results in Injuries and Property Damage",
+    "category": "world",
+    "suggested_queries": [
+      "Lagos city urban landscape",
+      "Explosion at NIPCO Gas Station in Lagos Results in Injuries and Property Damage"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-19T18:18:49Z",
+    "updated_at": "2026-12-19T18:18:49Z"
+  },
+  {
     "article_id": "rss-3bead2c0",
     "slug": "israeli-forces-launch-large-scale-security-operations-across-west-bank",
     "hash6": "58074e",
