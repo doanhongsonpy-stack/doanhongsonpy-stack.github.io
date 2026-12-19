@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-19T10:19:11Z",
-  "count": 139,
+  "generated_at": "2026-12-19T12:18:30Z",
+  "count": 142,
   "articles": [
+    {
+      "id": "rss-776dabb9",
+      "title": "Global Advocacy Groups Launch Campaign to Protect Property Rights for Widows",
+      "excerpt": "A new international movement seeks to end systemic property dispossession and legal injustices faced by widows in Kenya and other developing nations.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/global-advocacy-groups-launch-campaign-to-protect-property-rights-for-wi-73fe39.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/73fe39.jpg",
+      "published_at": "2026-12-19T12:17:20Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-a2858359",
+      "title": "Protecting Your Home Sanctuary During Seasonal Shopping Disruptions",
+      "excerpt": "Learn how to maintain a calm, clean, and secure household environment when external retail unrest and holiday crowds impact your local community.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-your-home-sanctuary-during-seasonal-shopping-disruptions-ce9c23.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ce9c23.jpg",
+      "published_at": "2026-12-19T12:17:00Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-2a34f548",
+      "title": "The Rise of the Data-Driven Cat: How Tracking Improves Indoor Wellness",
+      "excerpt": "New data shows pet parents are increasingly using tracking tools to monitor feline health. Learn how to use these insights to reduce stress and spot early illness.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-rise-of-the-data-driven-cat-how-tracking-improves-indoor-wellness-58bfdd.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/58bfdd.jpg",
+      "published_at": "2026-12-19T12:16:43Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
     {
       "id": "rss-96fb193e",
       "title": "Trump Links South Korea Military Presence to Trade Negotiations and Cost Sharing",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-16T17:28:45Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-acc2112c",
-      "title": "Beyond the Nap: How to Unlock Your Bengal Cat’s High-Octane Intelligence",
-      "excerpt": "Rory the Bengal is turning heads with her trick repertoire. Learn how to channel your cat’s natural curiosity into productive, stress-reducing training sessions.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/beyond-the-nap-how-to-unlock-your-bengal-cat-s-high-octane-intelligence-425a32.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/425a32.jpg",
-      "published_at": "2026-12-16T12:50:48Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-e8d56778",
-      "title": "Poverty Rates Surge in Argentina Despite Declining Inflation Under Milei",
-      "excerpt": "Official data indicates that Argentina’s poverty rate is rising even as President Javier Milei’s administration reports a downward trend in national inflation.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/poverty-rates-surge-in-argentina-despite-declining-inflation-under-milei-9c40cf.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/9c40cf.jpg",
-      "published_at": "2026-12-12T21:23:26Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-4a3c168d",
-      "title": "The Thrift-mas Guide: Sustainable Gifting for the Smart Kitchen and Home",
-      "excerpt": "Transform your holiday traditions with these four practical strategies for sourcing high-quality, pre-loved kitchenware and eco-friendly gifts that last a lifetime.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/the-thrift-mas-guide-sustainable-gifting-for-the-smart-kitchen-and-home-01464a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/01464a.jpg",
-      "published_at": "2026-12-12T17:22:58Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }
