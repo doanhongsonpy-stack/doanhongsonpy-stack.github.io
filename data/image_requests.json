@@ -1,5 +1,50 @@
 [
   {
+    "article_id": "rss-3bead2c0",
+    "slug": "israeli-forces-launch-large-scale-security-operations-across-west-bank",
+    "hash6": "58074e",
+    "title": "Israeli Forces Launch Large-Scale Security Operations Across West Bank",
+    "category": "world",
+    "suggested_queries": [
+      "West Bank landscape town view",
+      "Israeli Forces Launch Large-Scale Security Operations Across West Bank"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-19T16:19:53Z",
+    "updated_at": "2026-12-19T16:19:53Z"
+  },
+  {
+    "article_id": "rss-265f613a",
+    "slug": "two-killed-in-southern-lebanon-strike-as-un-peacekeeping-mission-faces-e",
+    "hash6": "10896a",
+    "title": "Two Killed in Southern Lebanon Strike as UN Peacekeeping Mission Faces Exit",
+    "category": "world",
+    "suggested_queries": [
+      "southern lebanon border landscape",
+      "Two Killed in Southern Lebanon Strike as UN Peacekeeping Mission Faces Exit"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-19T16:18:49Z",
+    "updated_at": "2026-12-19T16:18:49Z"
+  },
+  {
+    "article_id": "rss-ed08ed46",
+    "slug": "violent-clashes-erupt-in-bangladesh-as-supporters-of-ousted-leader-rally",
+    "hash6": "9ca251",
+    "title": "Violent Clashes Erupt in Bangladesh as Supporters of Ousted Leader Rally",
+    "category": "world",
+    "suggested_queries": [
+      "Bangladesh street protest security forces",
+      "Violent Clashes Erupt in Bangladesh as Supporters of Ousted Leader Rally"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-19T16:18:09Z",
+    "updated_at": "2026-12-19T16:18:09Z"
+  },
+  {
     "article_id": "rss-645945b7",
     "slug": "bayern-munich-secures-victory-over-bremen-to-narrow-bundesliga-title-gap",
     "hash6": "51bd27",

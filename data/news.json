@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-19T14:19:46Z",
-  "count": 146,
+  "generated_at": "2026-12-19T16:22:05Z",
+  "count": 149,
   "articles": [
+    {
+      "id": "rss-2478fc18",
+      "title": "US Soldier Convicted of Wire Fraud Over Polymarket Bets on Maduro",
+      "excerpt": "A federal jury has convicted a U.S. soldier of wire fraud regarding unauthorized Polymarket bets involving Venezuelan leader Nicolas Maduro, pending June sentencing.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/us-soldier-convicted-of-wire-fraud-over-polymarket-bets-on-maduro-651e21.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/651e21.jpg",
+      "published_at": "2026-12-19T16:20:24Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-e6e9b48a",
+      "title": "The Renter-Friendly Hack for Hanging Curtains on Odd Windows",
+      "excerpt": "Struggling with non-standard window frames? Discover a damage-free, seasonal curtain solution that keeps your space stylish and pet-safe without drilling holes.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-renter-friendly-hack-for-hanging-curtains-on-odd-windows-4f22b1.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4f22b1.jpg",
+      "published_at": "2026-12-19T16:17:22Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-e1d2b276",
+      "title": "El Niño Weather Shifts: Protecting Your Pets During Extreme Climate Swings",
+      "excerpt": "As El Niño patterns shift U.S. weather, pet owners must prepare for sudden climate changes. Here is how to keep your animals safe during volatile seasons.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/el-ni-o-weather-shifts-protecting-your-pets-during-extreme-climate-swing-e6bbcd.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e6bbcd.jpg",
+      "published_at": "2026-12-19T16:16:48Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-68872242",
       "title": "Nepal and Syria Demand Accountability Following Deaths of Peacekeepers in Israel",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-17T17:25:58Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-5c604c55",
-      "title": "Why Your Cat Might Be Bringing Nature Indoors: The Benito Effect",
-      "excerpt": "When your cat starts collecting leaves, it is more than just a quirky habit. Learn how to manage this seasonal behavior while keeping your home safe and clean.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-your-cat-might-be-bringing-nature-indoors-the-benito-effect-b23ca6.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/b23ca6.jpg",
-      "published_at": "2026-12-17T11:13:20Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-0fb54ff9",
-      "title": "More Than Just a Tuxedo: Lessons in Feline Advocacy for Pet Parents",
-      "excerpt": "Inspired by Canada's Tuxedo Party, we explore how small-scale feline advocacy and community support can create lasting change for cats in your own neighborhood.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/more-than-just-a-tuxedo-lessons-in-feline-advocacy-for-pet-parents-793931.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/793931.jpg",
-      "published_at": "2026-12-17T11:07:41Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-808d1067",
-      "title": "Holiday Decorating With Cats: Managing Curiosity and Seasonal Stress",
-      "excerpt": "When your cat treats the Christmas village like a personal playground, it is time to balance festive cheer with feline safety and environmental enrichment.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/holiday-decorating-with-cats-managing-curiosity-and-seasonal-stress-76d72f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/76d72f.jpg",
-      "published_at": "2026-12-17T10:49:47Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
     }
   ]
 }
