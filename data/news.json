@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-20T13:39:10Z",
-  "count": 176,
+  "generated_at": "2026-12-20T14:19:36Z",
+  "count": 180,
   "articles": [
+    {
+      "id": "rss-15947d36",
+      "title": "Incoming Border Chief Pledges Expansion of ICE Enforcement Operations in 2025",
+      "excerpt": "Incoming border official Tom Homan announces plans for a significant increase in immigration arrests and enforcement actions as the new administration prepares to take office.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/incoming-border-chief-pledges-expansion-of-ice-enforcement-operations-in-bed721.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/bed721.jpg",
+      "published_at": "2026-12-20T14:17:46Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-d9e06c9b",
+      "title": "Renewable Energy and the Rural Home: Lessons from Indiana’s Heartland",
+      "excerpt": "Discover how rural shifts toward wind and solar energy can inspire more efficient, eco-friendly household maintenance habits for pet owners and families.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/renewable-energy-and-the-rural-home-lessons-from-indiana-s-heartland-4f208e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4f208e.jpg",
+      "published_at": "2026-12-20T14:16:49Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-8679e87e",
+      "title": "Wildlife Smuggling Alert: Why Exotic Ant Trafficking Threatens U.S. Ecosystems",
+      "excerpt": "A recent international arrest involving nearly 1,000 live ant nests highlights the growing risk of invasive species entering domestic environments and harming local wildlife.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/wildlife-smuggling-alert-why-exotic-ant-trafficking-threatens-u-s-ecosys-7e614c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/7e614c.jpg",
+      "published_at": "2026-12-20T14:16:32Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-5ffa256e",
       "title": "Pope Francis Welcomes Prisoner Releases in Cuba and Calls for Ukraine Truce",
@@ -55,6 +94,19 @@
       "published_at": "2026-12-20T10:16:27Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-6d2d1e12",
+      "title": "Yemen Conflict and Economic Crisis Severely Limit Prenatal Healthcare Access",
+      "excerpt": "Escalating violence and deepening poverty in Yemen are preventing pregnant women from accessing essential prenatal care, creating a critical public health emergency.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/yemen-conflict-and-economic-crisis-severely-limit-prenatal-healthcare-ac-77ec73.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/77ec73.jpg",
+      "published_at": "2026-12-20T10:01:03Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
     },
     {
       "id": "rss-8216cde4",
@@ -731,58 +783,6 @@
       "published_at": "2026-12-18T14:57:00Z",
       "is_evergreen": false,
       "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-5ae0ae34",
-      "title": "The Hidden Risks of Tropical Insects in Your Home and Garden",
-      "excerpt": "While tropical insect research lags globally, pet parents should remain vigilant about the potential health risks these diverse species pose to domestic animals.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/the-hidden-risks-of-tropical-insects-in-your-home-and-garden-eb1832.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/eb1832.jpg",
-      "published_at": "2026-12-18T13:33:25Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-97f57e3a",
-      "title": "Global Wildlife Trafficking Operation: Protecting Your Home and Pets",
-      "excerpt": "A massive international crackdown has seized 60,000 wildlife specimens. Here is how to ensure your household remains free from illegal or dangerous wildlife products.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/global-wildlife-trafficking-operation-protecting-your-home-and-pets-04baaa.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/04baaa.jpg",
-      "published_at": "2026-12-18T13:17:07Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-be8a8356",
-      "title": "Helping Your Aging Dog Navigate Bedtime With Comfort and Ease",
-      "excerpt": "Watching a senior dog struggle to climb onto the bed is difficult. Here is how to provide the physical support and home modifications your aging companion needs.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/helping-your-aging-dog-navigate-bedtime-with-comfort-and-ease-7f0992.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/7f0992.jpg",
-      "published_at": "2026-12-18T11:14:58Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-98e80fa5",
-      "title": "Sacred Groves: What Urban Green Spaces Mean for Your Pet’s Safety",
-      "excerpt": "New research highlights the cooling power of sacred groves. Here is how you can identify safe, climate-resilient green spaces for your daily neighborhood walks.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/sacred-groves-what-urban-green-spaces-mean-for-your-pet-s-safety-e84893.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e84893.jpg",
-      "published_at": "2026-12-18T10:00:31Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }

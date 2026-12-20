@@ -1,5 +1,20 @@
 [
   {
+    "article_id": "rss-96fc6ea9",
+    "slug": "hezbollah-supporters-launch-massive-anti-government-demonstrations-in-be",
+    "hash6": "36dadd",
+    "title": "Hezbollah Supporters Launch Massive Anti-Government Demonstrations in Beirut",
+    "category": "world",
+    "suggested_queries": [
+      "Beirut city skyline parliament square",
+      "Hezbollah Supporters Launch Massive Anti-Government Demonstrations in Beirut"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-20T14:17:14Z",
+    "updated_at": "2026-12-20T14:17:14Z"
+  },
+  {
     "article_id": "rss-6d2d1e12",
     "slug": "yemen-conflict-and-economic-crisis-severely-limit-prenatal-healthcare-ac",
     "hash6": "77ec73",
@@ -9,10 +24,12 @@
       "Yemen rural landscape medical clinic",
       "Yemen Conflict and Economic Crisis Severely Limit Prenatal Healthcare Access"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-20T12:19:07Z",
-    "updated_at": "2026-12-20T12:19:07Z"
+    "updated_at": "2026-12-20T14:18:22Z",
+    "image_local": "/assets/images/77ec73.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/surgery-hospital-doctor-care-1822458/\" target=\"_blank\" rel=\"noopener noreferrer\">sasint</a> via Pixabay"
   },
   {
     "article_id": "rss-60c2ce51",
