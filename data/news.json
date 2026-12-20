@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-20T09:29:09Z",
-  "count": 171,
+  "generated_at": "2026-12-20T10:18:43Z",
+  "count": 173,
   "articles": [
+    {
+      "id": "evergreen-2026-12-20-seo-ready-001",
+      "title": "Winter Power Outage, Frozen Pipe & Pet Emergency Checklist for U.S. Homes",
+      "excerpt": "A practical guide for American homeowners to protect pipes and keep pets safe during winter blackouts. Learn exactly what to do when the grid goes down.",
+      "category": "home",
+      "sub_category": "readiness",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/winter-power-outage-frozen-pipe-pet-emergency-checklist-for-u-s-homes-a064b8.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a064b8.jpg",
+      "published_at": "2026-12-20T10:18:02Z",
+      "is_evergreen": true,
+      "persona": "Cozy Home Dispatch Evergreen Desk"
+    },
+    {
+      "id": "rss-917782f1",
+      "title": "Smart Small-Space Kitchen Solutions: 9 Essential Budget Finds for Modern Homes",
+      "excerpt": "Maximize your countertop efficiency and pantry organization with these expert-vetted kitchen essentials designed for compact living and long-term durability.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/smart-small-space-kitchen-solutions-9-essential-budget-finds-for-modern-d296ad.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d296ad.jpg",
+      "published_at": "2026-12-20T10:16:27Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-8216cde4",
       "title": "Toledo Rescue Fire Highlights Critical Pet Safety and Disaster Readiness",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-18T09:16:40Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-842abb6e",
-      "title": "Texas Immigration Policy Faces Shift as Democratic Leadership Prepares for January",
-      "excerpt": "Incoming Democratic officials in Texas signal a potential pivot in state immigration enforcement, questioning the future of the multi-billion dollar Operation Lone Star.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/texas-immigration-policy-faces-shift-as-democratic-leadership-prepares-f-200808.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/200808.jpg",
-      "published_at": "2026-12-18T09:16:00Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-70f5401b",
-      "title": "Coral IVF and Your Home Aquarium: Supporting Reef Conservation Efforts",
-      "excerpt": "Discover how lab-grown coral techniques are fighting reef extinction and what U.S. aquarium hobbyists can do to ensure their home tanks support ethical marine life.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/coral-ivf-and-your-home-aquarium-supporting-reef-conservation-efforts-31f393.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/31f393.jpg",
-      "published_at": "2026-12-18T08:41:03Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
