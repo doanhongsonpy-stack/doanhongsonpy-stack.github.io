@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-19T22:22:13Z",
-  "count": 158,
+  "generated_at": "2026-12-20T00:19:13Z",
+  "count": 161,
   "articles": [
+    {
+      "id": "rss-1be756e5",
+      "title": "Cuban President Diaz-Canel Issues Warning Against Potential Foreign Invasion",
+      "excerpt": "Cuban President Miguel Diaz-Canel has issued a stern warning regarding the consequences of a foreign invasion, citing the potential for severe regional instability.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/cuban-president-diaz-canel-issues-warning-against-potential-foreign-inva-9fe36f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9fe36f.jpg",
+      "published_at": "2026-12-20T00:17:40Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-033a6cf0",
+      "title": "Smart Pantry Management: Protecting Your Household During Unrest",
+      "excerpt": "When global instability impacts supply chains, proactive home management keeps your family and pets secure. Learn how to build a resilient, stress-free pantry.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/smart-pantry-management-protecting-your-household-during-unrest-3d215c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/3d215c.jpg",
+      "published_at": "2026-12-20T00:17:09Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-c9ac10f3",
+      "title": "Wings of Rescue: Vero Beach Welcomes New Animal Transport Initiative",
+      "excerpt": "A nonprofit dedicated to animal transport is expanding its flight operations to Vero Beach, aiming to streamline the relocation of pets from overcrowded shelters.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/wings-of-rescue-vero-beach-welcomes-new-animal-transport-initiative-b7eeee.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b7eeee.jpg",
+      "published_at": "2026-12-20T00:16:39Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-231f0c25",
       "title": "Melania Trump Denies Allegations Regarding Epstein Documents",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/new-climate-fund-approves-initial-84-million-disbursement-for-five-natio-ff6604.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/ff6604.jpg",
       "published_at": "2026-12-17T23:59:52Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-75ca751c",
-      "title": "Brooklyn Community Braces for Funeral of Jacky Liang Following Subway Attack",
-      "excerpt": "The Brooklyn community prepares for the funeral of Liang Jie Cai, a Chinese immigrant and chef killed in a brutal subway station beating by a group of teenagers.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/brooklyn-community-braces-for-funeral-of-jacky-liang-following-subway-at-0a7f2a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0a7f2a.jpg",
-      "published_at": "2026-12-17T23:20:37Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-ca6cf3ad",
-      "title": "Tracking the Unseen: How DNA Science Protects Our Wildlife and Pets",
-      "excerpt": "Australian researchers are using environmental DNA to track the elusive, giant cassowary. Here is what this breakthrough means for U.S. pet safety and conservation.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/tracking-the-unseen-how-dna-science-protects-our-wildlife-and-pets-1510b6.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1510b6.jpg",
-      "published_at": "2026-12-17T22:19:48Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-e3e8fff3",
-      "title": "Haiti Police Report Gains Against Gangs Amid Rising Human Rights Concerns",
-      "excerpt": "Haiti's National Police report efforts to secure gang-cleared areas as the United Nations warns of a massive displacement crisis affecting over 30,000 residents.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/haiti-police-report-gains-against-gangs-amid-rising-human-rights-concern-86b68e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/86b68e.jpg",
-      "published_at": "2026-12-17T22:19:04Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }
