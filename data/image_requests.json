@@ -1,5 +1,67 @@
 [
   {
+    "article_id": "rss-04fe2b36",
+    "slug": "rebel-forces-capture-strategic-town-of-sange-in-eastern-democratic-repub",
+    "hash6": "8d40ca",
+    "title": "Rebel Forces Capture Strategic Town of Sange in Eastern Democratic Republic of Congo",
+    "category": "world",
+    "suggested_queries": [
+      "Democratic Republic of Congo landscape",
+      "Rebel Forces Capture Strategic Town of Sange in Eastern Democratic Republic of Congo"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-20T18:21:28Z",
+    "updated_at": "2026-12-20T18:21:28Z"
+  },
+  {
+    "article_id": "rss-3d14128a",
+    "slug": "who-director-general-urges-ceasefire-in-ebola-affected-eastern-drc",
+    "hash6": "d8744e",
+    "title": "WHO Director-General Urges Ceasefire in Ebola-Affected Eastern DRC",
+    "category": "world",
+    "suggested_queries": [
+      "eastern Congo landscape mountain",
+      "WHO Director-General Urges Ceasefire in Ebola-Affected Eastern DRC"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-20T18:20:51Z",
+    "updated_at": "2026-12-20T18:20:51Z"
+  },
+  {
+    "article_id": "rss-994f195c",
+    "slug": "cuba-signals-openness-to-dialogue-amid-rising-regional-tension",
+    "hash6": "e3a1e5",
+    "title": "Cuba Signals Openness to Dialogue Amid Rising Regional Tension",
+    "category": "world",
+    "suggested_queries": [
+      "United Nations headquarters building exterior",
+      "Cuba Signals Openness to Dialogue Amid Rising Regional Tension"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-20T18:20:13Z",
+    "updated_at": "2026-12-20T18:22:47Z",
+    "image_local": "/assets/images/e3a1e5.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@zoshuacolah?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Zoshua Colah</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
+    "article_id": "rss-d6244f76",
+    "slug": "us-senate-passes-fisa-renewal-sending-spy-powers-extension-to-white-hous",
+    "hash6": "733f32",
+    "title": "US Senate Passes FISA Renewal, Sending Spy Powers Extension to White House",
+    "category": "world",
+    "suggested_queries": [
+      "US Capitol building exterior",
+      "US Senate Passes FISA Renewal, Sending Spy Powers Extension to White House"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-20T18:19:39Z",
+    "updated_at": "2026-12-20T18:19:39Z"
+  },
+  {
     "article_id": "rss-d8783223",
     "slug": "tire-safety-and-pet-health-what-eu-policy-changes-mean-for-u-s-household",
     "hash6": "d407a6",

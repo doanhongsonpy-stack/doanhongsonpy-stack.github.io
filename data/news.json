@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-20T17:38:02Z",
-  "count": 178,
+  "generated_at": "2026-12-20T18:22:47Z",
+  "count": 181,
   "articles": [
+    {
+      "id": "rss-d9e06c9b",
+      "title": "Rural Renewal: How Local Energy Shifts Impact Your Home and Community",
+      "excerpt": "Discover how the transition to renewable energy in rural landscapes like Indiana can influence local economies and the long-term sustainability of your household.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/rural-renewal-how-local-energy-shifts-impact-your-home-and-community-982eaf.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/982eaf.jpg",
+      "published_at": "2026-12-20T18:18:08Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-e9c5fcd1",
+      "title": "Mapping Your Pet’s Environment: A Guide to Local Safety and Sustainability",
+      "excerpt": "Understanding your local ecosystem is more than a conservation goal; it is a practical way to protect your pets from environmental hazards and local toxins.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/mapping-your-pet-s-environment-a-guide-to-local-safety-and-sustainabilit-0f2eda.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/0f2eda.jpg",
+      "published_at": "2026-12-20T18:17:05Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-994f195c",
+      "title": "Cuba Signals Openness to Dialogue Amid Rising Regional Tension",
+      "excerpt": "Cuba’s UN ambassador has formally expressed a willingness for diplomatic dialogue as international concern mounts over potential U.S. military intervention.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/cuba-signals-openness-to-dialogue-amid-rising-regional-tension-e3a1e5.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e3a1e5.jpg",
+      "published_at": "2026-12-20T17:46:07Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-5ffa256e",
       "title": "Pope Francis Welcomes Prisoner Releases in Cuba and Calls for Ukraine Truce",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-18T16:30:35Z",
       "is_evergreen": false,
       "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-3f26dfe6",
-      "title": "Mastering Odor Control: How to Keep Your Home Fresh for Every Guest",
-      "excerpt": "Practical strategies for feline-friendly households to maintain a welcoming environment without compromising your cat's comfort or health.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/mastering-odor-control-how-to-keep-your-home-fresh-for-every-guest-d65555.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d65555.jpg",
-      "published_at": "2026-12-18T14:57:00Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-5ae0ae34",
-      "title": "The Hidden Risks of Tropical Insects in Your Home and Garden",
-      "excerpt": "While tropical insect research lags globally, pet parents should remain vigilant about the potential health risks these diverse species pose to domestic animals.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/the-hidden-risks-of-tropical-insects-in-your-home-and-garden-eb1832.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/eb1832.jpg",
-      "published_at": "2026-12-18T13:33:25Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-97f57e3a",
-      "title": "Global Wildlife Trafficking Operation: Protecting Your Home and Pets",
-      "excerpt": "A massive international crackdown has seized 60,000 wildlife specimens. Here is how to ensure your household remains free from illegal or dangerous wildlife products.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/global-wildlife-trafficking-operation-protecting-your-home-and-pets-04baaa.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/04baaa.jpg",
-      "published_at": "2026-12-18T13:17:07Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }

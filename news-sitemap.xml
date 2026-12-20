@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/rural-renewal-how-local-energy-shifts-impact-your-home-and-community-982eaf.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T18:18:08Z</news:publication_date>
+      <news:title>Rural Renewal: How Local Energy Shifts Impact Your Home and Community</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/mapping-your-pet-s-environment-a-guide-to-local-safety-and-sustainabilit-0f2eda.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T18:17:05Z</news:publication_date>
+      <news:title>Mapping Your Pet’s Environment: A Guide to Local Safety and Sustainability</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/cuba-signals-openness-to-dialogue-amid-rising-regional-tension-e3a1e5.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T17:46:07Z</news:publication_date>
+      <news:title>Cuba Signals Openness to Dialogue Amid Rising Regional Tension</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/pope-francis-welcomes-prisoner-releases-in-cuba-and-calls-for-ukraine-tr-1297fc.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T20:18:21Z</news:publication_date>
       <news:title>New Medicare Proposals for Nursing Homes: What It Means for Your Family Budget</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/dog-mountain-a-vermont-sanctuary-for-off-leash-play-and-healing-fa2617.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T20:17:59Z</news:publication_date>
-      <news:title>Dog Mountain: A Vermont Sanctuary for Off-Leash Play and Healing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/un-experts-warn-of-eritrean-man-s-imminent-deportation-from-equatorial-g-b742da.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T20:17:10Z</news:publication_date>
-      <news:title>UN Experts Warn of Eritrean Man's Imminent Deportation from Equatorial Guinea</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/raw-dog-food-diets-separating-nutritional-fact-from-marketing-fiction-9c388b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T18:48:00Z</news:publication_date>
-      <news:title>Raw Dog Food Diets: Separating Nutritional Fact From Marketing Fiction</news:title>
     </news:news>
   </url>
 </urlset>
