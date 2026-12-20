@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/smart-pantry-management-stretching-your-grocery-budget-in-uncertain-time-25abeb.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:18:01Z</news:publication_date>
+      <news:title>Smart Pantry Management: Stretching Your Grocery Budget in Uncertain Times</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/wildlife-protections-and-your-pets-understanding-the-esa-legal-shift-9d83ee.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:17:37Z</news:publication_date>
+      <news:title>Wildlife Protections and Your Pets: Understanding the ESA Legal Shift</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/incoming-border-chief-pledges-expansion-of-ice-enforcement-operations-in-bed721.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T20:47:45Z</news:publication_date>
       <news:title>Japan Approves Major Defense Strategy Shift Amid Regional Security Concerns</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/new-medicare-proposals-for-nursing-homes-what-it-means-for-your-family-b-1ba359.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T20:18:21Z</news:publication_date>
-      <news:title>New Medicare Proposals for Nursing Homes: What It Means for Your Family Budget</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/dog-mountain-a-vermont-sanctuary-for-off-leash-play-and-healing-fa2617.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T20:17:59Z</news:publication_date>
-      <news:title>Dog Mountain: A Vermont Sanctuary for Off-Leash Play and Healing</news:title>
     </news:news>
   </url>
 </urlset>

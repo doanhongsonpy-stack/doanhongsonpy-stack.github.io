@@ -1,5 +1,65 @@
 [
   {
+    "article_id": "rss-5cdf8743",
+    "slug": "discovery-of-long-term-captivity-follows-residential-fire-in-major-case",
+    "hash6": "67a57c",
+    "title": "Discovery of Long-Term Captivity Follows Residential Fire in Major Case",
+    "category": "world",
+    "suggested_queries": [
+      "suburban neighborhood street dusk aerial",
+      "Discovery of Long-Term Captivity Follows Residential Fire in Major Case"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-20T16:20:35Z",
+    "updated_at": "2026-12-20T16:20:35Z"
+  },
+  {
+    "article_id": "rss-399748b6",
+    "slug": "tens-of-thousands-of-hezbollah-supporters-rally-in-central-beirut",
+    "hash6": "3f77b4",
+    "title": "Tens of Thousands of Hezbollah Supporters Rally in Central Beirut",
+    "category": "world",
+    "suggested_queries": [
+      "Beirut city center skyline protest",
+      "Tens of Thousands of Hezbollah Supporters Rally in Central Beirut"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-20T16:19:59Z",
+    "updated_at": "2026-12-20T16:19:59Z"
+  },
+  {
+    "article_id": "rss-48246816",
+    "slug": "fourth-infant-fatality-reported-in-gaza-due-to-severe-winter-conditions",
+    "hash6": "4d674b",
+    "title": "Fourth Infant Fatality Reported in Gaza Due to Severe Winter Conditions",
+    "category": "world",
+    "suggested_queries": [
+      "winter landscape middle east ruins",
+      "Fourth Infant Fatality Reported in Gaza Due to Severe Winter Conditions"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-20T16:18:38Z",
+    "updated_at": "2026-12-20T16:18:38Z"
+  },
+  {
+    "article_id": "rss-15154a66",
+    "slug": "protecting-sanctuary-animals-lessons-from-the-plant-city-farm-floods",
+    "hash6": "16f3de",
+    "title": "Protecting Sanctuary Animals: Lessons from the Plant City Farm Floods",
+    "category": "pet",
+    "suggested_queries": [
+      "flooded farm field barn landscape",
+      "Protecting Sanctuary Animals: Lessons from the Plant City Farm Floods"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-20T16:16:54Z",
+    "updated_at": "2026-12-20T16:16:54Z"
+  },
+  {
     "article_id": "rss-96fc6ea9",
     "slug": "hezbollah-supporters-launch-massive-anti-government-demonstrations-in-be",
     "hash6": "36dadd",

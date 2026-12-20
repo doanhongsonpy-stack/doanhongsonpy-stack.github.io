@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-20T14:19:36Z",
-  "count": 180,
+  "generated_at": "2026-12-20T16:22:36Z",
+  "count": 182,
   "articles": [
+    {
+      "id": "rss-a6e702e6",
+      "title": "Smart Pantry Management: Stretching Your Grocery Budget in Uncertain Times",
+      "excerpt": "Rising fuel and living costs require a strategic approach to home management. Learn how to optimize your pantry and reduce waste to protect your household budget.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/smart-pantry-management-stretching-your-grocery-budget-in-uncertain-time-25abeb.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/25abeb.jpg",
+      "published_at": "2026-12-20T16:18:01Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-8e94c5ad",
+      "title": "Wildlife Protections and Your Pets: Understanding the ESA Legal Shift",
+      "excerpt": "A recent legal intervention by the Washington Cattlemen highlights changes to the Endangered Species Act. Here is how these policy shifts may impact your local environment.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/wildlife-protections-and-your-pets-understanding-the-esa-legal-shift-9d83ee.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9d83ee.jpg",
+      "published_at": "2026-12-20T16:17:37Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-15947d36",
       "title": "Incoming Border Chief Pledges Expansion of ICE Enforcement Operations in 2025",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-18T16:36:56Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-d019262c",
-      "title": "A Second Chance: Caring for a Senior Dog in Your Golden Years Home",
-      "excerpt": "When a 13-year-old blind dog named Sugar found a new home, she reminded us all of the profound rewards of adopting senior pets. Here is how to prepare your space.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/a-second-chance-caring-for-a-senior-dog-in-your-golden-years-home-0affde.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0affde.jpg",
-      "published_at": "2026-12-18T16:30:35Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-3f26dfe6",
-      "title": "Mastering Odor Control: How to Keep Your Home Fresh for Every Guest",
-      "excerpt": "Practical strategies for feline-friendly households to maintain a welcoming environment without compromising your cat's comfort or health.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/mastering-odor-control-how-to-keep-your-home-fresh-for-every-guest-d65555.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d65555.jpg",
-      "published_at": "2026-12-18T14:57:00Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
     }
   ]
 }
