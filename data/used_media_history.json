@@ -1302,5 +1302,13 @@
     "source": "wikimedia",
     "slug_hash": "665cc5",
     "used_at": "2026-12-20T05:36:32Z"
+  },
+  {
+    "url": "https://pixabay.com/get/gcac9cb3b2211f40da16efe470de319653872fe5c0ed1c89f2cb877394e5b49f5cd030795a1b94189151eac17035130d6a899a5575b536b89bfa8e8c87d5ba7cd_1280.jpg",
+    "sha256": "163267f6c3a35df706163cf796eaac41f0d441857cdc902356cb1f8381ee9193",
+    "dhash": "9a1a525d5cf41b1e",
+    "source": "pixabay",
+    "slug_hash": "e8ed2b",
+    "used_at": "2026-12-20T06:17:01Z"
   }
 ]

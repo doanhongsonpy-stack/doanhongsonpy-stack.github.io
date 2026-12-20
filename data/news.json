@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-20T05:37:01Z",
-  "count": 164,
+  "generated_at": "2026-12-20T06:21:52Z",
+  "count": 165,
   "articles": [
+    {
+      "id": "rss-adb0000e",
+      "title": "The Simple Kitchen Hack to Neutralize Stubborn Fridge Odors",
+      "excerpt": "Stop masking fridge smells with chemicals. Learn how a common pantry staple can naturally neutralize odors and keep your kitchen smelling fresh.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-simple-kitchen-hack-to-neutralize-stubborn-fridge-odors-e8ed2b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e8ed2b.jpg",
+      "published_at": "2026-12-20T06:17:01Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-8e366bf3",
       "title": "Community Support Follows Devastating Fire at Toledo Animal Rescue",
@@ -770,19 +783,6 @@
       "published_at": "2026-12-18T01:30:07Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-d4ba0ee1",
-      "title": "Open Your Heart and Home: How to Become a Foster Parent for LA Kittens",
-      "excerpt": "Ready to make a life-saving impact? Learn how to start your journey as a foster volunteer for kittens in Los Angeles with this simple, step-by-step guide.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/open-your-heart-and-home-how-to-become-a-foster-parent-for-la-kittens-53fc19.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/53fc19.jpg",
-      "published_at": "2026-12-18T01:29:04Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
     }
   ]
 }
