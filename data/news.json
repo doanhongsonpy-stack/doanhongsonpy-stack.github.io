@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-20T02:22:21Z",
-  "count": 163,
+  "generated_at": "2026-12-20T04:19:53Z",
+  "count": 166,
   "articles": [
+    {
+      "id": "rss-f892aebe",
+      "title": "Natural Holiday Simmer Pots: A Guide to Seasonal Home Fragrance",
+      "excerpt": "Transform your home's atmosphere this season with simple, natural simmer pots. Learn how to craft safe, aromatic blends using pantry staples and fresh fruit.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/natural-holiday-simmer-pots-a-guide-to-seasonal-home-fragrance-17c331.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/17c331.jpg",
+      "published_at": "2026-12-20T04:18:07Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-bf64d698",
+      "title": "Madagascar Wildlife Deal Sparks Global Scrutiny: What Pet Owners Should Know",
+      "excerpt": "A new 10-year conservation agreement between Madagascar and Vantara raises questions about wildlife rehabilitation standards and the global movement of exotic species.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/madagascar-wildlife-deal-sparks-global-scrutiny-what-pet-owners-should-k-bbbdcc.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/bbbdcc.jpg",
+      "published_at": "2026-12-20T04:17:34Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-01a8634a",
+      "title": "Australia’s Department of Home Affairs Targeted in Significant Cyberattack",
+      "excerpt": "Australia’s Department of Home Affairs has confirmed a cyberattack on its systems, prompting an immediate investigation into the scope of the security breach.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/australia-s-department-of-home-affairs-targeted-in-significant-cyberatta-37fc91.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/37fc91.jpg",
+      "published_at": "2026-12-20T04:17:04Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-89e6032b",
       "title": "The Winter Living Room Reset: A Practical Guide for Pet-Friendly Comfort",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-18T01:31:16Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-5f129d88",
-      "title": "How Protecting Distant Habitats Supports Your Own Eco-Conscious Household",
-      "excerpt": "Connecting 8.6 million acres of jaguar habitat in Brazil offers a lesson in how small, strategic changes create massive, long-term stability for our ecosystems.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/how-protecting-distant-habitats-supports-your-own-eco-conscious-househol-2ebf13.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2ebf13.jpg",
-      "published_at": "2026-12-18T01:30:07Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-d4ba0ee1",
-      "title": "Open Your Heart and Home: How to Become a Foster Parent for LA Kittens",
-      "excerpt": "Ready to make a life-saving impact? Learn how to start your journey as a foster volunteer for kittens in Los Angeles with this simple, step-by-step guide.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/open-your-heart-and-home-how-to-become-a-foster-parent-for-la-kittens-53fc19.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/53fc19.jpg",
-      "published_at": "2026-12-18T01:29:04Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-b6f0594b",
-      "title": "Emergency Preparedness: Building a Pet-Safe Disaster Kit at Home",
-      "excerpt": "When federal resources are stretched thin, your home's resilience matters. Here is how to maintain a clean, pet-ready emergency plan for your household.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/emergency-preparedness-building-a-pet-safe-disaster-kit-at-home-65101f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/65101f.jpg",
-      "published_at": "2026-12-18T00:17:57Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
     }
   ]
 }
