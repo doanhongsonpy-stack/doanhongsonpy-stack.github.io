@@ -90,10 +90,12 @@
       "modern home electronics recycling",
       "Hidden Supply Chains: What Mining Agreements Mean for Your Pet’s Safety"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-20T17:36:57Z",
-    "updated_at": "2026-12-20T17:36:57Z"
+    "updated_at": "2026-12-20T22:19:41Z",
+    "image_local": "/assets/images/c38f5d.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@amyjoyhumphries?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Amy Humphries</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-c266dca6",

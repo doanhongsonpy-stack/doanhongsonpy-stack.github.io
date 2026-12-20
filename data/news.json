@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-20T20:18:47Z",
-  "count": 186,
+  "generated_at": "2026-12-20T22:19:42Z",
+  "count": 190,
   "articles": [
+    {
+      "id": "rss-3ec8b1ea",
+      "title": "Beyond White: Why Designers Are Embracing Fiery Kitchen Cabinet Hues",
+      "excerpt": "The era of the all-white kitchen is fading. Designers are pivoting toward bold, warm tones that bring energy and personality to the heart of the U.S. home.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/beyond-white-why-designers-are-embracing-fiery-kitchen-cabinet-hues-f3b24e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/f3b24e.jpg",
+      "published_at": "2026-12-20T22:17:59Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-395eded9",
+      "title": "Adopting from Tri-Valley: A Guide to Bringing Your Rescue Pet Home Safely",
+      "excerpt": "Bringing a rescue pet into your home requires preparation. Learn how to ensure a safe transition for your new companion with these essential safety steps.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/adopting-from-tri-valley-a-guide-to-bringing-your-rescue-pet-home-safely-6e0174.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/6e0174.jpg",
+      "published_at": "2026-12-20T22:17:28Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-d2f5f577",
+      "title": "UN Peacekeeping Mission in Lebanon Set for Phased Withdrawal",
+      "excerpt": "United Nations peacekeepers prepare for a phased withdrawal from Lebanon, even as the mission in neighboring Syria receives an extension from the Security Council.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/un-peacekeeping-mission-in-lebanon-set-for-phased-withdrawal-9d56a0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9d56a0.jpg",
+      "published_at": "2026-12-20T22:16:55Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-5b56fe9c",
       "title": "Smart Holiday Budgeting: Keeping Your Pet-Friendly Home Cozy on a Budget",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-18T20:17:10Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-b7da6b9e",
-      "title": "Raw Dog Food Diets: Separating Nutritional Fact From Marketing Fiction",
-      "excerpt": "Curious about raw feeding for your pup? We break down the latest expert insights on health claims, safety risks, and what you need to know before switching.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/raw-dog-food-diets-separating-nutritional-fact-from-marketing-fiction-9c388b.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/9c388b.jpg",
-      "published_at": "2026-12-18T18:48:00Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-b301b1a3",
-      "title": "The Hotel-Inspired Bathroom Upgrade That Makes Cleaning Simple",
-      "excerpt": "Borrowing a high-end hotel design trick can make your bathroom feel luxurious while simplifying your daily cleaning routine for a more organized home.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-hotel-inspired-bathroom-upgrade-that-makes-cleaning-simple-8ef2ef.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/8ef2ef.jpg",
-      "published_at": "2026-12-18T18:18:11Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-fe7fa099",
-      "title": "Golden Years: 6 Gentle Activities Your Senior Dog Still Loves",
-      "excerpt": "Aging doesn't mean your dog has to stop having fun. Discover how to adapt your daily routine to keep your senior pup happy, engaged, and comfortable at home.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/golden-years-6-gentle-activities-your-senior-dog-still-loves-57a549.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/57a549.jpg",
-      "published_at": "2026-12-18T18:17:40Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
     }
   ]
 }
