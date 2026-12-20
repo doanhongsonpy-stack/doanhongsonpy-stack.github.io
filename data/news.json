@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-20T12:20:24Z",
-  "count": 173,
+  "generated_at": "2026-12-20T13:39:10Z",
+  "count": 176,
   "articles": [
+    {
+      "id": "rss-5ffa256e",
+      "title": "Pope Francis Welcomes Prisoner Releases in Cuba and Calls for Ukraine Truce",
+      "excerpt": "Pope Francis has publicly acknowledged humanitarian gestures in Cuba and renewed his appeal for a ceasefire in Ukraine during his Christmas address.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/pope-francis-welcomes-prisoner-releases-in-cuba-and-calls-for-ukraine-tr-1297fc.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1297fc.jpg",
+      "published_at": "2026-12-20T13:33:18Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-524d9563",
+      "title": "New NYC Delivery Rules: What They Mean for Your Home and Pet Routine",
+      "excerpt": "New York City’s latest legislation on delivery drivers may shift how your packages arrive. Here is how to prepare your home and pet routines for potential changes.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/new-nyc-delivery-rules-what-they-mean-for-your-home-and-pet-routine-f2d74f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/f2d74f.jpg",
+      "published_at": "2026-12-20T13:30:41Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "evergreen-2026-12-20-seo-ready-001",
       "title": "Winter Power Outage, Frozen Pipe & Pet Emergency Checklist for U.S. Homes",
@@ -276,6 +302,19 @@
       "published_at": "2026-12-19T14:16:49Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-adb0000e",
+      "title": "The Newspaper Fridge Trick: A Simple Solution for Stubborn Kitchen Odors",
+      "excerpt": "Eliminate lingering refrigerator smells using a common household staple. Learn how recycled newsprint can refresh your kitchen shelves and absorb moisture effectively.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-newspaper-fridge-trick-a-simple-solution-for-stubborn-kitchen-odors-268db3.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/268db3.jpg",
+      "published_at": "2026-12-19T14:00:17Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
     },
     {
       "id": "rss-776dabb9",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-18T10:00:31Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-bcaf1294",
-      "title": "U.S. Consumers Increasingly Use Installment Loans to Finance Grocery Purchases",
-      "excerpt": "Rising food costs and financial pressure drive American shoppers toward 'buy now, pay later' services to manage essential household grocery expenses through installments.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/u-s-consumers-increasingly-use-installment-loans-to-finance-grocery-purc-b947c2.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/b947c2.jpg",
-      "published_at": "2026-12-18T09:29:14Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-369e044b",
-      "title": "The Science of Domestic Joy: How Small Design Shifts Elevate Daily Life",
-      "excerpt": "Transform your living space into a sanctuary of happiness by applying designer Ingrid Fetell Lee's principles of color, natural light, and sensory-rich home systems.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/the-science-of-domestic-joy-how-small-design-shifts-elevate-daily-life-13db6d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/13db6d.jpg",
-      "published_at": "2026-12-18T09:26:42Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-e948707b",
-      "title": "Agricultural Groups and Labor Unions Oppose Major U.S. Rail Merger Proposal",
-      "excerpt": "Farmers and labor unions have formed a coalition to block a proposed merger between Union Pacific and Norfolk Southern, citing concerns over competition and shipping costs.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/agricultural-groups-and-labor-unions-oppose-major-u-s-rail-merger-propos-d960ee.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d960ee.jpg",
-      "published_at": "2026-12-18T09:16:40Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
