@@ -1,78 +1,18 @@
 [
   {
-    "article_id": "rss-f4efc632",
-    "slug": "vice-president-vance-faces-hecklers-during-americafest-keynote-address",
-    "hash6": "53f7d8",
-    "title": "Vice President Vance Faces Hecklers During AmericaFest Keynote Address",
-    "category": "world",
+    "article_id": "rss-adb0000e",
+    "slug": "the-newspaper-fridge-trick-a-simple-solution-for-stubborn-kitchen-odors",
+    "hash6": "268db3",
+    "title": "The Newspaper Fridge Trick: A Simple Solution for Stubborn Kitchen Odors",
+    "category": "home",
     "suggested_queries": [
-      "large auditorium stage with podium and audience",
-      "Vice President Vance Faces Hecklers During AmericaFest Keynote Address"
+      "fresh vegetables in refrigerator drawer",
+      "The Newspaper Fridge Trick: A Simple Solution for Stubborn Kitchen Odors"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-20T06:20:20Z",
-    "updated_at": "2026-12-20T06:20:20Z"
-  },
-  {
-    "article_id": "rss-1380fb59",
-    "slug": "zapatistas-join-families-of-the-disappeared-in-historic-mexico-city-marc",
-    "hash6": "691395",
-    "title": "Zapatistas Join Families of the Disappeared in Historic Mexico City March",
-    "category": "world",
-    "suggested_queries": [
-      "Mexico City protest march street scene",
-      "Zapatistas Join Families of the Disappeared in Historic Mexico City March"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-20T06:19:47Z",
-    "updated_at": "2026-12-20T06:19:47Z"
-  },
-  {
-    "article_id": "rss-aba5a24f",
-    "slug": "us-military-releases-footage-of-fatal-strike-on-alleged-drug-vessel-in-c",
-    "hash6": "33993f",
-    "title": "US Military Releases Footage of Fatal Strike on Alleged Drug Vessel in Caribbean",
-    "category": "world",
-    "suggested_queries": [
-      "Caribbean sea maritime patrol",
-      "US Military Releases Footage of Fatal Strike on Alleged Drug Vessel in Caribbean"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-20T06:19:04Z",
-    "updated_at": "2026-12-20T06:19:04Z"
-  },
-  {
-    "article_id": "rss-86cef885",
-    "slug": "reports-detail-pattern-of-police-shootings-targeting-suspects-in-uttar-p",
-    "hash6": "7e09ae",
-    "title": "Reports Detail Pattern of Police Shootings Targeting Suspects in Uttar Pradesh",
-    "category": "world",
-    "suggested_queries": [
-      "Uttar Pradesh police station building",
-      "Reports Detail Pattern of Police Shootings Targeting Suspects in Uttar Pradesh"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-20T06:18:26Z",
-    "updated_at": "2026-12-20T06:18:26Z"
-  },
-  {
-    "article_id": "rss-2f43ebc9",
-    "slug": "india-secures-odi-series-victory-against-sri-lanka-following-strong-batt",
-    "hash6": "310e9c",
-    "title": "India Secures ODI Series Victory Against Sri Lanka Following Strong Batting Display",
-    "category": "world",
-    "suggested_queries": [
-      "cricket stadium crowd cheering",
-      "India Secures ODI Series Victory Against Sri Lanka Following Strong Batting Display"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-20T06:17:38Z",
-    "updated_at": "2026-12-20T06:17:38Z"
+    "created_at": "2026-12-20T09:26:53Z",
+    "updated_at": "2026-12-20T09:26:53Z"
   },
   {
     "article_id": "rss-f892aebe",
@@ -84,10 +24,12 @@
       "stovetop simmer pot with oranges and cinnamon",
       "Natural Holiday Simmer Pots: A Pet-Safe Guide to Seasonal Scents"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-20T05:33:29Z",
-    "updated_at": "2026-12-20T05:33:29Z"
+    "updated_at": "2026-12-20T09:19:53Z",
+    "image_local": "/assets/images/ac97b6.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@prairiepilgrim?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Melody Zimmerman</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-89e6032b",
@@ -99,10 +41,12 @@
       "cozy living room winter interior",
       "The Winter Living Room Reset: A Practical Guide for Pet-Friendly Comfort"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-20T05:32:31Z",
-    "updated_at": "2026-12-20T05:32:31Z"
+    "updated_at": "2026-12-20T09:20:33Z",
+    "image_local": "/assets/images/3526ef.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@karaeads?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Kara Eads</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-b0897459",
@@ -129,10 +73,12 @@
       "Amman city skyline sunset",
       "Jordan Set to Execute Three Convicted in Deadly Church Attack"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-20T01:34:35Z",
-    "updated_at": "2026-12-20T01:34:35Z"
+    "updated_at": "2026-12-20T09:21:37Z",
+    "image_local": "/assets/images/cea429.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@lincolixavier?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Lincoli Xavier</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-240da567",
@@ -255,10 +201,12 @@
       "southern lebanon border landscape",
       "Two Killed in Southern Lebanon Strike as UN Peacekeeping Mission Faces Exit"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-19T16:18:49Z",
-    "updated_at": "2026-12-19T16:18:49Z"
+    "updated_at": "2026-12-20T09:25:00Z",
+    "image_local": "/assets/images/10896a.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@alihamada32?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">ali hamada</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-ed08ed46",
