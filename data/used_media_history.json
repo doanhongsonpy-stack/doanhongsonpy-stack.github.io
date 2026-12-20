@@ -1278,5 +1278,21 @@
     "source": "wikimedia",
     "slug_hash": "f049c2",
     "used_at": "2026-12-20T01:38:24Z"
+  },
+  {
+    "url": "https://pixabay.com/get/g04ca121ad88ffbde7c917335bbd99792cee46802414299f079063b8f81f93538fa902dbdf5ac37e75422f971b0dbe00929bdbc802df6c7975e513c034a412f24_1280.jpg",
+    "sha256": "9828653870e87ffeb0468748adc54f95823da124929d409046d2d3f04ba0c14e",
+    "dhash": "8c191b132352080c",
+    "source": "pixabay",
+    "slug_hash": "3526ef",
+    "used_at": "2026-12-20T02:17:14Z"
+  },
+  {
+    "url": "https://images.unsplash.com/photo-1570941144223-7e4f5d0624ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8Mnx8VS5TLiUyMENhcGl0b2wlMjBidWlsZGluZyUyMGV4dGVyaW9yfGVufDF8MHx8fDE3OTc3MzMzMjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "sha256": "aa173e4da6ac27817b0edd61bcb3ee423b095c8643c671f9cc7ca686ccacc654",
+    "dhash": "1e394b931369290d",
+    "source": "unsplash",
+    "slug_hash": "e49337",
+    "used_at": "2026-12-20T02:22:21Z"
   }
 ]

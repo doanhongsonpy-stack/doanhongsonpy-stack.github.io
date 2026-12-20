@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/the-winter-living-room-reset-a-practical-guide-for-pet-friendly-comfort-3526ef.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T02:17:14Z</news:publication_date>
+      <news:title>The Winter Living Room Reset: A Practical Guide for Pet-Friendly Comfort</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/animal-rescue-aviation-expands-what-vero-beach-pet-owners-should-know-f049c2.html</loc>
     <news:news>
       <news:publication>
@@ -20,6 +31,17 @@
       </news:publication>
       <news:publication_date>2026-12-20T01:36:53Z</news:publication_date>
       <news:title>UK Government Demands End to Criticism of King Charles III Over Lords Reform</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/u-s-lawmakers-override-veto-on-epstein-transparency-legislation-e49337.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T22:27:20Z</news:publication_date>
+      <news:title>U.S. Lawmakers Override Veto on Epstein Transparency Legislation</news:title>
     </news:news>
   </url>
   <url>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T09:29:14Z</news:publication_date>
       <news:title>U.S. Consumers Increasingly Use Installment Loans to Finance Grocery Purchases</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/the-science-of-domestic-joy-how-small-design-shifts-elevate-daily-life-13db6d.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T09:26:42Z</news:publication_date>
-      <news:title>The Science of Domestic Joy: How Small Design Shifts Elevate Daily Life</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/agricultural-groups-and-labor-unions-oppose-major-u-s-rail-merger-propos-d960ee.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T09:16:40Z</news:publication_date>
-      <news:title>Agricultural Groups and Labor Unions Oppose Major U.S. Rail Merger Proposal</news:title>
     </news:news>
   </url>
 </urlset>

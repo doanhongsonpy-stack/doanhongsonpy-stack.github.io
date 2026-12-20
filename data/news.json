@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-20T01:38:38Z",
-  "count": 161,
+  "generated_at": "2026-12-20T02:22:21Z",
+  "count": 163,
   "articles": [
+    {
+      "id": "rss-89e6032b",
+      "title": "The Winter Living Room Reset: A Practical Guide for Pet-Friendly Comfort",
+      "excerpt": "Transform your living space into a warm winter sanctuary with these pet-safe, time-boxed cleaning and organizing strategies for a cozy, stress-free home.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-winter-living-room-reset-a-practical-guide-for-pet-friendly-comfort-3526ef.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/3526ef.jpg",
+      "published_at": "2026-12-20T02:17:14Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
     {
       "id": "rss-c9ac10f3",
       "title": "Animal Rescue Aviation Expands: What Vero Beach Pet Owners Should Know",
@@ -27,6 +40,19 @@
       "url": "https://cozyhomedispatch.com/articles/uk-government-demands-end-to-criticism-of-king-charles-iii-over-lords-re-1fffd6.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/1fffd6.jpg",
       "published_at": "2026-12-20T01:36:53Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-de017e91",
+      "title": "U.S. Lawmakers Override Veto on Epstein Transparency Legislation",
+      "excerpt": "Congress has enacted a new transparency law regarding Jeffrey Epstein's records following a successful override of a presidential veto.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/u-s-lawmakers-override-veto-on-epstein-transparency-legislation-e49337.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e49337.jpg",
+      "published_at": "2026-12-19T22:27:20Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     },
@@ -757,32 +783,6 @@
       "published_at": "2026-12-18T00:17:57Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-22665e2c",
-      "title": "New Climate Fund Approves Initial $84 Million Disbursement for Five Nations",
-      "excerpt": "A newly established climate fund has authorized its first $84 million in grants to assist five vulnerable nations, though critics note the sum meets minimal demand.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/new-climate-fund-approves-initial-84-million-disbursement-for-five-natio-ff6604.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ff6604.jpg",
-      "published_at": "2026-12-17T23:59:52Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-75ca751c",
-      "title": "Brooklyn Community Braces for Funeral of Jacky Liang Following Subway Attack",
-      "excerpt": "The Brooklyn community prepares for the funeral of Liang Jie Cai, a Chinese immigrant and chef killed in a brutal subway station beating by a group of teenagers.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/brooklyn-community-braces-for-funeral-of-jacky-liang-following-subway-at-0a7f2a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0a7f2a.jpg",
-      "published_at": "2026-12-17T23:20:37Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }

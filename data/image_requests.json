@@ -1,5 +1,82 @@
 [
   {
+    "article_id": "rss-c2490b29",
+    "slug": "israel-implements-extensive-movement-restrictions-across-occupied-west-b",
+    "hash6": "d3ed94",
+    "title": "Israel Implements Extensive Movement Restrictions Across Occupied West Bank",
+    "category": "world",
+    "suggested_queries": [
+      "West Bank military checkpoint landscape",
+      "Israel Implements Extensive Movement Restrictions Across Occupied West Bank"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-20T02:20:52Z",
+    "updated_at": "2026-12-20T02:20:52Z"
+  },
+  {
+    "article_id": "rss-c7a5ace9",
+    "slug": "journalists-gain-rare-access-to-sudan-s-darfur-region-amid-ongoing-confl",
+    "hash6": "eac4d2",
+    "title": "Journalists Gain Rare Access to Sudan’s Darfur Region Amid Ongoing Conflict",
+    "category": "world",
+    "suggested_queries": [
+      "Sudan Darfur landscape horizon",
+      "Journalists Gain Rare Access to Sudan’s Darfur Region Amid Ongoing Conflict"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-20T02:20:11Z",
+    "updated_at": "2026-12-20T02:20:11Z"
+  },
+  {
+    "article_id": "rss-de017e91",
+    "slug": "u-s-lawmakers-override-veto-on-epstein-transparency-legislation",
+    "hash6": "e49337",
+    "title": "U.S. Lawmakers Override Veto on Epstein Transparency Legislation",
+    "category": "world",
+    "suggested_queries": [
+      "U.S. Capitol building exterior",
+      "U.S. Lawmakers Override Veto on Epstein Transparency Legislation"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-20T02:19:30Z",
+    "updated_at": "2026-12-20T02:22:21Z",
+    "image_local": "/assets/images/e49337.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@albrb?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Alejandro Barba</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
+    "article_id": "rss-2d202ea3",
+    "slug": "u-s-department-of-transportation-warns-of-major-holiday-travel-disruptio",
+    "hash6": "b2a13f",
+    "title": "U.S. Department of Transportation Warns of Major Holiday Travel Disruptions",
+    "category": "world",
+    "suggested_queries": [
+      "busy airport terminal departure board",
+      "U.S. Department of Transportation Warns of Major Holiday Travel Disruptions"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-20T02:18:41Z",
+    "updated_at": "2026-12-20T02:18:41Z"
+  },
+  {
+    "article_id": "rss-0b29c996",
+    "slug": "13-year-old-iranian-fan-invades-pitch-to-embrace-football-star",
+    "hash6": "5a4c2f",
+    "title": "13-Year-Old Iranian Fan Invades Pitch to Embrace Football Star",
+    "category": "world",
+    "suggested_queries": [
+      "modern football stadium exterior",
+      "13-Year-Old Iranian Fan Invades Pitch to Embrace Football Star"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-20T02:17:56Z",
+    "updated_at": "2026-12-20T02:17:56Z"
+  },
+  {
     "article_id": "rss-b0897459",
     "slug": "police-officers-injured-as-anti-government-protests-escalate-in-tel-aviv",
     "hash6": "769931",
