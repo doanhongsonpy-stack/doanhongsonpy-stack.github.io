@@ -1280,43 +1280,27 @@
     "used_at": "2026-12-20T01:38:24Z"
   },
   {
-    "url": "https://pixabay.com/get/g04ca121ad88ffbde7c917335bbd99792cee46802414299f079063b8f81f93538fa902dbdf5ac37e75422f971b0dbe00929bdbc802df6c7975e513c034a412f24_1280.jpg",
-    "sha256": "9828653870e87ffeb0468748adc54f95823da124929d409046d2d3f04ba0c14e",
-    "dhash": "8c191b132352080c",
+    "url": "https://pixabay.com/get/gfb83c42e0ee8dad57851229941a8fa4e2935e6caf7bec23f96b41df0f2b2450b190bf621cb1191ed9f2c3bfbdaecd710244f710526336341e69863c09ea87eea_1280.jpg",
+    "sha256": "f780142845d540d04cd49617bb2d2cbc591472a714157a32a7f6d8c3da0a129e",
+    "dhash": "c9c96a2886422327",
     "source": "pixabay",
-    "slug_hash": "3526ef",
-    "used_at": "2026-12-20T02:17:14Z"
+    "slug_hash": "9dae77",
+    "used_at": "2026-12-20T05:34:29Z"
   },
   {
-    "url": "https://images.unsplash.com/photo-1570941144223-7e4f5d0624ee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8Mnx8VS5TLiUyMENhcGl0b2wlMjBidWlsZGluZyUyMGV4dGVyaW9yfGVufDF8MHx8fDE3OTc3MzMzMjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "sha256": "aa173e4da6ac27817b0edd61bcb3ee423b095c8643c671f9cc7ca686ccacc654",
-    "dhash": "1e394b931369290d",
-    "source": "unsplash",
-    "slug_hash": "e49337",
-    "used_at": "2026-12-20T02:22:21Z"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Canberra_%28AU%29%2C_Parliament_House_--_2019_--_1745.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sha256": "7f7faa295533b0aabf83c222ee56f2964e969b7fab54f9f30b2b46892cb6ae9c",
+    "dhash": "a5e1bb97973bc982",
+    "source": "wikimedia",
+    "slug_hash": "20d595",
+    "used_at": "2026-12-20T05:35:33Z"
   },
   {
-    "url": "https://images.unsplash.com/photo-1672264597620-d792bb6de88d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8MXx8Y2FuYmVycmElMjBwYXJsaWFtZW50JTIwaG91c2UlMjBhcmNoaXRlY3R1cmV8ZW58MXwwfHx8MTc5Nzc0MDE5OXww&ixlib=rb-4.1.0&q=80&w=1080",
-    "sha256": "67476547a5c8348c5cd7ac7a76bfdf2f0f2aa4798eb876d1a0f5aa336fb41aab",
-    "dhash": "0f0f178d911f1944",
-    "source": "unsplash",
-    "slug_hash": "37fc91",
-    "used_at": "2026-12-20T04:17:04Z"
-  },
-  {
-    "url": "https://images.unsplash.com/photo-1546146020-f11a39e6c061?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8M3x8dHJvcGljYWwlMjByYWluZm9yZXN0JTIwbGVtdXIlMjB3aWxkbGlmZXxlbnwxfDB8fHwxNzk3NzQwMjM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "sha256": "23f1d80552591cee5e2e9bc690474f84fd21c11fadb76200cd8dc346b7038e6b",
-    "dhash": "3532161d9e8c9bff",
-    "source": "unsplash",
-    "slug_hash": "bbbdcc",
-    "used_at": "2026-12-20T04:17:34Z"
-  },
-  {
-    "url": "https://images.unsplash.com/photo-1766433365199-0bf36000e5c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8Mnx8c3RvdmV0b3AlMjBzaW1tZXIlMjBwb3QlMjB3aXRoJTIwZnJ1aXR8ZW58MXwwfHx8MTc5Nzc0MDI2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
-    "sha256": "ed4c59e3489eeb03de787e2756bf3c8f09cd56642784cf34f31717cc84e86eb4",
-    "dhash": "1f0f0e060616067f",
-    "source": "unsplash",
-    "slug_hash": "17c331",
-    "used_at": "2026-12-20T04:18:07Z"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/FEMA_-_3640_-_Photograph_by_Leif_Skoogfors_taken_on_07-21-2001_in_West_Virginia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sha256": "5203435297597710ebee58cde89e3cae9c70d5d92dd4335aee666d0e9e5b6dc3",
+    "dhash": "cacbd99b92989b1e",
+    "source": "wikimedia",
+    "slug_hash": "665cc5",
+    "used_at": "2026-12-20T05:36:32Z"
   }
 ]
