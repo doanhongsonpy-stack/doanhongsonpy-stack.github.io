@@ -24,10 +24,12 @@
       "eastern Congo landscape mountain",
       "WHO Director-General Urges Ceasefire in Ebola-Affected Eastern DRC"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-20T18:20:51Z",
-    "updated_at": "2026-12-20T18:20:51Z"
+    "updated_at": "2026-12-20T20:18:25Z",
+    "image_local": "/assets/images/d8744e.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@tozaprod?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Toza Productions</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-994f195c",
@@ -56,10 +58,12 @@
       "US Capitol building exterior",
       "US Senate Passes FISA Renewal, Sending Spy Powers Extension to White House"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-20T18:19:39Z",
-    "updated_at": "2026-12-20T18:19:39Z"
+    "updated_at": "2026-12-20T20:18:47Z",
+    "image_local": "/assets/images/733f32.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@sfhashemi?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Syed F Hashemi</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-d8783223",
