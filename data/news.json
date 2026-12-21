@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-21T04:22:06Z",
-  "count": 196,
+  "generated_at": "2026-12-21T06:23:40Z",
+  "count": 197,
   "articles": [
+    {
+      "id": "rss-9f592a75",
+      "title": "Haiti Faces Escalating Hunger Crisis Amid Persistent Gang Violence",
+      "excerpt": "International aid groups report that rampant gang violence in Haiti is severely hindering the delivery of food and medical supplies, worsening child malnutrition.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/haiti-faces-escalating-hunger-crisis-amid-persistent-gang-violence-ec3e7e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ec3e7e.jpg",
+      "published_at": "2026-12-21T06:20:11Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-01b59845",
       "title": "Beyond the Plastic: Thoughtful Gift Card Strategies for Every Home",
@@ -770,19 +783,6 @@
       "published_at": "2026-12-19T02:17:54Z",
       "is_evergreen": false,
       "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-67ad3933",
-      "title": "Peruvian Andes Mudslide Death Toll Rises to 21 as Search Operations Continue",
-      "excerpt": "Rescue teams in Huancavelica are searching for 11 missing individuals after a massive mudslide struck the region, bringing the confirmed death toll to 21.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/peruvian-andes-mudslide-death-toll-rises-to-21-as-search-operations-cont-ba1b94.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ba1b94.jpg",
-      "published_at": "2026-12-19T01:08:07Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
