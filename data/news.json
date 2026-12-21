@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-20T22:19:42Z",
-  "count": 190,
+  "generated_at": "2026-12-21T00:22:03Z",
+  "count": 193,
   "articles": [
+    {
+      "id": "rss-729f3043",
+      "title": "How to Refresh Your 1980s Kitchen Cabinets for Under $300",
+      "excerpt": "Transforming a dated kitchen doesn't require a full renovation. Learn how one homeowner tackled a budget-friendly cabinet makeover with professional-grade results.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/how-to-refresh-your-1980s-kitchen-cabinets-for-under-300-9da3b0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9da3b0.jpg",
+      "published_at": "2026-12-21T00:20:22Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-60de547c",
+      "title": "A Final Act of Kindness: 36 Animals Rescued Following One Man’s Last Wish",
+      "excerpt": "A dying man’s final request has led to the successful rescue of 36 animals. Learn how to plan for your own pets' future and ensure their safety.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/a-final-act-of-kindness-36-animals-rescued-following-one-man-s-last-wish-3fa62c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/3fa62c.jpg",
+      "published_at": "2026-12-21T00:19:33Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-055273d9",
+      "title": "Iran Foreign Minister Defiant as Maritime Tensions Escalate in Hormuz Strait",
+      "excerpt": "Iranian Foreign Minister Abbas Araghchi rejects U.S. sanctions pressure as reports emerge of two additional tankers sustaining damage from mines in the Hormuz Strait.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/iran-foreign-minister-defiant-as-maritime-tensions-escalate-in-hormuz-st-e5227d.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e5227d.jpg",
+      "published_at": "2026-12-21T00:17:44Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-3ec8b1ea",
       "title": "Beyond White: Why Designers Are Embracing Fiery Kitchen Cabinet Hues",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/japan-approves-major-defense-strategy-shift-amid-regional-security-conce-4c84f7.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/4c84f7.jpg",
       "published_at": "2026-12-18T20:47:45Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-870feb28",
-      "title": "New Medicare Proposals for Nursing Homes: What It Means for Your Family Budget",
-      "excerpt": "Senators from Hawaiʻi and Alaska are pushing for Medicare cost-of-living adjustments to improve nursing home care. Here is how to prepare your household for long-term care shifts.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/new-medicare-proposals-for-nursing-homes-what-it-means-for-your-family-b-1ba359.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1ba359.jpg",
-      "published_at": "2026-12-18T20:18:21Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-95d7e04d",
-      "title": "Dog Mountain: A Vermont Sanctuary for Off-Leash Play and Healing",
-      "excerpt": "Discover the 150-acre St. Johnsbury retreat where dogs roam free and the famous Dog Chapel offers a unique space for remembering our beloved companions.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/dog-mountain-a-vermont-sanctuary-for-off-leash-play-and-healing-fa2617.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/fa2617.jpg",
-      "published_at": "2026-12-18T20:17:59Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-e6a36f58",
-      "title": "UN Experts Warn of Eritrean Man's Imminent Deportation from Equatorial Guinea",
-      "excerpt": "United Nations human rights experts are raising alarms as Filimon Ghirmay faces potential return to Eritrea despite previous judicial warnings regarding his safety.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/un-experts-warn-of-eritrean-man-s-imminent-deportation-from-equatorial-g-b742da.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/b742da.jpg",
-      "published_at": "2026-12-18T20:17:10Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }
