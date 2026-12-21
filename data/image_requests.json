@@ -1,5 +1,37 @@
 [
   {
+    "article_id": "rss-8660fe5e",
+    "slug": "grassland-restoration-lessons-protecting-livestock-health-during-drought",
+    "hash6": "457bbf",
+    "title": "Grassland Restoration Lessons: Protecting Livestock Health During Drought",
+    "category": "pet",
+    "suggested_queries": [
+      "lush green meadow landscape sunlight",
+      "Grassland Restoration Lessons: Protecting Livestock Health During Drought"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-21T22:17:42Z",
+    "updated_at": "2026-12-21T22:17:42Z"
+  },
+  {
+    "article_id": "rss-1194960c",
+    "slug": "heroic-scent-detecting-rats-aid-global-wildlife-protection-efforts",
+    "hash6": "2fe7da",
+    "title": "Heroic Scent-Detecting Rats Aid Global Wildlife Protection Efforts",
+    "category": "pet",
+    "suggested_queries": [
+      "giant pouched rat scent training",
+      "Heroic Scent-Detecting Rats Aid Global Wildlife Protection Efforts"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-21T22:17:14Z",
+    "updated_at": "2026-12-21T22:19:19Z",
+    "image_local": "/assets/images/2fe7da.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@niki_emmert?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Nikolett Emmert</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
     "article_id": "rss-372f7bf9",
     "slug": "classical-era-mosaic-unearthed-at-ancient-site-of-aristotle-s-school",
     "hash6": "04c82e",
