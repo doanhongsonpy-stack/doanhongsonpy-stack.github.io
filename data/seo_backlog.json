@@ -52,6 +52,56 @@
     "season": "all"
   },
   {
+    "id": "seo-winter-001",
+    "category": "pet",
+    "sub_category": "pet-alerts",
+    "season": "winter",
+    "is_pillar": true,
+    "priority_score": 0.0,
+    "topic": "Winter Sidewalk Salt, Antifreeze & Holiday Toxic Foods Safety Checklist for U.S. Pets",
+    "target_keyword": "winter sidewalk salt pet safety holiday toxic foods checklist",
+    "query": "dog wearing winter sweater walking snowy sidewalk",
+    "status": "published",
+    "published_at": "2026-12-21T08:18:00Z",
+    "faqs": [
+      {
+        "question": "Which sidewalk de-icer is safest for dogs and cats?",
+        "answer": "Look for chloride-free urea or propylene-glycol-free pet-safer blends, and always rinse paws with lukewarm water after walks."
+      },
+      {
+        "question": "Which holiday foods cause urgent pet emergencies?",
+        "answer": "Dark baking chocolate, xylitol (birch sugar) in sugar-free treats, grapes and raisins, macadamia nuts, and raw yeast bread dough."
+      },
+      {
+        "question": "Are holiday lilies toxic to cats?",
+        "answer": "Yes. True lilies (Lilium and Hemerocallis) can trigger acute kidney failure in cats even from tiny amounts of pollen or vase water."
+      }
+    ]
+  },
+  {
+    "id": "seo-ready-001",
+    "category": "home",
+    "sub_category": "readiness",
+    "season": "winter",
+    "is_pillar": true,
+    "priority_score": 0.0,
+    "topic": "Winter Power Outage, Frozen Pipe & Pet Warmth Emergency Checklist for U.S. Homes",
+    "target_keyword": "winter power outage frozen pipe pet emergency checklist",
+    "query": "cozy living room fireplace winter snow window",
+    "status": "published",
+    "published_at": "2026-12-20T10:18:02Z",
+    "faqs": [
+      {
+        "question": "At what temperature should U.S. homeowners drip faucets to prevent frozen pipes?",
+        "answer": "Start a slow pencil-lead drip on exterior-wall faucets when outdoor temperatures drop below 20°F (-6°C) and open under-sink cabinet doors."
+      },
+      {
+        "question": "How do you keep indoor cats and dogs warm during a winter blackout?",
+        "answer": "Set up a single small insulated interior room with extra wool blankets, elevated pet beds off cold floors, and never run portable gas generators indoors."
+      }
+    ]
+  },
+  {
     "id": "seo-dog-003",
     "category": "pet",
     "sub_category": "dogs",
@@ -538,33 +588,6 @@
     "priority_score": 0.0
   },
   {
-    "id": "seo-winter-001",
-    "category": "pet",
-    "sub_category": "pet-alerts",
-    "season": "winter",
-    "is_pillar": true,
-    "priority_score": 0.0,
-    "topic": "Winter Sidewalk Salt, Antifreeze & Holiday Toxic Foods Safety Checklist for U.S. Pets",
-    "target_keyword": "winter sidewalk salt pet safety holiday toxic foods checklist",
-    "query": "dog wearing winter sweater walking snowy sidewalk",
-    "status": "published",
-    "published_at": "2026-12-21T08:18:00Z",
-    "faqs": [
-      {
-        "question": "Which sidewalk de-icer is safest for dogs and cats?",
-        "answer": "Look for chloride-free urea or propylene-glycol-free pet-safer blends, and always rinse paws with lukewarm water after walks."
-      },
-      {
-        "question": "Which holiday foods cause urgent pet emergencies?",
-        "answer": "Dark baking chocolate, xylitol (birch sugar) in sugar-free treats, grapes and raisins, macadamia nuts, and raw yeast bread dough."
-      },
-      {
-        "question": "Are holiday lilies toxic to cats?",
-        "answer": "Yes. True lilies (Lilium and Hemerocallis) can trigger acute kidney failure in cats even from tiny amounts of pollen or vase water."
-      }
-    ]
-  },
-  {
     "id": "seo-fall-001",
     "category": "pet",
     "sub_category": "pet-alerts",
@@ -584,29 +607,6 @@
       {
         "question": "Can pets eat plain pumpkin puree?",
         "answer": "Plain 100% canned pumpkin without added sugar, nutmeg, or xylitol is safe in small amounts, unlike spiced pumpkin pie filling."
-      }
-    ]
-  },
-  {
-    "id": "seo-ready-001",
-    "category": "home",
-    "sub_category": "readiness",
-    "season": "winter",
-    "is_pillar": true,
-    "priority_score": 0.0,
-    "topic": "Winter Power Outage, Frozen Pipe & Pet Warmth Emergency Checklist for U.S. Homes",
-    "target_keyword": "winter power outage frozen pipe pet emergency checklist",
-    "query": "cozy living room fireplace winter snow window",
-    "status": "published",
-    "published_at": "2026-12-20T10:18:02Z",
-    "faqs": [
-      {
-        "question": "At what temperature should U.S. homeowners drip faucets to prevent frozen pipes?",
-        "answer": "Start a slow pencil-lead drip on exterior-wall faucets when outdoor temperatures drop below 20°F (-6°C) and open under-sink cabinet doors."
-      },
-      {
-        "question": "How do you keep indoor cats and dogs warm during a winter blackout?",
-        "answer": "Set up a single small insulated interior room with extra wool blankets, elevated pet beds off cold floors, and never run portable gas generators indoors."
       }
     ]
   },
