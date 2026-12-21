@@ -1,5 +1,22 @@
 [
   {
+    "article_id": "rss-5892d2aa",
+    "slug": "solar-power-safety-protecting-backyard-wildlife-and-pets-during-home-upg",
+    "hash6": "ee0499",
+    "title": "Solar Power Safety: Protecting Backyard Wildlife and Pets During Home Upgrades",
+    "category": "pet",
+    "suggested_queries": [
+      "solar panels on suburban roof",
+      "Solar Power Safety: Protecting Backyard Wildlife and Pets During Home Upgrades"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-21T08:16:43Z",
+    "updated_at": "2026-12-21T08:18:12Z",
+    "image_local": "/assets/images/ee0499.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@anna_khromova?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Anna Khromova</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
     "article_id": "rss-e8a977eb",
     "slug": "reflecting-on-the-1914-christmas-truce-a-century-of-lessons-in-conflict",
     "hash6": "dd6b88",
@@ -9,10 +26,12 @@
       "WWI trench memorial landscape",
       "Reflecting on the 1914 Christmas Truce: A Century of Lessons in Conflict"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-21T06:19:39Z",
-    "updated_at": "2026-12-21T06:19:39Z"
+    "updated_at": "2026-12-21T08:18:22Z",
+    "image_local": "/assets/images/dd6b88.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@natlibraryofscotland?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">National Library of Scotland</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-00631f7f",
@@ -24,10 +43,12 @@
       "Tehran cityscape skyline sunset",
       "Iranian Officials Investigate Targeted Assassination Near Tehran"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-21T06:18:48Z",
-    "updated_at": "2026-12-21T06:18:48Z"
+    "updated_at": "2026-12-21T08:18:30Z",
+    "image_local": "/assets/images/db304f.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@hoseinchaharbaghi?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">hosein charbaghi</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-82ea22e7",
