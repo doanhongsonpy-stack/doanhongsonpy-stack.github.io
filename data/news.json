@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-21T14:21:00Z",
-  "count": 216,
+  "generated_at": "2026-12-21T16:25:42Z",
+  "count": 218,
   "articles": [
+    {
+      "id": "rss-7487678a",
+      "title": "UK Government Faces Rising Homelessness Crisis Ahead of Winter Deadline",
+      "excerpt": "British authorities struggle to meet rough sleeping reduction targets as rising trauma and housing shortages complicate the Prime Minister's pledge for seasonal relief.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/uk-government-faces-rising-homelessness-crisis-ahead-of-winter-deadline-1cf99b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1cf99b.jpg",
+      "published_at": "2026-12-21T16:20:14Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-c350595a",
+      "title": "Mastering the Air Impact Wrench: A Guide for the Smart Home Workshop",
+      "excerpt": "Discover how a professional-grade air impact wrench can streamline home repairs, from rotating tires to securing heavy-duty outdoor structures with ease.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/mastering-the-air-impact-wrench-a-guide-for-the-smart-home-workshop-d95432.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d95432.jpg",
+      "published_at": "2026-12-21T16:16:57Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-51374436",
       "title": "Protecting Local Habitats: Lessons from Taiwan’s ‘Forest Grandma’ for U.S. Pet Owners",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-19T16:16:48Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-265f613a",
-      "title": "Two Killed in Southern Lebanon Strike as UN Peacekeeping Mission Faces Exit",
-      "excerpt": "An Israeli strike in southern Lebanon has resulted in two fatalities, coinciding with the scheduled withdrawal of UN peacekeeping forces from the occupied region.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/two-killed-in-southern-lebanon-strike-as-un-peacekeeping-mission-faces-e-10896a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/10896a.jpg",
-      "published_at": "2026-12-19T15:45:05Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-68872242",
-      "title": "Nepal and Syria Demand Accountability Following Deaths of Peacekeepers in Israel",
-      "excerpt": "Nepal and Syria have issued formal demands for accountability from Israel following the deaths of four Nepali peacekeepers during recent military operations in the region.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/nepal-and-syria-demand-accountability-following-deaths-of-peacekeepers-i-357d53.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/357d53.jpg",
-      "published_at": "2026-12-19T14:17:46Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
