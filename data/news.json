@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-21T12:18:35Z",
-  "count": 213,
+  "generated_at": "2026-12-21T14:21:00Z",
+  "count": 216,
   "articles": [
+    {
+      "id": "rss-51374436",
+      "title": "Protecting Local Habitats: Lessons from Taiwan’s ‘Forest Grandma’ for U.S. Pet Owners",
+      "excerpt": "Discover how a grassroots movement to save an urban forest in Taiwan highlights the vital link between local wildlife preservation and the safety of our domestic pets.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-local-habitats-lessons-from-taiwan-s-forest-grandma-for-u-s-p-d035b8.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d035b8.jpg",
+      "published_at": "2026-12-21T14:18:33Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-4e7488a0",
+      "title": "India-Pakistan Tensions Escalate Following Border Fatality and Cultural Rifts",
+      "excerpt": "Diplomatic relations between India and Pakistan deteriorate further following a fatal border incident, as hostility spreads from security zones to sports and digital media.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/india-pakistan-tensions-escalate-following-border-fatality-and-cultural-c69773.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c69773.jpg",
+      "published_at": "2026-12-21T14:18:12Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-84f3cb42",
+      "title": "Preparing Your Pet-Friendly Property for Extreme Rainfall and Runoff",
+      "excerpt": "Learn how to protect your home and pets from sudden heavy rainfall as shifting weather patterns increase the risk of local flooding and property damage.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/preparing-your-pet-friendly-property-for-extreme-rainfall-and-runoff-d08412.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d08412.jpg",
+      "published_at": "2026-12-21T14:16:58Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
     {
       "id": "rss-85c30c0d",
       "title": "Why Your Cat Follows You Downstairs: Understanding the Feline Escort Habit",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-19T14:17:46Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-28f7637d",
-      "title": "Climate Resilience at Home: Why Household Efficiency Matters Now",
-      "excerpt": "As global climate strategies shift toward large-scale solutions, learn how to maintain a resilient, eco-friendly home that protects your pets and reduces your carbon footprint.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/climate-resilience-at-home-why-household-efficiency-matters-now-290e13.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/290e13.jpg",
-      "published_at": "2026-12-19T14:17:13Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-878868d6",
-      "title": "Grizzly Bear Endangered Status Decision Delayed: What Pet Owners Need to Know",
-      "excerpt": "Federal officials have pushed the grizzly bear protection decision to 2027. Learn how this delay impacts safety protocols for households in wildlife-heavy regions.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/grizzly-bear-endangered-status-decision-delayed-what-pet-owners-need-to-a09c98.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/a09c98.jpg",
-      "published_at": "2026-12-19T14:16:49Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-adb0000e",
-      "title": "The Newspaper Fridge Trick: A Simple Solution for Stubborn Kitchen Odors",
-      "excerpt": "Eliminate lingering refrigerator smells using a common household staple. Learn how recycled newsprint can refresh your kitchen shelves and absorb moisture effectively.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-newspaper-fridge-trick-a-simple-solution-for-stubborn-kitchen-odors-268db3.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/268db3.jpg",
-      "published_at": "2026-12-19T14:00:17Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }
