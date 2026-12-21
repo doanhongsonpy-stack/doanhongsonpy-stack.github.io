@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-21T08:18:31Z",
-  "count": 204,
+  "generated_at": "2026-12-21T10:18:08Z",
+  "count": 209,
   "articles": [
+    {
+      "id": "rss-6fe26198",
+      "title": "Why Your Cat Supervises the High Chair: Understanding Feline Mealtime Monitoring",
+      "excerpt": "When Rudik the orange tabby watches a baby eat, he isn't just begging. Discover the science behind feline supervision and how to manage these interactions safely.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-your-cat-supervises-the-high-chair-understanding-feline-mealtime-mon-83f6f5.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/83f6f5.jpg",
+      "published_at": "2026-12-21T10:17:37Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-bdae9939",
+      "title": "Trump Administration Visa Policies Drive Rise in Family Separations Overseas",
+      "excerpt": "A shift in visa processing under the Trump administration has left over 200,000 immigrants stranded abroad, creating a new wave of prolonged family separations.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/trump-administration-visa-policies-drive-rise-in-family-separations-over-f66f87.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/f66f87.jpg",
+      "published_at": "2026-12-21T10:17:21Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-4234cf19",
+      "title": "Climate Resilience at Home: Lessons from the Front Lines of Disasterville",
+      "excerpt": "Discover how mixed-reality disaster training is shaping the next generation of emergency response and learn practical steps to harden your own household against extreme weather.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/climate-resilience-at-home-lessons-from-the-front-lines-of-disasterville-933e0e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/933e0e.jpg",
+      "published_at": "2026-12-21T10:16:43Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "evergreen-2026-12-21-seo-winter-001",
       "title": "Winter Sidewalk Salt and Holiday Food Safety Checklist for U.S. Pets",
@@ -81,6 +120,32 @@
       "published_at": "2026-12-21T05:43:08Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-bfdf5473",
+      "title": "Tennessee Judge Overturns Murder Conviction After 16 Years of Wrongful Imprisonment",
+      "excerpt": "A Tennessee judge has vacated the murder conviction of Andrew Hayes after 16 years, delivering an emotional address during the court proceedings.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/tennessee-judge-overturns-murder-conviction-after-16-years-of-wrongful-i-04fbf6.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/04fbf6.jpg",
+      "published_at": "2026-12-21T05:39:29Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-82ea22e7",
+      "title": "Ecuador Flood Death Toll Reaches 19 Following Torrential Rains",
+      "excerpt": "Severe flooding and landslides in Ecuador have resulted in 19 confirmed deaths, with rescue efforts ongoing in the affected San Vicente region.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/ecuador-flood-death-toll-reaches-19-following-torrential-rains-62e0c0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/62e0c0.jpg",
+      "published_at": "2026-12-21T05:20:53Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
     },
     {
       "id": "rss-00631f7f",
@@ -718,71 +783,6 @@
       "published_at": "2026-12-19T10:17:57Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-2b6707d6",
-      "title": "Data Center Growth and Your Carbon Footprint: A Home Energy Strategy",
-      "excerpt": "As U.S. data centers drive up natural gas demand, homeowners can offset the surge through smarter kitchen habits and high-efficiency appliance management.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/data-center-growth-and-your-carbon-footprint-a-home-energy-strategy-1bd22b.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1bd22b.jpg",
-      "published_at": "2026-12-19T10:17:35Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-5bafd294",
-      "title": "Ethical Aquarium Sourcing: Protecting Your Home Tank and the Amazon",
-      "excerpt": "Learn how the Rio Negro Basin's traditional fishing practices impact the health of your home aquarium and why sustainable sourcing is vital for pet safety.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/ethical-aquarium-sourcing-protecting-your-home-tank-and-the-amazon-7acf84.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/7acf84.jpg",
-      "published_at": "2026-12-19T10:17:16Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-89a2befe",
-      "title": "UN to Appoint Catherine Pollard as Interim Chief Amid Leadership Deadlock",
-      "excerpt": "The United Nations moves toward a caretaker leadership model as diplomats nominate Catherine Pollard to serve as interim secretary-general starting January 1.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/un-to-appoint-catherine-pollard-as-interim-chief-amid-leadership-deadloc-2ad843.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2ad843.jpg",
-      "published_at": "2026-12-19T08:17:57Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-9f1d4a64",
-      "title": "White House Faces Scrutiny Over $6 Billion Arms Sale to Israel",
-      "excerpt": "Senior Democratic lawmakers accuse the Trump administration of bypassing congressional oversight to expedite a major weapons deal during the holiday season.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/white-house-faces-scrutiny-over-6-billion-arms-sale-to-israel-2fc869.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2fc869.jpg",
-      "published_at": "2026-12-19T07:49:57Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-7ab28192",
-      "title": "Managing Your Household Budget Amid 2027 Social Security Adjustments",
-      "excerpt": "As Social Security adjustments arrive in 2027, learn how to balance your household maintenance costs and pet care expenses with a realistic, proactive budget.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/managing-your-household-budget-amid-2027-social-security-adjustments-b23dac.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/b23dac.jpg",
-      "published_at": "2026-12-19T06:19:03Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
     }
   ]
 }

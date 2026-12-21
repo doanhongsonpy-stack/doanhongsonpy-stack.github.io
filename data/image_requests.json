@@ -1,5 +1,20 @@
 [
   {
+    "article_id": "rss-fa0eace2",
+    "slug": "legendary-egyptian-singer-mohamed-mounir-dies-at-72-following-health-str",
+    "hash6": "a279db",
+    "title": "Legendary Egyptian Singer Mohamed Mounir Dies at 72 Following Health Struggles",
+    "category": "world",
+    "suggested_queries": [
+      "Cairo Opera House sunset landscape",
+      "Legendary Egyptian Singer Mohamed Mounir Dies at 72 Following Health Struggles"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-21T10:17:04Z",
+    "updated_at": "2026-12-21T10:17:04Z"
+  },
+  {
     "article_id": "rss-5892d2aa",
     "slug": "solar-power-safety-protecting-backyard-wildlife-and-pets-during-home-upg",
     "hash6": "ee0499",
@@ -60,10 +75,12 @@
       "Ecuador landscape flood aftermath",
       "Ecuador Flood Death Toll Reaches 19 Following Torrential Rains"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-21T06:18:07Z",
-    "updated_at": "2026-12-21T06:18:07Z"
+    "updated_at": "2026-12-21T10:17:57Z",
+    "image_local": "/assets/images/62e0c0.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@pgaibor?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Patricio Gaibor</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-bfdf5473",
@@ -75,10 +92,12 @@
       "Tennessee courthouse exterior architecture",
       "Tennessee Judge Overturns Murder Conviction After 16 Years of Wrongful Imprisonment"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-21T06:17:09Z",
-    "updated_at": "2026-12-21T06:17:09Z"
+    "updated_at": "2026-12-21T10:18:07Z",
+    "image_local": "/assets/images/04fbf6.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@cstembridge?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Chad Stembridge</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-661fa235",
