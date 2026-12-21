@@ -1,5 +1,95 @@
 [
   {
+    "article_id": "rss-661fa235",
+    "slug": "students-evacuate-university-housing-complex-following-fire-in-hama-syri",
+    "hash6": "735a85",
+    "title": "Students Evacuate University Housing Complex Following Fire in Hama, Syria",
+    "category": "world",
+    "suggested_queries": [
+      "Hama Syria city skyline",
+      "Students Evacuate University Housing Complex Following Fire in Hama, Syria"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-21T04:20:30Z",
+    "updated_at": "2026-12-21T04:20:30Z"
+  },
+  {
+    "article_id": "rss-27bd2b11",
+    "slug": "hezbollah-leader-naim-qassem-reports-10-000-killed-in-conflict-with-isra",
+    "hash6": "d348de",
+    "title": "Hezbollah Leader Naim Qassem Reports 10,000 Killed in Conflict With Israel",
+    "category": "world",
+    "suggested_queries": [
+      "Middle East landscape border region",
+      "Hezbollah Leader Naim Qassem Reports 10,000 Killed in Conflict With Israel"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-21T04:19:51Z",
+    "updated_at": "2026-12-21T04:19:51Z"
+  },
+  {
+    "article_id": "rss-4a3bd1a2",
+    "slug": "stanford-university-faces-scrutiny-over-student-charged-with-sexual-assa",
+    "hash6": "16819b",
+    "title": "Stanford University Faces Scrutiny Over Student Charged With Sexual Assault",
+    "category": "world",
+    "suggested_queries": [
+      "modern university campus architecture",
+      "Stanford University Faces Scrutiny Over Student Charged With Sexual Assault"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-21T04:19:12Z",
+    "updated_at": "2026-12-21T04:19:12Z"
+  },
+  {
+    "article_id": "rss-8b30c584",
+    "slug": "anglo-american-copper-mine-continues-contaminated-water-discharge-in-chi",
+    "hash6": "140461",
+    "title": "Anglo American Copper Mine Continues Contaminated Water Discharge in Chile",
+    "category": "world",
+    "suggested_queries": [
+      "Andes mountains river valley landscape",
+      "Anglo American Copper Mine Continues Contaminated Water Discharge in Chile"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-21T04:18:27Z",
+    "updated_at": "2026-12-21T04:18:27Z"
+  },
+  {
+    "article_id": "rss-9242340e",
+    "slug": "surfers-converge-on-nazare-as-winter-swells-return-to-portugal-coastline",
+    "hash6": "125d9a",
+    "title": "Surfers Converge on Nazare as Winter Swells Return to Portugal Coastline",
+    "category": "world",
+    "suggested_queries": [
+      "Nazare Portugal Atlantic coast",
+      "Surfers Converge on Nazare as Winter Swells Return to Portugal Coastline"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-21T04:17:46Z",
+    "updated_at": "2026-12-21T04:17:46Z"
+  },
+  {
+    "article_id": "rss-c7420605",
+    "slug": "iraq-and-kurdish-authorities-reach-security-deal-for-international-borde",
+    "hash6": "19c695",
+    "title": "Iraq and Kurdish Authorities Reach Security Deal for International Borders",
+    "category": "world",
+    "suggested_queries": [
+      "Iraqi border landscape mountain range",
+      "Iraq and Kurdish Authorities Reach Security Deal for International Borders"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-21T04:17:04Z",
+    "updated_at": "2026-12-21T04:17:04Z"
+  },
+  {
     "article_id": "rss-946ea14a",
     "slug": "us-senate-passes-legislation-tightening-oversight-of-advanced-chip-expor",
     "hash6": "56a588",
