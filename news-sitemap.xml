@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/how-to-lift-carpet-stains-fast-using-this-common-kitchen-staple-3c4b55.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:17:47Z</news:publication_date>
+      <news:title>How to Lift Carpet Stains Fast Using This Common Kitchen Staple</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/turn-mealtime-into-enrichment-how-to-choose-the-right-snuffle-mat-6d54bc.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T18:17:04Z</news:publication_date>
+      <news:title>Turn Mealtime Into Enrichment: How to Choose the Right Snuffle Mat</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/uk-government-faces-rising-homelessness-crisis-ahead-of-winter-deadline-1cf99b.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T07:47:06Z</news:publication_date>
       <news:title>UK Higher Education Sector Faces Declining Appeal for International Students</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/community-support-follows-devastating-fire-at-toledo-animal-rescue-665cc5.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:36:32Z</news:publication_date>
-      <news:title>Community Support Follows Devastating Fire at Toledo Animal Rescue</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/australia-s-home-affairs-department-targeted-in-recent-wave-of-cyber-att-20d595.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:35:33Z</news:publication_date>
-      <news:title>Australia’s Home Affairs Department Targeted in Recent Wave of Cyber-Attacks</news:title>
     </news:news>
   </url>
 </urlset>

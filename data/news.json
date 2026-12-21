@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-21T16:25:42Z",
-  "count": 218,
+  "generated_at": "2026-12-21T18:29:46Z",
+  "count": 220,
   "articles": [
+    {
+      "id": "rss-f1d18dcb",
+      "title": "How to Lift Carpet Stains Fast Using This Common Kitchen Staple",
+      "excerpt": "Discover how a simple box of baking soda can revive your rugs and eliminate stubborn odors without the need for harsh chemicals or expensive professional cleaning.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/how-to-lift-carpet-stains-fast-using-this-common-kitchen-staple-3c4b55.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/3c4b55.jpg",
+      "published_at": "2026-12-21T18:17:47Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-b1fccf07",
+      "title": "Turn Mealtime Into Enrichment: How to Choose the Right Snuffle Mat",
+      "excerpt": "Transform your dog's daily routine by using their natural foraging instincts. Learn how to select and use a snuffle mat to provide essential mental stimulation.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/turn-mealtime-into-enrichment-how-to-choose-the-right-snuffle-mat-6d54bc.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/6d54bc.jpg",
+      "published_at": "2026-12-21T18:17:04Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
     {
       "id": "rss-7487678a",
       "title": "UK Government Faces Rising Homelessness Crisis Ahead of Winter Deadline",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-19T16:20:24Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-e6e9b48a",
-      "title": "The Renter-Friendly Hack for Hanging Curtains on Odd Windows",
-      "excerpt": "Struggling with non-standard window frames? Discover a damage-free, seasonal curtain solution that keeps your space stylish and pet-safe without drilling holes.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-renter-friendly-hack-for-hanging-curtains-on-odd-windows-4f22b1.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/4f22b1.jpg",
-      "published_at": "2026-12-19T16:17:22Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-e1d2b276",
-      "title": "El Niño Weather Shifts: Protecting Your Pets During Extreme Climate Swings",
-      "excerpt": "As El Niño patterns shift U.S. weather, pet owners must prepare for sudden climate changes. Here is how to keep your animals safe during volatile seasons.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/el-ni-o-weather-shifts-protecting-your-pets-during-extreme-climate-swing-e6bbcd.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e6bbcd.jpg",
-      "published_at": "2026-12-19T16:16:48Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
