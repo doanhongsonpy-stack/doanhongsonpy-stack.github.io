@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-21T00:22:03Z",
-  "count": 193,
+  "generated_at": "2026-12-21T02:20:29Z",
+  "count": 196,
   "articles": [
+    {
+      "id": "rss-01b59845",
+      "title": "Beyond the Plastic: Thoughtful Gift Card Strategies for Every Home",
+      "excerpt": "Move past generic gifting with these practical, high-utility gift card strategies that actually improve your daily household systems and pantry management.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/beyond-the-plastic-thoughtful-gift-card-strategies-for-every-home-98c332.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/98c332.jpg",
+      "published_at": "2026-12-21T02:18:57Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-572a9d8e",
+      "title": "Honoring Conservation Leaders: A Legacy for Our Pets and Wildlife",
+      "excerpt": "As we reflect on the passing of 94 conservationists, we look at how their life's work translates into safer, more sustainable environments for our domestic pets.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/honoring-conservation-leaders-a-legacy-for-our-pets-and-wildlife-721d82.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/721d82.jpg",
+      "published_at": "2026-12-21T02:18:28Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-17953f5f",
+      "title": "US Senate Rushes to Confirm Over 100 Trump Nominees Before Power Shift",
+      "excerpt": "The Republican-controlled Senate is accelerating the confirmation of more than 100 Trump nominees to fill federal positions before the upcoming January transition.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/us-senate-rushes-to-confirm-over-100-trump-nominees-before-power-shift-971bc1.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/971bc1.jpg",
+      "published_at": "2026-12-21T02:17:40Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-729f3043",
       "title": "How to Refresh Your 1980s Kitchen Cabinets for Under $300",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/peruvian-andes-mudslide-death-toll-rises-to-21-as-search-operations-cont-ba1b94.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/ba1b94.jpg",
       "published_at": "2026-12-19T01:08:07Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-6e7ac610",
-      "title": "Beyond the Kennel: How Your Small Donations Change Shelter Dog Lives",
-      "excerpt": "Discover how simple everyday items provide comfort to shelter dogs and learn practical ways you can support your local rescue efforts today.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/beyond-the-kennel-how-your-small-donations-change-shelter-dog-lives-d92cb5.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d92cb5.jpg",
-      "published_at": "2026-12-19T00:51:06Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-abe12cfd",
-      "title": "Protecting Your Pets from Mosquito-Borne Risks Amid Global Climate Shifts",
-      "excerpt": "As dengue surges in South America due to extreme weather, U.S. pet owners should prioritize mosquito prevention to guard against domestic heartworm and West Nile risks.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-your-pets-from-mosquito-borne-risks-amid-global-climate-shift-28ff52.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/28ff52.jpg",
-      "published_at": "2026-12-18T21:14:22Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-1992cf58",
-      "title": "Japan Approves Major Defense Strategy Shift Amid Regional Security Concerns",
-      "excerpt": "Japan has officially adopted a revised national security strategy, signaling a significant increase in defense spending and expanded military capabilities.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/japan-approves-major-defense-strategy-shift-amid-regional-security-conce-4c84f7.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/4c84f7.jpg",
-      "published_at": "2026-12-18T20:47:45Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }
