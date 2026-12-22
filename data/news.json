@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-22T00:20:25Z",
-  "count": 228,
+  "generated_at": "2026-12-22T02:20:40Z",
+  "count": 231,
   "articles": [
+    {
+      "id": "rss-03d67e75",
+      "title": "Maximize Your Square Footage: Kitchen Banquettes with Hidden Storage",
+      "excerpt": "Transform your dining nook into a high-efficiency zone with banquette seating that hides clutter while providing comfortable, durable space for the whole family.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/maximize-your-square-footage-kitchen-banquettes-with-hidden-storage-fe89c6.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/fe89c6.jpg",
+      "published_at": "2026-12-22T02:18:32Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-ad6e9eb3",
+      "title": "New Frog Species Discovered: What Pet Parents Need to Know About Amphibians",
+      "excerpt": "Scientists have identified a unique flying frog in Sulawesi. While this discovery is exciting, it serves as a reminder to keep household pets away from wild amphibians.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/new-frog-species-discovered-what-pet-parents-need-to-know-about-amphibia-18008f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/18008f.jpg",
+      "published_at": "2026-12-22T02:18:01Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-017fdd98",
+      "title": "Azerbaijani Journalist Dies in Custody; Prosecutors Initiate Formal Inquiry",
+      "excerpt": "A detained journalist has died while in state custody in Azerbaijan. Prosecutors have opened an investigation into the circumstances surrounding the fatality.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/azerbaijani-journalist-dies-in-custody-prosecutors-initiate-formal-inqui-4570b2.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4570b2.jpg",
+      "published_at": "2026-12-22T02:17:32Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-ad1da66b",
       "title": "Staub’s Year-End Sale: Upgrade Your Kitchen Essentials for Less",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-20T09:27:24Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-6794bace",
-      "title": "UK Higher Education Sector Faces Declining Appeal for International Students",
-      "excerpt": "British universities are losing their competitive edge as international student enrollment shifts due to rising costs, visa restrictions, and increased global competition.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/uk-higher-education-sector-faces-declining-appeal-for-international-stud-2870b6.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2870b6.jpg",
-      "published_at": "2026-12-20T07:47:06Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-8e366bf3",
-      "title": "Community Support Follows Devastating Fire at Toledo Animal Rescue",
-      "excerpt": "A local animal rescue center faces a long road to recovery after a fire. Here is how pet owners can help and ensure their own home safety protocols are robust.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/community-support-follows-devastating-fire-at-toledo-animal-rescue-665cc5.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/665cc5.jpg",
-      "published_at": "2026-12-20T05:36:32Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-778e40f0",
-      "title": "Australia’s Home Affairs Department Targeted in Recent Wave of Cyber-Attacks",
-      "excerpt": "Australia's Department of Home Affairs has confirmed it is among several organizations impacted by a series of cyber-attacks currently affecting the nation.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/australia-s-home-affairs-department-targeted-in-recent-wave-of-cyber-att-20d595.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/20d595.jpg",
-      "published_at": "2026-12-20T05:35:33Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
