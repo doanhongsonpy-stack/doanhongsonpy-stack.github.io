@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/swiss-authorities-quarantine-over-70-following-measles-outbreak-in-basel-aa331e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T22:18:00Z</news:publication_date>
+      <news:title>Swiss Authorities Quarantine Over 70 Following Measles Outbreak in Basel</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/bright-ideas-keeping-your-home-lit-safely-during-a-power-outage-0e5bba.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T22:17:28Z</news:publication_date>
+      <news:title>Bright Ideas: Keeping Your Home Lit Safely During a Power Outage</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/flint-veterinary-clinic-pairs-holiday-grinch-photos-with-rescue-support-7e5b99.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T22:17:00Z</news:publication_date>
+      <news:title>Flint Veterinary Clinic Pairs Holiday Grinch Photos with Rescue Support</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/escalating-conflict-in-sudan-raises-concerns-over-potential-regional-spi-6eda79.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T11:15:20Z</news:publication_date>
       <news:title>Managing Multi-Cat Rivalry: What to Do When Lap Space Becomes a Battleground</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/why-your-cat-supervises-the-high-chair-understanding-feline-mealtime-mon-83f6f5.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T10:17:37Z</news:publication_date>
-      <news:title>Why Your Cat Supervises the High Chair: Understanding Feline Mealtime Monitoring</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/trump-administration-visa-policies-drive-rise-in-family-separations-over-f66f87.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T10:17:21Z</news:publication_date>
-      <news:title>Trump Administration Visa Policies Drive Rise in Family Separations Overseas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/climate-resilience-at-home-lessons-from-the-front-lines-of-disasterville-933e0e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T10:16:43Z</news:publication_date>
-      <news:title>Climate Resilience at Home: Lessons from the Front Lines of Disasterville</news:title>
     </news:news>
   </url>
 </urlset>

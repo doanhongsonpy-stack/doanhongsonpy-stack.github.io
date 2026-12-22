@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-22T20:22:31Z",
-  "count": 256,
+  "generated_at": "2026-12-22T22:19:43Z",
+  "count": 259,
   "articles": [
+    {
+      "id": "rss-88970e04",
+      "title": "Swiss Authorities Quarantine Over 70 Following Measles Outbreak in Basel",
+      "excerpt": "Health officials in Basel have quarantined more than 70 individuals after a measles outbreak, triggering extensive contact tracing across three nations.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/swiss-authorities-quarantine-over-70-following-measles-outbreak-in-basel-aa331e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/aa331e.jpg",
+      "published_at": "2026-12-22T22:18:00Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-384e2292",
+      "title": "Bright Ideas: Keeping Your Home Lit Safely During a Power Outage",
+      "excerpt": "When the lights go out, stay prepared with these practical, pet-safe lighting solutions designed to keep your home functional and hazard-free.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/bright-ideas-keeping-your-home-lit-safely-during-a-power-outage-0e5bba.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/0e5bba.jpg",
+      "published_at": "2026-12-22T22:17:28Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-0a05d0d5",
+      "title": "Flint Veterinary Clinic Pairs Holiday Grinch Photos with Rescue Support",
+      "excerpt": "A local Michigan veterinary clinic is blending holiday cheer with community action, hosting a Grinch-themed photo event to benefit regional animal rescue efforts.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/flint-veterinary-clinic-pairs-holiday-grinch-photos-with-rescue-support-7e5b99.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/7e5b99.jpg",
+      "published_at": "2026-12-22T22:17:00Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-b0b923f4",
       "title": "Escalating Conflict in Sudan Raises Concerns Over Potential Regional Spillover",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-21T05:39:29Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-82ea22e7",
-      "title": "Ecuador Flood Death Toll Reaches 19 Following Torrential Rains",
-      "excerpt": "Severe flooding and landslides in Ecuador have resulted in 19 confirmed deaths, with rescue efforts ongoing in the affected San Vicente region.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/ecuador-flood-death-toll-reaches-19-following-torrential-rains-62e0c0.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/62e0c0.jpg",
-      "published_at": "2026-12-21T05:20:53Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-00631f7f",
-      "title": "Iranian Officials Investigate Targeted Assassination Near Tehran",
-      "excerpt": "Iranian authorities have launched an investigation into the deaths of two individuals outside Tehran, labeling the incident a targeted assassination.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/iranian-officials-investigate-targeted-assassination-near-tehran-db304f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/db304f.jpg",
-      "published_at": "2026-12-21T04:47:03Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-01b59845",
-      "title": "Beyond the Plastic: Thoughtful Gift Card Strategies for Every Home",
-      "excerpt": "Move past generic gifting with these practical, high-utility gift card strategies that actually improve your daily household systems and pantry management.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/beyond-the-plastic-thoughtful-gift-card-strategies-for-every-home-98c332.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/98c332.jpg",
-      "published_at": "2026-12-21T02:18:57Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }
