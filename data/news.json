@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-22T10:19:53Z",
-  "count": 242,
+  "generated_at": "2026-12-22T12:18:14Z",
+  "count": 245,
   "articles": [
+    {
+      "id": "rss-a4b289ac",
+      "title": "Smart Home Sanity: Maintaining a Clean Pet Household Amid Tech Shifts",
+      "excerpt": "As AI reshapes the American landscape, keeping a pet-friendly home remains a hands-on priority. Learn how to balance high-tech living with practical cleaning habits.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/smart-home-sanity-maintaining-a-clean-pet-household-amid-tech-shifts-b6d7d3.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b6d7d3.jpg",
+      "published_at": "2026-12-22T12:17:23Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-dd318f64",
+      "title": "Moorestown PetSmart Closure: Ensuring Continuity for Local Cat Rescues",
+      "excerpt": "As a major Moorestown pet retailer prepares to close, local cat rescues are relocating to ensure vulnerable animals continue receiving essential care and adoption support.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/moorestown-petsmart-closure-ensuring-continuity-for-local-cat-rescues-f575cd.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/f575cd.jpg",
+      "published_at": "2026-12-22T12:17:04Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-f740c0c8",
+      "title": "Beijing Denounces U.S. Visa Restrictions Over Latin American Influence Claims",
+      "excerpt": "China has formally criticized the United States for imposing visa restrictions on nine individuals in Latin America, citing interference in sovereign diplomatic relations.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/beijing-denounces-u-s-visa-restrictions-over-latin-american-influence-cl-e125d6.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e125d6.jpg",
+      "published_at": "2026-12-22T12:16:47Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "evergreen-2026-12-22-seo-home-005",
       "title": "Dryer Vent Cleaning Schedule: Pet Hair Fire Safety for American Homes",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/south-toledo-animal-rescue-fire-how-to-protect-your-pets-and-support-rec-83845e.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/83845e.jpg",
       "published_at": "2026-12-20T20:17:05Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-be48f073",
-      "title": "Haifa Hosts Interfaith Holiday Festival Amid Rising Regional Tensions",
-      "excerpt": "Thousands gather in northern Israel for the 'Holiday of Holidays' festival, a long-standing tradition of coexistence facing new pressures from domestic and regional conflict.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/haifa-hosts-interfaith-holiday-festival-amid-rising-regional-tensions-3df3e6.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/3df3e6.jpg",
-      "published_at": "2026-12-20T20:16:44Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-d9e06c9b",
-      "title": "Rural Renewal: How Local Energy Shifts Impact Your Home and Community",
-      "excerpt": "Discover how the transition to renewable energy in rural landscapes like Indiana can influence local economies and the long-term sustainability of your household.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/rural-renewal-how-local-energy-shifts-impact-your-home-and-community-982eaf.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/982eaf.jpg",
-      "published_at": "2026-12-20T18:18:08Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-e9c5fcd1",
-      "title": "Mapping Your Pet’s Environment: A Guide to Local Safety and Sustainability",
-      "excerpt": "Understanding your local ecosystem is more than a conservation goal; it is a practical way to protect your pets from environmental hazards and local toxins.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/mapping-your-pet-s-environment-a-guide-to-local-safety-and-sustainabilit-0f2eda.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0f2eda.jpg",
-      "published_at": "2026-12-20T18:17:05Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
     }
