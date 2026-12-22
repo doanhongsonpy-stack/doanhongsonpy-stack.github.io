@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-22T14:23:33Z",
-  "count": 249,
+  "generated_at": "2026-12-22T16:17:57Z",
+  "count": 252,
   "articles": [
+    {
+      "id": "rss-fd0af301",
+      "title": "How to Enjoy a Strawberry Danish Kringle Without the Sticky Cleanup",
+      "excerpt": "Master the art of serving this buttery, flaky Wisconsin-style pastry while keeping your kitchen counters pristine and your pets safe from sugary crumbs.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/how-to-enjoy-a-strawberry-danish-kringle-without-the-sticky-cleanup-947d62.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/947d62.jpg",
+      "published_at": "2026-12-22T16:17:13Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-006c0cc1",
+      "title": "Navigating Pet Care During Family Loss: Lessons from Dr. Chris Brown",
+      "excerpt": "When a family crisis or bereavement strikes, maintaining your pet's safety and routine is vital. Here is how to manage household pet care during difficult transitions.",
+      "category": "pet",
+      "sub_category": "pet-alerts",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/navigating-pet-care-during-family-loss-lessons-from-dr-chris-brown-35c545.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/35c545.jpg",
+      "published_at": "2026-12-22T16:16:59Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-9348804a",
+      "title": "British Man Convicted Following Threats Against Andrew Mountbatten-Windsor",
+      "excerpt": "A 39-year-old man faces legal consequences after a masked pursuit of the former prince's vehicle near the Sandringham Estate, raising fresh security concerns for the royal family.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/british-man-convicted-following-threats-against-andrew-mountbatten-winds-349275.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/349275.jpg",
+      "published_at": "2026-12-22T16:16:44Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-08a50cb4",
       "title": "Brighten Your Workspace: The Best Under-Cabinet Lighting for 2026",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-21T00:19:33Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-055273d9",
-      "title": "Iran Foreign Minister Defiant as Maritime Tensions Escalate in Hormuz Strait",
-      "excerpt": "Iranian Foreign Minister Abbas Araghchi rejects U.S. sanctions pressure as reports emerge of two additional tankers sustaining damage from mines in the Hormuz Strait.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/iran-foreign-minister-defiant-as-maritime-tensions-escalate-in-hormuz-st-e5227d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e5227d.jpg",
-      "published_at": "2026-12-21T00:17:44Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-e8a977eb",
-      "title": "Reflecting on the 1914 Christmas Truce: A Century of Lessons in Conflict",
-      "excerpt": "A look back at the 1914 Christmas truce, examining how this historic moment of spontaneous peace continues to offer insights into human nature and diplomacy.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/reflecting-on-the-1914-christmas-truce-a-century-of-lessons-in-conflict-dd6b88.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/dd6b88.jpg",
-      "published_at": "2026-12-20T22:28:50Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-3ec8b1ea",
-      "title": "Beyond White: Why Designers Are Embracing Fiery Kitchen Cabinet Hues",
-      "excerpt": "The era of the all-white kitchen is fading. Designers are pivoting toward bold, warm tones that bring energy and personality to the heart of the U.S. home.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/beyond-white-why-designers-are-embracing-fiery-kitchen-cabinet-hues-f3b24e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/f3b24e.jpg",
-      "published_at": "2026-12-20T22:17:59Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }
