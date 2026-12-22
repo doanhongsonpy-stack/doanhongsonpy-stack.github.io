@@ -1,5 +1,35 @@
 [
   {
+    "article_id": "rss-6a323226",
+    "slug": "archaeologists-uncover-ancient-mosaic-at-aristotle-s-school-in-northern",
+    "hash6": "c9607c",
+    "title": "Archaeologists Uncover Ancient Mosaic at Aristotle’s School in Northern Greece",
+    "category": "world",
+    "suggested_queries": [
+      "archaeological excavation site Greece",
+      "Archaeologists Uncover Ancient Mosaic at Aristotle’s School in Northern Greece"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-22T14:18:26Z",
+    "updated_at": "2026-12-22T14:18:26Z"
+  },
+  {
+    "article_id": "rss-4e83035e",
+    "slug": "crowds-gather-at-stonehenge-to-mark-winter-solstice-sunrise",
+    "hash6": "fb5d96",
+    "title": "Crowds Gather at Stonehenge to Mark Winter Solstice Sunrise",
+    "category": "world",
+    "suggested_queries": [
+      "stonehenge winter solstice sunrise landscape",
+      "Crowds Gather at Stonehenge to Mark Winter Solstice Sunrise"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-22T14:17:07Z",
+    "updated_at": "2026-12-22T14:17:07Z"
+  },
+  {
     "article_id": "rss-3a1cd1f7",
     "slug": "protecting-local-wildlife-lessons-from-2026-s-top-conservation-books",
     "hash6": "2a7997",
@@ -9,10 +39,12 @@
       "peaceful backyard garden morning light",
       "Protecting Local Wildlife: Lessons from 2026’s Top Conservation Books"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-22T10:17:21Z",
-    "updated_at": "2026-12-22T10:17:21Z"
+    "updated_at": "2026-12-22T14:23:32Z",
+    "image_local": "/assets/images/2a7997.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@fionadoan?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Fiona Doan</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-9b564267",

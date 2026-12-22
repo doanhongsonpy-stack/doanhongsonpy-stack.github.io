@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-22T12:18:14Z",
-  "count": 245,
+  "generated_at": "2026-12-22T14:23:33Z",
+  "count": 249,
   "articles": [
+    {
+      "id": "rss-08a50cb4",
+      "title": "Brighten Your Workspace: The Best Under-Cabinet Lighting for 2026",
+      "excerpt": "Upgrade your kitchen utility with our top-tested under-cabinet lighting picks. Improve visibility for meal prep and evening snacking with these simple installs.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/brighten-your-workspace-the-best-under-cabinet-lighting-for-2026-042771.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/042771.jpg",
+      "published_at": "2026-12-22T14:21:45Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-b52f379f",
+      "title": "Gray Whale Recovery: What Pet Parents Should Know About Coastal Wildlife",
+      "excerpt": "Gray whales were among the first species removed from the endangered list. Here is how pet owners can safely navigate coastal areas and protect local wildlife.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/gray-whale-recovery-what-pet-parents-should-know-about-coastal-wildlife-4a3b03.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4a3b03.jpg",
+      "published_at": "2026-12-22T14:21:12Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-0bae29f4",
+      "title": "Belgrade Mayor Detained by Serbian Authorities Over Asset Disclosure Allegations",
+      "excerpt": "Serbian authorities have detained the mayor of Belgrade as part of a corruption investigation focused on the alleged failure to disclose personal financial assets.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/belgrade-mayor-detained-by-serbian-authorities-over-asset-disclosure-all-dec8ca.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/dec8ca.jpg",
+      "published_at": "2026-12-22T14:18:59Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-a4b289ac",
       "title": "Smart Home Sanity: Maintaining a Clean Pet Household Amid Tech Shifts",
@@ -94,6 +133,19 @@
       "published_at": "2026-12-22T10:16:53Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-3a1cd1f7",
+      "title": "Protecting Local Wildlife: Lessons from 2026’s Top Conservation Books",
+      "excerpt": "Discover how the latest environmental literature helps U.S. pet owners safeguard local ecosystems and protect household animals from shifting climate risks.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-local-wildlife-lessons-from-2026-s-top-conservation-books-2a7997.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2a7997.jpg",
+      "published_at": "2026-12-22T09:00:20Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
     },
     {
       "id": "rss-f9810155",
@@ -731,58 +783,6 @@
       "published_at": "2026-12-20T22:17:59Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-395eded9",
-      "title": "Adopting from Tri-Valley: A Guide to Bringing Your Rescue Pet Home Safely",
-      "excerpt": "Bringing a rescue pet into your home requires preparation. Learn how to ensure a safe transition for your new companion with these essential safety steps.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/adopting-from-tri-valley-a-guide-to-bringing-your-rescue-pet-home-safely-6e0174.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/6e0174.jpg",
-      "published_at": "2026-12-20T22:17:28Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-d2f5f577",
-      "title": "UN Peacekeeping Mission in Lebanon Set for Phased Withdrawal",
-      "excerpt": "United Nations peacekeepers prepare for a phased withdrawal from Lebanon, even as the mission in neighboring Syria receives an extension from the Security Council.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/un-peacekeeping-mission-in-lebanon-set-for-phased-withdrawal-9d56a0.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/9d56a0.jpg",
-      "published_at": "2026-12-20T22:16:55Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-5b56fe9c",
-      "title": "Smart Holiday Budgeting: Keeping Your Pet-Friendly Home Cozy on a Budget",
-      "excerpt": "Learn how to manage rising household costs while maintaining a clean, pet-safe environment and supporting community resources like the St. Francis Center this season.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-holiday-budgeting-keeping-your-pet-friendly-home-cozy-on-a-budget-e13835.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e13835.jpg",
-      "published_at": "2026-12-20T20:17:31Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-1ea7057d",
-      "title": "South Toledo Animal Rescue Fire: How to Protect Your Pets and Support Recovery",
-      "excerpt": "A recent fire at a South Toledo rescue highlights the critical need for home fire safety. Learn how to protect your pets and support local recovery efforts today.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/south-toledo-animal-rescue-fire-how-to-protect-your-pets-and-support-rec-83845e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/83845e.jpg",
-      "published_at": "2026-12-20T20:17:05Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
