@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-22T16:17:57Z",
-  "count": 252,
+  "generated_at": "2026-12-22T18:20:24Z",
+  "count": 253,
   "articles": [
+    {
+      "id": "rss-bf62c820",
+      "title": "German Authorities Thwart Arson Plot Targeting Drone Component Manufacturer",
+      "excerpt": "German law enforcement officials have arrested two individuals suspected of plotting an arson attack against a company producing drone parts for Ukraine.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/german-authorities-thwart-arson-plot-targeting-drone-component-manufactu-c0b8b0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c0b8b0.jpg",
+      "published_at": "2026-12-22T18:18:31Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-fd0af301",
       "title": "How to Enjoy a Strawberry Danish Kringle Without the Sticky Cleanup",
@@ -770,19 +783,6 @@
       "published_at": "2026-12-21T00:20:22Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-60de547c",
-      "title": "A Final Act of Kindness: 36 Animals Rescued Following One Man’s Last Wish",
-      "excerpt": "A dying man’s final request has led to the successful rescue of 36 animals. Learn how to plan for your own pets' future and ensure their safety.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/a-final-act-of-kindness-36-animals-rescued-following-one-man-s-last-wish-3fa62c.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/3fa62c.jpg",
-      "published_at": "2026-12-21T00:19:33Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }

@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/german-authorities-thwart-arson-plot-targeting-drone-component-manufactu-c0b8b0.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T18:18:31Z</news:publication_date>
+      <news:title>German Authorities Thwart Arson Plot Targeting Drone Component Manufacturer</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/how-to-enjoy-a-strawberry-danish-kringle-without-the-sticky-cleanup-947d62.html</loc>
     <news:news>
       <news:publication>
@@ -537,17 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T08:17:15Z</news:publication_date>
       <news:title>The Effortless Way to Degrease Your Air Fryer Using One Pantry Staple</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/why-holiday-puppy-gifting-poses-a-serious-risk-to-north-texas-shelters-acd298.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T08:16:59Z</news:publication_date>
-      <news:title>Why Holiday Puppy Gifting Poses a Serious Risk to North Texas Shelters</news:title>
     </news:news>
   </url>
 </urlset>
