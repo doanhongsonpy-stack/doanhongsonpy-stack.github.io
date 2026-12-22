@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-22T18:20:24Z",
-  "count": 253,
+  "generated_at": "2026-12-22T20:22:31Z",
+  "count": 256,
   "articles": [
+    {
+      "id": "rss-b0b923f4",
+      "title": "Escalating Conflict in Sudan Raises Concerns Over Potential Regional Spillover",
+      "excerpt": "The ongoing conflict in Sudan continues to intensify, spreading across the nation and triggering a deepening humanitarian crisis with significant regional risks.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/escalating-conflict-in-sudan-raises-concerns-over-potential-regional-spi-6eda79.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/6eda79.jpg",
+      "published_at": "2026-12-22T20:21:17Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-13b9ff11",
+      "title": "How to Use Kitchen Curtains to Soften Your Rental’s Hard Surfaces",
+      "excerpt": "Transform your kitchen's aesthetic and acoustics with simple, rental-friendly fabric installations that add warmth without requiring a single permanent change.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/how-to-use-kitchen-curtains-to-soften-your-rental-s-hard-surfaces-200925.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/200925.jpg",
+      "published_at": "2026-12-22T20:18:08Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-131d3d9f",
+      "title": "When Wildfire Threatens Local Wildlife: Lessons from the Palisades Rescue",
+      "excerpt": "UCLA biologists recently rescued an endangered fish species from a wildfire zone. Here is how homeowners can support local wildlife safety during emergencies.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/when-wildfire-threatens-local-wildlife-lessons-from-the-palisades-rescue-ffd8f4.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ffd8f4.jpg",
+      "published_at": "2026-12-22T20:17:41Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-bf62c820",
       "title": "German Authorities Thwart Arson Plot Targeting Drone Component Manufacturer",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/beyond-the-plastic-thoughtful-gift-card-strategies-for-every-home-98c332.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/98c332.jpg",
       "published_at": "2026-12-21T02:18:57Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-572a9d8e",
-      "title": "Honoring Conservation Leaders: A Legacy for Our Pets and Wildlife",
-      "excerpt": "As we reflect on the passing of 94 conservationists, we look at how their life's work translates into safer, more sustainable environments for our domestic pets.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/honoring-conservation-leaders-a-legacy-for-our-pets-and-wildlife-721d82.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/721d82.jpg",
-      "published_at": "2026-12-21T02:18:28Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-17953f5f",
-      "title": "US Senate Rushes to Confirm Over 100 Trump Nominees Before Power Shift",
-      "excerpt": "The Republican-controlled Senate is accelerating the confirmation of more than 100 Trump nominees to fill federal positions before the upcoming January transition.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/us-senate-rushes-to-confirm-over-100-trump-nominees-before-power-shift-971bc1.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/971bc1.jpg",
-      "published_at": "2026-12-21T02:17:40Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-729f3043",
-      "title": "How to Refresh Your 1980s Kitchen Cabinets for Under $300",
-      "excerpt": "Transforming a dated kitchen doesn't require a full renovation. Learn how one homeowner tackled a budget-friendly cabinet makeover with professional-grade results.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/how-to-refresh-your-1980s-kitchen-cabinets-for-under-300-9da3b0.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/9da3b0.jpg",
-      "published_at": "2026-12-21T00:20:22Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
     }
