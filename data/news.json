@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-23T04:22:10Z",
-  "count": 268,
+  "generated_at": "2026-12-23T06:20:09Z",
+  "count": 271,
   "articles": [
+    {
+      "id": "rss-40feb4f7",
+      "title": "Trump Signals No Immediate Military Escalation Following Meeting With Eisenkot",
+      "excerpt": "U.S. President Donald Trump clarifies military stance on Iran following a high-profile diplomatic session with Israel's new Prime Minister in Washington.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/trump-signals-no-immediate-military-escalation-following-meeting-with-ei-ab2795.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ab2795.jpg",
+      "published_at": "2026-12-23T06:18:30Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-fdd03d3f",
+      "title": "The $2 Steam Cleaning Method for a Spotless Oven Without Harsh Fumes",
+      "excerpt": "Discover how a simple bowl of water and two lemons can dissolve stubborn oven grease, eliminating the need for caustic chemicals and heavy scrubbing.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-2-steam-cleaning-method-for-a-spotless-oven-without-harsh-fumes-2bf56e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2bf56e.jpg",
+      "published_at": "2026-12-23T06:18:03Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-0c55ee00",
+      "title": "The Attention-Seeking Cat: Decoding Your Pet’s Constant Demands",
+      "excerpt": "Is your cat constantly underfoot? Learn how to distinguish between healthy social bonding and stress-induced behavior with these practical, science-backed tips.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-attention-seeking-cat-decoding-your-pet-s-constant-demands-be1dae.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/be1dae.jpg",
+      "published_at": "2026-12-23T06:17:34Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
     {
       "id": "rss-5d256432",
       "title": "UN Meteorological Agency Warns Exceptional El Nino to Peak in January",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-21T12:17:00Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-8b2d67d2",
-      "title": "Smart Household Strategies to Lower High Living Costs in Northern Climates",
-      "excerpt": "Discover how to manage extreme household expenses and maintain a pet-safe, cozy home when utility and grocery costs rise in demanding geographic regions.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-household-strategies-to-lower-high-living-costs-in-northern-climat-778251.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/778251.jpg",
-      "published_at": "2026-12-21T12:16:33Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-847d7471",
-      "title": "Managing Multi-Cat Rivalry: What to Do When Lap Space Becomes a Battleground",
-      "excerpt": "When one cat steals a prime cuddle spot, the resulting tension is more than just a funny moment—it is a complex display of feline resource guarding and social hierarchy.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/managing-multi-cat-rivalry-what-to-do-when-lap-space-becomes-a-battlegro-0ca63a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0ca63a.jpg",
-      "published_at": "2026-12-21T11:15:20Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-6fe26198",
-      "title": "Why Your Cat Supervises the High Chair: Understanding Feline Mealtime Monitoring",
-      "excerpt": "When Rudik the orange tabby watches a baby eat, he isn't just begging. Discover the science behind feline supervision and how to manage these interactions safely.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-your-cat-supervises-the-high-chair-understanding-feline-mealtime-mon-83f6f5.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/83f6f5.jpg",
-      "published_at": "2026-12-21T10:17:37Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
     }
   ]
 }
