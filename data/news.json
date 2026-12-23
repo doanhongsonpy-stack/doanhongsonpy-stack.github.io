@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-23T00:20:56Z",
-  "count": 262,
+  "generated_at": "2026-12-23T02:21:37Z",
+  "count": 265,
   "articles": [
+    {
+      "id": "rss-553fa085",
+      "title": "Displaced Father Seeks New Life in Spain Following Loss of Family in Gaza",
+      "excerpt": "Mohamed al-Kurdi, a Palestinian father who lost his wife and son during the war in Gaza, is attempting to rebuild his life in Spain with his surviving daughter.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/displaced-father-seeks-new-life-in-spain-following-loss-of-family-in-gaz-7531e9.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/7531e9.jpg",
+      "published_at": "2026-12-23T02:20:14Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-8fabc4d2",
+      "title": "Smart Household Maintenance for Retirees on a Fixed Budget",
+      "excerpt": "Maximize your retirement savings by streamlining home upkeep. These practical, pet-safe cleaning strategies save time and money without sacrificing a cozy home.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/smart-household-maintenance-for-retirees-on-a-fixed-budget-3c4c7a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/3c4c7a.jpg",
+      "published_at": "2026-12-23T02:17:35Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-92d1a458",
+      "title": "Your Paper Products and Wildlife: Why Peatland Protection Matters at Home",
+      "excerpt": "Recent reports on peatland clearing in Indonesia highlight the hidden environmental costs of paper goods. Here is how U.S. pet parents can shop more consciously.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/your-paper-products-and-wildlife-why-peatland-protection-matters-at-home-b5902e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b5902e.jpg",
+      "published_at": "2026-12-23T02:17:02Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-4be4325f",
       "title": "Argentine Court Sentences Medical Team Over Death of Diego Maradona",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-21T08:18:00Z",
       "is_evergreen": true,
       "persona": "Cozy Home Dispatch Evergreen Desk"
-    },
-    {
-      "id": "rss-37524fa6",
-      "title": "Malaysian Prime Minister Anwar Ibrahim Faces Crisis as Key Partner Withdraws Support",
-      "excerpt": "Prime Minister Anwar Ibrahim’s unity government faces a significant threat as a major coalition partner pulls support, leading to planned ministerial resignations.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/malaysian-prime-minister-anwar-ibrahim-faces-crisis-as-key-partner-withd-0f778c.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0f778c.jpg",
-      "published_at": "2026-12-21T08:17:34Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-09326b58",
-      "title": "The Effortless Way to Degrease Your Air Fryer Using One Pantry Staple",
-      "excerpt": "Stop scrubbing your air fryer basket. Discover how a simple dishwasher tablet and hot water can dissolve stubborn grease and burnt-on residue in minutes.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-effortless-way-to-degrease-your-air-fryer-using-one-pantry-staple-f5b0f9.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/f5b0f9.jpg",
-      "published_at": "2026-12-21T08:17:15Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-d3e68c58",
-      "title": "Why Holiday Puppy Gifting Poses a Serious Risk to North Texas Shelters",
-      "excerpt": "Animal rescue experts warn that surprise holiday pets often lead to overcrowded shelters. Learn how to responsibly introduce a new companion without the seasonal chaos.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/why-holiday-puppy-gifting-poses-a-serious-risk-to-north-texas-shelters-acd298.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/acd298.jpg",
-      "published_at": "2026-12-21T08:16:59Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
