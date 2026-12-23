@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/smart-budgeting-how-french-retail-shifts-can-inform-your-home-savings-9606d7.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:17:49Z</news:publication_date>
+      <news:title>Smart Budgeting: How French Retail Shifts Can Inform Your Home Savings</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/when-cats-scale-cabinets-understanding-the-urge-to-climb-high-c8af0e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:17:19Z</news:publication_date>
+      <news:title>When Cats Scale Cabinets: Understanding the Urge to Climb High</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/argentina-approves-tax-incentives-to-attract-global-ai-data-center-inves-187792.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T18:16:51Z</news:publication_date>
+      <news:title>Argentina Approves Tax Incentives to Attract Global AI Data Center Investment</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/7-essential-winter-home-security-tasks-for-pet-friendly-households-72a133.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T09:00:20Z</news:publication_date>
       <news:title>Protecting Local Wildlife: Lessons from 2026’s Top Conservation Books</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/smart-last-minute-home-gifts-you-can-pick-up-locally-today-01e4ea.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:18:20Z</news:publication_date>
-      <news:title>Smart Last-Minute Home Gifts You Can Pick Up Locally Today</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/new-veterinary-research-initiative-aims-to-improve-feline-health-standar-a2a5f2.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:18:03Z</news:publication_date>
-      <news:title>New Veterinary Research Initiative Aims to Improve Feline Health Standards</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/famine-imminent-in-south-sudan-s-jonglei-state-famine-review-committee-w-f6a148.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:17:48Z</news:publication_date>
-      <news:title>Famine Imminent in South Sudan’s Jonglei State, Famine Review Committee Warns</news:title>
     </news:news>
   </url>
 </urlset>

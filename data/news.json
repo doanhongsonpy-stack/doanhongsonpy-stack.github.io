@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-23T16:23:58Z",
-  "count": 285,
+  "generated_at": "2026-12-23T18:20:21Z",
+  "count": 288,
   "articles": [
+    {
+      "id": "rss-879e9706",
+      "title": "Smart Budgeting: How French Retail Shifts Can Inform Your Home Savings",
+      "excerpt": "Economic pressures in Europe offer a lesson for U.S. households. Learn how to optimize your pantry and manage seasonal spending with practical, methodical habits.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/smart-budgeting-how-french-retail-shifts-can-inform-your-home-savings-9606d7.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9606d7.jpg",
+      "published_at": "2026-12-23T18:17:49Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-dfb62292",
+      "title": "When Cats Scale Cabinets: Understanding the Urge to Climb High",
+      "excerpt": "A viral kitchen mishap reminds us that our indoor cats are driven by instinct. Here is how to provide safe vertical space that keeps them off your cabinetry.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/when-cats-scale-cabinets-understanding-the-urge-to-climb-high-c8af0e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c8af0e.jpg",
+      "published_at": "2026-12-23T18:17:19Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-5544383a",
+      "title": "Argentina Approves Tax Incentives to Attract Global AI Data Center Investment",
+      "excerpt": "President Javier Milei's administration introduces tax breaks for tech firms to bolster the economy, amid growing concerns over national energy and water resource stability.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/argentina-approves-tax-incentives-to-attract-global-ai-data-center-inves-187792.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/187792.jpg",
+      "published_at": "2026-12-23T18:16:51Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-5a342bc1",
       "title": "7 Essential Winter Home Security Tasks for Pet-Friendly Households",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/azerbaijani-journalist-dies-in-custody-prosecutors-initiate-formal-inqui-4570b2.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/4570b2.jpg",
       "published_at": "2026-12-22T02:17:32Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-ad1da66b",
-      "title": "Staub’s Year-End Sale: Upgrade Your Kitchen Essentials for Less",
-      "excerpt": "Staub is clearing out inventory with savings up to 61% off cast iron cookware. Here is how to choose the right pieces for your home kitchen.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/staub-s-year-end-sale-upgrade-your-kitchen-essentials-for-less-8980eb.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/8980eb.jpg",
-      "published_at": "2026-12-22T00:18:51Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-9051f24d",
-      "title": "Beyond the Reef: Why Coastal Health Matters for Your Aquarium Pets",
-      "excerpt": "Protecting Caribbean marine life starts at the shore. Learn how habitat connectivity impacts the health of your home aquarium and what you can do to help.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/beyond-the-reef-why-coastal-health-matters-for-your-aquarium-pets-1f068d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1f068d.jpg",
-      "published_at": "2026-12-22T00:17:32Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-906663b9",
-      "title": "England Health Services Face Scrutiny Over Use of Non-Specialist Staff for Baby Checks",
-      "excerpt": "Analysis reveals that some regions in England are utilizing less qualified personnel to perform mandatory developmental checks on infants instead of health visitors.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/england-health-services-face-scrutiny-over-use-of-non-specialist-staff-f-faf296.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/faf296.jpg",
-      "published_at": "2026-12-22T00:17:01Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }
