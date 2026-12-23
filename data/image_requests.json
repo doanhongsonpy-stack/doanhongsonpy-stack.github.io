@@ -1,5 +1,35 @@
 [
   {
+    "article_id": "rss-1193e335",
+    "slug": "us-president-reaffirms-support-for-israel-during-high-level-florida-meet",
+    "hash6": "b35dc3",
+    "title": "US President Reaffirms Support for Israel During High-Level Florida Meeting",
+    "category": "world",
+    "suggested_queries": [
+      "government building flags sunset landscape",
+      "US President Reaffirms Support for Israel During High-Level Florida Meeting"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-23T10:18:00Z",
+    "updated_at": "2026-12-23T10:18:00Z"
+  },
+  {
+    "article_id": "rss-a79d57ef",
+    "slug": "u-s-and-israel-evaluate-strategic-shift-toward-covert-pressure-on-iran",
+    "hash6": "c57334",
+    "title": "U.S. and Israel Evaluate Strategic Shift Toward Covert Pressure on Iran",
+    "category": "world",
+    "suggested_queries": [
+      "government building flags diplomacy landscape",
+      "U.S. and Israel Evaluate Strategic Shift Toward Covert Pressure on Iran"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-23T10:17:37Z",
+    "updated_at": "2026-12-23T10:17:37Z"
+  },
+  {
     "article_id": "rss-df182080",
     "slug": "trump-and-eisenkot-convene-for-high-level-strategic-discussions-on-iran",
     "hash6": "cdda09",
