@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-23T12:20:26Z",
-  "count": 280,
+  "generated_at": "2026-12-23T14:23:41Z",
+  "count": 282,
   "articles": [
+    {
+      "id": "rss-5498fde4",
+      "title": "The Compassionate Guide to Planning for Life’s Final Chapter at Home",
+      "excerpt": "Learn how to navigate difficult conversations about death while organizing your household and pet care plans with practical, heart-centered steps for every family.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/the-compassionate-guide-to-planning-for-life-s-final-chapter-at-home-9900a6.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9900a6.jpg",
+      "published_at": "2026-12-23T14:17:47Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-864b41c7",
+      "title": "Protecting Backyard Wildlife: Lessons from Global Dove Conservation Efforts",
+      "excerpt": "Recent international shifts in air rifle regulations highlight the delicate balance between protecting local bird populations and managing household garden conflicts.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-backyard-wildlife-lessons-from-global-dove-conservation-effor-42136b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/42136b.jpg",
+      "published_at": "2026-12-23T14:17:26Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-cb7f0549",
       "title": "Experts Advise Sustainable Toy Selection Strategies for Holiday Shoppers",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-21T22:16:44Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-1194960c",
-      "title": "Heroic Scent-Detecting Rats Aid Global Wildlife Protection Efforts",
-      "excerpt": "African giant pouched rats are being trained to sniff out illegal wildlife products, offering a new line of defense against trafficking that threatens global ecosystems.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/heroic-scent-detecting-rats-aid-global-wildlife-protection-efforts-2fe7da.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2fe7da.jpg",
-      "published_at": "2026-12-21T21:03:42Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-8660fe5e",
-      "title": "Grassland Restoration Lessons: Protecting Livestock Health During Drought",
-      "excerpt": "Learn how global conservation efforts in the Serengeti offer vital lessons for U.S. pet parents and livestock owners facing extreme weather and pasture loss.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/grassland-restoration-lessons-protecting-livestock-health-during-drought-457bbf.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/457bbf.jpg",
-      "published_at": "2026-12-21T19:27:20Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
