@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-23T06:20:09Z",
-  "count": 271,
+  "generated_at": "2026-12-23T08:19:37Z",
+  "count": 274,
   "articles": [
+    {
+      "id": "rss-1f508c8f",
+      "title": "Qatar Pursues U.S. LNG Interests to Mitigate Strait of Hormuz Risks",
+      "excerpt": "Qatar is exploring U.S. energy investments to diversify supply chains and hedge against regional maritime bottlenecks, signaling a shift toward long-term economic resilience.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/qatar-pursues-u-s-lng-interests-to-mitigate-strait-of-hormuz-risks-53f933.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/53f933.jpg",
+      "published_at": "2026-12-23T08:18:41Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-81fe3148",
+      "title": "The Guest-Ready Tidy: Lessons From the World’s Most Organized Households",
+      "excerpt": "New global data reveals how different cultures prioritize home organization before guests arrive. Learn the most efficient ways to refresh your pet-friendly space in minutes.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-guest-ready-tidy-lessons-from-the-world-s-most-organized-households-c0161a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c0161a.jpg",
+      "published_at": "2026-12-23T08:17:10Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-9c2ed241",
+      "title": "Global Marine Conservation: How Protecting Sharks Impacts Your Pet's Nutrition",
+      "excerpt": "Discover how Indonesian shark conservation efforts are reshaping the global seafood supply chain and what it means for the safety of your pet's fish-based diet.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/global-marine-conservation-how-protecting-sharks-impacts-your-pet-s-nutr-78aef9.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/78aef9.jpg",
+      "published_at": "2026-12-23T08:16:56Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-40feb4f7",
       "title": "Trump Signals No Immediate Military Escalation Following Meeting With Eisenkot",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/india-pakistan-tensions-escalate-following-border-fatality-and-cultural-c69773.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/c69773.jpg",
       "published_at": "2026-12-21T14:18:12Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-84f3cb42",
-      "title": "Preparing Your Pet-Friendly Property for Extreme Rainfall and Runoff",
-      "excerpt": "Learn how to protect your home and pets from sudden heavy rainfall as shifting weather patterns increase the risk of local flooding and property damage.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/preparing-your-pet-friendly-property-for-extreme-rainfall-and-runoff-d08412.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d08412.jpg",
-      "published_at": "2026-12-21T14:16:58Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-85c30c0d",
-      "title": "Why Your Cat Follows You Downstairs: Understanding the Feline Escort Habit",
-      "excerpt": "Discover the science behind why cats turn a simple trip to the kitchen into a group parade and how to manage this behavior for a safer, stress-free home.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-your-cat-follows-you-downstairs-understanding-the-feline-escort-habi-2116ce.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2116ce.jpg",
-      "published_at": "2026-12-21T12:17:54Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-cfcc46b9",
-      "title": "North Korea Expands Nuclear Arsenal with Reach to Continental United States",
-      "excerpt": "Recent assessments indicate Pyongyang now possesses approximately 60 nuclear warheads and advanced missile technology capable of reaching the North American mainland.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/north-korea-expands-nuclear-arsenal-with-reach-to-continental-united-sta-93ad19.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/93ad19.jpg",
-      "published_at": "2026-12-21T12:17:00Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }
