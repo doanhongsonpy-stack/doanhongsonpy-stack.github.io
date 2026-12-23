@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-23T20:20:14Z",
-  "count": 291,
+  "generated_at": "2026-12-23T22:24:06Z",
+  "count": 294,
   "articles": [
+    {
+      "id": "rss-bfd5ea00",
+      "title": "Protect Your Household Privacy with Proton’s New Translation Tool",
+      "excerpt": "Switch to a secure, private alternative for translating pet care labels and international home manuals without compromising your personal data.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/protect-your-household-privacy-with-proton-s-new-translation-tool-01e0bd.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/01e0bd.jpg",
+      "published_at": "2026-12-23T22:21:15Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-5b2d6a6c",
+      "title": "Oklahoma City Pet Store Ban: What It Means for Responsible Pet Ownership",
+      "excerpt": "Oklahoma City’s recent move to restrict pet store sales marks a shift in animal welfare. Here is how pet parents can navigate sourcing and health safety.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/oklahoma-city-pet-store-ban-what-it-means-for-responsible-pet-ownership-4a865c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4a865c.jpg",
+      "published_at": "2026-12-23T22:19:55Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-95b1e193",
+      "title": "Ukraine and Russia Begin Two-Day Christmas Ceasefire Amid Ongoing Conflict",
+      "excerpt": "A two-day Christmas ceasefire has commenced between Ukraine and Russia, marking the first nationwide pause in hostilities since the spring of this year.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/ukraine-and-russia-begin-two-day-christmas-ceasefire-amid-ongoing-confli-ac2f96.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ac2f96.jpg",
+      "published_at": "2026-12-23T22:19:28Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-233674c2",
       "title": "The Simple $14 Kitchen Upgrade That Finally Eliminated My Musty Sponges",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-22T06:20:51Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-ec533d73",
-      "title": "Dog Food Recall Alert: Essential Steps for U.S. Pet Parents",
-      "excerpt": "Stay informed on current dog food safety alerts. Follow these practical steps to verify your pantry and protect your pet from potential health risks.",
-      "category": "pet",
-      "sub_category": "pet-alerts",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/dog-food-recall-alert-essential-steps-for-u-s-pet-parents-6b1600.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/6b1600.jpg",
-      "published_at": "2026-12-22T06:20:02Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-3d0bbc03",
-      "title": "UN Appoints Catherine Pollard as Caretaker Chief Amid Succession Impasse",
-      "excerpt": "The United Nations has named Catherine Pollard as caretaker secretary-general effective January 1, as the search for a permanent successor to Antonio Guterres stalls.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/un-appoints-catherine-pollard-as-caretaker-chief-amid-succession-impasse-859054.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/859054.jpg",
-      "published_at": "2026-12-22T06:18:41Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-0c02f2cb",
-      "title": "Israel's New Government Faces Early Stability Challenges Amid Ongoing Unrest",
-      "excerpt": "Israel's new administration faces immediate pressure as security incidents persist despite initial pledges to exercise restraint in regional operations.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/israel-s-new-government-faces-early-stability-challenges-amid-ongoing-un-c86144.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/c86144.jpg",
-      "published_at": "2026-12-22T05:30:27Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
