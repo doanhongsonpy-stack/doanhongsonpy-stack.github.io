@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-23T18:20:21Z",
-  "count": 288,
+  "generated_at": "2026-12-23T20:20:14Z",
+  "count": 291,
   "articles": [
+    {
+      "id": "rss-233674c2",
+      "title": "The Simple $14 Kitchen Upgrade That Finally Eliminated My Musty Sponges",
+      "excerpt": "Tired of the lingering damp smell in your kitchen sink? This affordable, low-profile drying rack is the secret to keeping your sponges fresh and bacteria-free.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-simple-14-kitchen-upgrade-that-finally-eliminated-my-musty-sponges-107004.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/107004.jpg",
+      "published_at": "2026-12-23T20:18:05Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-b25fad92",
+      "title": "How Your Support Fights Dog Hunger and Keeps Rescues Thriving",
+      "excerpt": "When we come together to support animal welfare, we change lives. Discover how collective action provides millions of meals and helps dogs like Cindy find safety.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/how-your-support-fights-dog-hunger-and-keeps-rescues-thriving-a7596c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a7596c.jpg",
+      "published_at": "2026-12-23T20:17:36Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-e55ee453",
+      "title": "Iraq Suspends Oil Exports Following Drone Strikes Near Basra Port Facilities",
+      "excerpt": "Iraqi authorities have halted all oil exports from the Basra region after drone attacks targeted three tankers, triggering immediate energy security concerns.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/iraq-suspends-oil-exports-following-drone-strikes-near-basra-port-facili-d6a354.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d6a354.jpg",
+      "published_at": "2026-12-23T20:17:05Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-879e9706",
       "title": "Smart Budgeting: How French Retail Shifts Can Inform Your Home Savings",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/israel-s-new-government-faces-early-stability-challenges-amid-ongoing-un-c86144.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/c86144.jpg",
       "published_at": "2026-12-22T05:30:27Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-03d67e75",
-      "title": "Maximize Your Square Footage: Kitchen Banquettes with Hidden Storage",
-      "excerpt": "Transform your dining nook into a high-efficiency zone with banquette seating that hides clutter while providing comfortable, durable space for the whole family.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/maximize-your-square-footage-kitchen-banquettes-with-hidden-storage-fe89c6.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/fe89c6.jpg",
-      "published_at": "2026-12-22T02:18:32Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-ad6e9eb3",
-      "title": "New Frog Species Discovered: What Pet Parents Need to Know About Amphibians",
-      "excerpt": "Scientists have identified a unique flying frog in Sulawesi. While this discovery is exciting, it serves as a reminder to keep household pets away from wild amphibians.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/new-frog-species-discovered-what-pet-parents-need-to-know-about-amphibia-18008f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/18008f.jpg",
-      "published_at": "2026-12-22T02:18:01Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-017fdd98",
-      "title": "Azerbaijani Journalist Dies in Custody; Prosecutors Initiate Formal Inquiry",
-      "excerpt": "A detained journalist has died while in state custody in Azerbaijan. Prosecutors have opened an investigation into the circumstances surrounding the fatality.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/azerbaijani-journalist-dies-in-custody-prosecutors-initiate-formal-inqui-4570b2.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/4570b2.jpg",
-      "published_at": "2026-12-22T02:17:32Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }
