@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-22T22:19:43Z",
-  "count": 259,
+  "generated_at": "2026-12-23T00:20:56Z",
+  "count": 262,
   "articles": [
+    {
+      "id": "rss-4be4325f",
+      "title": "Argentine Court Sentences Medical Team Over Death of Diego Maradona",
+      "excerpt": "Three members of Diego Maradona’s medical team have received prison sentences following a court ruling in Argentina regarding the football icon's 2020 death.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/argentine-court-sentences-medical-team-over-death-of-diego-maradona-12fa23.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/12fa23.jpg",
+      "published_at": "2026-12-23T00:19:23Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-00b7cd00",
+      "title": "The Practical Guide to Crafting All-Natural Soap at Home",
+      "excerpt": "Master the fundamentals of cold-process soap making to reduce household waste and control the ingredients touching your family's skin.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/the-practical-guide-to-crafting-all-natural-soap-at-home-30074c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/30074c.jpg",
+      "published_at": "2026-12-23T00:17:35Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-88a1ebbd",
+      "title": "When Wildfires Burn Abroad: Protecting Your Pets During Global Smoke Events",
+      "excerpt": "As Amazon wildfires highlight the strain on global emergency response, learn how U.S. pet parents can prepare for air quality shifts and local disaster preparedness.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/when-wildfires-burn-abroad-protecting-your-pets-during-global-smoke-even-c33969.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c33969.jpg",
+      "published_at": "2026-12-23T00:16:52Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-88970e04",
       "title": "Swiss Authorities Quarantine Over 70 Following Measles Outbreak in Basel",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-21T08:16:59Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-9f592a75",
-      "title": "Haiti Faces Escalating Hunger Crisis Amid Persistent Gang Violence",
-      "excerpt": "International aid groups report that rampant gang violence in Haiti is severely hindering the delivery of food and medical supplies, worsening child malnutrition.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/haiti-faces-escalating-hunger-crisis-amid-persistent-gang-violence-ec3e7e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ec3e7e.jpg",
-      "published_at": "2026-12-21T06:20:11Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-5892d2aa",
-      "title": "Solar Power Safety: Protecting Backyard Wildlife and Pets During Home Upgrades",
-      "excerpt": "As solar adoption grows, homeowners must balance renewable energy goals with the safety of local wildlife and household pets through smart installation practices.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/solar-power-safety-protecting-backyard-wildlife-and-pets-during-home-upg-ee0499.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ee0499.jpg",
-      "published_at": "2026-12-21T05:43:08Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-bfdf5473",
-      "title": "Tennessee Judge Overturns Murder Conviction After 16 Years of Wrongful Imprisonment",
-      "excerpt": "A Tennessee judge has vacated the murder conviction of Andrew Hayes after 16 years, delivering an emotional address during the court proceedings.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/tennessee-judge-overturns-murder-conviction-after-16-years-of-wrongful-i-04fbf6.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/04fbf6.jpg",
-      "published_at": "2026-12-21T05:39:29Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
