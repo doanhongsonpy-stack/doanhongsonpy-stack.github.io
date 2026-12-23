@@ -1,5 +1,35 @@
 [
   {
+    "article_id": "rss-ef5a911f",
+    "slug": "taliban-reports-civilian-casualties-following-pakistani-strikes-in-afgha",
+    "hash6": "fa8502",
+    "title": "Taliban Reports Civilian Casualties Following Pakistani Strikes in Afghanistan",
+    "category": "world",
+    "suggested_queries": [
+      "mountainous border landscape afghanistan pakistan",
+      "Taliban Reports Civilian Casualties Following Pakistani Strikes in Afghanistan"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-23T12:18:20Z",
+    "updated_at": "2026-12-23T12:18:20Z"
+  },
+  {
+    "article_id": "rss-c8704b9a",
+    "slug": "beirut-christmas-tree-set-ablaze-amid-escalating-anti-government-protest",
+    "hash6": "177c39",
+    "title": "Beirut Christmas Tree Set Ablaze Amid Escalating Anti-Government Protests",
+    "category": "world",
+    "suggested_queries": [
+      "Beirut central district parliament landmark",
+      "Beirut Christmas Tree Set Ablaze Amid Escalating Anti-Government Protests"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-23T12:17:45Z",
+    "updated_at": "2026-12-23T12:17:45Z"
+  },
+  {
     "article_id": "rss-1193e335",
     "slug": "us-president-reaffirms-support-for-israel-during-high-level-florida-meet",
     "hash6": "b35dc3",

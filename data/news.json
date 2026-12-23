@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-23T10:19:20Z",
-  "count": 277,
+  "generated_at": "2026-12-23T12:20:26Z",
+  "count": 280,
   "articles": [
+    {
+      "id": "rss-cb7f0549",
+      "title": "Experts Advise Sustainable Toy Selection Strategies for Holiday Shoppers",
+      "excerpt": "As the holiday season approaches, curators at The Strong National Museum of Play offer guidance on identifying sustainable toy options for consumers.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/experts-advise-sustainable-toy-selection-strategies-for-holiday-shoppers-1002e6.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1002e6.jpg",
+      "published_at": "2026-12-23T12:18:45Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-8e2001d5",
+      "title": "Eco-Friendly Energy Shifts: Managing Your Home Budget and Carbon Footprint",
+      "excerpt": "As California navigates complex climate policies and rising energy costs, learn how to keep your household efficient, pet-safe, and budget-conscious during the green transition.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/eco-friendly-energy-shifts-managing-your-home-budget-and-carbon-footprin-6f8871.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/6f8871.jpg",
+      "published_at": "2026-12-23T12:17:02Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-a6dc40ba",
+      "title": "Managing High-Speed Recall: Safety Tips for Multi-Dog Beach Outings",
+      "excerpt": "A viral Golden Retriever demonstrates why perfect recall requires careful spatial awareness to prevent high-impact collisions between pets during outdoor play.",
+      "category": "pet",
+      "sub_category": "pet-alerts",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/managing-high-speed-recall-safety-tips-for-multi-dog-beach-outings-edd2bb.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/edd2bb.jpg",
+      "published_at": "2026-12-23T12:16:41Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-a0fad514",
       "title": "Rising Age of Grandmotherhood Shifts Global Family Care Dynamics and Traditions",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-21T19:27:20Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-f1d18dcb",
-      "title": "How to Lift Carpet Stains Fast Using This Common Kitchen Staple",
-      "excerpt": "Discover how a simple box of baking soda can revive your rugs and eliminate stubborn odors without the need for harsh chemicals or expensive professional cleaning.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/how-to-lift-carpet-stains-fast-using-this-common-kitchen-staple-3c4b55.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/3c4b55.jpg",
-      "published_at": "2026-12-21T18:17:47Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-b1fccf07",
-      "title": "Turn Mealtime Into Enrichment: How to Choose the Right Snuffle Mat",
-      "excerpt": "Transform your dog's daily routine by using their natural foraging instincts. Learn how to select and use a snuffle mat to provide essential mental stimulation.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/turn-mealtime-into-enrichment-how-to-choose-the-right-snuffle-mat-6d54bc.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/6d54bc.jpg",
-      "published_at": "2026-12-21T18:17:04Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-7487678a",
-      "title": "UK Government Faces Rising Homelessness Crisis Ahead of Winter Deadline",
-      "excerpt": "British authorities struggle to meet rough sleeping reduction targets as rising trauma and housing shortages complicate the Prime Minister's pledge for seasonal relief.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/uk-government-faces-rising-homelessness-crisis-ahead-of-winter-deadline-1cf99b.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1cf99b.jpg",
-      "published_at": "2026-12-21T16:20:14Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
