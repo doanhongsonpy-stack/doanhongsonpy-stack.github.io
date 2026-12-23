@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-23T14:23:41Z",
-  "count": 282,
+  "generated_at": "2026-12-23T16:23:58Z",
+  "count": 285,
   "articles": [
+    {
+      "id": "rss-5a342bc1",
+      "title": "7 Essential Winter Home Security Tasks for Pet-Friendly Households",
+      "excerpt": "Prepare your home for the darker, colder months with these practical security steps designed to keep your family, pets, and property safe all winter long.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/7-essential-winter-home-security-tasks-for-pet-friendly-households-72a133.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/72a133.jpg",
+      "published_at": "2026-12-23T16:20:14Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-2c9f7034",
+      "title": "13 Ways Your Dog Makes the Holiday Season Feel Truly Magical",
+      "excerpt": "From festive greetings to quiet fireside snuggles, discover how your dog turns standard holiday traditions into core memories for your entire family.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/13-ways-your-dog-makes-the-holiday-season-feel-truly-magical-2b1818.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2b1818.jpg",
+      "published_at": "2026-12-23T16:17:45Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-1b8983c5",
+      "title": "Kenya Declared Ebola-Free Following 42-Day Monitoring Period",
+      "excerpt": "Kenya's Health Ministry has officially declared the country Ebola-free after 42 days passed without any new confirmed cases following an October outbreak.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/kenya-declared-ebola-free-following-42-day-monitoring-period-8b4683.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/8b4683.jpg",
+      "published_at": "2026-12-23T16:17:11Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-5498fde4",
       "title": "The Compassionate Guide to Planning for Life’s Final Chapter at Home",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/england-health-services-face-scrutiny-over-use-of-non-specialist-staff-f-faf296.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/faf296.jpg",
       "published_at": "2026-12-22T00:17:01Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-e0c24ac4",
-      "title": "Protecting Your Home Environment as the EPA Archives Go Dark",
-      "excerpt": "With a massive federal environmental database set to vanish, learn how to secure local soil and water records to protect your family and pets.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-your-home-environment-as-the-epa-archives-go-dark-365a5e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/365a5e.jpg",
-      "published_at": "2026-12-21T22:18:30Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-1b4352c3",
-      "title": "Protecting Rare Songbirds: Lessons from the Galápagos Flycatcher Recovery",
-      "excerpt": "Discover how the brujo flycatcher is rebounding from the brink of extinction and what U.S. homeowners can do to protect local bird populations from similar threats.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-rare-songbirds-lessons-from-the-gal-pagos-flycatcher-recovery-fbdcd5.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/fbdcd5.jpg",
-      "published_at": "2026-12-21T22:18:13Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-8ae9760a",
-      "title": "U.S. Congress Approves New AI Chip Export Limits Following Nvidia Controversy",
-      "excerpt": "Lawmakers pass stringent restrictions on high-end semiconductor exports to maintain a technological edge over China following recent industry oversight concerns.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/u-s-congress-approves-new-ai-chip-export-limits-following-nvidia-controv-0ad96f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0ad96f.jpg",
-      "published_at": "2026-12-21T22:16:44Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }
