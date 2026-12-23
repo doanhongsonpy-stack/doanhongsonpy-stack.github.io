@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-23T02:21:37Z",
-  "count": 265,
+  "generated_at": "2026-12-23T04:22:10Z",
+  "count": 268,
   "articles": [
+    {
+      "id": "rss-5d256432",
+      "title": "UN Meteorological Agency Warns Exceptional El Nino to Peak in January",
+      "excerpt": "The World Meteorological Organization reports an intensifying El Nino event, signaling record-breaking global temperatures through 2026 and into 2027.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/un-meteorological-agency-warns-exceptional-el-nino-to-peak-in-january-59f8e8.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/59f8e8.jpg",
+      "published_at": "2026-12-23T04:20:46Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-5f8c3fa1",
+      "title": "Building a Greener Foundation: Sustainable Living for Modern Households",
+      "excerpt": "As sustainable housing developments gain momentum, here is how to audit your own home for better energy efficiency, pet safety, and long-term material health.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/building-a-greener-foundation-sustainable-living-for-modern-households-d9ef10.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d9ef10.jpg",
+      "published_at": "2026-12-23T04:19:36Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-976b1e27",
+      "title": "Global Sports and Stray Dogs: What U.S. Pet Parents Need to Know",
+      "excerpt": "As Morocco prepares for the 2030 World Cup, reports of stray dog culls have sparked international concern. Here is how U.S. pet owners can advocate for change.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/global-sports-and-stray-dogs-what-u-s-pet-parents-need-to-know-d3968d.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d3968d.jpg",
+      "published_at": "2026-12-23T04:19:06Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
     {
       "id": "rss-553fa085",
       "title": "Displaced Father Seeks New Life in Spain Following Loss of Family in Gaza",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-21T10:17:37Z",
       "is_evergreen": false,
       "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-bdae9939",
-      "title": "Trump Administration Visa Policies Drive Rise in Family Separations Overseas",
-      "excerpt": "A shift in visa processing under the Trump administration has left over 200,000 immigrants stranded abroad, creating a new wave of prolonged family separations.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/trump-administration-visa-policies-drive-rise-in-family-separations-over-f66f87.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/f66f87.jpg",
-      "published_at": "2026-12-21T10:17:21Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-4234cf19",
-      "title": "Climate Resilience at Home: Lessons from the Front Lines of Disasterville",
-      "excerpt": "Discover how mixed-reality disaster training is shaping the next generation of emergency response and learn practical steps to harden your own household against extreme weather.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/climate-resilience-at-home-lessons-from-the-front-lines-of-disasterville-933e0e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/933e0e.jpg",
-      "published_at": "2026-12-21T10:16:43Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "evergreen-2026-12-21-seo-winter-001",
-      "title": "Winter Sidewalk Salt and Holiday Food Safety Checklist for U.S. Pets",
-      "excerpt": "Protect your pets from chemical burns, antifreeze poisoning, and toxic holiday treats with our practical winter safety checklist for American homeowners.",
-      "category": "pet",
-      "sub_category": "pet-alerts",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/winter-sidewalk-salt-and-holiday-food-safety-checklist-for-u-s-pets-2f8eff.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2f8eff.jpg",
-      "published_at": "2026-12-21T08:18:00Z",
-      "is_evergreen": true,
-      "persona": "Cozy Home Dispatch Evergreen Desk"
     }
   ]
 }
