@@ -1,65 +1,78 @@
 [
   {
-    "article_id": "rss-48eed527",
-    "slug": "protecting-your-household-from-hidden-wildlife-risks-in-pet-products",
-    "hash6": "3f5b7f",
-    "title": "Protecting Your Household from Hidden Wildlife Risks in Pet Products",
+    "article_id": "rss-32b002ac",
+    "slug": "urgent-cat-food-recall-what-you-need-to-know-about-salmonella-safety",
+    "hash6": "1d603f",
+    "title": "Urgent Cat Food Recall: What You Need to Know About Salmonella Safety",
     "category": "pet",
     "suggested_queries": [
-      "dog looking at food bag",
-      "Protecting Your Household from Hidden Wildlife Risks in Pet Products"
-    ],
-    "status": "fulfilled",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-24T18:18:22Z",
-    "updated_at": "2026-12-24T18:19:33Z",
-    "image_local": "/assets/images/3f5b7f.jpg",
-    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/puppy-golden-retriever-dog-10391143/\" target=\"_blank\" rel=\"noopener noreferrer\">JACLOU-DL</a> via Pixabay"
-  },
-  {
-    "article_id": "rss-ae2dbebc",
-    "slug": "dutch-court-halts-meta-smart-glasses-sales-citing-privacy-and-covert-fil",
-    "hash6": "c6b8b2",
-    "title": "Dutch Court Halts Meta Smart Glasses Sales Citing Privacy and Covert Filming Risks",
-    "category": "world",
-    "suggested_queries": [
-      "The Hague Peace Palace exterior landscape",
-      "Dutch Court Halts Meta Smart Glasses Sales Citing Privacy and Covert Filming Risks"
+      "cat eating from ceramic bowl",
+      "Urgent Cat Food Recall: What You Need to Know About Salmonella Safety"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-24T18:17:23Z",
-    "updated_at": "2026-12-24T18:17:23Z"
+    "created_at": "2026-12-24T21:38:57Z",
+    "updated_at": "2026-12-24T21:38:57Z"
   },
   {
-    "article_id": "rss-befa8009",
-    "slug": "manchester-united-manager-calls-for-january-signings-to-reverse-season-s",
-    "hash6": "bad93c",
-    "title": "Manchester United Manager Calls for January Signings to Reverse Season Slump",
-    "category": "world",
+    "article_id": "rss-ec533d73",
+    "slug": "dog-food-recall-alert-essential-steps-for-u-s-pet-parents",
+    "hash6": "6b1600",
+    "title": "Dog Food Recall Alert: Essential Steps for U.S. Pet Parents",
+    "category": "pet",
     "suggested_queries": [
-      "manchester city stadium aerial view",
-      "Manchester United Manager Calls for January Signings to Reverse Season Slump"
+      "dog food bowl in kitchen",
+      "Dog Food Recall Alert: Essential Steps for U.S. Pet Parents"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-24T18:16:58Z",
-    "updated_at": "2026-12-24T18:16:58Z"
+    "created_at": "2026-12-24T21:37:50Z",
+    "updated_at": "2026-12-24T21:37:50Z"
   },
   {
-    "article_id": "rss-9b2ec513",
-    "slug": "economic-crisis-forces-children-into-labor-markets-across-war-torn-yemen",
-    "hash6": "98b10d",
-    "title": "Economic Crisis Forces Children into Labor Markets Across War-Torn Yemen",
-    "category": "world",
+    "article_id": "rss-319ad38a",
+    "slug": "veterinary-research-call-how-your-cat-can-help-advance-feline-medicine",
+    "hash6": "785601",
+    "title": "Veterinary Research Call: How Your Cat Can Help Advance Feline Medicine",
+    "category": "pet",
     "suggested_queries": [
-      "yemen city street market landscape",
-      "Economic Crisis Forces Children into Labor Markets Across War-Torn Yemen"
+      "veterinarian examining a cat",
+      "Veterinary Research Call: How Your Cat Can Help Advance Feline Medicine"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-24T18:16:32Z",
-    "updated_at": "2026-12-24T18:16:32Z"
+    "created_at": "2026-12-24T21:36:49Z",
+    "updated_at": "2026-12-24T21:36:49Z"
+  },
+  {
+    "article_id": "rss-739b20ad",
+    "slug": "urgent-recall-rawr-chicken-eats-frozen-raw-cat-food-and-salmonella-risk",
+    "hash6": "5a686c",
+    "title": "Urgent Recall: RAWR Chicken Eats Frozen Raw Cat Food and Salmonella Risk",
+    "category": "pet",
+    "suggested_queries": [
+      "frozen raw pet food packaging",
+      "Urgent Recall: RAWR Chicken Eats Frozen Raw Cat Food and Salmonella Risk"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-24T21:35:56Z",
+    "updated_at": "2026-12-24T21:35:56Z"
+  },
+  {
+    "article_id": "rss-43435885",
+    "slug": "urgent-recall-cat-food-pulled-across-17-states-over-salmonella-risks",
+    "hash6": "a9894e",
+    "title": "Urgent Recall: Cat Food Pulled Across 17 States Over Salmonella Risks",
+    "category": "pet",
+    "suggested_queries": [
+      "cat eating from bowl",
+      "Urgent Recall: Cat Food Pulled Across 17 States Over Salmonella Risks"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-24T21:35:18Z",
+    "updated_at": "2026-12-24T21:35:18Z"
   },
   {
     "article_id": "rss-5a5f096f",
@@ -86,10 +99,12 @@
       "clean modern living room with pet",
       "How Changing Weather Patterns Impact Your Pet’s Home Environment"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-24T17:35:03Z",
-    "updated_at": "2026-12-24T17:35:03Z"
+    "updated_at": "2026-12-24T21:21:30Z",
+    "image_local": "/assets/images/3252b9.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@dreametech?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Dreame Vacuum Cleaner</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-8e2001d5",
@@ -101,10 +116,12 @@
       "modern minimalist living room with pet",
       "Eco-Friendly Home Maintenance: Keeping Your Space Clean and Efficient"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-24T17:34:21Z",
-    "updated_at": "2026-12-24T17:34:21Z"
+    "updated_at": "2026-12-24T21:22:22Z",
+    "image_local": "/assets/images/7bdaad.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@francotheshooter?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Franco Debartolo</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-dd477529",
