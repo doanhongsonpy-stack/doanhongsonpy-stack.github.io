@@ -1,9 +1,74 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-24T10:19:23Z",
-  "count": 312,
+  "generated_at": "2026-12-24T12:19:33Z",
+  "count": 317,
   "articles": [
+    {
+      "id": "evergreen-2026-12-24-seo-ready-002",
+      "title": "Pet Evacuation Go Bag Checklist: Wildfire & Hurricane Prep for U.S. Homes",
+      "excerpt": "A practical, room-by-room guide to building a pet emergency kit for wildfire and hurricane evacuations. Ensure your dogs and cats are ready for a quick exit.",
+      "category": "home",
+      "sub_category": "readiness",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/pet-evacuation-go-bag-checklist-wildfire-hurricane-prep-for-u-s-homes-111bef.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/111bef.jpg",
+      "published_at": "2026-12-24T12:18:26Z",
+      "is_evergreen": true,
+      "persona": "Cozy Home Dispatch Evergreen Desk"
+    },
+    {
+      "id": "rss-92b3caad",
+      "title": "Sahel Alliance Leaders Warn Against External Efforts to Destabilize AES Bloc",
+      "excerpt": "Military leaders from Burkina Faso, Mali, and Niger have issued a joint warning against foreign interference aimed at undermining their newly formed regional security alliance.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/sahel-alliance-leaders-warn-against-external-efforts-to-destabilize-aes-a57627.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a57627.jpg",
+      "published_at": "2026-12-24T12:18:00Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-ca731557",
+      "title": "Managing Household Inflation: Smart Kitchen Systems to Offset Rising Costs",
+      "excerpt": "Learn how to insulate your household budget from global economic shifts by mastering pantry longevity, energy-efficient cooking, and strategic bulk storage.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/managing-household-inflation-smart-kitchen-systems-to-offset-rising-cost-9adcbc.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9adcbc.jpg",
+      "published_at": "2026-12-24T12:17:23Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-739b20ad",
+      "title": "RAWR Recalls Specific Lot of Frozen Raw Cat Food Over Salmonella Risk",
+      "excerpt": "California-based RAWR issues a voluntary recall for one lot of Chicken Eats frozen raw cat food following FDA testing that indicated potential Salmonella contamination.",
+      "category": "pet",
+      "sub_category": "pet-alerts",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/rawr-recalls-specific-lot-of-frozen-raw-cat-food-over-salmonella-risk-2d1e93.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2d1e93.jpg",
+      "published_at": "2026-12-24T12:17:05Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-8eee48c4",
+      "title": "Massachusetts Rescue Seeks Urgent Support for Dog with Spinal Condition",
+      "excerpt": "A two-year-old dog in Massachusetts requires specialized medical intervention for a spinal condition, highlighting the critical need for local veterinary support and awareness.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/massachusetts-rescue-seeks-urgent-support-for-dog-with-spinal-condition-2c7534.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2c7534.jpg",
+      "published_at": "2026-12-24T11:52:54Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-d0bc3e19",
       "title": "Psychological Research Reframes Nostalgia as Functional Tool for Holiday Stress",
@@ -718,71 +783,6 @@
       "published_at": "2026-12-22T22:17:28Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-0a05d0d5",
-      "title": "Flint Veterinary Clinic Pairs Holiday Grinch Photos with Rescue Support",
-      "excerpt": "A local Michigan veterinary clinic is blending holiday cheer with community action, hosting a Grinch-themed photo event to benefit regional animal rescue efforts.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/flint-veterinary-clinic-pairs-holiday-grinch-photos-with-rescue-support-7e5b99.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/7e5b99.jpg",
-      "published_at": "2026-12-22T22:17:00Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-b0b923f4",
-      "title": "Escalating Conflict in Sudan Raises Concerns Over Potential Regional Spillover",
-      "excerpt": "The ongoing conflict in Sudan continues to intensify, spreading across the nation and triggering a deepening humanitarian crisis with significant regional risks.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/escalating-conflict-in-sudan-raises-concerns-over-potential-regional-spi-6eda79.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/6eda79.jpg",
-      "published_at": "2026-12-22T20:21:17Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-13b9ff11",
-      "title": "How to Use Kitchen Curtains to Soften Your Rental’s Hard Surfaces",
-      "excerpt": "Transform your kitchen's aesthetic and acoustics with simple, rental-friendly fabric installations that add warmth without requiring a single permanent change.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/how-to-use-kitchen-curtains-to-soften-your-rental-s-hard-surfaces-200925.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/200925.jpg",
-      "published_at": "2026-12-22T20:18:08Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-131d3d9f",
-      "title": "When Wildfire Threatens Local Wildlife: Lessons from the Palisades Rescue",
-      "excerpt": "UCLA biologists recently rescued an endangered fish species from a wildfire zone. Here is how homeowners can support local wildlife safety during emergencies.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/when-wildfire-threatens-local-wildlife-lessons-from-the-palisades-rescue-ffd8f4.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ffd8f4.jpg",
-      "published_at": "2026-12-22T20:17:41Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-bf62c820",
-      "title": "German Authorities Thwart Arson Plot Targeting Drone Component Manufacturer",
-      "excerpt": "German law enforcement officials have arrested two individuals suspected of plotting an arson attack against a company producing drone parts for Ukraine.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/german-authorities-thwart-arson-plot-targeting-drone-component-manufactu-c0b8b0.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/c0b8b0.jpg",
-      "published_at": "2026-12-22T18:18:31Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
