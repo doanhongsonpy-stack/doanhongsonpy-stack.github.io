@@ -1,5 +1,35 @@
 [
   {
+    "article_id": "rss-ca173778",
+    "slug": "catherine-pollard-appointed-as-first-interim-female-un-secretary-general",
+    "hash6": "8ef92c",
+    "title": "Catherine Pollard Appointed as First Interim Female UN Secretary-General",
+    "category": "world",
+    "suggested_queries": [
+      "United Nations headquarters building exterior",
+      "Catherine Pollard Appointed as First Interim Female UN Secretary-General"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-24T02:17:43Z",
+    "updated_at": "2026-12-24T02:17:43Z"
+  },
+  {
+    "article_id": "rss-3e7071d1",
+    "slug": "u-s-federal-judge-blocks-trump-administration-effort-to-expel-somali-ref",
+    "hash6": "0bf23f",
+    "title": "U.S. Federal Judge Blocks Trump Administration Effort to Expel Somali Refugees",
+    "category": "world",
+    "suggested_queries": [
+      "U.S. federal courthouse exterior architecture",
+      "U.S. Federal Judge Blocks Trump Administration Effort to Expel Somali Refugees"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-24T02:17:05Z",
+    "updated_at": "2026-12-24T02:17:05Z"
+  },
+  {
     "article_id": "rss-8fba2ca0",
     "slug": "10-cheeky-secret-santa-gifts-that-actually-clean-your-home",
     "hash6": "af06f7",
@@ -9,10 +39,12 @@
       "modern kitchen sink cleaning tools",
       "10 Cheeky Secret Santa Gifts That Actually Clean Your Home"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-23T22:20:41Z",
-    "updated_at": "2026-12-23T22:20:41Z"
+    "updated_at": "2026-12-24T02:22:42Z",
+    "image_local": "/assets/images/af06f7.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@claybanks?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Clay Banks</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-d46a8d20",

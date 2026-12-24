@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-24T00:20:34Z",
-  "count": 297,
+  "generated_at": "2026-12-24T02:22:43Z",
+  "count": 301,
   "articles": [
+    {
+      "id": "rss-efbcf41c",
+      "title": "Managing Household Budgets and Pet Care During Economic Shifts",
+      "excerpt": "Rising costs impact every corner of the home. Learn how to maintain a clean, pet-safe environment while optimizing your household budget and resources.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/managing-household-budgets-and-pet-care-during-economic-shifts-dbd5f8.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/dbd5f8.jpg",
+      "published_at": "2026-12-24T02:20:56Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-35194131",
+      "title": "Protecting Your Pets: Lessons from Global Forest Safety Standards",
+      "excerpt": "While Tasmania’s towering forests offer a glimpse into ancient ecosystems, they remind us that pet safety begins with understanding the environment around us.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-your-pets-lessons-from-global-forest-safety-standards-606203.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/606203.jpg",
+      "published_at": "2026-12-24T02:20:21Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-8b29a8cb",
+      "title": "U.S. and China Extend Trade Truce for Six Months Amid Chip Policy Tensions",
+      "excerpt": "Washington and Beijing have agreed to a six-month extension of their current trade truce as the U.S. evaluates new restrictions on semiconductor exports.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/u-s-and-china-extend-trade-truce-for-six-months-amid-chip-policy-tension-b4a93f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b4a93f.jpg",
+      "published_at": "2026-12-24T02:18:11Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-9419962c",
       "title": "How Changing Weather Patterns Affect Your Pet’s Home Environment",
@@ -81,6 +120,19 @@
       "published_at": "2026-12-23T22:19:28Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-8fba2ca0",
+      "title": "10 Cheeky Secret Santa Gifts That Actually Clean Your Home",
+      "excerpt": "Skip the dust-collecting trinkets this year. We have curated a list of functional, slightly irreverent gifts that keep your home tidy and your guests laughing.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/10-cheeky-secret-santa-gifts-that-actually-clean-your-home-af06f7.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/af06f7.jpg",
+      "published_at": "2026-12-23T20:30:37Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
     },
     {
       "id": "rss-233674c2",
@@ -731,58 +783,6 @@
       "published_at": "2026-12-22T10:18:22Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-2d00843e",
-      "title": "Cashew Production and Pet Safety: Navigating Global Sourcing Shifts",
-      "excerpt": "As international cashew demand impacts global forests, U.S. pet owners must understand how these nuts affect household safety and environmental health.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/cashew-production-and-pet-safety-navigating-global-sourcing-shifts-7e66f0.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/7e66f0.jpg",
-      "published_at": "2026-12-22T10:18:05Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-a7aad0ec",
-      "title": "Democratic Midterm Gains Signal Potential Expansion of 2028 Presidential Swing States",
-      "excerpt": "Recent Democratic victories in traditionally Republican strongholds are prompting political analysts to forecast a significantly broader electoral map for the 2028 election cycle.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/democratic-midterm-gains-signal-potential-expansion-of-2028-presidential-f21b8a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/f21b8a.jpg",
-      "published_at": "2026-12-22T10:16:53Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-3a1cd1f7",
-      "title": "Protecting Local Wildlife: Lessons from 2026’s Top Conservation Books",
-      "excerpt": "Discover how the latest environmental literature helps U.S. pet owners safeguard local ecosystems and protect household animals from shifting climate risks.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-local-wildlife-lessons-from-2026-s-top-conservation-books-2a7997.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2a7997.jpg",
-      "published_at": "2026-12-22T09:00:20Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-f9810155",
-      "title": "Smart Last-Minute Home Gifts You Can Pick Up Locally Today",
-      "excerpt": "Beat the shipping deadlines with these practical, pet-safe gift ideas for homeowners that are available for immediate in-store pickup at major U.S. retailers.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/smart-last-minute-home-gifts-you-can-pick-up-locally-today-01e4ea.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/01e4ea.jpg",
-      "published_at": "2026-12-22T08:18:20Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
     }
   ]
 }
