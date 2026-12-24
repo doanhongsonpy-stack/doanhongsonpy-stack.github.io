@@ -1,5 +1,35 @@
 [
   {
+    "article_id": "rss-33e0c017",
+    "slug": "three-killed-seven-injured-in-damascus-taxi-explosion",
+    "hash6": "c7b9b6",
+    "title": "Three Killed, Seven Injured in Damascus Taxi Explosion",
+    "category": "world",
+    "suggested_queries": [
+      "Damascus city skyline sunset",
+      "Three Killed, Seven Injured in Damascus Taxi Explosion"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-24T16:19:16Z",
+    "updated_at": "2026-12-24T16:19:16Z"
+  },
+  {
+    "article_id": "rss-b87f615a",
+    "slug": "suicide-bombing-at-funeral-in-pakistan-s-khyber-pakhtunkhwa-leaves-19-de",
+    "hash6": "c00c34",
+    "title": "Suicide Bombing at Funeral in Pakistan’s Khyber Pakhtunkhwa Leaves 19 Dead",
+    "category": "world",
+    "suggested_queries": [
+      "Pakistan city street emergency response",
+      "Suicide Bombing at Funeral in Pakistan’s Khyber Pakhtunkhwa Leaves 19 Dead"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-24T16:18:39Z",
+    "updated_at": "2026-12-24T16:18:39Z"
+  },
+  {
     "article_id": "rss-6336247c",
     "slug": "silent-threat-how-human-noise-pollution-impacts-local-wildlife-and-pets",
     "hash6": "90c28f",

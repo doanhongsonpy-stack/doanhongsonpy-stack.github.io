@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-24T14:18:17Z",
-  "count": 319,
+  "generated_at": "2026-12-24T16:24:42Z",
+  "count": 322,
   "articles": [
+    {
+      "id": "rss-43435885",
+      "title": "Urgent Recall Alert: Cat Food Pulled in 17 States Over Salmonella Risks",
+      "excerpt": "A new pet food recall has been issued across 17 states due to potential Salmonella contamination. Check your pantry now to ensure your cat's safety.",
+      "category": "pet",
+      "sub_category": "pet-alerts",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/urgent-recall-alert-cat-food-pulled-in-17-states-over-salmonella-risks-b57540.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b57540.jpg",
+      "published_at": "2026-12-24T16:21:49Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-f4d57089",
+      "title": "Manchester City and Arsenal Stars Lead Global 2026 Match and Minute Rankings",
+      "excerpt": "New data reveals that Manchester City and Arsenal players logged the highest volume of matches and minutes played throughout the 2026 football calendar year.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/manchester-city-and-arsenal-stars-lead-global-2026-match-and-minute-rank-3b1447.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/3b1447.jpg",
+      "published_at": "2026-12-24T16:21:17Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-dd477529",
+      "title": "Sustainable Kitchen Upgrades: Investing in Your Home’s Long-Term Health",
+      "excerpt": "Evaluating the shift toward eco-conscious home infrastructure and how to make practical, non-toxic choices for your kitchen and pet-friendly living spaces.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/sustainable-kitchen-upgrades-investing-in-your-home-s-long-term-health-00c110.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/00c110.jpg",
+      "published_at": "2026-12-24T16:17:58Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-fa6bf69d",
       "title": "Winter Wildlife and Your Pets: Managing Backyard Risks in the Cold",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/your-paper-products-and-wildlife-why-peatland-protection-matters-at-home-b5902e.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/b5902e.jpg",
       "published_at": "2026-12-23T02:17:02Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-4be4325f",
-      "title": "Argentine Court Sentences Medical Team Over Death of Diego Maradona",
-      "excerpt": "Three members of Diego Maradona’s medical team have received prison sentences following a court ruling in Argentina regarding the football icon's 2020 death.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/argentine-court-sentences-medical-team-over-death-of-diego-maradona-12fa23.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/12fa23.jpg",
-      "published_at": "2026-12-23T00:19:23Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-00b7cd00",
-      "title": "The Practical Guide to Crafting All-Natural Soap at Home",
-      "excerpt": "Master the fundamentals of cold-process soap making to reduce household waste and control the ingredients touching your family's skin.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/the-practical-guide-to-crafting-all-natural-soap-at-home-30074c.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/30074c.jpg",
-      "published_at": "2026-12-23T00:17:35Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-88a1ebbd",
-      "title": "When Wildfires Burn Abroad: Protecting Your Pets During Global Smoke Events",
-      "excerpt": "As Amazon wildfires highlight the strain on global emergency response, learn how U.S. pet parents can prepare for air quality shifts and local disaster preparedness.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/when-wildfires-burn-abroad-protecting-your-pets-during-global-smoke-even-c33969.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/c33969.jpg",
-      "published_at": "2026-12-23T00:16:52Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
     }
