@@ -1,5 +1,67 @@
 [
   {
+    "article_id": "rss-48eed527",
+    "slug": "protecting-your-household-from-hidden-wildlife-risks-in-pet-products",
+    "hash6": "3f5b7f",
+    "title": "Protecting Your Household from Hidden Wildlife Risks in Pet Products",
+    "category": "pet",
+    "suggested_queries": [
+      "dog looking at food bag",
+      "Protecting Your Household from Hidden Wildlife Risks in Pet Products"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-24T18:18:22Z",
+    "updated_at": "2026-12-24T18:19:33Z",
+    "image_local": "/assets/images/3f5b7f.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/puppy-golden-retriever-dog-10391143/\" target=\"_blank\" rel=\"noopener noreferrer\">JACLOU-DL</a> via Pixabay"
+  },
+  {
+    "article_id": "rss-ae2dbebc",
+    "slug": "dutch-court-halts-meta-smart-glasses-sales-citing-privacy-and-covert-fil",
+    "hash6": "c6b8b2",
+    "title": "Dutch Court Halts Meta Smart Glasses Sales Citing Privacy and Covert Filming Risks",
+    "category": "world",
+    "suggested_queries": [
+      "The Hague Peace Palace exterior landscape",
+      "Dutch Court Halts Meta Smart Glasses Sales Citing Privacy and Covert Filming Risks"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-24T18:17:23Z",
+    "updated_at": "2026-12-24T18:17:23Z"
+  },
+  {
+    "article_id": "rss-befa8009",
+    "slug": "manchester-united-manager-calls-for-january-signings-to-reverse-season-s",
+    "hash6": "bad93c",
+    "title": "Manchester United Manager Calls for January Signings to Reverse Season Slump",
+    "category": "world",
+    "suggested_queries": [
+      "manchester city stadium aerial view",
+      "Manchester United Manager Calls for January Signings to Reverse Season Slump"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-24T18:16:58Z",
+    "updated_at": "2026-12-24T18:16:58Z"
+  },
+  {
+    "article_id": "rss-9b2ec513",
+    "slug": "economic-crisis-forces-children-into-labor-markets-across-war-torn-yemen",
+    "hash6": "98b10d",
+    "title": "Economic Crisis Forces Children into Labor Markets Across War-Torn Yemen",
+    "category": "world",
+    "suggested_queries": [
+      "yemen city street market landscape",
+      "Economic Crisis Forces Children into Labor Markets Across War-Torn Yemen"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-24T18:16:32Z",
+    "updated_at": "2026-12-24T18:16:32Z"
+  },
+  {
     "article_id": "rss-5a5f096f",
     "slug": "zelensky-and-putin-report-truce-stability-as-allies-push-for-extension",
     "hash6": "f4e442",
