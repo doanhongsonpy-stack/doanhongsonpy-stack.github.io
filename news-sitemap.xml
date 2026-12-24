@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/how-changing-weather-patterns-affect-your-pet-s-home-environment-258c24.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T00:18:28Z</news:publication_date>
+      <news:title>How Changing Weather Patterns Affect Your Pet’s Home Environment</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/offshore-wind-and-coastal-wildlife-what-pet-parents-need-to-know-c071c2.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T00:17:48Z</news:publication_date>
+      <news:title>Offshore Wind and Coastal Wildlife: What Pet Parents Need to Know</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/malaysia-s-anwar-ibrahim-maintains-power-after-barisan-nasional-coalitio-4a21e1.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T00:17:01Z</news:publication_date>
+      <news:title>Malaysia’s Anwar Ibrahim Maintains Power After Barisan Nasional Coalition Exit</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/protect-your-household-privacy-with-proton-s-new-translation-tool-01e0bd.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T14:21:12Z</news:publication_date>
       <news:title>Gray Whale Recovery: What Pet Parents Should Know About Coastal Wildlife</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/belgrade-mayor-detained-by-serbian-authorities-over-asset-disclosure-all-dec8ca.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T14:18:59Z</news:publication_date>
-      <news:title>Belgrade Mayor Detained by Serbian Authorities Over Asset Disclosure Allegations</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/smart-home-sanity-maintaining-a-clean-pet-household-amid-tech-shifts-b6d7d3.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T12:17:23Z</news:publication_date>
-      <news:title>Smart Home Sanity: Maintaining a Clean Pet Household Amid Tech Shifts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/moorestown-petsmart-closure-ensuring-continuity-for-local-cat-rescues-f575cd.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T12:17:04Z</news:publication_date>
-      <news:title>Moorestown PetSmart Closure: Ensuring Continuity for Local Cat Rescues</news:title>
     </news:news>
   </url>
 </urlset>

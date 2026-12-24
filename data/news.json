@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-23T22:24:06Z",
-  "count": 294,
+  "generated_at": "2026-12-24T00:20:34Z",
+  "count": 297,
   "articles": [
+    {
+      "id": "rss-9419962c",
+      "title": "How Changing Weather Patterns Affect Your Pet’s Home Environment",
+      "excerpt": "As shifting climate patterns like El Niño impact local wildlife, here is how to keep your home clean, safe, and pest-free for your pets.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/how-changing-weather-patterns-affect-your-pet-s-home-environment-258c24.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/258c24.jpg",
+      "published_at": "2026-12-24T00:18:28Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-58e6311f",
+      "title": "Offshore Wind and Coastal Wildlife: What Pet Parents Need to Know",
+      "excerpt": "As offshore wind projects expand along the U.S. coast, pet owners should understand how these developments impact local marine ecosystems and beach safety.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/offshore-wind-and-coastal-wildlife-what-pet-parents-need-to-know-c071c2.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c071c2.jpg",
+      "published_at": "2026-12-24T00:17:48Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-cd97366a",
+      "title": "Malaysia’s Anwar Ibrahim Maintains Power After Barisan Nasional Coalition Exit",
+      "excerpt": "Prime Minister Anwar Ibrahim retains his position following the departure of the Barisan Nasional coalition, signaling a period of political instability ahead.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/malaysia-s-anwar-ibrahim-maintains-power-after-barisan-nasional-coalitio-4a21e1.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4a21e1.jpg",
+      "published_at": "2026-12-24T00:17:01Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-bfd5ea00",
       "title": "Protect Your Household Privacy with Proton’s New Translation Tool",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/smart-last-minute-home-gifts-you-can-pick-up-locally-today-01e4ea.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/01e4ea.jpg",
       "published_at": "2026-12-22T08:18:20Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-319ad38a",
-      "title": "New Veterinary Research Initiative Aims to Improve Feline Health Standards",
-      "excerpt": "A major call for clinician participation in cat healthcare research is underway, signaling a shift toward more personalized and effective medical care for U.S. house cats.",
-      "category": "pet",
-      "sub_category": "pet-alerts",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/new-veterinary-research-initiative-aims-to-improve-feline-health-standar-a2a5f2.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/a2a5f2.jpg",
-      "published_at": "2026-12-22T08:18:03Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-e6f6a825",
-      "title": "Famine Imminent in South Sudan’s Jonglei State, Famine Review Committee Warns",
-      "excerpt": "International experts warn that famine is expected to strike three counties in South Sudan's Jonglei State, primarily affecting regions currently held by opposition forces.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/famine-imminent-in-south-sudan-s-jonglei-state-famine-review-committee-w-f6a148.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/f6a148.jpg",
-      "published_at": "2026-12-22T08:17:48Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-e76dec53",
-      "title": "Boost Your Household Budget: Navigating COLA and Salary Negotiations",
-      "excerpt": "Maximize your financial health by understanding how Social Security adjustments and proactive salary negotiations can stabilize your home and pet care expenses.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/boost-your-household-budget-navigating-cola-and-salary-negotiations-ca455d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ca455d.jpg",
-      "published_at": "2026-12-22T06:20:51Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
     }
