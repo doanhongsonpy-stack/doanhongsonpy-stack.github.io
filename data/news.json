@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-24T18:20:22Z",
-  "count": 186,
+  "generated_at": "2026-12-24T20:20:41Z",
+  "count": 189,
   "articles": [
+    {
+      "id": "rss-43435885",
+      "title": "Urgent Recall: Cat Food Pulled Across 17 States Over Salmonella Risks",
+      "excerpt": "A recent recall impacts cat owners across 17 states due to potential Salmonella contamination. Check your pantry now to ensure your pet's safety.",
+      "category": "pet",
+      "sub_category": "pet-alerts",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/urgent-recall-cat-food-pulled-across-17-states-over-salmonella-risks-a9894e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a9894e.jpg",
+      "published_at": "2026-12-24T20:18:35Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-ebbd4b2e",
+      "title": "Bethlehem Observes Muted Christmas Eve Amidst Regional Conflict",
+      "excerpt": "Al Jazeera correspondent Nida Ibrahim reports from Bethlehem as the city marks a somber Christmas Eve under the shadow of ongoing regional tensions.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/bethlehem-observes-muted-christmas-eve-amidst-regional-conflict-9d959b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9d959b.jpg",
+      "published_at": "2026-12-24T20:18:02Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-c3984ba2",
+      "title": "The Slow Cooker Strategy: Mastering Low-Effort Meals for Busy Households",
+      "excerpt": "Maximize your kitchen efficiency with these practical tips for using your slow cooker to prepare wholesome, stress-free meals for the entire family.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-slow-cooker-strategy-mastering-low-effort-meals-for-busy-households-cebb8f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/cebb8f.jpg",
+      "published_at": "2026-12-24T20:17:26Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "evergreen-2026-12-24-seo-cat-003",
       "title": "12 Common Houseplants Toxic to Cats and Pet-Safe Swaps for Your Home",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-18T18:18:11Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-fe7fa099",
-      "title": "Golden Years: 6 Gentle Activities Your Senior Dog Still Loves",
-      "excerpt": "Aging doesn't mean your dog has to stop having fun. Discover how to adapt your daily routine to keep your senior pup happy, engaged, and comfortable at home.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/golden-years-6-gentle-activities-your-senior-dog-still-loves-57a549.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/57a549.jpg",
-      "published_at": "2026-12-18T18:17:40Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-59283b4c",
-      "title": "Infant Mortality Reported in Gaza Amid Severe Winter Conditions",
-      "excerpt": "A 33-day-old infant has died in Gaza due to extreme cold, highlighting the critical humanitarian conditions currently facing the region's displaced population.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/infant-mortality-reported-in-gaza-amid-severe-winter-conditions-2b83d3.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2b83d3.jpg",
-      "published_at": "2026-12-18T18:17:10Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-b319d099",
-      "title": "West Virginia Rescue Crisis: How FOALC is Protecting Local Wildlife",
-      "excerpt": "The Friends of Animal Rescue and Care (FOALC) are navigating significant hurdles to sustain their West Virginia facility. Here is what pet owners need to know.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/west-virginia-rescue-crisis-how-foalc-is-protecting-local-wildlife-3f6617.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/3f6617.jpg",
-      "published_at": "2026-12-18T17:57:45Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }

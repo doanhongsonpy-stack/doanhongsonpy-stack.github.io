@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/urgent-recall-cat-food-pulled-across-17-states-over-salmonella-risks-a9894e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T20:18:35Z</news:publication_date>
+      <news:title>Urgent Recall: Cat Food Pulled Across 17 States Over Salmonella Risks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/bethlehem-observes-muted-christmas-eve-amidst-regional-conflict-9d959b.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T20:18:02Z</news:publication_date>
+      <news:title>Bethlehem Observes Muted Christmas Eve Amidst Regional Conflict</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/the-slow-cooker-strategy-mastering-low-effort-meals-for-busy-households-cebb8f.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T20:17:26Z</news:publication_date>
+      <news:title>The Slow Cooker Strategy: Mastering Low-Effort Meals for Busy Households</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/12-common-houseplants-toxic-to-cats-and-pet-safe-swaps-for-your-home-db8274.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T02:18:25Z</news:publication_date>
       <news:title>Sustainable Habits: A Practical Guide to a Non-Toxic, Pet-Safe Home</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/why-your-next-best-friend-might-be-a-senior-shelter-dog-7701c6.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:17:54Z</news:publication_date>
-      <news:title>Why Your Next Best Friend Might Be a Senior Shelter Dog</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/peruvian-andes-mudslide-death-toll-rises-to-21-as-search-operations-cont-ba1b94.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T01:08:07Z</news:publication_date>
-      <news:title>Peruvian Andes Mudslide Death Toll Rises to 21 as Search Operations Continue</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/beyond-the-kennel-how-your-small-donations-change-shelter-dog-lives-d92cb5.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T00:51:06Z</news:publication_date>
-      <news:title>Beyond the Kennel: How Your Small Donations Change Shelter Dog Lives</news:title>
     </news:news>
   </url>
 </urlset>
