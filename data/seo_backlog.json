@@ -102,6 +102,56 @@
     ]
   },
   {
+    "id": "seo-home-005",
+    "category": "home",
+    "sub_category": "home-cleaning",
+    "topic": "Dryer Vent Fire-Safety & Lint-Trap Cleaning Schedule for Pet Households",
+    "target_keyword": "dryer vent cleaning schedule pet hair fire safety",
+    "query": "neat laundry room dryer clean towels",
+    "status": "published",
+    "published_at": "2026-12-22T10:19:02Z",
+    "faqs": [
+      {
+        "question": "Why do pet-friendly homes accumulate dryer lint faster?",
+        "answer": "Shedding dog and cat hair slips past fabric weaves and mats together with cotton lint inside exhaust ducts and behind the lint screen housing."
+      },
+      {
+        "question": "What are signs your exterior dryer vent duct is blocked?",
+        "answer": "Clothes take more than one cycle to dry, the laundry room feels unusually humid, or the outside exhaust flap barely opens while running."
+      },
+      {
+        "question": "How often should rigid metal dryer ducts be brushed out?",
+        "answer": "Clean the lint screen before every load, vacuum the lint housing monthly, and brush the full exhaust duct at least once a year."
+      }
+    ],
+    "is_pillar": true,
+    "season": "winter",
+    "priority_score": 0.0
+  },
+  {
+    "id": "seo-ready-002",
+    "category": "home",
+    "sub_category": "readiness",
+    "season": "summer",
+    "is_pillar": true,
+    "priority_score": 0.0,
+    "topic": "Hurricane & Wildfire Evacuation Go-Bag Checklist for U.S. Households With Dogs and Cats",
+    "target_keyword": "pet evacuation go bag checklist wildfire hurricane us",
+    "query": "dog carrier leash emergency kit modern entryway",
+    "status": "published",
+    "published_at": "2026-12-24T12:18:26Z",
+    "faqs": [
+      {
+        "question": "How many days of pet food and water belong in an emergency go-bag?",
+        "answer": "FEMA recommends packing at least 3 to 7 days of sealed kibble or canned food, plus 1 gallon of drinking water per person and extra water for each pet."
+      },
+      {
+        "question": "What documents should you keep inside your pet emergency kit?",
+        "answer": "Include waterproof copies of rabies and vaccination records, microchip registration numbers, current medications, and a recent clear photo of each pet."
+      }
+    ]
+  },
+  {
     "id": "seo-dog-003",
     "category": "pet",
     "sub_category": "dogs",
@@ -561,33 +611,6 @@
     "priority_score": 0.0
   },
   {
-    "id": "seo-home-005",
-    "category": "home",
-    "sub_category": "home-cleaning",
-    "topic": "Dryer Vent Fire-Safety & Lint-Trap Cleaning Schedule for Pet Households",
-    "target_keyword": "dryer vent cleaning schedule pet hair fire safety",
-    "query": "neat laundry room dryer clean towels",
-    "status": "published",
-    "published_at": "2026-12-22T10:19:02Z",
-    "faqs": [
-      {
-        "question": "Why do pet-friendly homes accumulate dryer lint faster?",
-        "answer": "Shedding dog and cat hair slips past fabric weaves and mats together with cotton lint inside exhaust ducts and behind the lint screen housing."
-      },
-      {
-        "question": "What are signs your exterior dryer vent duct is blocked?",
-        "answer": "Clothes take more than one cycle to dry, the laundry room feels unusually humid, or the outside exhaust flap barely opens while running."
-      },
-      {
-        "question": "How often should rigid metal dryer ducts be brushed out?",
-        "answer": "Clean the lint screen before every load, vacuum the lint housing monthly, and brush the full exhaust duct at least once a year."
-      }
-    ],
-    "is_pillar": true,
-    "season": "winter",
-    "priority_score": 0.0
-  },
-  {
     "id": "seo-fall-001",
     "category": "pet",
     "sub_category": "pet-alerts",
@@ -607,29 +630,6 @@
       {
         "question": "Can pets eat plain pumpkin puree?",
         "answer": "Plain 100% canned pumpkin without added sugar, nutmeg, or xylitol is safe in small amounts, unlike spiced pumpkin pie filling."
-      }
-    ]
-  },
-  {
-    "id": "seo-ready-002",
-    "category": "home",
-    "sub_category": "readiness",
-    "season": "summer",
-    "is_pillar": true,
-    "priority_score": 0.0,
-    "topic": "Hurricane & Wildfire Evacuation Go-Bag Checklist for U.S. Households With Dogs and Cats",
-    "target_keyword": "pet evacuation go bag checklist wildfire hurricane us",
-    "query": "dog carrier leash emergency kit modern entryway",
-    "status": "published",
-    "published_at": "2026-12-24T12:18:26Z",
-    "faqs": [
-      {
-        "question": "How many days of pet food and water belong in an emergency go-bag?",
-        "answer": "FEMA recommends packing at least 3 to 7 days of sealed kibble or canned food, plus 1 gallon of drinking water per person and extra water for each pet."
-      },
-      {
-        "question": "What documents should you keep inside your pet emergency kit?",
-        "answer": "Include waterproof copies of rabies and vaccination records, microchip registration numbers, current medications, and a recent clear photo of each pet."
       }
     ]
   }
