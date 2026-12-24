@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/why-your-cat-prefers-your-lap-over-that-expensive-new-furniture-8b451b.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T06:23:13Z</news:publication_date>
+      <news:title>Why Your Cat Prefers Your Lap Over That Expensive New Furniture</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/saudi-arabia-intercepts-houthi-missile-and-drone-attacks-on-energy-facil-dfee76.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T06:22:25Z</news:publication_date>
+      <news:title>Saudi Arabia Intercepts Houthi Missile and Drone Attacks on Energy Facilities</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/post-holiday-pantry-purge-organizing-your-kitchen-for-a-greener-new-year-588382.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T22:17:00Z</news:publication_date>
       <news:title>Flint Veterinary Clinic Pairs Holiday Grinch Photos with Rescue Support</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/escalating-conflict-in-sudan-raises-concerns-over-potential-regional-spi-6eda79.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T20:21:17Z</news:publication_date>
-      <news:title>Escalating Conflict in Sudan Raises Concerns Over Potential Regional Spillover</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/how-to-use-kitchen-curtains-to-soften-your-rental-s-hard-surfaces-200925.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T20:18:08Z</news:publication_date>
-      <news:title>How to Use Kitchen Curtains to Soften Your Rental’s Hard Surfaces</news:title>
     </news:news>
   </url>
 </urlset>

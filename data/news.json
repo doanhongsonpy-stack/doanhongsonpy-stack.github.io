@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-24T04:20:54Z",
-  "count": 304,
+  "generated_at": "2026-12-24T06:26:13Z",
+  "count": 306,
   "articles": [
+    {
+      "id": "rss-1d634188",
+      "title": "Why Your Cat Prefers Your Lap Over That Expensive New Furniture",
+      "excerpt": "You bought the perfect cat bed, but your feline still insists on sitting on you. Here is the science behind why your lap remains the ultimate cat sanctuary.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-your-cat-prefers-your-lap-over-that-expensive-new-furniture-8b451b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/8b451b.jpg",
+      "published_at": "2026-12-24T06:23:13Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-25e6ca39",
+      "title": "Saudi Arabia Intercepts Houthi Missile and Drone Attacks on Energy Facilities",
+      "excerpt": "Saudi forces report the interception of aerial threats targeting energy infrastructure as Houthi rebels claim responsibility for strikes across the region.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/saudi-arabia-intercepts-houthi-missile-and-drone-attacks-on-energy-facil-dfee76.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/dfee76.jpg",
+      "published_at": "2026-12-24T06:22:25Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-fd9b31e0",
       "title": "Post-Holiday Pantry Purge: Organizing Your Kitchen for a Greener New Year",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-22T14:18:59Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-a4b289ac",
-      "title": "Smart Home Sanity: Maintaining a Clean Pet Household Amid Tech Shifts",
-      "excerpt": "As AI reshapes the American landscape, keeping a pet-friendly home remains a hands-on priority. Learn how to balance high-tech living with practical cleaning habits.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-home-sanity-maintaining-a-clean-pet-household-amid-tech-shifts-b6d7d3.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/b6d7d3.jpg",
-      "published_at": "2026-12-22T12:17:23Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-dd318f64",
-      "title": "Moorestown PetSmart Closure: Ensuring Continuity for Local Cat Rescues",
-      "excerpt": "As a major Moorestown pet retailer prepares to close, local cat rescues are relocating to ensure vulnerable animals continue receiving essential care and adoption support.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/moorestown-petsmart-closure-ensuring-continuity-for-local-cat-rescues-f575cd.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/f575cd.jpg",
-      "published_at": "2026-12-22T12:17:04Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
