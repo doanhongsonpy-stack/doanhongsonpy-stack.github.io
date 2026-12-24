@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-24T12:19:33Z",
-  "count": 317,
+  "generated_at": "2026-12-24T14:18:17Z",
+  "count": 319,
   "articles": [
+    {
+      "id": "rss-fa6bf69d",
+      "title": "Winter Wildlife and Your Pets: Managing Backyard Risks in the Cold",
+      "excerpt": "As North American wildlife adapts to the chill, your backyard becomes a shared space. Learn how to protect your pets from seasonal hazards and wild encounters.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/winter-wildlife-and-your-pets-managing-backyard-risks-in-the-cold-d4a7c8.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d4a7c8.jpg",
+      "published_at": "2026-12-24T14:17:49Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-5a5f096f",
+      "title": "Ukraine and European Allies Propose Extending 48-Hour Truce Through January",
+      "excerpt": "Kyiv joins the United Kingdom and France in a diplomatic push to transform a brief 48-hour ceasefire into a two-week cessation of hostilities to stabilize the region.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/ukraine-and-european-allies-propose-extending-48-hour-truce-through-janu-95eb7b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/95eb7b.jpg",
+      "published_at": "2026-12-24T14:17:16Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "evergreen-2026-12-24-seo-ready-002",
       "title": "Pet Evacuation Go Bag Checklist: Wildfire & Hurricane Prep for U.S. Homes",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-23T00:16:52Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-88970e04",
-      "title": "Swiss Authorities Quarantine Over 70 Following Measles Outbreak in Basel",
-      "excerpt": "Health officials in Basel have quarantined more than 70 individuals after a measles outbreak, triggering extensive contact tracing across three nations.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/swiss-authorities-quarantine-over-70-following-measles-outbreak-in-basel-aa331e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/aa331e.jpg",
-      "published_at": "2026-12-22T22:18:00Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-384e2292",
-      "title": "Bright Ideas: Keeping Your Home Lit Safely During a Power Outage",
-      "excerpt": "When the lights go out, stay prepared with these practical, pet-safe lighting solutions designed to keep your home functional and hazard-free.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/bright-ideas-keeping-your-home-lit-safely-during-a-power-outage-0e5bba.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0e5bba.jpg",
-      "published_at": "2026-12-22T22:17:28Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
     }
   ]
 }

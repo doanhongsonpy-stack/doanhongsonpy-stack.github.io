@@ -1,5 +1,35 @@
 [
   {
+    "article_id": "rss-6336247c",
+    "slug": "silent-threat-how-human-noise-pollution-impacts-local-wildlife-and-pets",
+    "hash6": "90c28f",
+    "title": "Silent Threat: How Human Noise Pollution Impacts Local Wildlife and Pets",
+    "category": "pet",
+    "suggested_queries": [
+      "peaceful forest morning sunlight trees",
+      "Silent Threat: How Human Noise Pollution Impacts Local Wildlife and Pets"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-24T14:17:34Z",
+    "updated_at": "2026-12-24T14:17:34Z"
+  },
+  {
+    "article_id": "rss-c5dba7c2",
+    "slug": "massive-fire-destroys-hundreds-of-homes-in-cape-town-informal-settlement",
+    "hash6": "d0f319",
+    "title": "Massive Fire Destroys Hundreds of Homes in Cape Town Informal Settlement",
+    "category": "world",
+    "suggested_queries": [
+      "Cape Town city skyline landscape",
+      "Massive Fire Destroys Hundreds of Homes in Cape Town Informal Settlement"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-24T14:17:01Z",
+    "updated_at": "2026-12-24T14:17:01Z"
+  },
+  {
     "article_id": "rss-8eee48c4",
     "slug": "massachusetts-rescue-seeks-urgent-support-for-dog-with-spinal-condition",
     "hash6": "2c7534",
