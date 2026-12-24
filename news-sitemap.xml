@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/post-holiday-pantry-purge-organizing-your-kitchen-for-a-greener-new-year-588382.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T04:18:47Z</news:publication_date>
+      <news:title>Post-Holiday Pantry Purge: Organizing Your Kitchen for a Greener New Year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/mexico-protects-new-reptile-species-what-u-s-pet-owners-need-to-know-b540a7.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T04:17:39Z</news:publication_date>
+      <news:title>Mexico Protects New Reptile Species: What U.S. Pet Owners Need to Know</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/president-trump-enacts-1-4-trillion-farm-bill-to-support-agricultural-se-53769b.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T04:17:09Z</news:publication_date>
+      <news:title>President Trump Enacts $1.4 Trillion Farm Bill to Support Agricultural Sector</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/managing-household-budgets-and-pet-care-during-economic-shifts-dbd5f8.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T20:18:08Z</news:publication_date>
       <news:title>How to Use Kitchen Curtains to Soften Your Rental’s Hard Surfaces</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/when-wildfire-threatens-local-wildlife-lessons-from-the-palisades-rescue-ffd8f4.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T20:17:41Z</news:publication_date>
-      <news:title>When Wildfire Threatens Local Wildlife: Lessons from the Palisades Rescue</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/german-authorities-thwart-arson-plot-targeting-drone-component-manufactu-c0b8b0.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T18:18:31Z</news:publication_date>
-      <news:title>German Authorities Thwart Arson Plot Targeting Drone Component Manufacturer</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/how-to-enjoy-a-strawberry-danish-kringle-without-the-sticky-cleanup-947d62.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T16:17:13Z</news:publication_date>
-      <news:title>How to Enjoy a Strawberry Danish Kringle Without the Sticky Cleanup</news:title>
     </news:news>
   </url>
 </urlset>

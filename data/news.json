@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-24T02:22:43Z",
-  "count": 301,
+  "generated_at": "2026-12-24T04:20:54Z",
+  "count": 304,
   "articles": [
+    {
+      "id": "rss-fd9b31e0",
+      "title": "Post-Holiday Pantry Purge: Organizing Your Kitchen for a Greener New Year",
+      "excerpt": "Transform your kitchen waste into sustainable resources with our guide to smart recycling, pantry longevity, and eco-friendly home management after the holiday rush.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/post-holiday-pantry-purge-organizing-your-kitchen-for-a-greener-new-year-588382.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/588382.jpg",
+      "published_at": "2026-12-24T04:18:47Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-61811cc7",
+      "title": "Mexico Protects New Reptile Species: What U.S. Pet Owners Need to Know",
+      "excerpt": "New legal protections for three Mexican reptiles highlight the importance of ethical sourcing and CITES compliance for domestic reptile enthusiasts and collectors.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/mexico-protects-new-reptile-species-what-u-s-pet-owners-need-to-know-b540a7.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b540a7.jpg",
+      "published_at": "2026-12-24T04:17:39Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-0f468c3b",
+      "title": "President Trump Enacts $1.4 Trillion Farm Bill to Support Agricultural Sector",
+      "excerpt": "U.S. President Donald Trump has signed a comprehensive $1.4 trillion farm bill into law, providing long-term funding and stability for the nation's agricultural programs.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/president-trump-enacts-1-4-trillion-farm-bill-to-support-agricultural-se-53769b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/53769b.jpg",
+      "published_at": "2026-12-24T04:17:09Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-efbcf41c",
       "title": "Managing Household Budgets and Pet Care During Economic Shifts",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-22T12:17:04Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-f740c0c8",
-      "title": "Beijing Denounces U.S. Visa Restrictions Over Latin American Influence Claims",
-      "excerpt": "China has formally criticized the United States for imposing visa restrictions on nine individuals in Latin America, citing interference in sovereign diplomatic relations.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/beijing-denounces-u-s-visa-restrictions-over-latin-american-influence-cl-e125d6.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e125d6.jpg",
-      "published_at": "2026-12-22T12:16:47Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "evergreen-2026-12-22-seo-home-005",
-      "title": "Dryer Vent Cleaning Schedule: Pet Hair Fire Safety for American Homes",
-      "excerpt": "Protect your home from lint-related fire hazards. Our guide covers the essential dryer vent cleaning schedule for households with shedding dogs and cats.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/dryer-vent-cleaning-schedule-pet-hair-fire-safety-for-american-homes-91d9a6.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/91d9a6.jpg",
-      "published_at": "2026-12-22T10:19:02Z",
-      "is_evergreen": true,
-      "persona": "Cozy Home Dispatch Evergreen Desk"
-    },
-    {
-      "id": "rss-370a091c",
-      "title": "Score a Staub Petite French Oven With This Organic Meal Kit Offer",
-      "excerpt": "Upgrade your kitchen inventory with a premium piece of enameled cast iron while streamlining your weekly meal prep through this limited-time organic partnership.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/score-a-staub-petite-french-oven-with-this-organic-meal-kit-offer-03cee9.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/03cee9.jpg",
-      "published_at": "2026-12-22T10:18:22Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }
