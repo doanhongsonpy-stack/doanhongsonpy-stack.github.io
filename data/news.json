@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-24T06:26:13Z",
-  "count": 306,
+  "generated_at": "2026-12-24T08:18:35Z",
+  "count": 310,
   "articles": [
+    {
+      "id": "rss-746165d5",
+      "title": "Protecting Your Home: The Risks of the Illegal Australian Reptile Trade",
+      "excerpt": "New research highlights why Australian reptiles are targeted by illegal trade and how U.S. pet owners can ensure their exotic companions are ethically sourced.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-your-home-the-risks-of-the-illegal-australian-reptile-trade-a61a1f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a61a1f.jpg",
+      "published_at": "2026-12-24T08:17:59Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-87beadba",
+      "title": "Malaysia King Intervenes as Cabinet Resignations Threaten Anwar Administration",
+      "excerpt": "Malaysia’s monarch has ordered resigning ministers to remain in their posts as Prime Minister Anwar Ibrahim faces a critical power struggle following a major coalition exit.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/malaysia-king-intervenes-as-cabinet-resignations-threaten-anwar-administ-4be1e7.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4be1e7.jpg",
+      "published_at": "2026-12-24T08:17:41Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-9f33df2a",
+      "title": "Streamlined Kitchen Systems: 10 Essentials for a High-Functioning Pantry",
+      "excerpt": "Transform your kitchen with methodical organization tools that prioritize material longevity, food safety, and effortless daily maintenance for the modern household.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/streamlined-kitchen-systems-10-essentials-for-a-high-functioning-pantry-954200.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/954200.jpg",
+      "published_at": "2026-12-24T08:16:38Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-1d634188",
       "title": "Why Your Cat Prefers Your Lap Over That Expensive New Furniture",
@@ -27,6 +66,19 @@
       "url": "https://cozyhomedispatch.com/articles/saudi-arabia-intercepts-houthi-missile-and-drone-attacks-on-energy-facil-dfee76.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/dfee76.jpg",
       "published_at": "2026-12-24T06:22:25Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-393c6536",
+      "title": "Thailand Initiates Regulatory Crackdown on Cross-Border Toxic Mining Runoff",
+      "excerpt": "Thai authorities are implementing new measures to address toxic runoff from rare earth mines in Myanmar and Laos following reports of severe water contamination.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/thailand-initiates-regulatory-crackdown-on-cross-border-toxic-mining-run-15c093.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/15c093.jpg",
+      "published_at": "2026-12-24T04:59:44Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     },
@@ -731,58 +783,6 @@
       "published_at": "2026-12-22T16:16:59Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-9348804a",
-      "title": "British Man Convicted Following Threats Against Andrew Mountbatten-Windsor",
-      "excerpt": "A 39-year-old man faces legal consequences after a masked pursuit of the former prince's vehicle near the Sandringham Estate, raising fresh security concerns for the royal family.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/british-man-convicted-following-threats-against-andrew-mountbatten-winds-349275.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/349275.jpg",
-      "published_at": "2026-12-22T16:16:44Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-08a50cb4",
-      "title": "Brighten Your Workspace: The Best Under-Cabinet Lighting for 2026",
-      "excerpt": "Upgrade your kitchen utility with our top-tested under-cabinet lighting picks. Improve visibility for meal prep and evening snacking with these simple installs.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/brighten-your-workspace-the-best-under-cabinet-lighting-for-2026-042771.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/042771.jpg",
-      "published_at": "2026-12-22T14:21:45Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-b52f379f",
-      "title": "Gray Whale Recovery: What Pet Parents Should Know About Coastal Wildlife",
-      "excerpt": "Gray whales were among the first species removed from the endangered list. Here is how pet owners can safely navigate coastal areas and protect local wildlife.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/gray-whale-recovery-what-pet-parents-should-know-about-coastal-wildlife-4a3b03.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/4a3b03.jpg",
-      "published_at": "2026-12-22T14:21:12Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-0bae29f4",
-      "title": "Belgrade Mayor Detained by Serbian Authorities Over Asset Disclosure Allegations",
-      "excerpt": "Serbian authorities have detained the mayor of Belgrade as part of a corruption investigation focused on the alleged failure to disclose personal financial assets.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/belgrade-mayor-detained-by-serbian-authorities-over-asset-disclosure-all-dec8ca.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/dec8ca.jpg",
-      "published_at": "2026-12-22T14:18:59Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }

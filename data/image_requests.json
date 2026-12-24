@@ -1,5 +1,35 @@
 [
   {
+    "article_id": "rss-593dae7d",
+    "slug": "rohingya-refugees-secure-landmark-genocide-ruling-at-international-court",
+    "hash6": "11aeb0",
+    "title": "Rohingya Refugees Secure Landmark Genocide Ruling at International Court of Justice",
+    "category": "world",
+    "suggested_queries": [
+      "Peace Palace The Hague exterior landscape",
+      "Rohingya Refugees Secure Landmark Genocide Ruling at International Court of Justice"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-24T08:17:23Z",
+    "updated_at": "2026-12-24T08:17:23Z"
+  },
+  {
+    "article_id": "rss-9df1fe97",
+    "slug": "explosion-at-funeral-ceremony-in-northwestern-pakistan-kills-at-least-te",
+    "hash6": "7706e5",
+    "title": "Explosion at Funeral Ceremony in Northwestern Pakistan Kills at Least Ten",
+    "category": "world",
+    "suggested_queries": [
+      "pakistan mountain landscape border region",
+      "Explosion at Funeral Ceremony in Northwestern Pakistan Kills at Least Ten"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-24T08:16:58Z",
+    "updated_at": "2026-12-24T08:16:58Z"
+  },
+  {
     "article_id": "rss-393c6536",
     "slug": "thailand-initiates-regulatory-crackdown-on-cross-border-toxic-mining-run",
     "hash6": "15c093",
@@ -9,10 +39,12 @@
       "Mekong river border landscape",
       "Thailand Initiates Regulatory Crackdown on Cross-Border Toxic Mining Runoff"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-24T06:21:55Z",
-    "updated_at": "2026-12-24T06:21:55Z"
+    "updated_at": "2026-12-24T08:18:33Z",
+    "image_local": "/assets/images/15c093.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/asia-mekong-flow-water-border-3455297/\" target=\"_blank\" rel=\"noopener noreferrer\">dariasophia</a> via Pixabay"
   },
   {
     "article_id": "rss-1781ee5f",
