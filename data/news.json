@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-24T08:18:35Z",
-  "count": 310,
+  "generated_at": "2026-12-24T10:19:23Z",
+  "count": 312,
   "articles": [
+    {
+      "id": "rss-d0bc3e19",
+      "title": "Psychological Research Reframes Nostalgia as Functional Tool for Holiday Stress",
+      "excerpt": "Existential psychologist Clay Routledge outlines how nostalgic reflection serves as a stabilizing emotional resource rather than a simple retreat into the past.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/psychological-research-reframes-nostalgia-as-functional-tool-for-holiday-72804c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/72804c.jpg",
+      "published_at": "2026-12-24T10:18:17Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-3a310c82",
+      "title": "Maximizing Kitchen Efficiency: The Top Organizing Systems of 2026",
+      "excerpt": "Discover the high-performance storage solutions that transformed American kitchens this year by doubling cabinet capacity and streamlining daily meal preparation.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/maximizing-kitchen-efficiency-the-top-organizing-systems-of-2026-666035.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/666035.jpg",
+      "published_at": "2026-12-24T10:17:05Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-746165d5",
       "title": "Protecting Your Home: The Risks of the Illegal Australian Reptile Trade",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-22T18:18:31Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-fd0af301",
-      "title": "How to Enjoy a Strawberry Danish Kringle Without the Sticky Cleanup",
-      "excerpt": "Master the art of serving this buttery, flaky Wisconsin-style pastry while keeping your kitchen counters pristine and your pets safe from sugary crumbs.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/how-to-enjoy-a-strawberry-danish-kringle-without-the-sticky-cleanup-947d62.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/947d62.jpg",
-      "published_at": "2026-12-22T16:17:13Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-006c0cc1",
-      "title": "Navigating Pet Care During Family Loss: Lessons from Dr. Chris Brown",
-      "excerpt": "When a family crisis or bereavement strikes, maintaining your pet's safety and routine is vital. Here is how to manage household pet care during difficult transitions.",
-      "category": "pet",
-      "sub_category": "pet-alerts",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/navigating-pet-care-during-family-loss-lessons-from-dr-chris-brown-35c545.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/35c545.jpg",
-      "published_at": "2026-12-22T16:16:59Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
