@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-24T21:39:14Z",
-  "count": 185,
+  "generated_at": "2026-12-24T22:20:24Z",
+  "count": 187,
   "articles": [
+    {
+      "id": "rss-c3984ba2",
+      "title": "Mastering the Slow Cooker: Efficiency Tips for Busy American Kitchens",
+      "excerpt": "Streamline your weeknight routine with expert strategies for slow cooker safety, ingredient layering, and maximizing your countertop appliance's potential.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/mastering-the-slow-cooker-efficiency-tips-for-busy-american-kitchens-35b1d8.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/35b1d8.jpg",
+      "published_at": "2026-12-24T22:17:50Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-1d634188",
+      "title": "Why Your Cat Prefers Your Lap Over That Expensive New Sofa",
+      "excerpt": "You bought the perfect cat furniture, but your cat still insists on sitting on you. Here is the science behind why your lap remains the ultimate feline destination.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-your-cat-prefers-your-lap-over-that-expensive-new-sofa-5c5e76.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/5c5e76.jpg",
+      "published_at": "2026-12-24T22:17:19Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
     {
       "id": "rss-63d119cc",
       "title": "Severe Christmas Eve Storm Triggers Widespread U.S. Flight Disruptions",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-18T18:17:10Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-b319d099",
-      "title": "West Virginia Rescue Crisis: How FOALC is Protecting Local Wildlife",
-      "excerpt": "The Friends of Animal Rescue and Care (FOALC) are navigating significant hurdles to sustain their West Virginia facility. Here is what pet owners need to know.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/west-virginia-rescue-crisis-how-foalc-is-protecting-local-wildlife-3f6617.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/3f6617.jpg",
-      "published_at": "2026-12-18T17:57:45Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-af39fbb6",
-      "title": "Baking Jennifer Garner’s Cloud Cookies Without the Kitchen Chaos",
-      "excerpt": "Jennifer Garner’s viral cloud cookies are a delight to bake, but they can leave behind a sticky mess. Here is how to whip them up while keeping your kitchen tidy.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/baking-jennifer-garner-s-cloud-cookies-without-the-kitchen-chaos-248fe9.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/248fe9.jpg",
-      "published_at": "2026-12-18T17:32:44Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
     }
   ]
 }

@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/mastering-the-slow-cooker-efficiency-tips-for-busy-american-kitchens-35b1d8.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T22:17:50Z</news:publication_date>
+      <news:title>Mastering the Slow Cooker: Efficiency Tips for Busy American Kitchens</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/why-your-cat-prefers-your-lap-over-that-expensive-new-sofa-5c5e76.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T22:17:19Z</news:publication_date>
+      <news:title>Why Your Cat Prefers Your Lap Over That Expensive New Sofa</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/severe-christmas-eve-storm-triggers-widespread-u-s-flight-disruptions-43b78a.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T01:08:07Z</news:publication_date>
       <news:title>Peruvian Andes Mudslide Death Toll Rises to 21 as Search Operations Continue</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/beyond-the-kennel-how-your-small-donations-change-shelter-dog-lives-d92cb5.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T00:51:06Z</news:publication_date>
-      <news:title>Beyond the Kennel: How Your Small Donations Change Shelter Dog Lives</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/protecting-your-pets-from-mosquito-borne-risks-amid-global-climate-shift-28ff52.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T21:14:22Z</news:publication_date>
-      <news:title>Protecting Your Pets from Mosquito-Borne Risks Amid Global Climate Shifts</news:title>
     </news:news>
   </url>
 </urlset>
