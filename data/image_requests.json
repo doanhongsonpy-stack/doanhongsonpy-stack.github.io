@@ -1,5 +1,35 @@
 [
   {
+    "article_id": "rss-7d133a43",
+    "slug": "israeli-military-strikes-result-in-widespread-infrastructure-damage-acro",
+    "hash6": "e1383a",
+    "title": "Israeli Military Strikes Result in Widespread Infrastructure Damage Across Gaza",
+    "category": "world",
+    "suggested_queries": [
+      "damaged city landscape rubble",
+      "Israeli Military Strikes Result in Widespread Infrastructure Damage Across Gaza"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-25T20:17:37Z",
+    "updated_at": "2026-12-25T20:17:37Z"
+  },
+  {
+    "article_id": "rss-60ae3ea5",
+    "slug": "pakistan-authorities-close-al-jazeera-bureau-in-islamabad",
+    "hash6": "ac1536",
+    "title": "Pakistan Authorities Close Al Jazeera Bureau in Islamabad",
+    "category": "world",
+    "suggested_queries": [
+      "Islamabad government district architecture",
+      "Pakistan Authorities Close Al Jazeera Bureau in Islamabad"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-25T20:16:58Z",
+    "updated_at": "2026-12-25T20:16:58Z"
+  },
+  {
     "article_id": "rss-8aa2e44b",
     "slug": "japan-defense-minister-acknowledges-communication-failures-in-army-scand",
     "hash6": "11be93",

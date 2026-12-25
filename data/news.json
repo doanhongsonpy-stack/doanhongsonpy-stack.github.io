@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-25T18:20:09Z",
-  "count": 220,
+  "generated_at": "2026-12-25T20:21:05Z",
+  "count": 223,
   "articles": [
+    {
+      "id": "rss-1760631c",
+      "title": "Smart Ways to Save on Your Christmas Tree This Holiday Season",
+      "excerpt": "Rising costs are impacting holiday budgets, but you can still enjoy a festive home. Here is how to source, maintain, and pet-proof your tree on a budget.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/smart-ways-to-save-on-your-christmas-tree-this-holiday-season-aa8349.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/aa8349.jpg",
+      "published_at": "2026-12-25T20:19:43Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-bd12cb9e",
+      "title": "Community Support: How Grants Help Local Animal Rescues Thrive",
+      "excerpt": "A recent grant awarded to a Beulaville animal rescue highlights the vital role of community funding in maintaining pet safety and shelter operations.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/community-support-how-grants-help-local-animal-rescues-thrive-571bd5.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/571bd5.jpg",
+      "published_at": "2026-12-25T20:19:13Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-13d4a0d1",
+      "title": "Trump Issues Holiday Message While Emphasizing Immigration and Crime Policies",
+      "excerpt": "Former President Donald Trump issued a holiday statement highlighting his administration's record on border security and law enforcement while addressing midterm results.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/trump-issues-holiday-message-while-emphasizing-immigration-and-crime-pol-c8c634.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c8c634.jpg",
+      "published_at": "2026-12-25T20:18:30Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-c55c5556",
       "title": "The Twixmas Reset: How to Declutter Your Space and Mind Before 2027",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-19T21:33:22Z",
       "is_evergreen": false,
       "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-c6acee38",
-      "title": "Cuban President Diaz-Canel Warns of Conflict Amid Rising US-Havana Tensions",
-      "excerpt": "Cuban leader Miguel Diaz-Canel has issued a stern warning regarding potential military aggression, emphasizing national defense while denying intent for war.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/cuban-president-diaz-canel-warns-of-conflict-amid-rising-us-havana-tensi-12a4d2.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/12a4d2.jpg",
-      "published_at": "2026-12-19T20:56:48Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-2478fc18",
-      "title": "US Soldier Convicted of Wire Fraud Over Polymarket Bets on Maduro",
-      "excerpt": "A federal jury has convicted a U.S. soldier of wire fraud regarding unauthorized Polymarket bets involving Venezuelan leader Nicolas Maduro, pending June sentencing.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/us-soldier-convicted-of-wire-fraud-over-polymarket-bets-on-maduro-651e21.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/651e21.jpg",
-      "published_at": "2026-12-19T16:20:24Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-e6e9b48a",
-      "title": "The Renter-Friendly Hack for Hanging Curtains on Odd Windows",
-      "excerpt": "Struggling with non-standard window frames? Discover a damage-free, seasonal curtain solution that keeps your space stylish and pet-safe without drilling holes.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-renter-friendly-hack-for-hanging-curtains-on-odd-windows-4f22b1.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/4f22b1.jpg",
-      "published_at": "2026-12-19T16:17:22Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
     }
   ]
 }

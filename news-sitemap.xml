@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/smart-ways-to-save-on-your-christmas-tree-this-holiday-season-aa8349.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T20:19:43Z</news:publication_date>
+      <news:title>Smart Ways to Save on Your Christmas Tree This Holiday Season</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/community-support-how-grants-help-local-animal-rescues-thrive-571bd5.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T20:19:13Z</news:publication_date>
+      <news:title>Community Support: How Grants Help Local Animal Rescues Thrive</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/trump-issues-holiday-message-while-emphasizing-immigration-and-crime-pol-c8c634.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T20:18:30Z</news:publication_date>
+      <news:title>Trump Issues Holiday Message While Emphasizing Immigration and Crime Policies</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/the-twixmas-reset-how-to-declutter-your-space-and-mind-before-2027-0e0167.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T09:28:21Z</news:publication_date>
       <news:title>Congress Passes Landmark College Sports Overhaul, Sending Legislation to Trump</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/the-300-kitchen-refresh-a-practical-guide-to-high-impact-paint-upgrades-53e90a.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T09:27:24Z</news:publication_date>
-      <news:title>The $300 Kitchen Refresh: A Practical Guide to High-Impact Paint Upgrades</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/uk-higher-education-sector-faces-declining-appeal-for-international-stud-2870b6.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T07:47:06Z</news:publication_date>
-      <news:title>UK Higher Education Sector Faces Declining Appeal for International Students</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/community-support-follows-devastating-fire-at-toledo-animal-rescue-665cc5.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:36:32Z</news:publication_date>
-      <news:title>Community Support Follows Devastating Fire at Toledo Animal Rescue</news:title>
     </news:news>
   </url>
 </urlset>
