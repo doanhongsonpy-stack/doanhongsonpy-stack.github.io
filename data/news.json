@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-25T10:18:21Z",
-  "count": 206,
+  "generated_at": "2026-12-25T12:21:23Z",
+  "count": 208,
   "articles": [
+    {
+      "id": "rss-ba4d771b",
+      "title": "Church Brothers Farms Recalls Champagne Salad Kits Over Undeclared Egg Risk",
+      "excerpt": "A limited recall affects Little Gems Salad Kits distributed across the U.S. due to missing allergen labels. Here is how to check your pantry and keep your kitchen safe.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/church-brothers-farms-recalls-champagne-salad-kits-over-undeclared-egg-r-999f64.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/999f64.jpg",
+      "published_at": "2026-12-25T12:17:44Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-8eee48c4",
+      "title": "A Massachusetts Rescue Seeks Urgent Medical Aid for Dog with Spinal Injury",
+      "excerpt": "A two-year-old dog in Massachusetts faces a critical spinal condition, highlighting the ongoing medical challenges and costs faced by local animal rescues.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/a-massachusetts-rescue-seeks-urgent-medical-aid-for-dog-with-spinal-inju-0a3a92.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/0a3a92.jpg",
+      "published_at": "2026-12-25T12:17:25Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-8df139e1",
       "title": "Religious Commandment Emerges as Central Political Theme in 2026 Election Cycle",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-19T10:17:16Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-89a2befe",
-      "title": "UN to Appoint Catherine Pollard as Interim Chief Amid Leadership Deadlock",
-      "excerpt": "The United Nations moves toward a caretaker leadership model as diplomats nominate Catherine Pollard to serve as interim secretary-general starting January 1.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/un-to-appoint-catherine-pollard-as-interim-chief-amid-leadership-deadloc-2ad843.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2ad843.jpg",
-      "published_at": "2026-12-19T08:17:57Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-9f1d4a64",
-      "title": "White House Faces Scrutiny Over $6 Billion Arms Sale to Israel",
-      "excerpt": "Senior Democratic lawmakers accuse the Trump administration of bypassing congressional oversight to expedite a major weapons deal during the holiday season.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/white-house-faces-scrutiny-over-6-billion-arms-sale-to-israel-2fc869.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2fc869.jpg",
-      "published_at": "2026-12-19T07:49:57Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }

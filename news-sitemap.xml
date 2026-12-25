@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/church-brothers-farms-recalls-champagne-salad-kits-over-undeclared-egg-r-999f64.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T12:17:44Z</news:publication_date>
+      <news:title>Church Brothers Farms Recalls Champagne Salad Kits Over Undeclared Egg Risk</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/a-massachusetts-rescue-seeks-urgent-medical-aid-for-dog-with-spinal-inju-0a3a92.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T12:17:25Z</news:publication_date>
+      <news:title>A Massachusetts Rescue Seeks Urgent Medical Aid for Dog with Spinal Injury</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/religious-commandment-emerges-as-central-political-theme-in-2026-electio-0f171b.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T15:45:05Z</news:publication_date>
       <news:title>Two Killed in Southern Lebanon Strike as UN Peacekeeping Mission Faces Exit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/nepal-and-syria-demand-accountability-following-deaths-of-peacekeepers-i-357d53.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T14:17:46Z</news:publication_date>
-      <news:title>Nepal and Syria Demand Accountability Following Deaths of Peacekeepers in Israel</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/climate-resilience-at-home-why-household-efficiency-matters-now-290e13.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T14:17:13Z</news:publication_date>
-      <news:title>Climate Resilience at Home: Why Household Efficiency Matters Now</news:title>
     </news:news>
   </url>
 </urlset>
