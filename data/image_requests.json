@@ -39,10 +39,12 @@
       "Ukrainian soldier landscape winter",
       "Ukrainian Soldier Reflects on Christmas Amid Ongoing Conflict"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-25T06:19:57Z",
-    "updated_at": "2026-12-25T06:19:57Z"
+    "updated_at": "2026-12-25T08:21:22Z",
+    "image_local": "/assets/images/514fae.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@kagan_4854?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Олександр Білоцерківець</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-29a18bbf",
