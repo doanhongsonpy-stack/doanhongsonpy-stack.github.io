@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-25T17:41:24Z",
-  "count": 218,
+  "generated_at": "2026-12-25T18:20:09Z",
+  "count": 220,
   "articles": [
+    {
+      "id": "rss-c55c5556",
+      "title": "The Twixmas Reset: How to Declutter Your Space and Mind Before 2027",
+      "excerpt": "Transform the quiet week between Christmas and New Year’s into a restorative period of reflection and home organization with these pet-safe cleaning strategies.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/the-twixmas-reset-how-to-declutter-your-space-and-mind-before-2027-0e0167.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/0e0167.jpg",
+      "published_at": "2026-12-25T18:17:19Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
     {
       "id": "rss-4b8fe29f",
       "title": "Forest Conservation Abroad: What It Means for Your Pet's Home Supplies",
@@ -16,6 +29,19 @@
       "published_at": "2026-12-25T17:35:14Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-835f178e",
+      "title": "South Korean Authorities Investigate Data Breach Affecting 860,000 Travellers",
+      "excerpt": "A suspected AI-driven cyberattack has compromised the personal data of 860,000 international travellers visiting South Korea, prompting a federal investigation.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/south-korean-authorities-investigate-data-breach-affecting-860-000-trave-5c0887.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/5c0887.jpg",
+      "published_at": "2026-12-25T16:09:27Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
     },
     {
       "id": "rss-004243b8",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-19T16:17:22Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-e1d2b276",
-      "title": "El Niño Weather Shifts: Protecting Your Pets During Extreme Climate Swings",
-      "excerpt": "As El Niño patterns shift U.S. weather, pet owners must prepare for sudden climate changes. Here is how to keep your animals safe during volatile seasons.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/el-ni-o-weather-shifts-protecting-your-pets-during-extreme-climate-swing-e6bbcd.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e6bbcd.jpg",
-      "published_at": "2026-12-19T16:16:48Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-265f613a",
-      "title": "Two Killed in Southern Lebanon Strike as UN Peacekeeping Mission Faces Exit",
-      "excerpt": "An Israeli strike in southern Lebanon has resulted in two fatalities, coinciding with the scheduled withdrawal of UN peacekeeping forces from the occupied region.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/two-killed-in-southern-lebanon-strike-as-un-peacekeeping-mission-faces-e-10896a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/10896a.jpg",
-      "published_at": "2026-12-19T15:45:05Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }

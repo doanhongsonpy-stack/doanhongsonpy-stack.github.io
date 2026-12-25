@@ -1,5 +1,82 @@
 [
   {
+    "article_id": "rss-8aa2e44b",
+    "slug": "japan-defense-minister-acknowledges-communication-failures-in-army-scand",
+    "hash6": "11be93",
+    "title": "Japan Defense Minister Acknowledges Communication Failures in Army Scandal",
+    "category": "world",
+    "suggested_queries": [
+      "Tokyo parliament building architecture",
+      "Japan Defense Minister Acknowledges Communication Failures in Army Scandal"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-25T18:19:05Z",
+    "updated_at": "2026-12-25T18:19:05Z"
+  },
+  {
+    "article_id": "rss-835f178e",
+    "slug": "south-korean-authorities-investigate-data-breach-affecting-860-000-trave",
+    "hash6": "5c0887",
+    "title": "South Korean Authorities Investigate Data Breach Affecting 860,000 Travellers",
+    "category": "world",
+    "suggested_queries": [
+      "Seoul government building architecture",
+      "South Korean Authorities Investigate Data Breach Affecting 860,000 Travellers"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-25T18:18:28Z",
+    "updated_at": "2026-12-25T18:19:50Z",
+    "image_local": "/assets/images/5c0887.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@alpacccca?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">pan zhen</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
+    "article_id": "rss-50049ee7",
+    "slug": "stampede-at-christmas-charity-event-in-nigeria-leaves-at-least-19-dead",
+    "hash6": "899026",
+    "title": "Stampede at Christmas Charity Event in Nigeria Leaves at Least 19 Dead",
+    "category": "world",
+    "suggested_queries": [
+      "nigeria city landscape aerial view",
+      "Stampede at Christmas Charity Event in Nigeria Leaves at Least 19 Dead"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-25T18:17:57Z",
+    "updated_at": "2026-12-25T18:17:57Z"
+  },
+  {
+    "article_id": "rss-59a668fe",
+    "slug": "researchers-uncover-unique-catapult-mechanism-in-spotted-lanternfly-wast",
+    "hash6": "743470",
+    "title": "Researchers Uncover Unique Catapult Mechanism in Spotted Lanternfly Waste",
+    "category": "world",
+    "suggested_queries": [
+      "macro photography of insect",
+      "Researchers Uncover Unique Catapult Mechanism in Spotted Lanternfly Waste"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-25T18:17:34Z",
+    "updated_at": "2026-12-25T18:17:34Z"
+  },
+  {
+    "article_id": "rss-2c867f70",
+    "slug": "smart-household-budgeting-managing-rising-costs-in-a-pet-friendly-home",
+    "hash6": "a2662b",
+    "title": "Smart Household Budgeting: Managing Rising Costs in a Pet-Friendly Home",
+    "category": "home",
+    "suggested_queries": [
+      "cozy sunlit living room dog",
+      "Smart Household Budgeting: Managing Rising Costs in a Pet-Friendly Home"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-25T18:17:01Z",
+    "updated_at": "2026-12-25T18:17:01Z"
+  },
+  {
     "article_id": "rss-bd63fc93",
     "slug": "smart-household-maintenance-saving-money-while-keeping-pets-safe",
     "hash6": "e2621c",
