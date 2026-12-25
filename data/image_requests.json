@@ -1,5 +1,35 @@
 [
   {
+    "article_id": "rss-7429a58e",
+    "slug": "severe-flooding-in-kinshasa-claims-115-lives-thousands-displaced",
+    "hash6": "1f0e1f",
+    "title": "Severe Flooding in Kinshasa Claims 115 Lives; Thousands Displaced",
+    "category": "world",
+    "suggested_queries": [
+      "Kinshasa city urban landscape aerial",
+      "Severe Flooding in Kinshasa Claims 115 Lives; Thousands Displaced"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-25T04:18:59Z",
+    "updated_at": "2026-12-25T04:18:59Z"
+  },
+  {
+    "article_id": "rss-eea2fb5d",
+    "slug": "flash-floods-in-kinshasa-result-in-over-115-deaths-following-torrential",
+    "hash6": "2978e2",
+    "title": "Flash Floods in Kinshasa Result in Over 115 Deaths Following Torrential Rains",
+    "category": "world",
+    "suggested_queries": [
+      "Kinshasa cityscape aerial view",
+      "Flash Floods in Kinshasa Result in Over 115 Deaths Following Torrential Rains"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-25T04:18:25Z",
+    "updated_at": "2026-12-25T04:18:25Z"
+  },
+  {
     "article_id": "rss-25338987",
     "slug": "living-near-wildlife-lessons-in-human-animal-coexistence-from-sri-lanka",
     "hash6": "10a6ea",
