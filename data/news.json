@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-25T14:21:25Z",
-  "count": 217,
+  "generated_at": "2026-12-25T16:22:00Z",
+  "count": 219,
   "articles": [
+    {
+      "id": "rss-59af7b9a",
+      "title": "Smart Pantry Management: Stretching Your Grocery Budget During Inflation",
+      "excerpt": "Navigate rising costs with methodical kitchen habits. Learn how to optimize your pantry, reduce food waste, and manage household expenses with precision.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/smart-pantry-management-stretching-your-grocery-budget-during-inflation-666239.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/666239.jpg",
+      "published_at": "2026-12-25T16:17:28Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-4b8fe29f",
+      "title": "New South Wales Logging Ban: What It Means for Your Pet’s Wooden Toys",
+      "excerpt": "Australia's shift away from native hardwood logging impacts global supply chains. Here is how U.S. pet parents can ensure their pet's wooden toys are safe.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/new-south-wales-logging-ban-what-it-means-for-your-pet-s-wooden-toys-b4c26a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b4c26a.jpg",
+      "published_at": "2026-12-25T16:16:56Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-384094a9",
       "title": "Russia Claims Ceasefire Stability Amid Thousands of Reported Violations",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-19T16:16:48Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-265f613a",
-      "title": "Two Killed in Southern Lebanon Strike as UN Peacekeeping Mission Faces Exit",
-      "excerpt": "An Israeli strike in southern Lebanon has resulted in two fatalities, coinciding with the scheduled withdrawal of UN peacekeeping forces from the occupied region.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/two-killed-in-southern-lebanon-strike-as-un-peacekeeping-mission-faces-e-10896a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/10896a.jpg",
-      "published_at": "2026-12-19T15:45:05Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-68872242",
-      "title": "Nepal and Syria Demand Accountability Following Deaths of Peacekeepers in Israel",
-      "excerpt": "Nepal and Syria have issued formal demands for accountability from Israel following the deaths of four Nepali peacekeepers during recent military operations in the region.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/nepal-and-syria-demand-accountability-following-deaths-of-peacekeepers-i-357d53.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/357d53.jpg",
-      "published_at": "2026-12-19T14:17:46Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }

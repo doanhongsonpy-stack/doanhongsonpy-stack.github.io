@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/smart-pantry-management-stretching-your-grocery-budget-during-inflation-666239.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T16:17:28Z</news:publication_date>
+      <news:title>Smart Pantry Management: Stretching Your Grocery Budget During Inflation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/new-south-wales-logging-ban-what-it-means-for-your-pet-s-wooden-toys-b4c26a.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T16:16:56Z</news:publication_date>
+      <news:title>New South Wales Logging Ban: What It Means for Your Pet’s Wooden Toys</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/russia-claims-ceasefire-stability-amid-thousands-of-reported-violations-5d52cc.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T05:35:33Z</news:publication_date>
       <news:title>Australia’s Home Affairs Department Targeted in Recent Wave of Cyber-Attacks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/master-your-november-2026-homekeeping-routine-before-the-holidays-hit-9dae77.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T05:34:29Z</news:publication_date>
-      <news:title>Master Your November 2026 Homekeeping Routine Before the Holidays Hit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/animal-rescue-aviation-expands-what-vero-beach-pet-owners-should-know-f049c2.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T01:38:24Z</news:publication_date>
-      <news:title>Animal Rescue Aviation Expands: What Vero Beach Pet Owners Should Know</news:title>
     </news:news>
   </url>
 </urlset>
