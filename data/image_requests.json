@@ -1,5 +1,80 @@
 [
   {
+    "article_id": "rss-fa6bf69d",
+    "slug": "winter-wildlife-safety-protecting-your-pets-from-backyard-visitors",
+    "hash6": "325f8f",
+    "title": "Winter Wildlife Safety: Protecting Your Pets from Backyard Visitors",
+    "category": "pet",
+    "suggested_queries": [
+      "winter backyard residential fence",
+      "Winter Wildlife Safety: Protecting Your Pets from Backyard Visitors"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-25T13:38:52Z",
+    "updated_at": "2026-12-25T13:38:52Z"
+  },
+  {
+    "article_id": "rss-61811cc7",
+    "slug": "mexico-grants-new-protections-to-rare-reptiles-what-pet-owners-should-kn",
+    "hash6": "8f8b60",
+    "title": "Mexico Grants New Protections to Rare Reptiles: What Pet Owners Should Know",
+    "category": "pet",
+    "suggested_queries": [
+      "rare reptile in natural habitat",
+      "Mexico Grants New Protections to Rare Reptiles: What Pet Owners Should Know"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-25T13:38:04Z",
+    "updated_at": "2026-12-25T13:38:04Z"
+  },
+  {
+    "article_id": "rss-58e6311f",
+    "slug": "offshore-wind-and-coastal-wildlife-what-pet-owners-need-to-know",
+    "hash6": "cc97ee",
+    "title": "Offshore Wind and Coastal Wildlife: What Pet Owners Need to Know",
+    "category": "pet",
+    "suggested_queries": [
+      "scenic long island coastline",
+      "Offshore Wind and Coastal Wildlife: What Pet Owners Need to Know"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-25T13:36:57Z",
+    "updated_at": "2026-12-25T13:36:57Z"
+  },
+  {
+    "article_id": "rss-3ef300ac",
+    "slug": "protecting-tennessee-s-endangered-wildlife-a-guide-for-pet-owners",
+    "hash6": "612a34",
+    "title": "Protecting Tennessee’s Endangered Wildlife: A Guide for Pet Owners",
+    "category": "pet",
+    "suggested_queries": [
+      "Tennessee forest wildlife habitat",
+      "Protecting Tennessee’s Endangered Wildlife: A Guide for Pet Owners"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-25T13:35:49Z",
+    "updated_at": "2026-12-25T13:35:49Z"
+  },
+  {
+    "article_id": "rss-4b6b247e",
+    "slug": "from-rescue-to-release-lessons-in-wildlife-conservation-and-safety",
+    "hash6": "32c7b1",
+    "title": "From Rescue to Release: Lessons in Wildlife Conservation and Safety",
+    "category": "pet",
+    "suggested_queries": [
+      "gorilla in lush forest",
+      "From Rescue to Release: Lessons in Wildlife Conservation and Safety"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-25T13:34:49Z",
+    "updated_at": "2026-12-25T13:34:49Z"
+  },
+  {
     "article_id": "rss-87dd23ff",
     "slug": "gaza-s-christian-community-observes-christmas-amid-ongoing-military-conf",
     "hash6": "b464e4",
@@ -24,10 +99,12 @@
       "Finnish Parliament building Helsinki",
       "Finnish President Identifies Downed Aerial Object as Likely Russian Missile"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-25T12:19:08Z",
-    "updated_at": "2026-12-25T12:19:08Z"
+    "updated_at": "2026-12-25T13:23:28Z",
+    "image_local": "/assets/images/717234.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@ondrejbocek?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Ondrej Bocek</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-2c817793",
@@ -39,10 +116,12 @@
       "war torn landscape ruins",
       "Russian and Ukrainian Forces Trade Attacks as Truce Violations Mount"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-25T12:18:25Z",
-    "updated_at": "2026-12-25T12:18:25Z"
+    "updated_at": "2026-12-25T13:24:12Z",
+    "image_local": "/assets/images/6b4186.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@levimeirclancy?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Levi Meir Clancy</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-971ad8f0",
@@ -133,10 +212,12 @@
       "backyard wildlife birdbath garden",
       "Protecting Backyard Wildlife and Household Pets from Global Trade Risks"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-25T09:34:54Z",
-    "updated_at": "2026-12-25T09:34:54Z"
+    "updated_at": "2026-12-25T13:29:11Z",
+    "image_local": "/assets/images/8d1a6d.jpg",
+    "media_credit_html": "\"DSC 8683 A glossy black dog with a white chest patch sits alertly on the lawn in front of \" by PattayaPatrol &middot; <a href=\"https://commons.wikimedia.org/wiki/File:DSC_8683_A_glossy_black_dog_with_a_white_chest_patch_sits_alertly_on_the_lawn_in_front_of_banana_plants_watching_something_off-camera.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons</a> (<a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 4.0</a>)"
   },
   {
     "article_id": "rss-829b3358",

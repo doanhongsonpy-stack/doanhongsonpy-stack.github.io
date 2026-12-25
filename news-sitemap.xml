@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/severe-winter-storms-disrupt-u-s-holiday-travel-and-infrastructure-2c60fb.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T13:33:32Z</news:publication_date>
+      <news:title>Severe Winter Storms Disrupt U.S. Holiday Travel and Infrastructure</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/church-brothers-farms-recalls-champagne-salad-kits-over-undeclared-egg-r-999f64.html</loc>
     <news:news>
       <news:publication>
@@ -20,6 +31,28 @@
       </news:publication>
       <news:publication_date>2026-12-25T12:17:25Z</news:publication_date>
       <news:title>A Massachusetts Rescue Seeks Urgent Medical Aid for Dog with Spinal Injury</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/russian-and-ukrainian-forces-trade-attacks-as-truce-violations-mount-6b4186.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T12:14:08Z</news:publication_date>
+      <news:title>Russian and Ukrainian Forces Trade Attacks as Truce Violations Mount</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/finnish-president-identifies-downed-aerial-object-as-likely-russian-miss-717234.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T12:12:56Z</news:publication_date>
+      <news:title>Finnish President Identifies Downed Aerial Object as Likely Russian Missile</news:title>
     </news:news>
   </url>
   <url>
@@ -163,6 +196,17 @@
       </news:publication>
       <news:publication_date>2026-12-24T18:54:05Z</news:publication_date>
       <news:title>How Vermont’s Wildlife Volunteers Protect Local Ecosystems and Your Pets</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/protecting-backyard-wildlife-and-household-pets-from-global-trade-risks-8d1a6d.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T18:03:33Z</news:publication_date>
+      <news:title>Protecting Backyard Wildlife and Household Pets from Global Trade Risks</news:title>
     </news:news>
   </url>
   <url>
@@ -504,50 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T20:56:48Z</news:publication_date>
       <news:title>Cuban President Diaz-Canel Warns of Conflict Amid Rising US-Havana Tensions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/us-soldier-convicted-of-wire-fraud-over-polymarket-bets-on-maduro-651e21.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T16:20:24Z</news:publication_date>
-      <news:title>US Soldier Convicted of Wire Fraud Over Polymarket Bets on Maduro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/the-renter-friendly-hack-for-hanging-curtains-on-odd-windows-4f22b1.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T16:17:22Z</news:publication_date>
-      <news:title>The Renter-Friendly Hack for Hanging Curtains on Odd Windows</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/el-ni-o-weather-shifts-protecting-your-pets-during-extreme-climate-swing-e6bbcd.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T16:16:48Z</news:publication_date>
-      <news:title>El Niño Weather Shifts: Protecting Your Pets During Extreme Climate Swings</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/two-killed-in-southern-lebanon-strike-as-un-peacekeeping-mission-faces-e-10896a.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T15:45:05Z</news:publication_date>
-      <news:title>Two Killed in Southern Lebanon Strike as UN Peacekeeping Mission Faces Exit</news:title>
     </news:news>
   </url>
 </urlset>

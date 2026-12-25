@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-25T12:21:23Z",
-  "count": 208,
+  "generated_at": "2026-12-25T13:38:56Z",
+  "count": 212,
   "articles": [
+    {
+      "id": "rss-004243b8",
+      "title": "Severe Winter Storms Disrupt U.S. Holiday Travel and Infrastructure",
+      "excerpt": "Widespread winter storms are causing significant travel disruptions across the United States as heavy rain, snow, and high winds impact major holiday transit routes.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/severe-winter-storms-disrupt-u-s-holiday-travel-and-infrastructure-2c60fb.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2c60fb.jpg",
+      "published_at": "2026-12-25T13:33:32Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-ba4d771b",
       "title": "Church Brothers Farms Recalls Champagne Salad Kits Over Undeclared Egg Risk",
@@ -29,6 +42,32 @@
       "published_at": "2026-12-25T12:17:25Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-2c817793",
+      "title": "Russian and Ukrainian Forces Trade Attacks as Truce Violations Mount",
+      "excerpt": "Civilian casualties reported on both sides of the Ukraine front line as Moscow and Kyiv exchange accusations regarding ongoing military engagements.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/russian-and-ukrainian-forces-trade-attacks-as-truce-violations-mount-6b4186.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/6b4186.jpg",
+      "published_at": "2026-12-25T12:14:08Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-31bac1bc",
+      "title": "Finnish President Identifies Downed Aerial Object as Likely Russian Missile",
+      "excerpt": "Finnish President Alexander Stubb confirms that an object recently intercepted in national airspace is highly likely to be a Russian cruise missile.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/finnish-president-identifies-downed-aerial-object-as-likely-russian-miss-717234.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/717234.jpg",
+      "published_at": "2026-12-25T12:12:56Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
     },
     {
       "id": "rss-8df139e1",
@@ -196,6 +235,19 @@
       "url": "https://cozyhomedispatch.com/articles/how-vermont-s-wildlife-volunteers-protect-local-ecosystems-and-your-pets-ecda24.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/ecda24.jpg",
       "published_at": "2026-12-24T18:54:05Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-48eed527",
+      "title": "Protecting Backyard Wildlife and Household Pets from Global Trade Risks",
+      "excerpt": "Learn how international wildlife trade impacts U.S. household safety and discover practical steps to keep your family and local ecosystem secure from hidden threats.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-backyard-wildlife-and-household-pets-from-global-trade-risks-8d1a6d.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/8d1a6d.jpg",
+      "published_at": "2026-12-24T18:03:33Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
     },
@@ -731,58 +783,6 @@
       "published_at": "2026-12-19T12:17:00Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-2a34f548",
-      "title": "The Rise of the Data-Driven Cat: How Tracking Improves Indoor Wellness",
-      "excerpt": "New data shows pet parents are increasingly using tracking tools to monitor feline health. Learn how to use these insights to reduce stress and spot early illness.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-rise-of-the-data-driven-cat-how-tracking-improves-indoor-wellness-58bfdd.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/58bfdd.jpg",
-      "published_at": "2026-12-19T12:16:43Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-96fb193e",
-      "title": "Trump Links South Korea Military Presence to Trade Negotiations and Cost Sharing",
-      "excerpt": "The U.S. administration has signaled a potential withdrawal of American troops from South Korea unless a new agreement is reached regarding trade deficits and defense costs.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/trump-links-south-korea-military-presence-to-trade-negotiations-and-cost-cde6f2.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/cde6f2.jpg",
-      "published_at": "2026-12-19T10:17:57Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-2b6707d6",
-      "title": "Data Center Growth and Your Carbon Footprint: A Home Energy Strategy",
-      "excerpt": "As U.S. data centers drive up natural gas demand, homeowners can offset the surge through smarter kitchen habits and high-efficiency appliance management.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/data-center-growth-and-your-carbon-footprint-a-home-energy-strategy-1bd22b.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1bd22b.jpg",
-      "published_at": "2026-12-19T10:17:35Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-5bafd294",
-      "title": "Ethical Aquarium Sourcing: Protecting Your Home Tank and the Amazon",
-      "excerpt": "Learn how the Rio Negro Basin's traditional fishing practices impact the health of your home aquarium and why sustainable sourcing is vital for pet safety.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/ethical-aquarium-sourcing-protecting-your-home-tank-and-the-amazon-7acf84.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/7acf84.jpg",
-      "published_at": "2026-12-19T10:17:16Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }

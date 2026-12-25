@@ -1662,5 +1662,37 @@
     "source": "unsplash",
     "slug_hash": "999f64",
     "used_at": "2026-12-25T12:17:44Z"
+  },
+  {
+    "url": "https://images.unsplash.com/photo-1712516036693-024df13836c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8Mnx8RmlubmlzaCUyMFBhcmxpYW1lbnQlMjBidWlsZGluZyUyMEhlbHNpbmtpfGVufDF8MHx8fDE3OTgyMDQ5NzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "sha256": "44bd8c33e36bfed71ade11a81fda471b3e4f631943ffb07c30b527f0de3dd03d",
+    "dhash": "04930ec976b39906",
+    "source": "unsplash",
+    "slug_hash": "717234",
+    "used_at": "2026-12-25T13:23:28Z"
+  },
+  {
+    "url": "https://images.unsplash.com/photo-1580922110301-a666f6745565?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8MXx8d2FyJTIwdG9ybiUyMGxhbmRzY2FwZSUyMHJ1aW5zfGVufDF8MHx8fDE3OTgyMDUwMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "sha256": "0ae936519fa1ab914976a8f358260b67fe78d19e763be36337e0a544244e9174",
+    "dhash": "ff1f0d8d85854801",
+    "source": "unsplash",
+    "slug_hash": "6b4186",
+    "used_at": "2026-12-25T13:24:12Z"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/DSC_8683_A_glossy_black_dog_with_a_white_chest_patch_sits_alertly_on_the_lawn_in_front_of_banana_plants_watching_something_off-camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sha256": "a238e54e137c96c5d1a24a50fa31f97de7480b6c1ca5198447c66a958e59d347",
+    "dhash": "9632b3f3e361631b",
+    "source": "wikimedia",
+    "slug_hash": "8d1a6d",
+    "used_at": "2026-12-25T13:29:10Z"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Snow_Removal_150217-Z-ZV673-070.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sha256": "a47551e82f387d60b69a9ec7e1c8a0afb0096bae9357660e5fc9b2298a9f88fb",
+    "dhash": "1f073165663c0d13",
+    "source": "wikimedia",
+    "slug_hash": "2c60fb",
+    "used_at": "2026-12-25T13:33:32Z"
   }
 ]
