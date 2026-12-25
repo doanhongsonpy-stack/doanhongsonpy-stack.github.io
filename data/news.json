@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-25T05:40:39Z",
-  "count": 196,
+  "generated_at": "2026-12-25T06:24:17Z",
+  "count": 198,
   "articles": [
+    {
+      "id": "rss-1760631c",
+      "title": "Smart Ways to Save on Your Christmas Tree During Rising Costs",
+      "excerpt": "With tree prices climbing, here is how to maintain a festive, pet-safe home without overspending on your holiday centerpiece.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/smart-ways-to-save-on-your-christmas-tree-during-rising-costs-cb9ebc.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/cb9ebc.jpg",
+      "published_at": "2026-12-25T06:17:27Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-829b3358",
+      "title": "East Bay Animal Rescue Appeals for Holiday Adoptions and Fosters",
+      "excerpt": "As shelters face seasonal capacity challenges, the East Bay Animal Rescue and Refuge is calling on the community to provide temporary or permanent homes.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/east-bay-animal-rescue-appeals-for-holiday-adoptions-and-fosters-01c8b9.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/01c8b9.jpg",
+      "published_at": "2026-12-25T06:16:59Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-9d38f290",
       "title": "California Proposes Temporary Colorado River Water Relief for Basin States",
@@ -755,32 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/why-your-next-best-friend-might-be-a-senior-shelter-dog-7701c6.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/7701c6.jpg",
       "published_at": "2026-12-19T02:17:54Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-67ad3933",
-      "title": "Peruvian Andes Mudslide Death Toll Rises to 21 as Search Operations Continue",
-      "excerpt": "Rescue teams in Huancavelica are searching for 11 missing individuals after a massive mudslide struck the region, bringing the confirmed death toll to 21.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/peruvian-andes-mudslide-death-toll-rises-to-21-as-search-operations-cont-ba1b94.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ba1b94.jpg",
-      "published_at": "2026-12-19T01:08:07Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-6e7ac610",
-      "title": "Beyond the Kennel: How Your Small Donations Change Shelter Dog Lives",
-      "excerpt": "Discover how simple everyday items provide comfort to shelter dogs and learn practical ways you can support your local rescue efforts today.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/beyond-the-kennel-how-your-small-donations-change-shelter-dog-lives-d92cb5.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d92cb5.jpg",
-      "published_at": "2026-12-19T00:51:06Z",
       "is_evergreen": false,
       "persona": "Canine Care & Training Editor"
     }

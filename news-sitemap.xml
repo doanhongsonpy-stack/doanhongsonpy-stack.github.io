@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/smart-ways-to-save-on-your-christmas-tree-during-rising-costs-cb9ebc.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T06:17:27Z</news:publication_date>
+      <news:title>Smart Ways to Save on Your Christmas Tree During Rising Costs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/east-bay-animal-rescue-appeals-for-holiday-adoptions-and-fosters-01c8b9.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T06:16:59Z</news:publication_date>
+      <news:title>East Bay Animal Rescue Appeals for Holiday Adoptions and Fosters</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/california-proposes-temporary-colorado-river-water-relief-for-basin-stat-574f78.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T10:17:16Z</news:publication_date>
       <news:title>Ethical Aquarium Sourcing: Protecting Your Home Tank and the Amazon</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/un-to-appoint-catherine-pollard-as-interim-chief-amid-leadership-deadloc-2ad843.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T08:17:57Z</news:publication_date>
-      <news:title>UN to Appoint Catherine Pollard as Interim Chief Amid Leadership Deadlock</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/white-house-faces-scrutiny-over-6-billion-arms-sale-to-israel-2fc869.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T07:49:57Z</news:publication_date>
-      <news:title>White House Faces Scrutiny Over $6 Billion Arms Sale to Israel</news:title>
     </news:news>
   </url>
 </urlset>
