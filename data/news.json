@@ -1,71 +1,19 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-25T16:22:00Z",
-  "count": 219,
+  "generated_at": "2026-12-25T17:41:24Z",
+  "count": 218,
   "articles": [
     {
-      "id": "rss-59af7b9a",
-      "title": "Smart Pantry Management: Stretching Your Grocery Budget During Inflation",
-      "excerpt": "Navigate rising costs with methodical kitchen habits. Learn how to optimize your pantry, reduce food waste, and manage household expenses with precision.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-pantry-management-stretching-your-grocery-budget-during-inflation-666239.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/666239.jpg",
-      "published_at": "2026-12-25T16:17:28Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
       "id": "rss-4b8fe29f",
-      "title": "New South Wales Logging Ban: What It Means for Your Pet’s Wooden Toys",
-      "excerpt": "Australia's shift away from native hardwood logging impacts global supply chains. Here is how U.S. pet parents can ensure their pet's wooden toys are safe.",
+      "title": "Forest Conservation Abroad: What It Means for Your Pet's Home Supplies",
+      "excerpt": "New South Wales is phasing out native forest logging by 2030. Here is how international timber shifts impact U.S. pet owners and your home supply chain.",
       "category": "pet",
       "sub_category": "wildlife",
       "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/new-south-wales-logging-ban-what-it-means-for-your-pet-s-wooden-toys-b4c26a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/b4c26a.jpg",
-      "published_at": "2026-12-25T16:16:56Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-384094a9",
-      "title": "Russia Claims Ceasefire Stability Amid Thousands of Reported Violations",
-      "excerpt": "Russian officials assert a ceasefire remains in effect despite mutual accusations of thousands of violations involving kamikaze drones and artillery fire.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/russia-claims-ceasefire-stability-amid-thousands-of-reported-violations-5d52cc.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/5d52cc.jpg",
-      "published_at": "2026-12-25T14:19:21Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-8de5387c",
-      "title": "Why the No-Bake Heaven on Earth Cake is a Kitchen Staple",
-      "excerpt": "When the oven stays off, the fridge takes over. Discover why this chilled dessert has become a household favorite for busy families and effortless entertaining.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-the-no-bake-heaven-on-earth-cake-is-a-kitchen-staple-19a2fa.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/19a2fa.jpg",
-      "published_at": "2026-12-25T14:17:09Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-d788e151",
-      "title": "Environmental Justice and Pet Health: Protecting Your Household Wildlife",
-      "excerpt": "Learn how the National Wildlife Federation’s environmental justice initiatives help pet owners identify hidden neighborhood toxins and safeguard local ecosystems.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/environmental-justice-and-pet-health-protecting-your-household-wildlife-a9b283.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/a9b283.jpg",
-      "published_at": "2026-12-25T14:16:42Z",
+      "url": "https://cozyhomedispatch.com/articles/forest-conservation-abroad-what-it-means-for-your-pet-s-home-supplies-d968df.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d968df.jpg",
+      "published_at": "2026-12-25T17:35:14Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
     },
@@ -356,6 +304,19 @@
       "persona": "World & Breaking News Desk"
     },
     {
+      "id": "rss-3fc1d34f",
+      "title": "Climate Volatility and Pet Safety: Preparing Your Home for Extreme Weather",
+      "excerpt": "As extreme weather events become more frequent and intense, pet owners must adapt their emergency plans to protect their animals from heatwaves, floods, and storms.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/climate-volatility-and-pet-safety-preparing-your-home-for-extreme-weathe-78c9b1.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/78c9b1.jpg",
+      "published_at": "2026-12-24T15:14:29Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
       "id": "rss-26ffdd3e",
       "title": "Exotic Insect Trafficking Alert: Protecting Your Home and Local Ecosystems",
       "excerpt": "A major seizure in Sri Lanka highlights the risks of the unregulated exotic pet trade. Learn how to verify your invertebrates and keep your household safe.",
@@ -408,6 +369,19 @@
       "persona": "Clean & Cozy Home Desk"
     },
     {
+      "id": "rss-3ef300ac",
+      "title": "Protecting Tennessee’s Endangered Wildlife: A Guide for Pet Owners",
+      "excerpt": "As TWRA teams work to save the state’s most vulnerable species, learn how responsible pet ownership helps preserve local biodiversity and keeps wildlife safe.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-tennessee-s-endangered-wildlife-a-guide-for-pet-owners-612a34.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/612a34.jpg",
+      "published_at": "2026-12-24T10:58:06Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
       "id": "rss-ff219ff5",
       "title": "Safety Alert: Navigating Recent Trader Joe’s Recalls and Soy Labeling",
       "excerpt": "Stay informed on the latest USDA meatloaf recall and learn how to audit your pantry for undeclared allergens to keep your household and pets safe.",
@@ -419,6 +393,19 @@
       "published_at": "2026-12-24T06:36:00Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-58e6311f",
+      "title": "Offshore Wind and Coastal Wildlife: What Pet Owners Need to Know",
+      "excerpt": "As offshore wind projects expand along the U.S. coast, pet owners should understand the intersection of marine conservation and local ecosystem health.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/offshore-wind-and-coastal-wildlife-what-pet-owners-need-to-know-cc97ee.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/cc97ee.jpg",
+      "published_at": "2026-12-23T19:22:59Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
     },
     {
       "id": "rss-61811cc7",
@@ -783,6 +770,19 @@
       "published_at": "2026-12-19T16:16:48Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-265f613a",
+      "title": "Two Killed in Southern Lebanon Strike as UN Peacekeeping Mission Faces Exit",
+      "excerpt": "An Israeli strike in southern Lebanon has resulted in two fatalities, coinciding with the scheduled withdrawal of UN peacekeeping forces from the occupied region.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/two-killed-in-southern-lebanon-strike-as-un-peacekeeping-mission-faces-e-10896a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/10896a.jpg",
+      "published_at": "2026-12-19T15:45:05Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
     }
   ]
 }
