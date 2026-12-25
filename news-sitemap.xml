@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/a-45-000-mid-century-kitchen-makeover-maximizing-small-footprints-fd3ac2.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T00:18:32Z</news:publication_date>
+      <news:title>A $45,000 Mid-Century Kitchen Makeover: Maximizing Small Footprints</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/when-your-cat-crashes-christmas-dinner-managing-holiday-feline-stress-6b430b.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T00:18:00Z</news:publication_date>
+      <news:title>When Your Cat Crashes Christmas Dinner: Managing Holiday Feline Stress</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/iranian-president-rejects-french-cyberattack-allegations-in-diplomatic-c-58f770.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T00:17:11Z</news:publication_date>
+      <news:title>Iranian President Rejects French Cyberattack Allegations in Diplomatic Call</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/mastering-the-slow-cooker-efficiency-tips-for-busy-american-kitchens-35b1d8.html</loc>
     <news:news>
       <news:publication>
@@ -31,6 +64,17 @@
       </news:publication>
       <news:publication_date>2026-12-24T21:33:54Z</news:publication_date>
       <news:title>Severe Christmas Eve Storm Triggers Widespread U.S. Flight Disruptions</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/nairobi-s-machakos-bus-station-sees-surge-in-seasonal-holiday-travel-460f1e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T21:27:24Z</news:publication_date>
+      <news:title>Nairobi's Machakos Bus Station Sees Surge in Seasonal Holiday Travel</news:title>
     </news:news>
   </url>
   <url>
@@ -504,50 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T04:18:49Z</news:publication_date>
       <news:title>Protecting Backyard Biodiversity: Why Pet Parents Are Conservationists</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/trump-issues-warning-on-u-s-troop-presence-during-south-korean-meeting-68ea48.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:21:05Z</news:publication_date>
-      <news:title>Trump Issues Warning on U.S. Troop Presence During South Korean Meeting</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/sustainable-habits-a-practical-guide-to-a-non-toxic-pet-safe-home-01310f.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:18:25Z</news:publication_date>
-      <news:title>Sustainable Habits: A Practical Guide to a Non-Toxic, Pet-Safe Home</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/why-your-next-best-friend-might-be-a-senior-shelter-dog-7701c6.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:17:54Z</news:publication_date>
-      <news:title>Why Your Next Best Friend Might Be a Senior Shelter Dog</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/peruvian-andes-mudslide-death-toll-rises-to-21-as-search-operations-cont-ba1b94.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T01:08:07Z</news:publication_date>
-      <news:title>Peruvian Andes Mudslide Death Toll Rises to 21 as Search Operations Continue</news:title>
     </news:news>
   </url>
 </urlset>
