@@ -1,5 +1,20 @@
 [
   {
+    "article_id": "evergreen-2026-12-25-seo-dog-005",
+    "slug": "rescue-dog-apartment-crate-setup-a-guide-to-managing-separation-anxiety",
+    "hash6": "93cd06",
+    "title": "Rescue Dog Apartment Crate Setup: A Guide to Managing Separation Anxiety",
+    "category": "pet",
+    "suggested_queries": [
+      "dog relaxing inside cozy apartment living room",
+      "Rescue Dog Apartment Crate Setup: A Guide to Managing Separation Anxiety"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-25T10:17:27Z",
+    "updated_at": "2026-12-25T10:17:27Z"
+  },
+  {
     "article_id": "evergreen-2026-12-25-seo-home-005",
     "slug": "dryer-vent-cleaning-schedule-pet-hair-fire-safety-guide-for-homeowners",
     "hash6": "c3f778",
@@ -9,10 +24,12 @@
       "neat laundry room dryer clean towels",
       "Dryer Vent Cleaning Schedule: Pet Hair Fire Safety Guide for Homeowners"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-25T09:36:59Z",
-    "updated_at": "2026-12-25T09:36:59Z"
+    "updated_at": "2026-12-25T10:18:04Z",
+    "image_local": "/assets/images/c3f778.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/towel-fold-laundry-households-pile-8688401/\" target=\"_blank\" rel=\"noopener noreferrer\">FotoRieth</a> via Pixabay"
   },
   {
     "article_id": "rss-26ffdd3e",
@@ -24,10 +41,12 @@
       "tropical forest green leaves macro",
       "Exotic Insect Trafficking Alert: Protecting Your Home and Local Ecosystems"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-25T09:36:24Z",
-    "updated_at": "2026-12-25T09:36:24Z"
+    "updated_at": "2026-12-25T10:18:20Z",
+    "image_local": "/assets/images/ad80ab.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/butterfly-animal-wildlife-insect-7632646/\" target=\"_blank\" rel=\"noopener noreferrer\">minka2507</a> via Pixabay"
   },
   {
     "article_id": "rss-3fc1d34f",
