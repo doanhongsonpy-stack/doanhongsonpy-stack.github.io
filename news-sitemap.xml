@@ -1,72 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://cozyhomedispatch.com/articles/streamlined-kitchen-systems-10-essentials-for-a-high-functioning-home-1b5fb3.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T08:19:04Z</news:publication_date>
-      <news:title>Streamlined Kitchen Systems: 10 Essentials for a High-Functioning Home</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/protecting-rare-species-what-zanzibar-s-tree-hyrax-can-teach-us-about-pe-dab7a5.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T08:18:21Z</news:publication_date>
-      <news:title>Protecting Rare Species: What Zanzibar’s Tree Hyrax Can Teach Us About Pet Safety</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/rising-costs-transform-christmas-traditions-into-financial-burden-across-061557.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T08:16:54Z</news:publication_date>
-      <news:title>Rising Costs Transform Christmas Traditions into Financial Burden Across Africa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/smart-ways-to-save-on-your-christmas-tree-during-rising-costs-cb9ebc.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T06:17:27Z</news:publication_date>
-      <news:title>Smart Ways to Save on Your Christmas Tree During Rising Costs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/east-bay-animal-rescue-appeals-for-holiday-adoptions-and-fosters-01c8b9.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T06:16:59Z</news:publication_date>
-      <news:title>East Bay Animal Rescue Appeals for Holiday Adoptions and Fosters</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/ukrainian-soldier-reflects-on-christmas-amid-ongoing-conflict-514fae.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T05:47:58Z</news:publication_date>
-      <news:title>Ukrainian Soldier Reflects on Christmas Amid Ongoing Conflict</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://cozyhomedispatch.com/articles/california-proposes-temporary-colorado-river-water-relief-for-basin-stat-574f78.html</loc>
     <news:news>
       <news:publication>
@@ -75,6 +9,17 @@
       </news:publication>
       <news:publication_date>2026-12-25T05:35:00Z</news:publication_date>
       <news:title>California Proposes Temporary Colorado River Water Relief for Basin States</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/arctic-caribou-health-crisis-what-pet-parents-need-to-know-about-wildlif-eaf748.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T04:37:44Z</news:publication_date>
+      <news:title>Arctic Caribou Health Crisis: What Pet Parents Need to Know About Wildlife</news:title>
     </news:news>
   </url>
   <url>
@@ -133,6 +78,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cozyhomedispatch.com/articles/wildlife-protections-shift-what-pet-owners-need-to-know-about-habitat-ch-18c1ac.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T21:11:15Z</news:publication_date>
+      <news:title>Wildlife Protections Shift: What Pet Owners Need to Know About Habitat Changes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/how-vermont-s-wildlife-volunteers-protect-local-ecosystems-and-your-pets-ecda24.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T18:54:05Z</news:publication_date>
+      <news:title>How Vermont’s Wildlife Volunteers Protect Local Ecosystems and Your Pets</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/urgent-cat-food-recall-what-you-need-to-know-about-salmonella-safety-1d603f.html</loc>
     <news:news>
       <news:publication>
@@ -152,6 +119,28 @@
       </news:publication>
       <news:publication_date>2026-12-24T17:36:12Z</news:publication_date>
       <news:title>What Tree Rings Reveal About Our Changing Climate and Your Green Backyard</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/zelensky-and-putin-report-truce-stability-as-allies-push-for-extension-f4e442.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T17:14:35Z</news:publication_date>
+      <news:title>Zelensky and Putin Report Truce Stability as Allies Push for Extension</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/mastering-the-slow-cooker-a-practical-guide-to-low-effort-family-meals-34ae66.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T14:00:00Z</news:publication_date>
+      <news:title>Mastering the Slow Cooker: A Practical Guide to Low-Effort Family Meals</news:title>
     </news:news>
   </url>
   <url>
@@ -548,6 +537,17 @@
       </news:publication>
       <news:publication_date>2026-12-19T12:17:00Z</news:publication_date>
       <news:title>Protecting Your Home Sanctuary During Seasonal Shopping Disruptions</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/the-rise-of-the-data-driven-cat-how-tracking-improves-indoor-wellness-58bfdd.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T12:16:43Z</news:publication_date>
+      <news:title>The Rise of the Data-Driven Cat: How Tracking Improves Indoor Wellness</news:title>
     </news:news>
   </url>
 </urlset>

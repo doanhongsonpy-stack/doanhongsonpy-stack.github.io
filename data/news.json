@@ -1,87 +1,9 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-25T08:21:23Z",
-  "count": 202,
+  "generated_at": "2026-12-25T09:37:01Z",
+  "count": 201,
   "articles": [
-    {
-      "id": "rss-9f33df2a",
-      "title": "Streamlined Kitchen Systems: 10 Essentials for a High-Functioning Home",
-      "excerpt": "Transform your culinary space with professional-grade organization strategies that prioritize material care, pantry longevity, and daily efficiency.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/streamlined-kitchen-systems-10-essentials-for-a-high-functioning-home-1b5fb3.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1b5fb3.jpg",
-      "published_at": "2026-12-25T08:19:04Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-cb488311",
-      "title": "Protecting Rare Species: What Zanzibar’s Tree Hyrax Can Teach Us About Pet Safety",
-      "excerpt": "New research into the rare tree hyrax highlights the fragility of unique ecosystems and why U.S. pet owners should prioritize biodiversity and safe sourcing.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-rare-species-what-zanzibar-s-tree-hyrax-can-teach-us-about-pe-dab7a5.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/dab7a5.jpg",
-      "published_at": "2026-12-25T08:18:21Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-8bf79ec2",
-      "title": "Rising Costs Transform Christmas Traditions into Financial Burden Across Africa",
-      "excerpt": "Economic pressures and inflation are forcing African families to scale back holiday celebrations as the cost of food and travel reaches prohibitive levels despite regional growth.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/rising-costs-transform-christmas-traditions-into-financial-burden-across-061557.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/061557.jpg",
-      "published_at": "2026-12-25T08:16:54Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-1760631c",
-      "title": "Smart Ways to Save on Your Christmas Tree During Rising Costs",
-      "excerpt": "With tree prices climbing, here is how to maintain a festive, pet-safe home without overspending on your holiday centerpiece.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-ways-to-save-on-your-christmas-tree-during-rising-costs-cb9ebc.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/cb9ebc.jpg",
-      "published_at": "2026-12-25T06:17:27Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-829b3358",
-      "title": "East Bay Animal Rescue Appeals for Holiday Adoptions and Fosters",
-      "excerpt": "As shelters face seasonal capacity challenges, the East Bay Animal Rescue and Refuge is calling on the community to provide temporary or permanent homes.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/east-bay-animal-rescue-appeals-for-holiday-adoptions-and-fosters-01c8b9.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/01c8b9.jpg",
-      "published_at": "2026-12-25T06:16:59Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-16fa994b",
-      "title": "Ukrainian Soldier Reflects on Christmas Amid Ongoing Conflict",
-      "excerpt": "A 37-year-old Ukrainian soldier known as 'Loki' shares his personal reflections on peace and the toll of the war during the holiday season.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/ukrainian-soldier-reflects-on-christmas-amid-ongoing-conflict-514fae.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/514fae.jpg",
-      "published_at": "2026-12-25T05:47:58Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
     {
       "id": "rss-9d38f290",
       "title": "California Proposes Temporary Colorado River Water Relief for Basin States",
@@ -94,6 +16,19 @@
       "published_at": "2026-12-25T05:35:00Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-11e9d814",
+      "title": "Arctic Caribou Health Crisis: What Pet Parents Need to Know About Wildlife",
+      "excerpt": "New reports of illness in Canadian caribou populations highlight the importance of monitoring local wildlife health for the safety of our domestic companions.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/arctic-caribou-health-crisis-what-pet-parents-need-to-know-about-wildlif-eaf748.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/eaf748.jpg",
+      "published_at": "2026-12-25T04:37:44Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
     },
     {
       "id": "rss-fdd03d3f",
@@ -161,6 +96,32 @@
       "persona": "World & Breaking News Desk"
     },
     {
+      "id": "rss-df221252",
+      "title": "Wildlife Protections Shift: What Pet Owners Need to Know About Habitat Changes",
+      "excerpt": "Recent federal policy shifts regarding endangered species laws impact local ecosystems. Learn how these changes affect your backyard safety and local wildlife health.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/wildlife-protections-shift-what-pet-owners-need-to-know-about-habitat-ch-18c1ac.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/18c1ac.jpg",
+      "published_at": "2026-12-24T21:11:15Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-098ce4d6",
+      "title": "How Vermont’s Wildlife Volunteers Protect Local Ecosystems and Your Pets",
+      "excerpt": "Vermont’s endangered species rely on community volunteers for survival. Learn how these conservation efforts impact your backyard and keep your pets safe.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/how-vermont-s-wildlife-volunteers-protect-local-ecosystems-and-your-pets-ecda24.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ecda24.jpg",
+      "published_at": "2026-12-24T18:54:05Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
       "id": "rss-32b002ac",
       "title": "Urgent Cat Food Recall: What You Need to Know About Salmonella Safety",
       "excerpt": "A widespread pet food recall across 17 states highlights the need for vigilance. Learn how to check your pantry and protect your cat from potential illness.",
@@ -185,6 +146,32 @@
       "published_at": "2026-12-24T17:36:12Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-5a5f096f",
+      "title": "Zelensky and Putin Report Truce Stability as Allies Push for Extension",
+      "excerpt": "Leaders in Ukraine and Russia report a largely stable ceasefire, prompting international calls for a formal extension of the current cessation of hostilities.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/zelensky-and-putin-report-truce-stability-as-allies-push-for-extension-f4e442.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/f4e442.jpg",
+      "published_at": "2026-12-24T17:14:35Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-c3984ba2",
+      "title": "Mastering the Slow Cooker: A Practical Guide to Low-Effort Family Meals",
+      "excerpt": "Simplify your evening routine with these essential tips for using your slow cooker effectively, ensuring safe, delicious meals with minimal hands-on effort.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/mastering-the-slow-cooker-a-practical-guide-to-low-effort-family-meals-34ae66.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/34ae66.jpg",
+      "published_at": "2026-12-24T14:00:00Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
     },
     {
       "id": "rss-43435885",
@@ -783,6 +770,19 @@
       "published_at": "2026-12-19T04:19:15Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-749972b7",
+      "title": "Protecting Backyard Biodiversity: Why Pet Parents Are Conservationists",
+      "excerpt": "Global biodiversity summits highlight the need for youth voices, but U.S. pet parents can take immediate action to protect local ecosystems right at home.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-backyard-biodiversity-why-pet-parents-are-conservationists-001c39.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/001c39.jpg",
+      "published_at": "2026-12-19T04:18:49Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
