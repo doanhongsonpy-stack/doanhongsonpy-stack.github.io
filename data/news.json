@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-25T01:37:59Z",
-  "count": 192,
+  "generated_at": "2026-12-25T02:22:01Z",
+  "count": 195,
   "articles": [
+    {
+      "id": "rss-df221252",
+      "title": "Wildlife Protections Shift: What Pet Owners Need to Know About Habitat Rules",
+      "excerpt": "Recent changes to federal endangered species regulations may impact local wildlife. Here is how pet parents can navigate these shifts to keep their animals safe.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/wildlife-protections-shift-what-pet-owners-need-to-know-about-habitat-ru-24cca8.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/24cca8.jpg",
+      "published_at": "2026-12-25T02:20:17Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-692da6f3",
+      "title": "Libya Reopens Tripoli International Airport Following Twelve-Year Closure",
+      "excerpt": "Prime Minister Abdul Hamid Dbeibah has officially reopened Tripoli International Airport, marking the end of a decade-long closure caused by regional conflict.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/libya-reopens-tripoli-international-airport-following-twelve-year-closur-ecdcdc.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ecdcdc.jpg",
+      "published_at": "2026-12-25T02:17:55Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-fdd03d3f",
       "title": "The $2 Oven Cleaning Method That Saves Your Lungs and Your Time",
@@ -94,6 +120,19 @@
       "published_at": "2026-12-24T12:37:06Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-ff219ff5",
+      "title": "Safety Alert: Navigating Recent Trader Joe’s Recalls and Soy Labeling",
+      "excerpt": "Stay informed on the latest USDA meatloaf recall and learn how to audit your pantry for undeclared allergens to keep your household and pets safe.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/safety-alert-navigating-recent-trader-joe-s-recalls-and-soy-labeling-ea866d.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ea866d.jpg",
+      "published_at": "2026-12-24T06:36:00Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
     },
     {
       "id": "rss-8e2001d5",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-18T21:14:22Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-1992cf58",
-      "title": "Japan Approves Major Defense Strategy Shift Amid Regional Security Concerns",
-      "excerpt": "Japan has officially adopted a revised national security strategy, signaling a significant increase in defense spending and expanded military capabilities.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/japan-approves-major-defense-strategy-shift-amid-regional-security-conce-4c84f7.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/4c84f7.jpg",
-      "published_at": "2026-12-18T20:47:45Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-870feb28",
-      "title": "New Medicare Proposals for Nursing Homes: What It Means for Your Family Budget",
-      "excerpt": "Senators from Hawaiʻi and Alaska are pushing for Medicare cost-of-living adjustments to improve nursing home care. Here is how to prepare your household for long-term care shifts.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/new-medicare-proposals-for-nursing-homes-what-it-means-for-your-family-b-1ba359.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1ba359.jpg",
-      "published_at": "2026-12-18T20:18:21Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-95d7e04d",
-      "title": "Dog Mountain: A Vermont Sanctuary for Off-Leash Play and Healing",
-      "excerpt": "Discover the 150-acre St. Johnsbury retreat where dogs roam free and the famous Dog Chapel offers a unique space for remembering our beloved companions.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/dog-mountain-a-vermont-sanctuary-for-off-leash-play-and-healing-fa2617.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/fa2617.jpg",
-      "published_at": "2026-12-18T20:17:59Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
     }
   ]
 }
