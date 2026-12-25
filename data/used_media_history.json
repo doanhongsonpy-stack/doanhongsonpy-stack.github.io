@@ -1536,51 +1536,35 @@
     "used_at": "2026-12-25T01:37:42Z"
   },
   {
-    "url": "https://pixabay.com/get/g578c147ac1a7ec01c3b225fe1b09a7b0f737feb00d42e7bfcef04b80307b20fcd532fad00f71dc995b3becf0d689d9ee1288a97cd113193091684727d36f4b67_1280.jpg",
-    "sha256": "0789b64ea256c35208ec566dba998fb1f09a774a4544ee52256a6394fe849d14",
-    "dhash": "3270371b0b0b0b0b",
-    "source": "pixabay",
-    "slug_hash": "ecdcdc",
-    "used_at": "2026-12-25T02:17:55Z"
-  },
-  {
-    "url": "https://images.unsplash.com/photo-1762048234495-73ef85caefe4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8NHx8ZG9nJTIwd2Fsa2luZyUyMGZvcmVzdCUyMHBhdGh8ZW58MXwwfHx8MTc5ODE2NTIwMHww&ixlib=rb-4.1.0&q=80&w=1080",
-    "sha256": "57514cefcb4647ee4c3449274838f80f9e494df58c53c31b17ad45656f9e650c",
-    "dhash": "270602892405251b",
-    "source": "unsplash",
-    "slug_hash": "24cca8",
-    "used_at": "2026-12-25T02:20:17Z"
-  },
-  {
-    "url": "https://images.unsplash.com/photo-1613545564258-4eac439cbdfa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8NHx8b3JnYW5pemVkJTIwcGFudHJ5JTIwc2hlbHZlcyUyMGtpdGNoZW58ZW58MXwwfHx8MTc5ODE2NTMwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "url": "https://images.unsplash.com/photo-1613545564258-4eac439cbdfa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8NHx8b3JnYW5pemVkJTIwcGFudHJ5JTIwc2hlbHZlcyUyMGtpdGNoZW58ZW58MXwwfHx8MTc5ODE3NjAyNHww&ixlib=rb-4.1.0&q=80&w=1080",
     "sha256": "dcbda825e541953697e3538cf9250c1e5c8b7b0dc9c270b97dde612b204eaee3",
     "dhash": "a6979786c7b6b6e7",
     "source": "unsplash",
     "slug_hash": "ea866d",
-    "used_at": "2026-12-25T02:22:01Z"
+    "used_at": "2026-12-25T05:21:15Z"
   },
   {
-    "url": "https://images.unsplash.com/photo-1772475385426-ebd50c772229?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8NHx8bW9kZXJuJTIwbWluaW1hbGlzdCUyMGtpdGNoZW4lMjBvcmdhbml6YXRpb258ZW58MXwwfHx8MTc5ODE3MjI1Nnww&ixlib=rb-4.1.0&q=80&w=1080",
-    "sha256": "304b27231eefa1384d790bca85a67f7fa1150998890fcbfce691ca1b7752b491",
-    "dhash": "044236323674f0f0",
+    "url": "https://images.unsplash.com/photo-1592506119503-c0b18879bd5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8Mnx8bW9kZXJuJTIwYnJpZ2h0JTIwa2l0Y2hlbiUyMGludGVyaW9yfGVufDF8MHx8fDE3OTgxNzYyMTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "sha256": "87f43157fb7a1670ff4f0e92916c5661fc241e58d357b781531fc8217442f060",
+    "dhash": "c5e4d1c1d1b5dbda",
     "source": "unsplash",
-    "slug_hash": "cef0dc",
-    "used_at": "2026-12-25T04:17:51Z"
+    "slug_hash": "3494ca",
+    "used_at": "2026-12-25T05:24:29Z"
   },
   {
-    "url": "https://images.unsplash.com/photo-1718443088278-a04bb6178cb2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8NHx8VmF0aWNhbiUyMENpdHklMjBTdCUyMFBldGVycyUyMFNxdWFyZXxlbnwxfDB8fHwxNzk4MTcyMzU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "sha256": "81917b6f7b1eda1fb55af5d8c79b3e841ed14ce3a4d7f7d8aea7759a9d83332b",
-    "dhash": "157b6f9769293514",
+    "url": "https://images.unsplash.com/photo-1616240133571-146fa869b7ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8Mnx8Y2F0JTIwZWF0aW5nJTIwZHJ5JTIwa2liYmxlfGVufDF8MHx8fDE3OTgxNzYyODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "sha256": "e592cc61a7e6fd018ae92e5132ffd71533bce1c7663bc26fe6098e7fd78aabfd",
+    "dhash": "030f191bdccdc4de",
     "source": "unsplash",
-    "slug_hash": "f08e25",
-    "used_at": "2026-12-25T04:19:32Z"
+    "slug_hash": "9eef69",
+    "used_at": "2026-12-25T05:25:21Z"
   },
   {
-    "url": "https://images.unsplash.com/photo-1783884408827-121e6af98f09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTU5MDQzfDB8MXxzZWFyY2h8Mnx8Y296eSUyMGhvbWUlMjBiYWNreWFyZCUyMHBldHxlbnwxfDB8fHwxNzk4MTcyNDA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "sha256": "6d1ba0bf277d7550f4f1aea81c690e95e4f40caf7272f60e706c9069d0ae7c8a",
-    "dhash": "e9212d0787074bc7",
-    "source": "unsplash",
-    "slug_hash": "df22fc",
-    "used_at": "2026-12-25T04:20:37Z"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Grand_Canyon_%28Arizona%2C_USA%29%2C_Luftaufnahme_--_2012_--_5942.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sha256": "27324a173e927e0426d730a800b78037856a2c689f526f4334dd641fdfe86f2f",
+    "dhash": "82091e092cc74280",
+    "source": "wikimedia",
+    "slug_hash": "574f78",
+    "used_at": "2026-12-25T05:35:00Z"
   }
 ]
