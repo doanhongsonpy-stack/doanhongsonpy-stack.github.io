@@ -1,71 +1,32 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-25T00:20:05Z",
-  "count": 191,
+  "generated_at": "2026-12-25T01:37:59Z",
+  "count": 192,
   "articles": [
     {
-      "id": "rss-077bb10d",
-      "title": "A $45,000 Mid-Century Kitchen Makeover: Maximizing Small Footprints",
-      "excerpt": "Transforming a cramped, closed-in kitchen into an airy, functional space requires strategic planning. Here is how a $45,000 renovation achieved a modern flow.",
+      "id": "rss-fdd03d3f",
+      "title": "The $2 Oven Cleaning Method That Saves Your Lungs and Your Time",
+      "excerpt": "Skip the harsh chemical fumes and heavy scrubbing. This simple, pantry-friendly method uses steam and basic ingredients to refresh your oven interior safely.",
       "category": "home",
       "sub_category": "kitchen",
       "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/a-45-000-mid-century-kitchen-makeover-maximizing-small-footprints-fd3ac2.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/fd3ac2.jpg",
-      "published_at": "2026-12-25T00:18:32Z",
+      "url": "https://cozyhomedispatch.com/articles/the-2-oven-cleaning-method-that-saves-your-lungs-and-your-time-605357.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/605357.jpg",
+      "published_at": "2026-12-25T01:37:42Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
     },
     {
-      "id": "rss-134a6293",
-      "title": "When Your Cat Crashes Christmas Dinner: Managing Holiday Feline Stress",
-      "excerpt": "A viral video of a unimpressed cat at Christmas dinner highlights a common issue: holiday stress. Learn how to help your cat cope with festive gatherings.",
+      "id": "rss-dfb62292",
+      "title": "When Cats Scale Cabinets: Understanding the Urge to Climb High",
+      "excerpt": "A viral kitchen mishap reminds us that cats are natural climbers. Learn why your feline seeks the heights and how to make your home safer for their acrobatics.",
       "category": "pet",
       "sub_category": "cats",
       "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/when-your-cat-crashes-christmas-dinner-managing-holiday-feline-stress-6b430b.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/6b430b.jpg",
-      "published_at": "2026-12-25T00:18:00Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-376d26f5",
-      "title": "Iranian President Rejects French Cyberattack Allegations in Diplomatic Call",
-      "excerpt": "Iranian President Pezeshkian has denied accusations of Iranian involvement in cyberattacks against France during a recent diplomatic conversation with Emmanuel Macron.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/iranian-president-rejects-french-cyberattack-allegations-in-diplomatic-c-58f770.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/58f770.jpg",
-      "published_at": "2026-12-25T00:17:11Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-c3984ba2",
-      "title": "Mastering the Slow Cooker: Efficiency Tips for Busy American Kitchens",
-      "excerpt": "Streamline your weeknight routine with expert strategies for slow cooker safety, ingredient layering, and maximizing your countertop appliance's potential.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/mastering-the-slow-cooker-efficiency-tips-for-busy-american-kitchens-35b1d8.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/35b1d8.jpg",
-      "published_at": "2026-12-24T22:17:50Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-1d634188",
-      "title": "Why Your Cat Prefers Your Lap Over That Expensive New Sofa",
-      "excerpt": "You bought the perfect cat furniture, but your cat still insists on sitting on you. Here is the science behind why your lap remains the ultimate feline destination.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-your-cat-prefers-your-lap-over-that-expensive-new-sofa-5c5e76.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/5c5e76.jpg",
-      "published_at": "2026-12-24T22:17:19Z",
+      "url": "https://cozyhomedispatch.com/articles/when-cats-scale-cabinets-understanding-the-urge-to-climb-high-c8af0e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c8af0e.jpg",
+      "published_at": "2026-12-25T01:33:45Z",
       "is_evergreen": false,
       "persona": "Feline Behavior Editor"
     },
@@ -83,17 +44,17 @@
       "persona": "World & Breaking News Desk"
     },
     {
-      "id": "rss-f361be3d",
-      "title": "Nairobi's Machakos Bus Station Sees Surge in Seasonal Holiday Travel",
-      "excerpt": "Nairobi's Machakos Country Bus Station experiences intense holiday traffic as travelers navigate the city's primary hub for regional ground transportation.",
-      "category": "world",
-      "sub_category": "world-news",
+      "id": "rss-32b002ac",
+      "title": "Urgent Cat Food Recall: What You Need to Know About Salmonella Safety",
+      "excerpt": "A widespread pet food recall across 17 states highlights the need for vigilance. Learn how to check your pantry and protect your cat from potential illness.",
+      "category": "pet",
+      "sub_category": "cats",
       "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/nairobi-s-machakos-bus-station-sees-surge-in-seasonal-holiday-travel-460f1e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/460f1e.jpg",
-      "published_at": "2026-12-24T21:27:24Z",
+      "url": "https://cozyhomedispatch.com/articles/urgent-cat-food-recall-what-you-need-to-know-about-salmonella-safety-1d603f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1d603f.jpg",
+      "published_at": "2026-12-24T17:38:54Z",
       "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
+      "persona": "Feline Behavior Editor"
     },
     {
       "id": "rss-1fbed24b",
@@ -105,6 +66,32 @@
       "url": "https://cozyhomedispatch.com/articles/what-tree-rings-reveal-about-our-changing-climate-and-your-green-backyar-d079f0.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/d079f0.jpg",
       "published_at": "2026-12-24T17:36:12Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-43435885",
+      "title": "Urgent Recall: Cat Food Pulled Across 17 States Over Salmonella Risks",
+      "excerpt": "A significant cat food recall has been issued across 17 states due to potential Salmonella contamination. Check your pantry and follow these safety steps immediately.",
+      "category": "pet",
+      "sub_category": "pet-alerts",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/urgent-recall-cat-food-pulled-across-17-states-over-salmonella-risks-a9894e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a9894e.jpg",
+      "published_at": "2026-12-24T13:38:53Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-dd477529",
+      "title": "Eco-Conscious Cleaning: A Practical Guide for Pet-Friendly Homes",
+      "excerpt": "Maintain a pristine, non-toxic living space for your pets and family with these time-efficient, sustainable cleaning strategies designed for busy households.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/eco-conscious-cleaning-a-practical-guide-for-pet-friendly-homes-f324aa.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/f324aa.jpg",
+      "published_at": "2026-12-24T12:37:06Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
     },
@@ -133,6 +120,32 @@
       "published_at": "2026-12-23T09:15:00Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-319ad38a",
+      "title": "Veterinary Research Call: How Your Cat Can Help Advance Feline Medicine",
+      "excerpt": "A new initiative invites U.S. veterinary clinicians to participate in essential cat health research, potentially improving future diagnostic and treatment standards.",
+      "category": "pet",
+      "sub_category": "pet-alerts",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/veterinary-research-call-how-your-cat-can-help-advance-feline-medicine-785601.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/785601.jpg",
+      "published_at": "2026-12-22T07:46:24Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-ec533d73",
+      "title": "Dog Food Recall Alert: Essential Steps for U.S. Pet Parents",
+      "excerpt": "Stay informed on the latest dog food recalls with our guide on identifying affected lot codes, safely disposing of products, and monitoring your pet's health.",
+      "category": "pet",
+      "sub_category": "pet-alerts",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/dog-food-recall-alert-essential-steps-for-u-s-pet-parents-6b1600.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/6b1600.jpg",
+      "published_at": "2026-12-21T22:09:18Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
     },
     {
       "id": "rss-15154a66",
@@ -770,19 +783,6 @@
       "published_at": "2026-12-18T20:17:59Z",
       "is_evergreen": false,
       "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-e6a36f58",
-      "title": "UN Experts Warn of Eritrean Man's Imminent Deportation from Equatorial Guinea",
-      "excerpt": "United Nations human rights experts are raising alarms as Filimon Ghirmay faces potential return to Eritrea despite previous judicial warnings regarding his safety.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/un-experts-warn-of-eritrean-man-s-imminent-deportation-from-equatorial-g-b742da.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/b742da.jpg",
-      "published_at": "2026-12-18T20:17:10Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }

@@ -1,50 +1,63 @@
 [
   {
-    "article_id": "rss-f361be3d",
-    "slug": "nairobi-s-machakos-bus-station-sees-surge-in-seasonal-holiday-travel",
-    "hash6": "460f1e",
-    "title": "Nairobi's Machakos Bus Station Sees Surge in Seasonal Holiday Travel",
-    "category": "world",
+    "article_id": "rss-ff219ff5",
+    "slug": "safety-alert-navigating-recent-trader-joe-s-recalls-and-soy-labeling",
+    "hash6": "ea866d",
+    "title": "Safety Alert: Navigating Recent Trader Joe’s Recalls and Soy Labeling",
+    "category": "home",
     "suggested_queries": [
-      "Nairobi busy bus station urban landscape",
-      "Nairobi's Machakos Bus Station Sees Surge in Seasonal Holiday Travel"
-    ],
-    "status": "fulfilled",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-24T22:18:48Z",
-    "updated_at": "2026-12-25T00:19:00Z",
-    "image_local": "/assets/images/460f1e.jpg",
-    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/nairobi-kenya-streets-matatu-urban-2770340/\" target=\"_blank\" rel=\"noopener noreferrer\">ninastock</a> via Pixabay"
-  },
-  {
-    "article_id": "rss-6a76146a",
-    "slug": "global-south-nations-lead-un-peacekeeping-contributions-amid-complex-con",
-    "hash6": "a09eb3",
-    "title": "Global South Nations Lead UN Peacekeeping Contributions Amid Complex Conflicts",
-    "category": "world",
-    "suggested_queries": [
-      "United Nations blue helmet peacekeepers in field",
-      "Global South Nations Lead UN Peacekeeping Contributions Amid Complex Conflicts"
+      "organized pantry shelves kitchen",
+      "Safety Alert: Navigating Recent Trader Joe’s Recalls and Soy Labeling"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-24T22:18:25Z",
-    "updated_at": "2026-12-24T22:18:25Z"
+    "created_at": "2026-12-25T01:36:37Z",
+    "updated_at": "2026-12-25T01:36:37Z"
   },
   {
-    "article_id": "rss-dfb62292",
-    "slug": "when-cats-scale-cabinets-why-your-pet-might-be-seeking-vertical-space",
-    "hash6": "bb5dbe",
-    "title": "When Cats Scale Cabinets: Why Your Pet Might Be Seeking Vertical Space",
+    "article_id": "rss-c3984ba2",
+    "slug": "mastering-the-slow-cooker-a-practical-guide-to-low-effort-family-meals",
+    "hash6": "34ae66",
+    "title": "Mastering the Slow Cooker: A Practical Guide to Low-Effort Family Meals",
+    "category": "home",
+    "suggested_queries": [
+      "slow cooker on kitchen counter",
+      "Mastering the Slow Cooker: A Practical Guide to Low-Effort Family Meals"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-25T01:35:25Z",
+    "updated_at": "2026-12-25T01:35:25Z"
+  },
+  {
+    "article_id": "rss-077bb10d",
+    "slug": "a-45-000-kitchen-renovation-that-prioritizes-flow-and-mid-century-style",
+    "hash6": "3494ca",
+    "title": "A $45,000 Kitchen Renovation That Prioritizes Flow and Mid-Century Style",
+    "category": "home",
+    "suggested_queries": [
+      "modern bright kitchen interior",
+      "A $45,000 Kitchen Renovation That Prioritizes Flow and Mid-Century Style"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-25T01:34:23Z",
+    "updated_at": "2026-12-25T01:34:23Z"
+  },
+  {
+    "article_id": "rss-73fb5cf0",
+    "slug": "urgent-cat-food-recall-expands-to-17-states-over-salmonella-risks",
+    "hash6": "9eef69",
+    "title": "Urgent: Cat Food Recall Expands to 17 States Over Salmonella Risks",
     "category": "pet",
     "suggested_queries": [
-      "cat climbing tall cat tree",
-      "When Cats Scale Cabinets: Why Your Pet Might Be Seeking Vertical Space"
+      "cat food bowl on kitchen floor",
+      "Urgent: Cat Food Recall Expands to 17 States Over Salmonella Risks"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-24T22:16:52Z",
-    "updated_at": "2026-12-24T22:16:52Z"
+    "created_at": "2026-12-25T01:32:46Z",
+    "updated_at": "2026-12-25T01:32:46Z"
   },
   {
     "article_id": "rss-32b002ac",
@@ -56,10 +69,12 @@
       "cat eating from ceramic bowl",
       "Urgent Cat Food Recall: What You Need to Know About Salmonella Safety"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-24T21:38:57Z",
-    "updated_at": "2026-12-24T21:38:57Z"
+    "updated_at": "2026-12-25T01:20:35Z",
+    "image_local": "/assets/images/1d603f.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@abeerzaki?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Abeer Zaki</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-ec533d73",
@@ -71,10 +86,12 @@
       "dog food bowl in kitchen",
       "Dog Food Recall Alert: Essential Steps for U.S. Pet Parents"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-24T21:37:50Z",
-    "updated_at": "2026-12-24T21:37:50Z"
+    "updated_at": "2026-12-25T01:21:23Z",
+    "image_local": "/assets/images/6b1600.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@jackplantt?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Jack Plant</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-319ad38a",
@@ -86,10 +103,12 @@
       "veterinarian examining a cat",
       "Veterinary Research Call: How Your Cat Can Help Advance Feline Medicine"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-24T21:36:49Z",
-    "updated_at": "2026-12-24T21:36:49Z"
+    "updated_at": "2026-12-25T01:22:13Z",
+    "image_local": "/assets/images/785601.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@berzk?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Werzk Luuuuuuu</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-739b20ad",
@@ -104,7 +123,7 @@
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-24T21:35:56Z",
-    "updated_at": "2026-12-24T21:35:56Z"
+    "updated_at": "2026-12-25T01:23:42Z"
   },
   {
     "article_id": "rss-43435885",
@@ -116,10 +135,12 @@
       "cat eating from bowl",
       "Urgent Recall: Cat Food Pulled Across 17 States Over Salmonella Risks"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-24T21:35:18Z",
-    "updated_at": "2026-12-24T21:35:18Z"
+    "updated_at": "2026-12-25T01:24:29Z",
+    "image_local": "/assets/images/a9894e.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@renolaithienne?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Reno Laithienne</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-5a5f096f",
@@ -180,10 +201,12 @@
       "clean bright modern living room",
       "Eco-Conscious Cleaning: A Practical Guide for Pet-Friendly Homes"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-24T17:33:46Z",
-    "updated_at": "2026-12-24T17:33:46Z"
+    "updated_at": "2026-12-25T01:27:55Z",
+    "image_local": "/assets/images/f324aa.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@linusbelanger?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Linus Belanger</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-d8783223",
