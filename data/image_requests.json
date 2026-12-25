@@ -1,5 +1,20 @@
 [
   {
+    "article_id": "rss-6e48c1f1",
+    "slug": "china-issues-warning-over-potential-global-economic-chaos-from-u-s-chip",
+    "hash6": "c3ac3a",
+    "title": "China Issues Warning Over Potential Global Economic Chaos From U.S. Chip Legislation",
+    "category": "world",
+    "suggested_queries": [
+      "modern semiconductor manufacturing facility exterior",
+      "China Issues Warning Over Potential Global Economic Chaos From U.S. Chip Legislation"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-25T14:18:45Z",
+    "updated_at": "2026-12-25T14:18:45Z"
+  },
+  {
     "article_id": "rss-fa6bf69d",
     "slug": "winter-wildlife-safety-protecting-your-pets-from-backyard-visitors",
     "hash6": "325f8f",
@@ -9,10 +24,12 @@
       "winter backyard residential fence",
       "Winter Wildlife Safety: Protecting Your Pets from Backyard Visitors"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-25T13:38:52Z",
-    "updated_at": "2026-12-25T13:38:52Z"
+    "updated_at": "2026-12-25T14:21:03Z",
+    "image_local": "/assets/images/325f8f.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/animal-dog-mammal-canine-pet-snow-6800387/\" target=\"_blank\" rel=\"noopener noreferrer\">z75217</a> via Pixabay"
   },
   {
     "article_id": "rss-61811cc7",
@@ -24,10 +41,12 @@
       "rare reptile in natural habitat",
       "Mexico Grants New Protections to Rare Reptiles: What Pet Owners Should Know"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-25T13:38:04Z",
-    "updated_at": "2026-12-25T13:38:04Z"
+    "updated_at": "2026-12-25T14:21:24Z",
+    "image_local": "/assets/images/8f8b60.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/chameleon-reptile-animal-nature-10507841/\" target=\"_blank\" rel=\"noopener noreferrer\">hbieser</a> via Pixabay"
   },
   {
     "article_id": "rss-58e6311f",
