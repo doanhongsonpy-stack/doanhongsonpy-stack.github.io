@@ -1,5 +1,50 @@
 [
   {
+    "article_id": "rss-c828d494",
+    "slug": "smart-pantry-prep-building-a-resilient-household-supply",
+    "hash6": "68dfbb",
+    "title": "Smart Pantry Prep: Building a Resilient Household Supply",
+    "category": "home",
+    "suggested_queries": [
+      "organized pantry shelves glass jars",
+      "Smart Pantry Prep: Building a Resilient Household Supply"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-26T13:42:52Z",
+    "updated_at": "2026-12-26T13:42:52Z"
+  },
+  {
+    "article_id": "rss-d788e151",
+    "slug": "protecting-our-wildlife-and-pets-insights-from-the-nwf-environmental-jus",
+    "hash6": "259740",
+    "title": "Protecting Our Wildlife and Pets: Insights from the NWF Environmental Justice Council",
+    "category": "pet",
+    "suggested_queries": [
+      "native plants in suburban garden",
+      "Protecting Our Wildlife and Pets: Insights from the NWF Environmental Justice Council"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-26T13:38:55Z",
+    "updated_at": "2026-12-26T13:38:55Z"
+  },
+  {
+    "article_id": "rss-42a6f958",
+    "slug": "police-launch-new-sexual-assault-investigation-into-convicted-murderer-s",
+    "hash6": "73d761",
+    "title": "Police Launch New Sexual Assault Investigation Into Convicted Murderer Simon Levy",
+    "category": "world",
+    "suggested_queries": [
+      "modern courthouse building exterior",
+      "Police Launch New Sexual Assault Investigation Into Convicted Murderer Simon Levy"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-26T13:36:41Z",
+    "updated_at": "2026-12-26T13:36:41Z"
+  },
+  {
     "article_id": "rss-e31c16d9",
     "slug": "virginia-auto-shop-owners-drive-legislative-reform-for-rainwater-harvest",
     "hash6": "274602",
@@ -26,10 +71,12 @@
       "congo landscape medical clinic aerial",
       "Congo Ebola Outbreak Death Toll Surpasses 7,000 as Health Crisis Intensifies"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-26T10:17:04Z",
-    "updated_at": "2026-12-26T10:17:04Z"
+    "updated_at": "2026-12-26T13:24:41Z",
+    "image_local": "/assets/images/28300d.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@tozaprod?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Toza Productions</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-fa9a80da",
@@ -184,10 +231,12 @@
       "creamy baked pasta dish in casserole",
       "Why the Tuscan Baked Spaghetti Is the Only Pasta Dish You Need This Year"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-26T05:34:59Z",
-    "updated_at": "2026-12-26T09:25:19Z"
+    "updated_at": "2026-12-26T13:32:03Z",
+    "image_local": "/assets/images/1e4f03.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@aadhi_20?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Shiv Eshwath Aadhi</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-bd63fc93",

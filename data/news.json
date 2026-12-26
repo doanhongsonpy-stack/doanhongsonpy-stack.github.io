@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-26T12:25:37Z",
-  "count": 237,
+  "generated_at": "2026-12-26T13:43:08Z",
+  "count": 241,
   "articles": [
+    {
+      "id": "rss-e9c5fcd1",
+      "title": "Mapping Your Pet’s Environment: A Guide to Local Safety and Sustainability",
+      "excerpt": "Understanding your local ecosystem is more than a conservation goal; it is a practical way to keep your pets safe from environmental hazards and toxic exposures.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/mapping-your-pet-s-environment-a-guide-to-local-safety-and-sustainabilit-0f2eda.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/0f2eda.jpg",
+      "published_at": "2026-12-26T13:40:40Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-41a07f67",
+      "title": "Finland Investigates New Suspected Russian Airspace Violation",
+      "excerpt": "Finnish defense officials have launched an investigation into a suspected territorial airspace violation by Russian aircraft, following a recent missile incident.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/finland-investigates-new-suspected-russian-airspace-violation-2372a7.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2372a7.jpg",
+      "published_at": "2026-12-26T13:37:57Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-922a5777",
       "title": "3D-Printed Homes: Could Future Construction Change How We Keep House?",
@@ -83,6 +109,19 @@
       "persona": "World & Breaking News Desk"
     },
     {
+      "id": "rss-6f671392",
+      "title": "Congo Ebola Outbreak Death Toll Surpasses 7,000 as Health Crisis Intensifies",
+      "excerpt": "The Democratic Republic of Congo reaches a grim milestone as health officials confirm that over 7,000 individuals have died during the ongoing Ebola virus outbreak.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/congo-ebola-outbreak-death-toll-surpasses-7-000-as-health-crisis-intensi-28300d.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/28300d.jpg",
+      "published_at": "2026-12-26T10:13:23Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
       "id": "rss-e31c16d9",
       "title": "Virginia Auto Shop Owners Drive Legislative Reform for Rainwater Harvesting",
       "excerpt": "A family-owned automotive business in Southeastern Virginia has successfully lobbied for state law changes to promote sustainable water management and conservation.",
@@ -120,6 +159,19 @@
       "published_at": "2026-12-25T17:35:14Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-0874b2ca",
+      "title": "Why the Tuscan Baked Spaghetti Is the Only Pasta Dish You Need This Year",
+      "excerpt": "Ditch the tedious layering of traditional lasagna for this year's most popular pasta trend. It is creamy, rich, and designed for efficient weeknight dinners.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-the-tuscan-baked-spaghetti-is-the-only-pasta-dish-you-need-this-year-1e4f03.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1e4f03.jpg",
+      "published_at": "2026-12-25T17:00:00Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
     },
     {
       "id": "rss-26d6ec90",
@@ -731,58 +783,6 @@
       "published_at": "2026-12-20T13:55:00Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-5ffa256e",
-      "title": "Pope Francis Welcomes Prisoner Releases in Cuba and Calls for Ukraine Truce",
-      "excerpt": "Pope Francis has publicly acknowledged humanitarian gestures in Cuba and renewed his appeal for a ceasefire in Ukraine during his Christmas address.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/pope-francis-welcomes-prisoner-releases-in-cuba-and-calls-for-ukraine-tr-1297fc.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1297fc.jpg",
-      "published_at": "2026-12-20T13:33:18Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-524d9563",
-      "title": "New NYC Delivery Rules: What They Mean for Your Home and Pet Routine",
-      "excerpt": "New York City’s latest legislation on delivery drivers may shift how your packages arrive. Here is how to prepare your home and pet routines for potential changes.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/new-nyc-delivery-rules-what-they-mean-for-your-home-and-pet-routine-f2d74f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/f2d74f.jpg",
-      "published_at": "2026-12-20T13:30:41Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-3d0ca1c2",
-      "title": "Why This Budget-Friendly Beef Cut Is Replacing Prime Rib at Our Table",
-      "excerpt": "Ditch the expensive prime rib this holiday season. Discover why a whole beef filet from your local warehouse club is the smarter, leaner choice for your dinner.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-this-budget-friendly-beef-cut-is-replacing-prime-rib-at-our-table-1fc611.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1fc611.jpg",
-      "published_at": "2026-12-20T13:30:00Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "evergreen-2026-12-20-seo-ready-001",
-      "title": "Winter Power Outage, Frozen Pipe & Pet Emergency Checklist for U.S. Homes",
-      "excerpt": "A practical guide for American homeowners to protect pipes and keep pets safe during winter blackouts. Learn exactly what to do when the grid goes down.",
-      "category": "home",
-      "sub_category": "readiness",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/winter-power-outage-frozen-pipe-pet-emergency-checklist-for-u-s-homes-a064b8.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/a064b8.jpg",
-      "published_at": "2026-12-20T10:18:02Z",
-      "is_evergreen": true,
-      "persona": "Cozy Home Dispatch Evergreen Desk"
     }
   ]
 }
