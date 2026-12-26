@@ -1,86 +1,21 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-26T08:18:33Z",
-  "count": 232,
+  "generated_at": "2026-12-26T09:29:29Z",
+  "count": 230,
   "articles": [
     {
-      "id": "rss-51058b97",
-      "title": "Federal Protection Proposed for Rare New Mexico Wildflower",
-      "excerpt": "U.S. wildlife officials move to protect the rare Holy Ghost ipomopsis, a wildflower native to New Mexico, as habitat loss and climate shifts threaten its survival.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/federal-protection-proposed-for-rare-new-mexico-wildflower-e9f4c0.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e9f4c0.jpg",
-      "published_at": "2026-12-26T08:18:00Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-6036bc5b",
-      "title": "Middle East Governance Reform Becomes Central Focus for 2027 Regional Stability",
-      "excerpt": "New analytical frameworks suggest that Middle East stability in 2027 depends on transitioning from state-centric survival models to citizen-focused protective governance.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/middle-east-governance-reform-becomes-central-focus-for-2027-regional-st-feec43.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/feec43.jpg",
-      "published_at": "2026-12-26T08:17:47Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
       "id": "rss-e98dd7fd",
-      "title": "Streamline Your Laundry Room: How to Choose Sorters That Save Space and Time",
-      "excerpt": "New market data suggests a surge in laundry organization through 2035. Learn how to implement professional sorting systems that keep pet hair and odors under control.",
+      "title": "Streamline Your Laundry Room: How to Choose a Sorter for a Busy Pet Home",
+      "excerpt": "New market data shows a surge in laundry organization trends. Learn how to pick a space-saving sorter that handles pet hair and heavy loads with ease.",
       "category": "home",
       "sub_category": "home-cleaning",
       "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/streamline-your-laundry-room-how-to-choose-sorters-that-save-space-and-t-77f6b8.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/77f6b8.jpg",
-      "published_at": "2026-12-26T08:16:27Z",
+      "url": "https://cozyhomedispatch.com/articles/streamline-your-laundry-room-how-to-choose-a-sorter-for-a-busy-pet-home-735e82.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/735e82.jpg",
+      "published_at": "2026-12-26T09:26:53Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-7d9560b3",
-      "title": "Urgent Pet Food Recall: What Cecil Daily Readers Need to Know Now",
-      "excerpt": "A new pet food recall has been issued. If you have purchased specific dog food products recently, follow these steps to secure your pet's health and safety.",
-      "category": "pet",
-      "sub_category": "pet-alerts",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/urgent-pet-food-recall-what-cecil-daily-readers-need-to-know-now-f817c2.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/f817c2.jpg",
-      "published_at": "2026-12-26T06:18:47Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-28e6e1df",
-      "title": "UK Government to Ban Unlicensed Gambling Sponsors from Premier League Teams",
-      "excerpt": "The UK government is implementing a new crackdown on sports sponsorship, prohibiting teams from partnering with gambling firms that lack domestic licensing.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/uk-government-to-ban-unlicensed-gambling-sponsors-from-premier-league-te-bde27a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/bde27a.jpg",
-      "published_at": "2026-12-26T06:18:12Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-bf1833c1",
-      "title": "Upgrade Your Home Office and Kitchen Tech with These Weekly Deals",
-      "excerpt": "From streamlining your morning routine to managing household tasks, these current tech discounts offer practical utility for the modern, pet-friendly home.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/upgrade-your-home-office-and-kitchen-tech-with-these-weekly-deals-16ee8e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/16ee8e.jpg",
-      "published_at": "2026-12-26T06:17:42Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     },
     {
       "id": "rss-4b8fe29f",
@@ -276,6 +211,19 @@
       "published_at": "2026-12-25T09:36:59Z",
       "is_evergreen": true,
       "persona": "Cozy Home Dispatch Evergreen Desk"
+    },
+    {
+      "id": "rss-4b6b247e",
+      "title": "From Rescue to Release: Lessons in Wildlife Conservation and Safety",
+      "excerpt": "The story of Lulingu the gorilla offers a powerful look at rehabilitation. Here is how U.S. pet owners can support ethical wildlife practices at home.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/from-rescue-to-release-lessons-in-wildlife-conservation-and-safety-32c7b1.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/32c7b1.jpg",
+      "published_at": "2026-12-25T09:22:07Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
     },
     {
       "id": "rss-9d38f290",
@@ -512,6 +460,19 @@
       "persona": "Pet Safety & Recall Desk"
     },
     {
+      "id": "rss-4d844703",
+      "title": "Pantry Safety: Navigating Food Recalls and Kitchen Storage Standards",
+      "excerpt": "When kitchen products face scrutiny, knowing how to audit your pantry and protect your household—including pets—is essential for long-term food safety.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/pantry-safety-navigating-food-recalls-and-kitchen-storage-standards-357104.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/357104.jpg",
+      "published_at": "2026-12-24T13:35:15Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
       "id": "rss-dd477529",
       "title": "Eco-Conscious Cleaning: A Practical Guide for Pet-Friendly Homes",
       "excerpt": "Maintain a pristine, non-toxic living space for your pets and family with these time-efficient, sustainable cleaning strategies designed for busy households.",
@@ -640,6 +601,32 @@
       "published_at": "2026-12-21T22:09:18Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-8de5387c",
+      "title": "Why the No-Bake Heaven on Earth Cake is a Kitchen Staple",
+      "excerpt": "Simplify your dessert routine with a classic no-bake cake that utilizes fridge space instead of the oven. Perfect for busy households and effortless entertaining.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-the-no-bake-heaven-on-earth-cake-is-a-kitchen-staple-19a2fa.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/19a2fa.jpg",
+      "published_at": "2026-12-20T15:00:00Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-539c312a",
+      "title": "KitchenAid Stand Mixer Review: Is the Investment Worth Your Counter Space?",
+      "excerpt": "We examine if the iconic KitchenAid stand mixer remains a functional necessity for the modern home kitchen or if it is merely a heavy piece of countertop decor.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/kitchenaid-stand-mixer-review-is-the-investment-worth-your-counter-space-0cdd56.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/0cdd56.jpg",
+      "published_at": "2026-12-20T14:00:00Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
     },
     {
       "id": "rss-15154a66",
@@ -783,6 +770,19 @@
       "published_at": "2026-12-20T07:47:06Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-8e366bf3",
+      "title": "Community Support Follows Devastating Fire at Toledo Animal Rescue",
+      "excerpt": "A local animal rescue center faces a long road to recovery after a fire. Here is how pet owners can help and ensure their own home safety protocols are robust.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/community-support-follows-devastating-fire-at-toledo-animal-rescue-665cc5.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/665cc5.jpg",
+      "published_at": "2026-12-20T05:36:32Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }

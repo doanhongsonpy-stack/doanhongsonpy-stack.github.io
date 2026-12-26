@@ -1,63 +1,63 @@
 [
   {
-    "article_id": "rss-e4b60c06",
-    "slug": "hezbollah-supporters-clash-with-lebanese-security-forces-in-central-beir",
-    "hash6": "fd901b",
-    "title": "Hezbollah Supporters Clash with Lebanese Security Forces in Central Beirut",
+    "article_id": "rss-fa9a80da",
+    "slug": "boko-haram-attack-leaves-56-chadian-soldiers-dead-near-niger-border",
+    "hash6": "5d6512",
+    "title": "Boko Haram Attack Leaves 56 Chadian Soldiers Dead Near Niger Border",
     "category": "world",
     "suggested_queries": [
-      "Beirut government headquarters Grand Serail landscape",
-      "Hezbollah Supporters Clash with Lebanese Security Forces in Central Beirut"
+      "arid landscape lake chad border region",
+      "Boko Haram Attack Leaves 56 Chadian Soldiers Dead Near Niger Border"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-26T08:17:30Z",
-    "updated_at": "2026-12-26T08:17:30Z"
+    "created_at": "2026-12-26T09:29:06Z",
+    "updated_at": "2026-12-26T09:29:06Z"
   },
   {
-    "article_id": "rss-f0de42bf",
-    "slug": "fourteen-dead-following-major-fire-at-retirement-home-in-southern-brazil",
-    "hash6": "1eec8c",
-    "title": "Fourteen Dead Following Major Fire at Retirement Home in Southern Brazil",
+    "article_id": "rss-f6cb27f0",
+    "slug": "chad-military-reports-56-soldiers-killed-in-major-boko-haram-ambush",
+    "hash6": "d2b573",
+    "title": "Chad Military Reports 56 Soldiers Killed in Major Boko Haram Ambush",
     "category": "world",
     "suggested_queries": [
-      "Santa Catarina Brazil city landscape",
-      "Fourteen Dead Following Major Fire at Retirement Home in Southern Brazil"
+      "Chad military patrol desert landscape",
+      "Chad Military Reports 56 Soldiers Killed in Major Boko Haram Ambush"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-26T08:17:12Z",
-    "updated_at": "2026-12-26T08:17:12Z"
+    "created_at": "2026-12-26T09:28:20Z",
+    "updated_at": "2026-12-26T09:28:20Z"
+  },
+  {
+    "article_id": "rss-562ca3a0",
+    "slug": "russian-missile-strikes-target-kyiv-infrastructure-following-end-of-holi",
+    "hash6": "241224",
+    "title": "Russian Missile Strikes Target Kyiv Infrastructure Following End of Holiday Truce",
+    "category": "world",
+    "suggested_queries": [
+      "Kyiv city skyline winter landscape",
+      "Russian Missile Strikes Target Kyiv Infrastructure Following End of Holiday Truce"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-26T09:27:49Z",
+    "updated_at": "2026-12-26T09:27:49Z"
   },
   {
     "article_id": "rss-84e8eacf",
-    "slug": "ukrainian-forces-deploy-unmanned-ground-vehicle-to-evacuate-front-line-c",
-    "hash6": "f590df",
-    "title": "Ukrainian Forces Deploy Unmanned Ground Vehicle to Evacuate Front-Line Civilians",
+    "slug": "ukraine-deploys-unmanned-ground-vehicles-for-civilian-evacuations-near-f",
+    "hash6": "14b349",
+    "title": "Ukraine Deploys Unmanned Ground Vehicles for Civilian Evacuations Near Front Lines",
     "category": "world",
     "suggested_queries": [
-      "military landscape rural village ruins",
-      "Ukrainian Forces Deploy Unmanned Ground Vehicle to Evacuate Front-Line Civilians"
+      "military drone ground robot landscape",
+      "Ukraine Deploys Unmanned Ground Vehicles for Civilian Evacuations Near Front Lines"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-26T08:16:47Z",
-    "updated_at": "2026-12-26T08:16:47Z"
-  },
-  {
-    "article_id": "rss-331955bc",
-    "slug": "the-paper-towel-trick-stabilizing-your-cutting-board-for-safer-meal-prep",
-    "hash6": "ff55d7",
-    "title": "The Paper Towel Trick: Stabilizing Your Cutting Board for Safer Meal Prep",
-    "category": "home",
-    "suggested_queries": [
-      "wooden cutting board on kitchen counter",
-      "The Paper Towel Trick: Stabilizing Your Cutting Board for Safer Meal Prep"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-26T06:17:11Z",
-    "updated_at": "2026-12-26T06:17:11Z"
+    "created_at": "2026-12-26T09:27:24Z",
+    "updated_at": "2026-12-26T09:27:24Z"
   },
   {
     "article_id": "rss-5f9458d5",
@@ -69,12 +69,10 @@
       "modern minimalist compact kitchen",
       "Maximizing a Tiny Kitchen: Lessons from a Stove-Free Renovation"
     ],
-    "status": "fulfilled",
+    "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-26T05:39:57Z",
-    "updated_at": "2026-12-26T06:19:59Z",
-    "image_local": "/assets/images/5ce803.jpg",
-    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/home-decoration-room-decoration-3736693/\" target=\"_blank\" rel=\"noopener noreferrer\">qingshuimu</a> via Pixabay"
+    "updated_at": "2026-12-26T05:39:57Z"
   },
   {
     "article_id": "rss-3d0ca1c2",
@@ -89,7 +87,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-26T05:39:24Z",
-    "updated_at": "2026-12-26T06:20:28Z",
+    "updated_at": "2026-12-26T09:20:42Z",
     "image_local": "/assets/images/1fc611.jpg",
     "media_credit_html": "Photo by <a href=\"https://unsplash.com/@sergeykotenev?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Sergey Kotenev</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
@@ -103,10 +101,12 @@
       "modern kitchen counter stand mixer",
       "KitchenAid Stand Mixer Review: Is the Investment Worth Your Counter Space?"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-26T05:37:42Z",
-    "updated_at": "2026-12-26T05:37:42Z"
+    "updated_at": "2026-12-26T09:21:06Z",
+    "image_local": "/assets/images/0cdd56.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@linusbelanger?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Linus Belanger</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-8de5387c",
@@ -118,10 +118,12 @@
       "no-bake layered dessert in glass dish",
       "Why the No-Bake Heaven on Earth Cake is a Kitchen Staple"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-26T05:37:09Z",
-    "updated_at": "2026-12-26T05:37:09Z"
+    "updated_at": "2026-12-26T09:21:30Z",
+    "image_local": "/assets/images/19a2fa.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@hfranke?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Henrik Hjortshøj</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-4d844703",
@@ -133,10 +135,12 @@
       "organized pantry shelves glass jars",
       "Pantry Safety: Navigating Food Recalls and Kitchen Storage Standards"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-26T05:35:32Z",
-    "updated_at": "2026-12-26T05:35:32Z"
+    "updated_at": "2026-12-26T09:21:57Z",
+    "image_local": "/assets/images/357104.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@haberdoedas?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Haberdoedas</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-0874b2ca",
@@ -151,7 +155,7 @@
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-26T05:34:59Z",
-    "updated_at": "2026-12-26T05:34:59Z"
+    "updated_at": "2026-12-26T09:25:19Z"
   },
   {
     "article_id": "rss-bd63fc93",
@@ -316,10 +320,12 @@
       "gorilla in lush forest",
       "From Rescue to Release: Lessons in Wildlife Conservation and Safety"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-25T13:34:49Z",
-    "updated_at": "2026-12-25T13:34:49Z"
+    "updated_at": "2026-12-26T09:23:03Z",
+    "image_local": "/assets/images/32c7b1.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@gabriels501?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Gabriel Schumacher</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-87dd23ff",
@@ -383,7 +389,7 @@
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-25T12:16:55Z",
-    "updated_at": "2026-12-25T12:16:55Z"
+    "updated_at": "2026-12-26T09:25:19Z"
   },
   {
     "article_id": "evergreen-2026-12-25-seo-dog-005",
