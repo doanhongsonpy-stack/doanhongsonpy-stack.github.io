@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-26T17:45:48Z",
-  "count": 244,
+  "generated_at": "2026-12-26T18:25:11Z",
+  "count": 245,
   "articles": [
+    {
+      "id": "rss-d9e06c9b",
+      "title": "Renewable Energy and the Future of the American Rural Household",
+      "excerpt": "Discover how wind and solar initiatives in Newton County, Indiana, are sparking a conversation about energy independence and sustainable home systems for rural families.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/renewable-energy-and-the-future-of-the-american-rural-household-0c656e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/0c656e.jpg",
+      "published_at": "2026-12-26T18:17:13Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-e9c5fcd1",
       "title": "Mapping Your Pet’s Environment: A Guide to Local Safety and Sustainability",
@@ -770,19 +783,6 @@
       "published_at": "2026-12-21T22:09:18Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-8de5387c",
-      "title": "Why the No-Bake Heaven on Earth Cake is a Kitchen Staple",
-      "excerpt": "Simplify your dessert routine with a classic no-bake cake that utilizes fridge space instead of the oven. Perfect for busy households and effortless entertaining.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-the-no-bake-heaven-on-earth-cake-is-a-kitchen-staple-19a2fa.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/19a2fa.jpg",
-      "published_at": "2026-12-20T15:00:00Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }

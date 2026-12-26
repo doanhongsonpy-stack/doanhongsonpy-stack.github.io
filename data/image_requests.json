@@ -1,5 +1,80 @@
 [
   {
+    "article_id": "rss-136fa703",
+    "slug": "at-least-20-women-killed-in-stampede-during-food-distribution-in-nigeria",
+    "hash6": "06fa9d",
+    "title": "At Least 20 Women Killed in Stampede During Food Distribution in Nigeria",
+    "category": "world",
+    "suggested_queries": [
+      "Bauchi Nigeria landscape city",
+      "At Least 20 Women Killed in Stampede During Food Distribution in Nigeria"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-26T18:23:38Z",
+    "updated_at": "2026-12-26T18:23:38Z"
+  },
+  {
+    "article_id": "rss-a37ad356",
+    "slug": "landslide-strikes-indonesian-hillside-during-christmas-day-heavy-rainfal",
+    "hash6": "be8436",
+    "title": "Landslide Strikes Indonesian Hillside During Christmas Day Heavy Rainfall",
+    "category": "world",
+    "suggested_queries": [
+      "Indonesian mountain landscape aerial view",
+      "Landslide Strikes Indonesian Hillside During Christmas Day Heavy Rainfall"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-26T18:23:00Z",
+    "updated_at": "2026-12-26T18:23:00Z"
+  },
+  {
+    "article_id": "rss-195039d5",
+    "slug": "israeli-strikes-reported-in-gaza-as-regional-tensions-escalate-across-mi",
+    "hash6": "e3eb90",
+    "title": "Israeli Strikes Reported in Gaza as Regional Tensions Escalate Across Mideast",
+    "category": "world",
+    "suggested_queries": [
+      "Middle East cityscape sunset skyline",
+      "Israeli Strikes Reported in Gaza as Regional Tensions Escalate Across Mideast"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-26T18:20:59Z",
+    "updated_at": "2026-12-26T18:20:59Z"
+  },
+  {
+    "article_id": "rss-1f79bb96",
+    "slug": "peruvian-community-observes-takanakuy-tradition-to-resolve-disputes",
+    "hash6": "372fb9",
+    "title": "Peruvian Community Observes Takanakuy Tradition to Resolve Disputes",
+    "category": "world",
+    "suggested_queries": [
+      "Peruvian Andean mountain village landscape",
+      "Peruvian Community Observes Takanakuy Tradition to Resolve Disputes"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-26T18:19:36Z",
+    "updated_at": "2026-12-26T18:19:36Z"
+  },
+  {
+    "article_id": "rss-86c9b1da",
+    "slug": "two-women-killed-by-missile-debris-in-riyadh-amid-escalating-yemen-confl",
+    "hash6": "d7d8d3",
+    "title": "Two Women Killed by Missile Debris in Riyadh Amid Escalating Yemen Conflict",
+    "category": "world",
+    "suggested_queries": [
+      "Riyadh city skyline at dusk",
+      "Two Women Killed by Missile Debris in Riyadh Amid Escalating Yemen Conflict"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-26T18:18:20Z",
+    "updated_at": "2026-12-26T18:18:20Z"
+  },
+  {
     "article_id": "rss-c6565429",
     "slug": "turning-kitchen-scraps-into-energy-a-practical-guide-to-home-biodigester",
     "hash6": "79d88e",
