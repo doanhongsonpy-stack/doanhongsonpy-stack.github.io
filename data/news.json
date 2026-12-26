@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-26T06:20:29Z",
-  "count": 229,
+  "generated_at": "2026-12-26T08:18:33Z",
+  "count": 232,
   "articles": [
+    {
+      "id": "rss-51058b97",
+      "title": "Federal Protection Proposed for Rare New Mexico Wildflower",
+      "excerpt": "U.S. wildlife officials move to protect the rare Holy Ghost ipomopsis, a wildflower native to New Mexico, as habitat loss and climate shifts threaten its survival.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/federal-protection-proposed-for-rare-new-mexico-wildflower-e9f4c0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e9f4c0.jpg",
+      "published_at": "2026-12-26T08:18:00Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-6036bc5b",
+      "title": "Middle East Governance Reform Becomes Central Focus for 2027 Regional Stability",
+      "excerpt": "New analytical frameworks suggest that Middle East stability in 2027 depends on transitioning from state-centric survival models to citizen-focused protective governance.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/middle-east-governance-reform-becomes-central-focus-for-2027-regional-st-feec43.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/feec43.jpg",
+      "published_at": "2026-12-26T08:17:47Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-e98dd7fd",
+      "title": "Streamline Your Laundry Room: How to Choose Sorters That Save Space and Time",
+      "excerpt": "New market data suggests a surge in laundry organization through 2035. Learn how to implement professional sorting systems that keep pet hair and odors under control.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/streamline-your-laundry-room-how-to-choose-sorters-that-save-space-and-t-77f6b8.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/77f6b8.jpg",
+      "published_at": "2026-12-26T08:16:27Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
     {
       "id": "rss-7d9560b3",
       "title": "Urgent Pet Food Recall: What Cecil Daily Readers Need to Know Now",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-20T07:47:06Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-8e366bf3",
-      "title": "Community Support Follows Devastating Fire at Toledo Animal Rescue",
-      "excerpt": "A local animal rescue center faces a long road to recovery after a fire. Here is how pet owners can help and ensure their own home safety protocols are robust.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/community-support-follows-devastating-fire-at-toledo-animal-rescue-665cc5.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/665cc5.jpg",
-      "published_at": "2026-12-20T05:36:32Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-778e40f0",
-      "title": "Australia’s Home Affairs Department Targeted in Recent Wave of Cyber-Attacks",
-      "excerpt": "Australia's Department of Home Affairs has confirmed it is among several organizations impacted by a series of cyber-attacks currently affecting the nation.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/australia-s-home-affairs-department-targeted-in-recent-wave-of-cyber-att-20d595.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/20d595.jpg",
-      "published_at": "2026-12-20T05:35:33Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-217696c6",
-      "title": "Master Your November 2026 Homekeeping Routine Before the Holidays Hit",
-      "excerpt": "Get ahead of the holiday rush with a realistic November homekeeping plan. Learn how to balance seasonal maintenance with pet-safe cleaning habits.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/master-your-november-2026-homekeeping-routine-before-the-holidays-hit-9dae77.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/9dae77.jpg",
-      "published_at": "2026-12-20T05:34:29Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
     }
   ]
 }
