@@ -1,5 +1,35 @@
 [
   {
+    "article_id": "rss-82bf890a",
+    "slug": "ghana-president-mahama-calls-for-african-healthcare-financial-independen",
+    "hash6": "173da1",
+    "title": "Ghana President Mahama Calls for African Healthcare Financial Independence",
+    "category": "world",
+    "suggested_queries": [
+      "Accra parliament building architecture",
+      "Ghana President Mahama Calls for African Healthcare Financial Independence"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-26T04:19:10Z",
+    "updated_at": "2026-12-26T04:19:10Z"
+  },
+  {
+    "article_id": "rss-7d9560b3",
+    "slug": "urgent-pet-food-recall-alert-check-your-pantry-for-affected-lots",
+    "hash6": "a31c71",
+    "title": "Urgent Pet Food Recall Alert: Check Your Pantry for Affected Lots",
+    "category": "pet",
+    "suggested_queries": [
+      "dog food bag in kitchen",
+      "Urgent Pet Food Recall Alert: Check Your Pantry for Affected Lots"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-26T04:16:56Z",
+    "updated_at": "2026-12-26T04:16:56Z"
+  },
+  {
     "article_id": "rss-68a12420",
     "slug": "pakistan-halts-al-jazeera-operations-in-islamabad-citing-regulatory-issu",
     "hash6": "919db7",
@@ -9,10 +39,12 @@
       "Islamabad parliament building landscape sunset",
       "Pakistan Halts Al Jazeera Operations in Islamabad Citing Regulatory Issues"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-26T02:20:55Z",
-    "updated_at": "2026-12-26T02:20:55Z"
+    "updated_at": "2026-12-26T04:22:26Z",
+    "image_local": "/assets/images/919db7.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@konevi?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">ekrem osmanoglu</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-f5fa2aa9",
