@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/u-s-farmers-seek-congressional-oversight-amid-tariff-and-inflation-press-df03d5.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T14:21:21Z</news:publication_date>
+      <news:title>U.S. Farmers Seek Congressional Oversight Amid Tariff and Inflation Pressures</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/managing-household-budgets-amidst-rising-costs-a-practical-guide-13f3da.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T14:16:50Z</news:publication_date>
+      <news:title>Managing Household Budgets Amidst Rising Costs: A Practical Guide</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/mapping-your-pet-s-environment-a-guide-to-local-safety-and-sustainabilit-0f2eda.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T12:37:06Z</news:publication_date>
       <news:title>Eco-Conscious Cleaning: A Practical Guide for Pet-Friendly Homes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/protecting-tennessee-s-endangered-wildlife-a-guide-for-pet-owners-612a34.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T10:58:06Z</news:publication_date>
-      <news:title>Protecting Tennessee’s Endangered Wildlife: A Guide for Pet Owners</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/safety-alert-navigating-recent-trader-joe-s-recalls-and-soy-labeling-ea866d.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T06:36:00Z</news:publication_date>
-      <news:title>Safety Alert: Navigating Recent Trader Joe’s Recalls and Soy Labeling</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-26T13:43:08Z",
-  "count": 241,
+  "generated_at": "2026-12-26T14:24:10Z",
+  "count": 243,
   "articles": [
+    {
+      "id": "rss-e9a61c2d",
+      "title": "U.S. Farmers Seek Congressional Oversight Amid Tariff and Inflation Pressures",
+      "excerpt": "Agricultural producers are calling on the new Congress to limit presidential authority over trade policy as rising input costs and tariffs impact their operations.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/u-s-farmers-seek-congressional-oversight-amid-tariff-and-inflation-press-df03d5.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/df03d5.jpg",
+      "published_at": "2026-12-26T14:21:21Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-fe4091a5",
+      "title": "Managing Household Budgets Amidst Rising Costs: A Practical Guide",
+      "excerpt": "Navigate economic shifts by optimizing your pantry, reducing waste, and prioritizing essential spending to keep your home running smoothly.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/managing-household-budgets-amidst-rising-costs-a-practical-guide-13f3da.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/13f3da.jpg",
+      "published_at": "2026-12-26T14:16:50Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-e9c5fcd1",
       "title": "Mapping Your Pet’s Environment: A Guide to Local Safety and Sustainability",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-20T15:00:00Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-539c312a",
-      "title": "KitchenAid Stand Mixer Review: Is the Investment Worth Your Counter Space?",
-      "excerpt": "We examine if the iconic KitchenAid stand mixer remains a functional necessity for the modern home kitchen or if it is merely a heavy piece of countertop decor.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/kitchenaid-stand-mixer-review-is-the-investment-worth-your-counter-space-0cdd56.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0cdd56.jpg",
-      "published_at": "2026-12-20T14:00:00Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-15154a66",
-      "title": "Plant City Rescue Faces Emergency After Severe Flooding Impacts Farm",
-      "excerpt": "Severe weather has left a Florida animal rescue in crisis. Learn how to support displaced animals and what steps to take if your own home faces flood risks.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/plant-city-rescue-faces-emergency-after-severe-flooding-impacts-farm-712ffb.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/712ffb.jpg",
-      "published_at": "2026-12-20T13:55:00Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
