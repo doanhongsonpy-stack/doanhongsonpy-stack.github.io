@@ -1,61 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://cozyhomedispatch.com/articles/unesco-designates-jerusalem-s-ka-ak-al-quds-as-intangible-cultural-herit-c0be88.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T16:21:25Z</news:publication_date>
-      <news:title>UNESCO Designates Jerusalem’s Ka’ak al-Quds as Intangible Cultural Heritage</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/why-this-glassware-brand-s-new-cotton-percale-bedding-is-worth-the-swap-2e9247.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T16:17:25Z</news:publication_date>
-      <news:title>Why This Glassware Brand’s New Cotton Percale Bedding Is Worth the Swap</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/beulaville-animal-rescue-receives-vital-grant-for-local-pet-welfare-6a5b99.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T16:16:54Z</news:publication_date>
-      <news:title>Beulaville Animal Rescue Receives Vital Grant for Local Pet Welfare</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/u-s-farmers-seek-congressional-oversight-amid-tariff-and-inflation-press-df03d5.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T14:21:21Z</news:publication_date>
-      <news:title>U.S. Farmers Seek Congressional Oversight Amid Tariff and Inflation Pressures</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/managing-household-budgets-amidst-rising-costs-a-practical-guide-13f3da.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T14:16:50Z</news:publication_date>
-      <news:title>Managing Household Budgets Amidst Rising Costs: A Practical Guide</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://cozyhomedispatch.com/articles/mapping-your-pet-s-environment-a-guide-to-local-safety-and-sustainabilit-0f2eda.html</loc>
     <news:news>
       <news:publication>
@@ -174,6 +119,17 @@
       </news:publication>
       <news:publication_date>2026-12-26T09:26:53Z</news:publication_date>
       <news:title>Streamline Your Laundry Room: How to Choose a Sorter for a Busy Pet Home</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/smart-pantry-prep-building-a-resilient-household-supply-68dfbb.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T04:00:08Z</news:publication_date>
+      <news:title>Smart Pantry Prep: Building a Resilient Household Supply</news:title>
     </news:news>
   </url>
   <url>
@@ -548,6 +504,50 @@
       </news:publication>
       <news:publication_date>2026-12-24T14:00:00Z</news:publication_date>
       <news:title>Mastering the Slow Cooker: A Practical Guide to Low-Effort Family Meals</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/urgent-recall-cat-food-pulled-across-17-states-over-salmonella-risks-a9894e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T13:38:53Z</news:publication_date>
+      <news:title>Urgent Recall: Cat Food Pulled Across 17 States Over Salmonella Risks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/pantry-safety-navigating-food-recalls-and-kitchen-storage-standards-357104.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T13:35:15Z</news:publication_date>
+      <news:title>Pantry Safety: Navigating Food Recalls and Kitchen Storage Standards</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/eco-conscious-cleaning-a-practical-guide-for-pet-friendly-homes-f324aa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T12:37:06Z</news:publication_date>
+      <news:title>Eco-Conscious Cleaning: A Practical Guide for Pet-Friendly Homes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/protecting-tennessee-s-endangered-wildlife-a-guide-for-pet-owners-612a34.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T10:58:06Z</news:publication_date>
+      <news:title>Protecting Tennessee’s Endangered Wildlife: A Guide for Pet Owners</news:title>
     </news:news>
   </url>
 </urlset>
