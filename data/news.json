@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-26T09:29:29Z",
-  "count": 230,
+  "generated_at": "2026-12-26T10:19:43Z",
+  "count": 233,
   "articles": [
+    {
+      "id": "rss-b899a0e6",
+      "title": "Frozen Pizza Recall: Plastic Contamination Risks in Five States",
+      "excerpt": "A recent USDA recall warns of plastic fragments in frozen pizzas. Learn how to identify affected batches and keep your kitchen safe from foreign material hazards.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/frozen-pizza-recall-plastic-contamination-risks-in-five-states-1dd013.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1dd013.jpg",
+      "published_at": "2026-12-26T10:18:28Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-7d9560b3",
+      "title": "New Pet Food Safety Alert: Checking Your Pantry for Recent Recalls",
+      "excerpt": "A recent dog food recall has prompted safety warnings for U.S. pet owners. Learn how to identify affected lots and protect your household from potential contamination.",
+      "category": "pet",
+      "sub_category": "pet-alerts",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/new-pet-food-safety-alert-checking-your-pantry-for-recent-recalls-70b67d.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/70b67d.jpg",
+      "published_at": "2026-12-26T10:18:11Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-45b36c3b",
+      "title": "Sudan Alleges Ethiopian Incursion as Border Tensions Escalate Near RSF Fronts",
+      "excerpt": "Sudan accuses Ethiopia of supporting RSF territorial advances, while Addis Ababa denies involvement and calls for a ceasefire amid rising regional instability.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/sudan-alleges-ethiopian-incursion-as-border-tensions-escalate-near-rsf-f-3ea439.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/3ea439.jpg",
+      "published_at": "2026-12-26T10:17:54Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-e98dd7fd",
       "title": "Streamline Your Laundry Room: How to Choose a Sorter for a Busy Pet Home",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-20T09:28:21Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-791e645e",
-      "title": "The $300 Kitchen Refresh: A Practical Guide to High-Impact Paint Upgrades",
-      "excerpt": "Discover how a strategic two-tone paint palette and methodical hardware updates can transform a dated kitchen without the cost of a full renovation.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-300-kitchen-refresh-a-practical-guide-to-high-impact-paint-upgrades-53e90a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/53e90a.jpg",
-      "published_at": "2026-12-20T09:27:24Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-6794bace",
-      "title": "UK Higher Education Sector Faces Declining Appeal for International Students",
-      "excerpt": "British universities are losing their competitive edge as international student enrollment shifts due to rising costs, visa restrictions, and increased global competition.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/uk-higher-education-sector-faces-declining-appeal-for-international-stud-2870b6.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2870b6.jpg",
-      "published_at": "2026-12-20T07:47:06Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-8e366bf3",
-      "title": "Community Support Follows Devastating Fire at Toledo Animal Rescue",
-      "excerpt": "A local animal rescue center faces a long road to recovery after a fire. Here is how pet owners can help and ensure their own home safety protocols are robust.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/community-support-follows-devastating-fire-at-toledo-animal-rescue-665cc5.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/665cc5.jpg",
-      "published_at": "2026-12-20T05:36:32Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }

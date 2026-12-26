@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/frozen-pizza-recall-plastic-contamination-risks-in-five-states-1dd013.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T10:18:28Z</news:publication_date>
+      <news:title>Frozen Pizza Recall: Plastic Contamination Risks in Five States</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/new-pet-food-safety-alert-checking-your-pantry-for-recent-recalls-70b67d.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T10:18:11Z</news:publication_date>
+      <news:title>New Pet Food Safety Alert: Checking Your Pantry for Recent Recalls</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/sudan-alleges-ethiopian-incursion-as-border-tensions-escalate-near-rsf-f-3ea439.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T10:17:54Z</news:publication_date>
+      <news:title>Sudan Alleges Ethiopian Incursion as Border Tensions Escalate Near RSF Fronts</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/streamline-your-laundry-room-how-to-choose-a-sorter-for-a-busy-pet-home-735e82.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T15:00:00Z</news:publication_date>
       <news:title>Why the No-Bake Heaven on Earth Cake is a Kitchen Staple</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/kitchenaid-stand-mixer-review-is-the-investment-worth-your-counter-space-0cdd56.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T14:00:00Z</news:publication_date>
-      <news:title>KitchenAid Stand Mixer Review: Is the Investment Worth Your Counter Space?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/plant-city-rescue-faces-emergency-after-severe-flooding-impacts-farm-712ffb.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:55:00Z</news:publication_date>
-      <news:title>Plant City Rescue Faces Emergency After Severe Flooding Impacts Farm</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/pope-francis-welcomes-prisoner-releases-in-cuba-and-calls-for-ukraine-tr-1297fc.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:33:18Z</news:publication_date>
-      <news:title>Pope Francis Welcomes Prisoner Releases in Cuba and Calls for Ukraine Truce</news:title>
     </news:news>
   </url>
 </urlset>
