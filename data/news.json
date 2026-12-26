@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-26T18:25:11Z",
-  "count": 245,
+  "generated_at": "2026-12-26T20:20:11Z",
+  "count": 248,
   "articles": [
+    {
+      "id": "rss-7e6d5aed",
+      "title": "Practical Household Maintenance: Keeping Your Space Clean and Pet-Safe",
+      "excerpt": "Focus on your home sanctuary by streamlining your cleaning routine with these pet-safe, time-efficient strategies for a tidy, stress-free living environment.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/practical-household-maintenance-keeping-your-space-clean-and-pet-safe-9dc00f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9dc00f.jpg",
+      "published_at": "2026-12-26T20:17:48Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-184bfcfe",
+      "title": "Urgent: Sunshine Mills Issues Second Pet Food Recall Over Mold Concerns",
+      "excerpt": "Sunshine Mills has initiated a second recall of specific pet food products due to potential aflatoxin contamination. Here is what you need to know to keep pets safe.",
+      "category": "pet",
+      "sub_category": "pet-alerts",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/urgent-sunshine-mills-issues-second-pet-food-recall-over-mold-concerns-6219b8.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/6219b8.jpg",
+      "published_at": "2026-12-26T20:17:18Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-562d13f3",
+      "title": "Paraguay Initiates Voluntary Evacuations Ahead of Anticipated El Nino Flooding",
+      "excerpt": "Paraguayan authorities have launched a voluntary evacuation program for residents in flood-prone areas as El Nino-driven weather patterns threaten the region.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/paraguay-initiates-voluntary-evacuations-ahead-of-anticipated-el-nino-fl-dcb8f6.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/dcb8f6.jpg",
+      "published_at": "2026-12-26T20:16:48Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-d9e06c9b",
       "title": "Renewable Energy and the Future of the American Rural Household",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-23T09:15:00Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-d788e151",
-      "title": "Protecting Our Wildlife and Pets: Insights from the NWF Environmental Justice Council",
-      "excerpt": "Learn how the National Wildlife Federation's Environmental Justice Advisory Council works to protect local habitats for your pets and native wildlife.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-our-wildlife-and-pets-insights-from-the-nwf-environmental-jus-259740.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/259740.jpg",
-      "published_at": "2026-12-22T14:50:20Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-319ad38a",
-      "title": "Veterinary Research Call: How Your Cat Can Help Advance Feline Medicine",
-      "excerpt": "A new initiative invites U.S. veterinary clinicians to participate in essential cat health research, potentially improving future diagnostic and treatment standards.",
-      "category": "pet",
-      "sub_category": "pet-alerts",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/veterinary-research-call-how-your-cat-can-help-advance-feline-medicine-785601.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/785601.jpg",
-      "published_at": "2026-12-22T07:46:24Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-ec533d73",
-      "title": "Dog Food Recall Alert: Essential Steps for U.S. Pet Parents",
-      "excerpt": "Stay informed on the latest dog food recalls with our guide on identifying affected lot codes, safely disposing of products, and monitoring your pet's health.",
-      "category": "pet",
-      "sub_category": "pet-alerts",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/dog-food-recall-alert-essential-steps-for-u-s-pet-parents-6b1600.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/6b1600.jpg",
-      "published_at": "2026-12-21T22:09:18Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
