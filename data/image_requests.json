@@ -1,5 +1,20 @@
 [
   {
+    "article_id": "rss-331955bc",
+    "slug": "the-paper-towel-trick-stabilizing-your-cutting-board-for-safer-meal-prep",
+    "hash6": "ff55d7",
+    "title": "The Paper Towel Trick: Stabilizing Your Cutting Board for Safer Meal Prep",
+    "category": "home",
+    "suggested_queries": [
+      "wooden cutting board on kitchen counter",
+      "The Paper Towel Trick: Stabilizing Your Cutting Board for Safer Meal Prep"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-26T06:17:11Z",
+    "updated_at": "2026-12-26T06:17:11Z"
+  },
+  {
     "article_id": "rss-5f9458d5",
     "slug": "maximizing-a-tiny-kitchen-lessons-from-a-stove-free-renovation",
     "hash6": "5ce803",
@@ -9,10 +24,12 @@
       "modern minimalist compact kitchen",
       "Maximizing a Tiny Kitchen: Lessons from a Stove-Free Renovation"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-26T05:39:57Z",
-    "updated_at": "2026-12-26T05:39:57Z"
+    "updated_at": "2026-12-26T06:19:59Z",
+    "image_local": "/assets/images/5ce803.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/home-decoration-room-decoration-3736693/\" target=\"_blank\" rel=\"noopener noreferrer\">qingshuimu</a> via Pixabay"
   },
   {
     "article_id": "rss-3d0ca1c2",
@@ -24,10 +41,12 @@
       "raw beef tenderloin on cutting board",
       "Why This Budget-Friendly Beef Cut Is Replacing Prime Rib at Our Table"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-26T05:39:24Z",
-    "updated_at": "2026-12-26T05:39:24Z"
+    "updated_at": "2026-12-26T06:20:28Z",
+    "image_local": "/assets/images/1fc611.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@sergeykotenev?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Sergey Kotenev</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-539c312a",

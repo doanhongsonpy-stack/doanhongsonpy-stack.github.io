@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-26T05:40:12Z",
-  "count": 224,
+  "generated_at": "2026-12-26T06:20:29Z",
+  "count": 229,
   "articles": [
+    {
+      "id": "rss-7d9560b3",
+      "title": "Urgent Pet Food Recall: What Cecil Daily Readers Need to Know Now",
+      "excerpt": "A new pet food recall has been issued. If you have purchased specific dog food products recently, follow these steps to secure your pet's health and safety.",
+      "category": "pet",
+      "sub_category": "pet-alerts",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/urgent-pet-food-recall-what-cecil-daily-readers-need-to-know-now-f817c2.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/f817c2.jpg",
+      "published_at": "2026-12-26T06:18:47Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-28e6e1df",
+      "title": "UK Government to Ban Unlicensed Gambling Sponsors from Premier League Teams",
+      "excerpt": "The UK government is implementing a new crackdown on sports sponsorship, prohibiting teams from partnering with gambling firms that lack domestic licensing.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/uk-government-to-ban-unlicensed-gambling-sponsors-from-premier-league-te-bde27a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/bde27a.jpg",
+      "published_at": "2026-12-26T06:18:12Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-bf1833c1",
+      "title": "Upgrade Your Home Office and Kitchen Tech with These Weekly Deals",
+      "excerpt": "From streamlining your morning routine to managing household tasks, these current tech discounts offer practical utility for the modern, pet-friendly home.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/upgrade-your-home-office-and-kitchen-tech-with-these-weekly-deals-16ee8e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/16ee8e.jpg",
+      "published_at": "2026-12-26T06:17:42Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-4b8fe29f",
       "title": "Forest Conservation Abroad: What It Means for Your Pet's Home Supplies",
@@ -603,6 +642,19 @@
       "persona": "Smart Kitchen & Living Editor"
     },
     {
+      "id": "rss-3d0ca1c2",
+      "title": "Why This Budget-Friendly Beef Cut Is Replacing Prime Rib at Our Table",
+      "excerpt": "Ditch the expensive prime rib this holiday season. Discover why a whole beef filet from your local warehouse club is the smarter, leaner choice for your dinner.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-this-budget-friendly-beef-cut-is-replacing-prime-rib-at-our-table-1fc611.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1fc611.jpg",
+      "published_at": "2026-12-20T13:30:00Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
       "id": "evergreen-2026-12-20-seo-ready-001",
       "title": "Winter Power Outage, Frozen Pipe & Pet Emergency Checklist for U.S. Homes",
       "excerpt": "A practical guide for American homeowners to protect pipes and keep pets safe during winter blackouts. Learn exactly what to do when the grid goes down.",
@@ -729,58 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/master-your-november-2026-homekeeping-routine-before-the-holidays-hit-9dae77.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/9dae77.jpg",
       "published_at": "2026-12-20T05:34:29Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-c9ac10f3",
-      "title": "Animal Rescue Aviation Expands: What Vero Beach Pet Owners Should Know",
-      "excerpt": "As specialized rescue flights arrive in Vero Beach, local pet owners are learning how these transport operations function and how to safely support animal welfare.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/animal-rescue-aviation-expands-what-vero-beach-pet-owners-should-know-f049c2.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/f049c2.jpg",
-      "published_at": "2026-12-20T01:38:24Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-7dbf01e4",
-      "title": "UK Government Demands End to Criticism of King Charles III Over Lords Reform",
-      "excerpt": "Downing Street has issued a stern warning against anonymous briefings targeting the monarch following government proposals to reform the House of Lords.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/uk-government-demands-end-to-criticism-of-king-charles-iii-over-lords-re-1fffd6.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1fffd6.jpg",
-      "published_at": "2026-12-20T01:36:53Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-e3ec6d85",
-      "title": "Jordan Set to Execute Three Convicted in Deadly Church Attack",
-      "excerpt": "Jordanian authorities are preparing to carry out death sentences for three men convicted in a lethal attack on a church, following a November court ruling.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/jordan-set-to-execute-three-convicted-in-deadly-church-attack-cea429.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/cea429.jpg",
-      "published_at": "2026-12-20T00:54:42Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-2a82a9a5",
-      "title": "The December 2026 Homekeeping Calendar: Your Stress-Free Holiday Guide",
-      "excerpt": "Stay ahead of the holiday rush with our practical December homekeeping calendar, designed to keep your space tidy and pet-safe without the last-minute panic.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-december-2026-homekeeping-calendar-your-stress-free-holiday-guide-47f0b0.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/47f0b0.jpg",
-      "published_at": "2026-12-19T21:35:25Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
     }
