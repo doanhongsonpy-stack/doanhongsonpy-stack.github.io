@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-26T00:21:14Z",
-  "count": 229,
+  "generated_at": "2026-12-26T02:23:00Z",
+  "count": 230,
   "articles": [
+    {
+      "id": "rss-51568b33",
+      "title": "Trinidad and Tobago Recalls Diplomatic Staff from Havana Over Intervention Fears",
+      "excerpt": "Trinidad and Tobago has announced the withdrawal of diplomatic personnel from Cuba, citing concerns regarding a potential U.S. military intervention in the region.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/trinidad-and-tobago-recalls-diplomatic-staff-from-havana-over-interventi-7f7020.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/7f7020.jpg",
+      "published_at": "2026-12-26T02:21:21Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-0874b2ca",
       "title": "Why the Tuscan Baked Spaghetti Is the Only Pasta You Need to Master This Year",
@@ -770,19 +783,6 @@
       "published_at": "2026-12-20T05:36:32Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-778e40f0",
-      "title": "Australia’s Home Affairs Department Targeted in Recent Wave of Cyber-Attacks",
-      "excerpt": "Australia's Department of Home Affairs has confirmed it is among several organizations impacted by a series of cyber-attacks currently affecting the nation.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/australia-s-home-affairs-department-targeted-in-recent-wave-of-cyber-att-20d595.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/20d595.jpg",
-      "published_at": "2026-12-20T05:35:33Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }

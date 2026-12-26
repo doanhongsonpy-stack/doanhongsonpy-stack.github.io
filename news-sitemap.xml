@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/trinidad-and-tobago-recalls-diplomatic-staff-from-havana-over-interventi-7f7020.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T02:21:21Z</news:publication_date>
+      <news:title>Trinidad and Tobago Recalls Diplomatic Staff from Havana Over Intervention Fears</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/why-the-tuscan-baked-spaghetti-is-the-only-pasta-you-need-to-master-this-d7bf50.html</loc>
     <news:news>
       <news:publication>
@@ -537,17 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T13:55:00Z</news:publication_date>
       <news:title>Plant City Rescue Faces Emergency After Severe Flooding Impacts Farm</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/pope-francis-welcomes-prisoner-releases-in-cuba-and-calls-for-ukraine-tr-1297fc.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T13:33:18Z</news:publication_date>
-      <news:title>Pope Francis Welcomes Prisoner Releases in Cuba and Calls for Ukraine Truce</news:title>
     </news:news>
   </url>
 </urlset>
