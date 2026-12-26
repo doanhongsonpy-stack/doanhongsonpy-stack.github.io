@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-26T10:19:43Z",
-  "count": 233,
+  "generated_at": "2026-12-26T12:25:37Z",
+  "count": 237,
   "articles": [
+    {
+      "id": "rss-922a5777",
+      "title": "3D-Printed Homes: Could Future Construction Change How We Keep House?",
+      "excerpt": "Architectural innovations in Italy are testing 3D-printed, self-sufficient homes. We look at what this means for sustainable, pet-friendly maintenance.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/3d-printed-homes-could-future-construction-change-how-we-keep-house-024d56.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/024d56.jpg",
+      "published_at": "2026-12-26T12:19:55Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-51058b97",
+      "title": "Federal Protection Proposed for Rare New Mexico Wildflower",
+      "excerpt": "The U.S. Fish and Wildlife Service moves to protect the Clover’s cactus and its habitat, signaling a shift in Southwest conservation efforts for local pet owners.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/federal-protection-proposed-for-rare-new-mexico-wildflower-e9f4c0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e9f4c0.jpg",
+      "published_at": "2026-12-26T12:18:29Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-6cd6c773",
+      "title": "Multan Sultans Owner Cites Market Realities for PSL Overseas Spending",
+      "excerpt": "The owner of the Multan Sultans franchise defends recent high-value overseas player acquisitions as a necessary response to competitive global cricket markets.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/multan-sultans-owner-cites-market-realities-for-psl-overseas-spending-4ef0ef.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4ef0ef.jpg",
+      "published_at": "2026-12-26T12:17:52Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-b899a0e6",
       "title": "Frozen Pizza Recall: Plastic Contamination Risks in Five States",
@@ -40,6 +79,19 @@
       "url": "https://cozyhomedispatch.com/articles/sudan-alleges-ethiopian-incursion-as-border-tensions-escalate-near-rsf-f-3ea439.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/3ea439.jpg",
       "published_at": "2026-12-26T10:17:54Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-e31c16d9",
+      "title": "Virginia Auto Shop Owners Drive Legislative Reform for Rainwater Harvesting",
+      "excerpt": "A family-owned automotive business in Southeastern Virginia has successfully lobbied for state law changes to promote sustainable water management and conservation.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/virginia-auto-shop-owners-drive-legislative-reform-for-rainwater-harvest-274602.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/274602.jpg",
+      "published_at": "2026-12-26T10:00:00Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     },
@@ -731,58 +783,6 @@
       "published_at": "2026-12-20T10:18:02Z",
       "is_evergreen": true,
       "persona": "Cozy Home Dispatch Evergreen Desk"
-    },
-    {
-      "id": "rss-917782f1",
-      "title": "Smart Small-Space Kitchen Solutions: 9 Essential Budget Finds for Modern Homes",
-      "excerpt": "Maximize your countertop efficiency and pantry organization with these expert-vetted kitchen essentials designed for compact living and long-term durability.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/smart-small-space-kitchen-solutions-9-essential-budget-finds-for-modern-d296ad.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d296ad.jpg",
-      "published_at": "2026-12-20T10:16:27Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-af3269e0",
-      "title": "Severe Storm System Threatens Major Travel Disruptions Across U.S. East Coast",
-      "excerpt": "A powerful weather system is sweeping through the Eastern United States, creating significant risks for holiday travelers and potential infrastructure delays.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/severe-storm-system-threatens-major-travel-disruptions-across-u-s-east-c-64c140.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/64c140.jpg",
-      "published_at": "2026-12-20T10:05:09Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-8216cde4",
-      "title": "Toledo Rescue Fire Highlights Critical Pet Safety and Disaster Readiness",
-      "excerpt": "Following a devastating fire at a South Toledo animal rescue, pet parents are urged to review fire safety protocols and emergency evacuation plans for their own homes.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/toledo-rescue-fire-highlights-critical-pet-safety-and-disaster-readiness-09ae8a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/09ae8a.jpg",
-      "published_at": "2026-12-20T09:28:58Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-a70389e7",
-      "title": "Congress Passes Landmark College Sports Overhaul, Sending Legislation to Trump",
-      "excerpt": "The U.S. Senate has approved a sweeping federal overhaul of college sports, establishing national standards for athlete compensation and transfer regulations.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/congress-passes-landmark-college-sports-overhaul-sending-legislation-to-5122fb.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/5122fb.jpg",
-      "published_at": "2026-12-20T09:28:21Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }

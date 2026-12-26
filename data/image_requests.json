@@ -9,10 +9,12 @@
       "virginia state capitol building landscape",
       "Virginia Auto Shop Owners Drive Legislative Reform for Rainwater Harvesting"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-26T10:17:38Z",
-    "updated_at": "2026-12-26T10:17:38Z"
+    "updated_at": "2026-12-26T12:20:31Z",
+    "image_local": "/assets/images/274602.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@timthorn?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Tim Thorn</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-6f671392",
