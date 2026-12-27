@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-27T16:24:12Z",
-  "count": 273,
+  "generated_at": "2026-12-27T18:20:53Z",
+  "count": 274,
   "articles": [
+    {
+      "id": "rss-aa5940c2",
+      "title": "Smart Pantry Systems: Managing Household Inflation Through Better Storage",
+      "excerpt": "As global committees address rising costs of living, U.S. households can take immediate action by optimizing kitchen inventory and mastering material care to reduce waste.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/smart-pantry-systems-managing-household-inflation-through-better-storage-e78c97.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e78c97.jpg",
+      "published_at": "2026-12-27T18:16:49Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-006c0cc1",
       "title": "Dr. Chris Brown Mourns Loss: A Reminder on Pet Routine and Care",
@@ -770,19 +783,6 @@
       "published_at": "2026-12-25T01:33:45Z",
       "is_evergreen": false,
       "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-73fb5cf0",
-      "title": "Urgent: Cat Food Recall Expands to 17 States Over Salmonella Risks",
-      "excerpt": "A multi-state cat food recall has been issued due to potential salmonella contamination. Check your pantry and follow these safety steps to protect your pets.",
-      "category": "pet",
-      "sub_category": "pet-alerts",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/urgent-cat-food-recall-expands-to-17-states-over-salmonella-risks-9eef69.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/9eef69.jpg",
-      "published_at": "2026-12-24T23:39:02Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }

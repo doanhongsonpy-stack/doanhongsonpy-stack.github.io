@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/smart-pantry-systems-managing-household-inflation-through-better-storage-e78c97.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T18:16:49Z</news:publication_date>
+      <news:title>Smart Pantry Systems: Managing Household Inflation Through Better Storage</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/dr-chris-brown-mourns-loss-a-reminder-on-pet-routine-and-care-25405d.html</loc>
     <news:news>
       <news:publication>
@@ -537,17 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T10:30:08Z</news:publication_date>
       <news:title>Retiring for Less: How to Stretch Your Budget in America's Most Affordable States</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/religious-commandment-emerges-as-central-political-theme-in-2026-electio-0f171b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T10:17:02Z</news:publication_date>
-      <news:title>Religious Commandment Emerges as Central Political Theme in 2026 Election Cycle</news:title>
     </news:news>
   </url>
 </urlset>
