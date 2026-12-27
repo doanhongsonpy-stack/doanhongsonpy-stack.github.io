@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-27T18:20:53Z",
-  "count": 274,
+  "generated_at": "2026-12-27T20:20:49Z",
+  "count": 277,
   "articles": [
+    {
+      "id": "rss-e356e479",
+      "title": "Sustainable Living Lessons: Bringing Cultural Harmony into Your Home",
+      "excerpt": "Inspired by the Hornbill Festival's focus on sustainable development, here is how to curate a cleaner, eco-conscious home environment for you and your pets.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/sustainable-living-lessons-bringing-cultural-harmony-into-your-home-1ea5c1.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1ea5c1.jpg",
+      "published_at": "2026-12-27T20:18:58Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-8a41b2b8",
+      "title": "Preparing Your Dog for Holiday Visits with New Family Members",
+      "excerpt": "Is your dog meeting a new baby this holiday season? Here is how to ensure a smooth, stress-free introduction for your pup and the newest family member.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/preparing-your-dog-for-holiday-visits-with-new-family-members-629f3a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/629f3a.jpg",
+      "published_at": "2026-12-27T20:18:28Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-d7c583cb",
+      "title": "Sudan Designates Ethiopia as Aggressor State Following Reported Border Attacks",
+      "excerpt": "Sudan has officially labeled Ethiopia an aggressor state, citing a series of alleged military incursions originating from Ethiopian territory on December 25.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/sudan-designates-ethiopia-as-aggressor-state-following-reported-border-a-25ca8b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/25ca8b.jpg",
+      "published_at": "2026-12-27T20:17:59Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-aa5940c2",
       "title": "Smart Pantry Systems: Managing Household Inflation Through Better Storage",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-25T05:35:00Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-11e9d814",
-      "title": "Arctic Caribou Health Crisis: What Pet Parents Need to Know About Wildlife",
-      "excerpt": "New reports of illness in Canadian caribou populations highlight the importance of monitoring local wildlife health for the safety of our domestic companions.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/arctic-caribou-health-crisis-what-pet-parents-need-to-know-about-wildlif-eaf748.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/eaf748.jpg",
-      "published_at": "2026-12-25T04:37:44Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-fdd03d3f",
-      "title": "The $2 Oven Cleaning Method That Saves Your Lungs and Your Time",
-      "excerpt": "Skip the harsh chemical fumes and heavy scrubbing. This simple, pantry-friendly method uses steam and basic ingredients to refresh your oven interior safely.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-2-oven-cleaning-method-that-saves-your-lungs-and-your-time-605357.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/605357.jpg",
-      "published_at": "2026-12-25T01:37:42Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-dfb62292",
-      "title": "When Cats Scale Cabinets: Understanding the Urge to Climb High",
-      "excerpt": "A viral kitchen mishap reminds us that cats are natural climbers. Learn why your feline seeks the heights and how to make your home safer for their acrobatics.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/when-cats-scale-cabinets-understanding-the-urge-to-climb-high-c8af0e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/c8af0e.jpg",
-      "published_at": "2026-12-25T01:33:45Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
     }
   ]
 }
