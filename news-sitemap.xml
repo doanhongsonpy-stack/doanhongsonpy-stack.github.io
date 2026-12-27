@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/dr-chris-brown-mourns-loss-a-reminder-on-pet-routine-and-care-25405d.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T16:21:49Z</news:publication_date>
+      <news:title>Dr. Chris Brown Mourns Loss: A Reminder on Pet Routine and Care</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/rising-us-pressure-linked-to-mental-health-crisis-among-havana-residents-2b922c.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T16:21:17Z</news:publication_date>
+      <news:title>Rising US Pressure Linked to Mental Health Crisis Among Havana Residents</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/sparkling-wine-for-the-holidays-sommelier-approved-picks-under-25-a1bb41.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T10:17:02Z</news:publication_date>
       <news:title>Religious Commandment Emerges as Central Political Theme in 2026 Election Cycle</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/smart-kitchen-systems-10-essentials-for-a-high-functioning-pantry-fe76f4.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T10:16:43Z</news:publication_date>
-      <news:title>Smart Kitchen Systems: 10 Essentials for a High-Functioning Pantry</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/new-camouflaged-walking-mud-spider-identified-what-pet-owners-should-kno-bf3b99.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T10:16:29Z</news:publication_date>
-      <news:title>New Camouflaged Walking Mud Spider Identified: What Pet Owners Should Know</news:title>
     </news:news>
   </url>
 </urlset>

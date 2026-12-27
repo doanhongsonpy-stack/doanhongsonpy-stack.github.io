@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-27T14:19:19Z",
-  "count": 271,
+  "generated_at": "2026-12-27T16:24:12Z",
+  "count": 273,
   "articles": [
+    {
+      "id": "rss-006c0cc1",
+      "title": "Dr. Chris Brown Mourns Loss: A Reminder on Pet Routine and Care",
+      "excerpt": "Beloved veterinarian Dr. Chris Brown shares news of his mother's passing. We reflect on the importance of maintaining pet stability during times of family grief.",
+      "category": "pet",
+      "sub_category": "pet-alerts",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/dr-chris-brown-mourns-loss-a-reminder-on-pet-routine-and-care-25405d.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/25405d.jpg",
+      "published_at": "2026-12-27T16:21:49Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-180e510c",
+      "title": "Rising US Pressure Linked to Mental Health Crisis Among Havana Residents",
+      "excerpt": "Reports from Havana indicate that intensified US economic and political pressure is significantly impacting the mental well-being of the Cuban population.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/rising-us-pressure-linked-to-mental-health-crisis-among-havana-residents-2b922c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2b922c.jpg",
+      "published_at": "2026-12-27T16:21:17Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-35ca050f",
       "title": "Sparkling Wine for the Holidays: Sommelier-Approved Picks Under $25",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-24T23:39:02Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-077bb10d",
-      "title": "A $45,000 Kitchen Renovation That Prioritizes Flow and Mid-Century Style",
-      "excerpt": "See how a cramped, closed-in kitchen was transformed into an airy, functional space for $45,000, proving that smart design beats pure square footage.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/a-45-000-kitchen-renovation-that-prioritizes-flow-and-mid-century-style-3494ca.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/3494ca.jpg",
-      "published_at": "2026-12-24T23:00:00Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-63d119cc",
-      "title": "Severe Christmas Eve Storm Triggers Widespread U.S. Flight Disruptions",
-      "excerpt": "A powerful winter storm system has caused significant travel disruptions across the United States, leading to thousands of flight delays on Christmas Eve.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/severe-christmas-eve-storm-triggers-widespread-u-s-flight-disruptions-43b78a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/43b78a.jpg",
-      "published_at": "2026-12-24T21:33:54Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }

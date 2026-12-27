@@ -1,5 +1,65 @@
 [
   {
+    "article_id": "rss-f598d13c",
+    "slug": "severe-el-nino-linked-flooding-displaces-families-across-south-america",
+    "hash6": "bec7bf",
+    "title": "Severe El Nino-Linked Flooding Displaces Families Across South America",
+    "category": "world",
+    "suggested_queries": [
+      "flooded river basin aerial view",
+      "Severe El Nino-Linked Flooding Displaces Families Across South America"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-27T16:20:18Z",
+    "updated_at": "2026-12-27T16:20:18Z"
+  },
+  {
+    "article_id": "rss-14a3e620",
+    "slug": "stampede-at-tiakola-concert-in-cameroon-capital-leaves-several-dead",
+    "hash6": "1fef7f",
+    "title": "Stampede at Tiakola Concert in Cameroon Capital Leaves Several Dead",
+    "category": "world",
+    "suggested_queries": [
+      "Yaoundé Cameroon city skyline",
+      "Stampede at Tiakola Concert in Cameroon Capital Leaves Several Dead"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-27T16:19:11Z",
+    "updated_at": "2026-12-27T16:19:11Z"
+  },
+  {
+    "article_id": "rss-620b0666",
+    "slug": "severe-snowfall-paralyzes-infrastructure-across-indian-controlled-kashmi",
+    "hash6": "f11f7c",
+    "title": "Severe Snowfall Paralyzes Infrastructure Across Indian-Controlled Kashmir",
+    "category": "world",
+    "suggested_queries": [
+      "snow covered mountains srinagar kashmir landscape",
+      "Severe Snowfall Paralyzes Infrastructure Across Indian-Controlled Kashmir"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-27T16:18:22Z",
+    "updated_at": "2026-12-27T16:18:22Z"
+  },
+  {
+    "article_id": "rss-83b07ddc",
+    "slug": "ebola-outbreak-in-democratic-republic-of-congo-surpasses-14-000-cases",
+    "hash6": "65e830",
+    "title": "Ebola Outbreak in Democratic Republic of Congo Surpasses 14,000 Cases",
+    "category": "world",
+    "suggested_queries": [
+      "medical field hospital Congo",
+      "Ebola Outbreak in Democratic Republic of Congo Surpasses 14,000 Cases"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-27T16:17:36Z",
+    "updated_at": "2026-12-27T16:17:36Z"
+  },
+  {
     "article_id": "rss-dd654eb4",
     "slug": "clear-lake-hitch-protection-new-legal-action-for-california-wildlife",
     "hash6": "4c5733",
