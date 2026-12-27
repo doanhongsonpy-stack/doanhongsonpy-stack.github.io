@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/israel-eliminates-hezbollah-commander-as-lebanon-suspends-internal-prote-61228b.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T12:18:16Z</news:publication_date>
+      <news:title>Israel Eliminates Hezbollah Commander as Lebanon Suspends Internal Protests</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/smart-kitchen-systems-pro-hacks-for-freshness-and-efficiency-97d134.html</loc>
     <news:news>
       <news:publication>
@@ -537,17 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T09:36:59Z</news:publication_date>
       <news:title>Dryer Vent Cleaning Schedule: Pet Hair Fire Safety Guide for Homeowners</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/from-rescue-to-release-lessons-in-wildlife-conservation-and-safety-32c7b1.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T09:22:07Z</news:publication_date>
-      <news:title>From Rescue to Release: Lessons in Wildlife Conservation and Safety</news:title>
     </news:news>
   </url>
 </urlset>

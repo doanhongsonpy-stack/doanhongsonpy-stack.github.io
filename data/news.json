@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-27T10:18:11Z",
-  "count": 268,
+  "generated_at": "2026-12-27T12:18:51Z",
+  "count": 269,
   "articles": [
+    {
+      "id": "rss-b920c6fc",
+      "title": "Israel Eliminates Hezbollah Commander as Lebanon Suspends Internal Protests",
+      "excerpt": "Israeli forces have killed Hezbollah commander Bilal Abu Issa, prompting a sudden halt to widespread anti-government demonstrations across Lebanon amid rising regional tensions.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/israel-eliminates-hezbollah-commander-as-lebanon-suspends-internal-prote-61228b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/61228b.jpg",
+      "published_at": "2026-12-27T12:18:16Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-71a986a5",
       "title": "Smart Kitchen Systems: Pro Hacks for Freshness and Efficiency",
@@ -768,19 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/how-vermont-s-wildlife-volunteers-protect-local-ecosystems-and-your-pets-ecda24.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/ecda24.jpg",
       "published_at": "2026-12-24T18:54:05Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-829b3358",
-      "title": "East Bay Animal Rescue Urges Safe Holiday Adoptions Amid Seasonal Surges",
-      "excerpt": "As East Bay Animal Rescue and Refuge opens doors for holiday adoptions, pet safety experts share essential protocols for bringing a new animal home during the busy winter season.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/east-bay-animal-rescue-urges-safe-holiday-adoptions-amid-seasonal-surges-6113b0.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/6113b0.jpg",
-      "published_at": "2026-12-24T18:37:16Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
     }
