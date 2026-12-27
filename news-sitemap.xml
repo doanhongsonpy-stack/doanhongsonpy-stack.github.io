@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/sparkling-wine-for-the-holidays-sommelier-approved-picks-under-25-a1bb41.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T14:17:35Z</news:publication_date>
+      <news:title>Sparkling Wine for the Holidays: Sommelier-Approved Picks Under $25</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/house-rejects-defense-bill-provisions-targeting-wildlife-and-public-land-21ff05.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T14:17:16Z</news:publication_date>
+      <news:title>House Rejects Defense Bill Provisions Targeting Wildlife and Public Lands</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/israel-eliminates-hezbollah-commander-as-lebanon-suspends-internal-prote-61228b.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T10:16:29Z</news:publication_date>
       <news:title>New Camouflaged Walking Mud Spider Identified: What Pet Owners Should Know</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/smart-household-maintenance-saving-money-while-keeping-pets-safe-e2621c.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T10:10:17Z</news:publication_date>
-      <news:title>Smart Household Maintenance: Saving Money While Keeping Pets Safe</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/dryer-vent-cleaning-schedule-pet-hair-fire-safety-guide-for-homeowners-c3f778.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T09:36:59Z</news:publication_date>
-      <news:title>Dryer Vent Cleaning Schedule: Pet Hair Fire Safety Guide for Homeowners</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-27T12:18:51Z",
-  "count": 269,
+  "generated_at": "2026-12-27T14:19:19Z",
+  "count": 271,
   "articles": [
+    {
+      "id": "rss-35ca050f",
+      "title": "Sparkling Wine for the Holidays: Sommelier-Approved Picks Under $25",
+      "excerpt": "Celebrate the season without overspending. Discover expert-recommended sparkling wines that offer high-end flavor for a budget-friendly price point.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/sparkling-wine-for-the-holidays-sommelier-approved-picks-under-25-a1bb41.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a1bb41.jpg",
+      "published_at": "2026-12-27T14:17:35Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-6122faff",
+      "title": "House Rejects Defense Bill Provisions Targeting Wildlife and Public Lands",
+      "excerpt": "A recent legislative vote halts sweeping rollbacks to the Endangered Species Act, preserving critical protections for U.S. wildlife and household-adjacent ecosystems.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/house-rejects-defense-bill-provisions-targeting-wildlife-and-public-land-21ff05.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/21ff05.jpg",
+      "published_at": "2026-12-27T14:17:16Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-b920c6fc",
       "title": "Israel Eliminates Hezbollah Commander as Lebanon Suspends Internal Protests",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-24T21:33:54Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-df221252",
-      "title": "Wildlife Protections Shift: What Pet Owners Need to Know About Habitat Changes",
-      "excerpt": "Recent federal policy shifts regarding endangered species laws impact local ecosystems. Learn how these changes affect your backyard safety and local wildlife health.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/wildlife-protections-shift-what-pet-owners-need-to-know-about-habitat-ch-18c1ac.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/18c1ac.jpg",
-      "published_at": "2026-12-24T21:11:15Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-098ce4d6",
-      "title": "How Vermont’s Wildlife Volunteers Protect Local Ecosystems and Your Pets",
-      "excerpt": "Vermont’s endangered species rely on community volunteers for survival. Learn how these conservation efforts impact your backyard and keep your pets safe.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/how-vermont-s-wildlife-volunteers-protect-local-ecosystems-and-your-pets-ecda24.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ecda24.jpg",
-      "published_at": "2026-12-24T18:54:05Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
