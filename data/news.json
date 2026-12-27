@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-27T06:19:08Z",
-  "count": 262,
+  "generated_at": "2026-12-27T08:18:01Z",
+  "count": 265,
   "articles": [
+    {
+      "id": "rss-294b4fcd",
+      "title": "Managing Household Debt While Maintaining a Clean and Pet-Friendly Home",
+      "excerpt": "With record credit card debt shifts occurring this week, learn how to balance your household budget without sacrificing the quality of your pet-safe cleaning routine.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/managing-household-debt-while-maintaining-a-clean-and-pet-friendly-home-25045b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/25045b.jpg",
+      "published_at": "2026-12-27T08:17:18Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-395eded9",
+      "title": "Adopting Dottie: Essential Safety Steps for Tri-Valley Pet Parents",
+      "excerpt": "Meet Dottie from Tri-Valley Animal Rescue and learn the critical safety protocols every household must follow when bringing a new rescue dog into a California home.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/adopting-dottie-essential-safety-steps-for-tri-valley-pet-parents-91fd93.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/91fd93.jpg",
+      "published_at": "2026-12-27T08:17:02Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-48581822",
+      "title": "Former Bangladesh PM Sheikh Hasina Signals Intent to Return Despite Arrest Threat",
+      "excerpt": "Exiled leader Sheikh Hasina eyes a return to Bangladesh from India more than two years after her ousting, as Dhaka authorities prepare for immediate legal action and detention.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/former-bangladesh-pm-sheikh-hasina-signals-intent-to-return-despite-arre-1d00e3.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1d00e3.jpg",
+      "published_at": "2026-12-27T08:16:44Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-2fd83857",
       "title": "Smart Wedding Planning: Managing Household Budgets Amid Rising Costs",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-24T17:36:12Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-5a5f096f",
-      "title": "Zelensky and Putin Report Truce Stability as Allies Push for Extension",
-      "excerpt": "Leaders in Ukraine and Russia report a largely stable ceasefire, prompting international calls for a formal extension of the current cessation of hostilities.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/zelensky-and-putin-report-truce-stability-as-allies-push-for-extension-f4e442.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/f4e442.jpg",
-      "published_at": "2026-12-24T17:14:35Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-3fc1d34f",
-      "title": "Climate Volatility and Pet Safety: Preparing Your Home for Extreme Weather",
-      "excerpt": "As extreme weather events become more frequent and intense, pet owners must adapt their emergency plans to protect their animals from heatwaves, floods, and storms.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/climate-volatility-and-pet-safety-preparing-your-home-for-extreme-weathe-78c9b1.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/78c9b1.jpg",
-      "published_at": "2026-12-24T15:14:29Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-26ffdd3e",
-      "title": "Exotic Insect Trafficking Alert: Protecting Your Home and Local Ecosystems",
-      "excerpt": "A major seizure in Sri Lanka highlights the risks of the unregulated exotic pet trade. Learn how to verify your invertebrates and keep your household safe.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/exotic-insect-trafficking-alert-protecting-your-home-and-local-ecosystem-ad80ab.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ad80ab.jpg",
-      "published_at": "2026-12-24T15:10:09Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
