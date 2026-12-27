@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/smart-kitchen-strategies-to-offset-rising-household-credit-card-debt-3f74f2.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T04:17:02Z</news:publication_date>
+      <news:title>Smart Kitchen Strategies to Offset Rising Household Credit Card Debt</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/beulaville-animal-rescue-receives-vital-grant-for-local-pet-welfare-6a5b99.html</loc>
     <news:news>
       <news:publication>
@@ -537,17 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T18:37:16Z</news:publication_date>
       <news:title>East Bay Animal Rescue Urges Safe Holiday Adoptions Amid Seasonal Surges</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/protecting-backyard-wildlife-and-household-pets-from-global-trade-risks-8d1a6d.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T18:03:33Z</news:publication_date>
-      <news:title>Protecting Backyard Wildlife and Household Pets from Global Trade Risks</news:title>
     </news:news>
   </url>
 </urlset>

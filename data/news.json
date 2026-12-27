@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-27T02:23:14Z",
-  "count": 257,
+  "generated_at": "2026-12-27T04:21:23Z",
+  "count": 258,
   "articles": [
+    {
+      "id": "rss-d3489c8f",
+      "title": "Smart Kitchen Strategies to Offset Rising Household Credit Card Debt",
+      "excerpt": "Learn how to optimize your pantry systems and appliance maintenance to lower monthly expenses as national credit card balances reach record highs.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/smart-kitchen-strategies-to-offset-rising-household-credit-card-debt-3f74f2.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/3f74f2.jpg",
+      "published_at": "2026-12-27T04:17:02Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-bd12cb9e",
       "title": "Beulaville Animal Rescue Receives Vital Grant for Local Pet Welfare",
@@ -770,19 +783,6 @@
       "published_at": "2026-12-24T12:37:06Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-3ef300ac",
-      "title": "Protecting Tennessee’s Endangered Wildlife: A Guide for Pet Owners",
-      "excerpt": "As TWRA teams work to save the state’s most vulnerable species, learn how responsible pet ownership helps preserve local biodiversity and keeps wildlife safe.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-tennessee-s-endangered-wildlife-a-guide-for-pet-owners-612a34.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/612a34.jpg",
-      "published_at": "2026-12-24T10:58:06Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
