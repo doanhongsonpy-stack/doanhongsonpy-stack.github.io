@@ -56,6 +56,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cozyhomedispatch.com/articles/the-29-amazon-solution-that-actually-stops-pets-from-shredding-your-sofa-8f1328.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T16:15:00Z</news:publication_date>
+      <news:title>The $29 Amazon Solution That Actually Stops Pets From Shredding Your Sofa</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/mapping-your-pet-s-environment-a-guide-to-local-safety-and-sustainabilit-0f2eda.html</loc>
     <news:news>
       <news:publication>
@@ -537,17 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T17:36:12Z</news:publication_date>
       <news:title>What Tree Rings Reveal About Our Changing Climate and Your Green Backyard</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/zelensky-and-putin-report-truce-stability-as-allies-push-for-extension-f4e442.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T17:14:35Z</news:publication_date>
-      <news:title>Zelensky and Putin Report Truce Stability as Allies Push for Extension</news:title>
     </news:news>
   </url>
 </urlset>

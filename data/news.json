@@ -1,8 +1,8 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-27T00:19:39Z",
-  "count": 254,
+  "generated_at": "2026-12-27T01:43:47Z",
+  "count": 255,
   "articles": [
     {
       "id": "rss-baf86442",
@@ -68,6 +68,19 @@
       "published_at": "2026-12-26T20:47:28Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-2e5fcabc",
+      "title": "The $29 Amazon Solution That Actually Stops Pets From Shredding Your Sofa",
+      "excerpt": "Protect your upholstery from persistent scratching with this simple, highly-rated adhesive shield that blends seamlessly into your living room decor.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-29-amazon-solution-that-actually-stops-pets-from-shredding-your-sofa-8f1328.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/8f1328.jpg",
+      "published_at": "2026-12-26T16:15:00Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
     },
     {
       "id": "rss-e9c5fcd1",
@@ -768,19 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/offshore-wind-and-coastal-wildlife-what-pet-owners-need-to-know-cc97ee.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/cc97ee.jpg",
       "published_at": "2026-12-23T19:22:59Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-61811cc7",
-      "title": "Mexico Grants New Protections to Rare Reptiles: What Pet Owners Should Know",
-      "excerpt": "New endangered status for three Mexican reptile species highlights the importance of ethical pet sourcing and preventing the spread of invasive wildlife.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/mexico-grants-new-protections-to-rare-reptiles-what-pet-owners-should-kn-8f8b60.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/8f8b60.jpg",
-      "published_at": "2026-12-23T17:47:07Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
     }

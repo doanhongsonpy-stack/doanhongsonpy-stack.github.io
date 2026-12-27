@@ -1,5 +1,95 @@
 [
   {
+    "article_id": "rss-ad056cb1",
+    "slug": "dominican-republic-seizes-70-000-gallons-of-diesel-bound-for-cuba",
+    "hash6": "980b5e",
+    "title": "Dominican Republic Seizes 70,000 Gallons of Diesel Bound for Cuba",
+    "category": "world",
+    "suggested_queries": [
+      "Caribbean cargo ship at sea",
+      "Dominican Republic Seizes 70,000 Gallons of Diesel Bound for Cuba"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-27T01:43:31Z",
+    "updated_at": "2026-12-27T01:43:31Z"
+  },
+  {
+    "article_id": "rss-aab7b7a9",
+    "slug": "new-nor-easter-threatens-post-holiday-travel-across-united-states",
+    "hash6": "3dde1b",
+    "title": "New Nor'easter Threatens Post-Holiday Travel Across United States",
+    "category": "world",
+    "suggested_queries": [
+      "snow covered highway winter landscape",
+      "New Nor'easter Threatens Post-Holiday Travel Across United States"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-27T01:42:08Z",
+    "updated_at": "2026-12-27T01:42:08Z"
+  },
+  {
+    "article_id": "rss-f17f9f22",
+    "slug": "iraq-deploys-security-forces-amid-kataib-hezbollah-warning-near-us-embas",
+    "hash6": "cc5682",
+    "title": "Iraq Deploys Security Forces Amid Kataib Hezbollah Warning Near US Embassy",
+    "category": "world",
+    "suggested_queries": [
+      "Baghdad Green Zone architecture",
+      "Iraq Deploys Security Forces Amid Kataib Hezbollah Warning Near US Embassy"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-27T01:40:49Z",
+    "updated_at": "2026-12-27T01:40:49Z"
+  },
+  {
+    "article_id": "rss-905d9353",
+    "slug": "dominican-republic-seizes-cuba-bound-fuel-shipment-with-u-s-assistance",
+    "hash6": "ce2fe5",
+    "title": "Dominican Republic Seizes Cuba-Bound Fuel Shipment with U.S. Assistance",
+    "category": "world",
+    "suggested_queries": [
+      "Caribbean sea shipping lanes aerial",
+      "Dominican Republic Seizes Cuba-Bound Fuel Shipment with U.S. Assistance"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-27T01:39:43Z",
+    "updated_at": "2026-12-27T01:39:43Z"
+  },
+  {
+    "article_id": "rss-2ec3e27b",
+    "slug": "arab-bus-driver-injured-following-assault-in-west-bank-settlement",
+    "hash6": "f3848e",
+    "title": "Arab Bus Driver Injured Following Assault in West Bank Settlement",
+    "category": "world",
+    "suggested_queries": [
+      "West Bank landscape road",
+      "Arab Bus Driver Injured Following Assault in West Bank Settlement"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-27T01:38:52Z",
+    "updated_at": "2026-12-27T01:38:52Z"
+  },
+  {
+    "article_id": "rss-e986c20b",
+    "slug": "pro-netanyahu-protesters-clash-with-police-on-tel-aviv-highway",
+    "hash6": "6c4c07",
+    "title": "Pro-Netanyahu Protesters Clash With Police on Tel Aviv Highway",
+    "category": "world",
+    "suggested_queries": [
+      "Tel Aviv highway cityscape",
+      "Pro-Netanyahu Protesters Clash With Police on Tel Aviv Highway"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-27T01:37:31Z",
+    "updated_at": "2026-12-27T01:37:31Z"
+  },
+  {
     "article_id": "evergreen-2026-12-27-seo-dog-005",
     "slug": "rescue-dog-apartment-crate-setup-a-practical-separation-anxiety-guide",
     "hash6": "a4be7c",
@@ -131,10 +221,12 @@
       "clear adhesive furniture scratch guard",
       "The $29 Amazon Solution That Actually Stops Pets From Shredding Your Sofa"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-26T21:34:08Z",
-    "updated_at": "2026-12-26T21:34:08Z"
+    "updated_at": "2026-12-27T01:33:43Z",
+    "image_local": "/assets/images/8f1328.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@hey_alex?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Alexis Antoine</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-39b3b04f",
