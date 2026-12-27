@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-27T01:43:47Z",
-  "count": 255,
+  "generated_at": "2026-12-27T02:23:14Z",
+  "count": 257,
   "articles": [
+    {
+      "id": "rss-bd12cb9e",
+      "title": "Beulaville Animal Rescue Receives Vital Grant for Local Pet Welfare",
+      "excerpt": "A national nonprofit has awarded a grant to a Beulaville animal rescue, providing a much-needed boost for local pet safety, medical care, and community resources.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/beulaville-animal-rescue-receives-vital-grant-for-local-pet-welfare-6a5b99.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/6a5b99.jpg",
+      "published_at": "2026-12-27T02:21:33Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-7aab13f8",
+      "title": "New Season of Bear Brook Podcast Explores Unexplained Disappearance Case",
+      "excerpt": "Host Jason Moon joins NPR to discuss the latest season of the true crime series, which examines the mysterious vanishing of one half of an established couple.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/new-season-of-bear-brook-podcast-explores-unexplained-disappearance-case-b24261.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b24261.jpg",
+      "published_at": "2026-12-27T02:20:17Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-baf86442",
       "title": "Aldi Freezer Staples: Optimizing Your Kitchen Inventory for Efficiency",
@@ -755,32 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/protecting-tennessee-s-endangered-wildlife-a-guide-for-pet-owners-612a34.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/612a34.jpg",
       "published_at": "2026-12-24T10:58:06Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-ff219ff5",
-      "title": "Safety Alert: Navigating Recent Trader Joe’s Recalls and Soy Labeling",
-      "excerpt": "Stay informed on the latest USDA meatloaf recall and learn how to audit your pantry for undeclared allergens to keep your household and pets safe.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/safety-alert-navigating-recent-trader-joe-s-recalls-and-soy-labeling-ea866d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ea866d.jpg",
-      "published_at": "2026-12-24T06:36:00Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-58e6311f",
-      "title": "Offshore Wind and Coastal Wildlife: What Pet Owners Need to Know",
-      "excerpt": "As offshore wind projects expand along the U.S. coast, pet owners should understand the intersection of marine conservation and local ecosystem health.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/offshore-wind-and-coastal-wildlife-what-pet-owners-need-to-know-cc97ee.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/cc97ee.jpg",
-      "published_at": "2026-12-23T19:22:59Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
     }

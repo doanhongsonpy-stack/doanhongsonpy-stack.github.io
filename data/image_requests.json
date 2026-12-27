@@ -1,5 +1,50 @@
 [
   {
+    "article_id": "rss-3bd214e8",
+    "slug": "united-nations-appoints-first-female-secretary-general-for-interim-term",
+    "hash6": "77c05d",
+    "title": "United Nations Appoints First Female Secretary-General for Interim Term",
+    "category": "world",
+    "suggested_queries": [
+      "United Nations headquarters building exterior",
+      "United Nations Appoints First Female Secretary-General for Interim Term"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-27T02:19:30Z",
+    "updated_at": "2026-12-27T02:19:30Z"
+  },
+  {
+    "article_id": "rss-0d4c43c9",
+    "slug": "anti-government-protests-intensify-across-tel-aviv-as-demonstrations-con",
+    "hash6": "2a14a7",
+    "title": "Anti-Government Protests Intensify Across Tel Aviv as Demonstrations Continue",
+    "category": "world",
+    "suggested_queries": [
+      "Tel Aviv city street protest aerial",
+      "Anti-Government Protests Intensify Across Tel Aviv as Demonstrations Continue"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-27T02:18:42Z",
+    "updated_at": "2026-12-27T02:18:42Z"
+  },
+  {
+    "article_id": "rss-68d1ca77",
+    "slug": "beirut-airport-operations-halted-as-hezbollah-protests-block-access-rout",
+    "hash6": "9b2f4e",
+    "title": "Beirut Airport Operations Halted as Hezbollah Protests Block Access Routes",
+    "category": "world",
+    "suggested_queries": [
+      "Beirut airport terminal exterior landscape",
+      "Beirut Airport Operations Halted as Hezbollah Protests Block Access Routes"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-27T02:18:04Z",
+    "updated_at": "2026-12-27T02:18:04Z"
+  },
+  {
     "article_id": "rss-ad056cb1",
     "slug": "dominican-republic-seizes-70-000-gallons-of-diesel-bound-for-cuba",
     "hash6": "980b5e",

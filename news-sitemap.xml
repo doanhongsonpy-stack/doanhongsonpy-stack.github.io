@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/beulaville-animal-rescue-receives-vital-grant-for-local-pet-welfare-6a5b99.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T02:21:33Z</news:publication_date>
+      <news:title>Beulaville Animal Rescue Receives Vital Grant for Local Pet Welfare</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/new-season-of-bear-brook-podcast-explores-unexplained-disappearance-case-b24261.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T02:20:17Z</news:publication_date>
+      <news:title>New Season of Bear Brook Podcast Explores Unexplained Disappearance Case</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/aldi-freezer-staples-optimizing-your-kitchen-inventory-for-efficiency-c5a584.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T18:03:33Z</news:publication_date>
       <news:title>Protecting Backyard Wildlife and Household Pets from Global Trade Risks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/urgent-cat-food-recall-what-you-need-to-know-about-salmonella-safety-1d603f.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T17:38:54Z</news:publication_date>
-      <news:title>Urgent Cat Food Recall: What You Need to Know About Salmonella Safety</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/what-tree-rings-reveal-about-our-changing-climate-and-your-green-backyar-d079f0.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T17:36:12Z</news:publication_date>
-      <news:title>What Tree Rings Reveal About Our Changing Climate and Your Green Backyard</news:title>
     </news:news>
   </url>
 </urlset>
