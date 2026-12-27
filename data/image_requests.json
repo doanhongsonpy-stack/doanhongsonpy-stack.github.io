@@ -1,5 +1,20 @@
 [
   {
+    "article_id": "evergreen-2026-12-27-seo-dog-005",
+    "slug": "rescue-dog-apartment-crate-setup-a-guide-to-managing-separation-anxiety",
+    "hash6": "67d007",
+    "title": "Rescue Dog Apartment Crate Setup: A Guide to Managing Separation Anxiety",
+    "category": "pet",
+    "suggested_queries": [
+      "dog relaxing inside cozy apartment living room",
+      "Rescue Dog Apartment Crate Setup: A Guide to Managing Separation Anxiety"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-27T22:18:16Z",
+    "updated_at": "2026-12-27T22:18:16Z"
+  },
+  {
     "article_id": "rss-46216cea",
     "slug": "israeli-military-strike-targets-senior-hezbollah-commander-near-beirut",
     "hash6": "814b9c",
@@ -193,21 +208,6 @@
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-27T12:16:45Z",
     "updated_at": "2026-12-27T12:16:45Z"
-  },
-  {
-    "article_id": "evergreen-2026-12-27-seo-dog-005",
-    "slug": "rescue-dog-apartment-crate-setup-a-guide-to-managing-separation-anxiety",
-    "hash6": "67d007",
-    "title": "Rescue Dog Apartment Crate Setup: A Guide to Managing Separation Anxiety",
-    "category": "pet",
-    "suggested_queries": [
-      "dog relaxing inside cozy apartment living room",
-      "Rescue Dog Apartment Crate Setup: A Guide to Managing Separation Anxiety"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-27T10:17:39Z",
-    "updated_at": "2026-12-27T10:17:39Z"
   },
   {
     "article_id": "rss-ca00577a",

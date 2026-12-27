@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-27T20:20:49Z",
-  "count": 277,
+  "generated_at": "2026-12-27T22:20:37Z",
+  "count": 280,
   "articles": [
+    {
+      "id": "rss-bdda61ae",
+      "title": "7 Viral Food Trends of 2026 That Are Actually Worth Your Kitchen Time",
+      "excerpt": "We tested the biggest viral food trends of 2026 to see which ones deserve a permanent spot in your pantry and which ones are just digital clutter.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/7-viral-food-trends-of-2026-that-are-actually-worth-your-kitchen-time-9191b4.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9191b4.jpg",
+      "published_at": "2026-12-27T22:17:38Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-6dcc0ecd",
+      "title": "Why a Bag of Cat Litter Is Your Winter Road Trip Essential",
+      "excerpt": "You don't need a feline passenger to benefit from non-clumping clay litter this winter. Learn how this household staple can save you from a roadside emergency.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-a-bag-of-cat-litter-is-your-winter-road-trip-essential-580fb5.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/580fb5.jpg",
+      "published_at": "2026-12-27T22:17:12Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-6263e927",
+      "title": "Trump Rejects Bipartisan Bill Limiting Artificial Intelligence Chip Exports",
+      "excerpt": "Donald Trump announces he will not sign a unanimous congressional bill restricting AI chip exports, citing concerns over U.S.-China relations and economic necessity.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/trump-rejects-bipartisan-bill-limiting-artificial-intelligence-chip-expo-2e4f13.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2e4f13.jpg",
+      "published_at": "2026-12-27T22:16:46Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-e356e479",
       "title": "Sustainable Living Lessons: Bringing Cultural Harmony into Your Home",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-25T10:10:17Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "evergreen-2026-12-25-seo-home-005",
-      "title": "Dryer Vent Cleaning Schedule: Pet Hair Fire Safety Guide for Homeowners",
-      "excerpt": "Protect your home from lint-fueled fires. Learn how pet hair accelerates dryer vent clogs and follow our professional maintenance schedule for a safer laundry room.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/dryer-vent-cleaning-schedule-pet-hair-fire-safety-guide-for-homeowners-c3f778.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/c3f778.jpg",
-      "published_at": "2026-12-25T09:36:59Z",
-      "is_evergreen": true,
-      "persona": "Cozy Home Dispatch Evergreen Desk"
-    },
-    {
-      "id": "rss-4b6b247e",
-      "title": "From Rescue to Release: Lessons in Wildlife Conservation and Safety",
-      "excerpt": "The story of Lulingu the gorilla offers a powerful look at rehabilitation. Here is how U.S. pet owners can support ethical wildlife practices at home.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/from-rescue-to-release-lessons-in-wildlife-conservation-and-safety-32c7b1.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/32c7b1.jpg",
-      "published_at": "2026-12-25T09:22:07Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-9d38f290",
-      "title": "California Proposes Temporary Colorado River Water Relief for Basin States",
-      "excerpt": "California officials have offered a plan to address the Colorado River water deficit, testing whether its internal strategies can stabilize the regional supply.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/california-proposes-temporary-colorado-river-water-relief-for-basin-stat-574f78.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/574f78.jpg",
-      "published_at": "2026-12-25T05:35:00Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
