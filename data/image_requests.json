@@ -1,5 +1,20 @@
 [
   {
+    "article_id": "evergreen-2026-12-27-seo-dog-005",
+    "slug": "rescue-dog-apartment-crate-setup-a-practical-separation-anxiety-guide",
+    "hash6": "a4be7c",
+    "title": "Rescue Dog Apartment Crate Setup: A Practical Separation Anxiety Guide",
+    "category": "pet",
+    "suggested_queries": [
+      "dog relaxing inside cozy apartment living room",
+      "Rescue Dog Apartment Crate Setup: A Practical Separation Anxiety Guide"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-27T00:18:32Z",
+    "updated_at": "2026-12-27T00:18:32Z"
+  },
+  {
     "article_id": "rss-c2ff918c",
     "slug": "iraq-on-high-alert-as-kataib-hezbollah-issues-threats-against-us-embassy",
     "hash6": "99b9a3",
@@ -24,10 +39,12 @@
       "Mexican Navy patrol ship Pacific Ocean",
       "Mexican Navy Seizes 1.2 Tonnes of Cocaine in Pacific Maritime Operation"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-26T22:19:42Z",
-    "updated_at": "2026-12-26T22:19:42Z"
+    "updated_at": "2026-12-27T00:19:39Z",
+    "image_local": "/assets/images/7d4ad2.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@alina_k0906?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Alina Kacharho</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-c26a277a",
