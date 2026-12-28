@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-28T00:22:06Z",
-  "count": 282,
+  "generated_at": "2026-12-28T02:24:13Z",
+  "count": 286,
   "articles": [
+    {
+      "id": "rss-1d634188",
+      "title": "Why Your Cat Chooses Your Lap Over a Brand New Couch",
+      "excerpt": "Discover the biological and behavioral reasons behind the 'lap trap' and how to balance your cat's need for closeness with your own personal space.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-your-cat-chooses-your-lap-over-a-brand-new-couch-4e59b0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4e59b0.jpg",
+      "published_at": "2026-12-28T02:21:23Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-ce4cad6f",
+      "title": "Malaysian Coalition Agrees to Remain in Government Following Royal Intervention",
+      "excerpt": "The Barisan Nasional coalition has confirmed it will stay within Malaysia's unity government after a direct request from the King to maintain national political stability.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/malaysian-coalition-agrees-to-remain-in-government-following-royal-inter-3bfeaa.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/3bfeaa.jpg",
+      "published_at": "2026-12-28T02:18:51Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-c1997d79",
+      "title": "Stretching Your Household Budget: Practical Strategies for Rising Costs",
+      "excerpt": "Navigate economic shifts by optimizing your pantry, managing energy consumption, and prioritizing essential pet care without compromising on quality.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/stretching-your-household-budget-practical-strategies-for-rising-costs-162597.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/162597.jpg",
+      "published_at": "2026-12-28T02:17:33Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-b870e50e",
       "title": "When Your Dog Struggles: Understanding Canine Incontinence and Mobility",
@@ -27,6 +66,19 @@
       "url": "https://cozyhomedispatch.com/articles/hip-hop-podcasting-emerges-as-modern-forum-for-cultural-discourse-8602b3.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/8602b3.jpg",
       "published_at": "2026-12-28T00:20:10Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-f46367fd",
+      "title": "Six Dead, Three Missing After Boat Capsizes Amid Storms in Ecuador",
+      "excerpt": "At least six people have died and three remain missing after a vessel capsized in Ecuador's Esmeraldas province during severe, El Niño-driven weather.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/six-dead-three-missing-after-boat-capsizes-amid-storms-in-ecuador-2b156a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2b156a.jpg",
+      "published_at": "2026-12-27T23:11:19Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     },
@@ -731,58 +783,6 @@
       "published_at": "2026-12-25T12:12:56Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-4891297a",
-      "title": "Spring Cleaning Your Finances: A Pet Parent’s Guide to Household Efficiency",
-      "excerpt": "Managing a home with pets requires smart resource allocation. Learn how to streamline your cleaning routine and keep your household budget running smoothly.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/spring-cleaning-your-finances-a-pet-parent-s-guide-to-household-efficien-e18c63.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e18c63.jpg",
-      "published_at": "2026-12-25T12:00:00Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-8c0613f0",
-      "title": "Retiring for Less: How to Stretch Your Budget in America's Most Affordable States",
-      "excerpt": "Moving to a lower-cost state can significantly boost your retirement savings. Here is how to manage your household budget and keep your home pet-friendly.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/retiring-for-less-how-to-stretch-your-budget-in-america-s-most-affordabl-bea02e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/bea02e.jpg",
-      "published_at": "2026-12-25T10:30:08Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-8df139e1",
-      "title": "Religious Commandment Emerges as Central Political Theme in 2026 Election Cycle",
-      "excerpt": "The biblical mandate to 'love thy neighbor' has transitioned from a theological cornerstone to a prominent political rallying cry across the United States in 2026.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/religious-commandment-emerges-as-central-political-theme-in-2026-electio-0f171b.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0f171b.jpg",
-      "published_at": "2026-12-25T10:17:02Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-9f33df2a",
-      "title": "Smart Kitchen Systems: 10 Essentials for a High-Functioning Pantry",
-      "excerpt": "Streamline your culinary workflow with professional-grade organization tools designed to maximize vertical space and preserve the longevity of your ingredients.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/smart-kitchen-systems-10-essentials-for-a-high-functioning-pantry-fe76f4.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/fe76f4.jpg",
-      "published_at": "2026-12-25T10:16:43Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }
