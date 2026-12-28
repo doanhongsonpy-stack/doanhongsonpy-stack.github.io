@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-28T20:19:46Z",
-  "count": 313,
+  "generated_at": "2026-12-28T22:22:09Z",
+  "count": 315,
   "articles": [
+    {
+      "id": "rss-49a4e2bc",
+      "title": "Putin Confirms Russian Missile Entered Finnish Airspace, Citing Malfunction",
+      "excerpt": "Russian President Vladimir Putin has acknowledged that a Russian missile breached Finnish airspace, attributing the incident to a technical malfunction.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/putin-confirms-russian-missile-entered-finnish-airspace-citing-malfuncti-cb5755.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/cb5755.jpg",
+      "published_at": "2026-12-28T22:20:43Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-de50244f",
+      "title": "Shrinking Budgets: Smart Kitchen Strategies for Rising Living Costs",
+      "excerpt": "With cost-of-living adjustments shifting, households must refine their pantry management and kitchen efficiency to maintain financial stability without sacrificing quality.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/shrinking-budgets-smart-kitchen-strategies-for-rising-living-costs-8c5861.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/8c5861.jpg",
+      "published_at": "2026-12-28T22:17:02Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-473d869d",
       "title": "Lithium Extraction and Your Pet: Understanding Environmental Safety",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-27T00:17:50Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-c4c6ae0a",
-      "title": "Wildlife Conservation Society 2026: Protecting Species Near and Far",
-      "excerpt": "The Wildlife Conservation Society has unveiled its top 12 photos of 2026, highlighting the urgent need for global habitat preservation and local wildlife safety.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/wildlife-conservation-society-2026-protecting-species-near-and-far-d9b778.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d9b778.jpg",
-      "published_at": "2026-12-27T00:17:19Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-ca909dad",
-      "title": "Israel Claims Assassination of Hezbollah Chief of Staff Amid Regional Escalation",
-      "excerpt": "The Israeli military reports the killing of a top Hezbollah official as protests erupt in Beirut and neighboring Iraq enters a state of high security alert.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/israel-claims-assassination-of-hezbollah-chief-of-staff-amid-regional-es-95663b.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/95663b.jpg",
-      "published_at": "2026-12-27T00:16:52Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }

@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/putin-confirms-russian-missile-entered-finnish-airspace-citing-malfuncti-cb5755.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:20:43Z</news:publication_date>
+      <news:title>Putin Confirms Russian Missile Entered Finnish Airspace, Citing Malfunction</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/shrinking-budgets-smart-kitchen-strategies-for-rising-living-costs-8c5861.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:17:02Z</news:publication_date>
+      <news:title>Shrinking Budgets: Smart Kitchen Strategies for Rising Living Costs</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/lithium-extraction-and-your-pet-understanding-environmental-safety-b7a4f6.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T10:16:42Z</news:publication_date>
       <news:title>Four Confirmed Dead After Helicopter Crash in Nepal Mountain Range</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/managing-household-debt-while-maintaining-a-clean-and-pet-friendly-home-25045b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T08:17:18Z</news:publication_date>
-      <news:title>Managing Household Debt While Maintaining a Clean and Pet-Friendly Home</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/adopting-dottie-essential-safety-steps-for-tri-valley-pet-parents-91fd93.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T08:17:02Z</news:publication_date>
-      <news:title>Adopting Dottie: Essential Safety Steps for Tri-Valley Pet Parents</news:title>
     </news:news>
   </url>
 </urlset>
