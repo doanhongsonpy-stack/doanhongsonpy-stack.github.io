@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/from-screen-to-sanctuary-protecting-endangered-species-in-your-own-backy-c3af87.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T04:19:47Z</news:publication_date>
+      <news:title>From Screen to Sanctuary: Protecting Endangered Species in Your Own Backyard</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/trump-labels-federal-reserve-a-greater-threat-than-china-or-russia-cc0c3a.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T04:18:17Z</news:publication_date>
+      <news:title>Trump Labels Federal Reserve a Greater Threat Than China or Russia</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/building-a-sustainable-home-lessons-from-global-eco-design-531a87.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T04:17:47Z</news:publication_date>
+      <news:title>Building a Sustainable Home: Lessons from Global Eco-Design</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/why-your-cat-chooses-your-lap-over-a-brand-new-couch-4e59b0.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T10:00:00Z</news:publication_date>
       <news:title>Virginia Auto Shop Owners Drive Legislative Reform for Rainwater Harvesting</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/streamline-your-laundry-room-how-to-choose-a-sorter-for-a-busy-pet-home-735e82.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T09:26:53Z</news:publication_date>
-      <news:title>Streamline Your Laundry Room: How to Choose a Sorter for a Busy Pet Home</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/russian-missile-strikes-target-kyiv-infrastructure-following-end-of-holi-241224.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T09:09:57Z</news:publication_date>
-      <news:title>Russian Missile Strikes Target Kyiv Infrastructure Following End of Holiday Truce</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/taking-control-of-your-smart-home-data-a-practical-guide-for-pet-parents-e66c8a.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T08:10:04Z</news:publication_date>
-      <news:title>Taking Control of Your Smart Home Data: A Practical Guide for Pet Parents</news:title>
     </news:news>
   </url>
 </urlset>
