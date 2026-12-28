@@ -152,6 +152,33 @@
     ]
   },
   {
+    "id": "seo-cat-003",
+    "category": "pet",
+    "sub_category": "pet-alerts",
+    "topic": "12 Common U.S. Houseplants That Are Toxic to Cats (and Pet-Safe Swaps)",
+    "target_keyword": "common houseplants toxic to cats safe alternatives",
+    "query": "indoor cat beside green potted houseplant sunlit",
+    "status": "published",
+    "published_at": "2026-12-24T18:19:11Z",
+    "faqs": [
+      {
+        "question": "Which common bouquet flower is most dangerous to cats?",
+        "answer": "True lilies (Lilium and Hemerocallis species) can cause rapid, life-threatening kidney failure in cats even from tiny amounts of pollen or vase water."
+      },
+      {
+        "question": "Are spider plants and parlor palms safe for cats?",
+        "answer": "Yes, ASPCA lists spider plants, parlor palms, Boston ferns, and calatheas as non-toxic to cats and dogs."
+      },
+      {
+        "question": "What should I do if my cat chews a pothos or philodendron leaf?",
+        "answer": "Rinse the mouth gently if tolerated and call your veterinarian or ASPCA Animal Poison Control if drooling, pawing, or swelling persists."
+      }
+    ],
+    "is_pillar": true,
+    "season": "all",
+    "priority_score": 0.0
+  },
+  {
     "id": "seo-dog-003",
     "category": "pet",
     "sub_category": "dogs",
@@ -280,33 +307,6 @@
       {
         "question": "When is the best time to play with a cat before bedtime?",
         "answer": "Run a 15-minute wand-toy session about 45 minutes before bed, followed immediately by their evening meal to trigger natural sleep."
-      }
-    ],
-    "is_pillar": true,
-    "season": "all",
-    "priority_score": 0.0
-  },
-  {
-    "id": "seo-cat-003",
-    "category": "pet",
-    "sub_category": "pet-alerts",
-    "topic": "12 Common U.S. Houseplants That Are Toxic to Cats (and Pet-Safe Swaps)",
-    "target_keyword": "common houseplants toxic to cats safe alternatives",
-    "query": "indoor cat beside green potted houseplant sunlit",
-    "status": "published",
-    "published_at": "2026-12-24T18:19:11Z",
-    "faqs": [
-      {
-        "question": "Which common bouquet flower is most dangerous to cats?",
-        "answer": "True lilies (Lilium and Hemerocallis species) can cause rapid, life-threatening kidney failure in cats even from tiny amounts of pollen or vase water."
-      },
-      {
-        "question": "Are spider plants and parlor palms safe for cats?",
-        "answer": "Yes, ASPCA lists spider plants, parlor palms, Boston ferns, and calatheas as non-toxic to cats and dogs."
-      },
-      {
-        "question": "What should I do if my cat chews a pothos or philodendron leaf?",
-        "answer": "Rinse the mouth gently if tolerated and call your veterinarian or ASPCA Animal Poison Control if drooling, pawing, or swelling persists."
       }
     ],
     "is_pillar": true,
