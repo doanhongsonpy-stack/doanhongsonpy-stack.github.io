@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-28T10:18:10Z",
-  "count": 296,
+  "generated_at": "2026-12-28T12:18:27Z",
+  "count": 300,
   "articles": [
+    {
+      "id": "rss-818cc050",
+      "title": "From Dark Texas Kitchen to French Countryside: A Practical Renovation Guide",
+      "excerpt": "Discover how one couple turned a cramped, dated kitchen into a bright European escape by focusing on layout efficiency and timeless material choices.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/from-dark-texas-kitchen-to-french-countryside-a-practical-renovation-gui-5209d6.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/5209d6.jpg",
+      "published_at": "2026-12-28T12:17:25Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-78077459",
+      "title": "New Endangered Species Act Rules: What Pet Owners and Wildlife Lovers Need to Know",
+      "excerpt": "Recent shifts in federal wildlife protection rules have caught officials off guard. Learn how these changes impact local ecosystems and your role in backyard conservation.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/new-endangered-species-act-rules-what-pet-owners-and-wildlife-lovers-nee-e69f35.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e69f35.jpg",
+      "published_at": "2026-12-28T12:16:51Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-f8b55767",
+      "title": "Russian Aerial Strikes Kill Four and Disrupt Power Infrastructure in Kyiv",
+      "excerpt": "A series of Russian bombings across Ukraine has resulted in four fatalities and triggered significant electricity outages in the capital city of Kyiv.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/russian-aerial-strikes-kill-four-and-disrupt-power-infrastructure-in-kyi-72333e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/72333e.jpg",
+      "published_at": "2026-12-28T12:16:36Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-173c3bcb",
       "title": "The Backward Hanger Hack: A Logical System for Decluttering Your Closet",
@@ -328,6 +367,19 @@
       "published_at": "2026-12-27T16:21:17Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-d7ef8234",
+      "title": "Mastering One-Pan Efficiency: Why Ground Beef and Potatoes Won 2026",
+      "excerpt": "Discover the systems behind the year's most popular one-pan dinner and learn how to optimize your kitchen workflow for high-protein, low-mess weeknight meals.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/mastering-one-pan-efficiency-why-ground-beef-and-potatoes-won-2026-da7bbc.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/da7bbc.jpg",
+      "published_at": "2026-12-27T16:00:00Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
     },
     {
       "id": "rss-35ca050f",
@@ -731,58 +783,6 @@
       "published_at": "2026-12-26T10:13:23Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-e31c16d9",
-      "title": "Virginia Auto Shop Owners Drive Legislative Reform for Rainwater Harvesting",
-      "excerpt": "A family-owned automotive business in Southeastern Virginia has successfully lobbied for state law changes to promote sustainable water management and conservation.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/virginia-auto-shop-owners-drive-legislative-reform-for-rainwater-harvest-274602.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/274602.jpg",
-      "published_at": "2026-12-26T10:00:00Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-e98dd7fd",
-      "title": "Streamline Your Laundry Room: How to Choose a Sorter for a Busy Pet Home",
-      "excerpt": "New market data shows a surge in laundry organization trends. Learn how to pick a space-saving sorter that handles pet hair and heavy loads with ease.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/streamline-your-laundry-room-how-to-choose-a-sorter-for-a-busy-pet-home-735e82.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/735e82.jpg",
-      "published_at": "2026-12-26T09:26:53Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-562ca3a0",
-      "title": "Russian Missile Strikes Target Kyiv Infrastructure Following End of Holiday Truce",
-      "excerpt": "Russian forces launched a series of missile strikes on Kyiv immediately following the conclusion of a temporary Christmas ceasefire, disrupting the city's water supply.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/russian-missile-strikes-target-kyiv-infrastructure-following-end-of-holi-241224.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/241224.jpg",
-      "published_at": "2026-12-26T09:09:57Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-4a9fe308",
-      "title": "Taking Control of Your Smart Home Data: A Practical Guide for Pet Parents",
-      "excerpt": "New privacy features in home management apps mean you can finally opt out of data sharing. Here is how to secure your household's digital footprint today.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/taking-control-of-your-smart-home-data-a-practical-guide-for-pet-parents-e66c8a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e66c8a.jpg",
-      "published_at": "2026-12-26T08:10:04Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }
