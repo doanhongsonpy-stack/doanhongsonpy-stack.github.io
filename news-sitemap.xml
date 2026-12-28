@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/when-your-dog-struggles-understanding-canine-incontinence-and-mobility-163e3b.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T00:20:39Z</news:publication_date>
+      <news:title>When Your Dog Struggles: Understanding Canine Incontinence and Mobility</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/hip-hop-podcasting-emerges-as-modern-forum-for-cultural-discourse-8602b3.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T00:20:10Z</news:publication_date>
+      <news:title>Hip-Hop Podcasting Emerges as Modern Forum for Cultural Discourse</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/7-viral-food-trends-of-2026-that-are-actually-worth-your-kitchen-time-9191b4.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T14:15:00Z</news:publication_date>
       <news:title>The Pantry Staple That Makes Shoveling Snow Significantly Easier</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/smart-household-strategies-for-managing-rising-costs-at-home-d845fe.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T14:00:01Z</news:publication_date>
-      <news:title>Smart Household Strategies for Managing Rising Costs at Home</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/severe-winter-storms-disrupt-u-s-holiday-travel-and-infrastructure-2c60fb.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T13:33:32Z</news:publication_date>
-      <news:title>Severe Winter Storms Disrupt U.S. Holiday Travel and Infrastructure</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,5 +1,65 @@
 [
   {
+    "article_id": "rss-aa1b5f81",
+    "slug": "zelensky-confirms-operational-use-of-domestic-ukrainian-ballistic-missil",
+    "hash6": "10fd3e",
+    "title": "Zelensky Confirms Operational Use of Domestic Ukrainian Ballistic Missiles",
+    "category": "world",
+    "suggested_queries": [
+      "ukrainian parliament building exterior",
+      "Zelensky Confirms Operational Use of Domestic Ukrainian Ballistic Missiles"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-28T00:19:41Z",
+    "updated_at": "2026-12-28T00:19:41Z"
+  },
+  {
+    "article_id": "rss-f46367fd",
+    "slug": "six-dead-three-missing-after-boat-capsizes-amid-storms-in-ecuador",
+    "hash6": "2b156a",
+    "title": "Six Dead, Three Missing After Boat Capsizes Amid Storms in Ecuador",
+    "category": "world",
+    "suggested_queries": [
+      "Ecuador coastal landscape storm",
+      "Six Dead, Three Missing After Boat Capsizes Amid Storms in Ecuador"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-28T00:19:05Z",
+    "updated_at": "2026-12-28T00:19:05Z"
+  },
+  {
+    "article_id": "rss-0573bc32",
+    "slug": "deadly-riots-erupt-in-bangladesh-as-authorities-target-former-prime-mini",
+    "hash6": "0aee6c",
+    "title": "Deadly Riots Erupt in Bangladesh as Authorities Target Former Prime Minister",
+    "category": "world",
+    "suggested_queries": [
+      "Dhaka city street protest",
+      "Deadly Riots Erupt in Bangladesh as Authorities Target Former Prime Minister"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-28T00:18:23Z",
+    "updated_at": "2026-12-28T00:18:23Z"
+  },
+  {
+    "article_id": "rss-126c3f0d",
+    "slug": "iran-announces-defense-spending-hike-following-reported-drone-and-tanker",
+    "hash6": "bb9298",
+    "title": "Iran Announces Defense Spending Hike Following Reported Drone and Tanker Incidents",
+    "category": "world",
+    "suggested_queries": [
+      "Strait of Hormuz maritime landscape",
+      "Iran Announces Defense Spending Hike Following Reported Drone and Tanker Incidents"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-28T00:17:48Z",
+    "updated_at": "2026-12-28T00:17:48Z"
+  },
+  {
     "article_id": "evergreen-2026-12-27-seo-dog-005",
     "slug": "rescue-dog-apartment-crate-setup-a-guide-to-managing-separation-anxiety",
     "hash6": "67d007",

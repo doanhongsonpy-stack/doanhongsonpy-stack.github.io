@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-27T22:20:37Z",
-  "count": 280,
+  "generated_at": "2026-12-28T00:22:06Z",
+  "count": 282,
   "articles": [
+    {
+      "id": "rss-b870e50e",
+      "title": "When Your Dog Struggles: Understanding Canine Incontinence and Mobility",
+      "excerpt": "Pelvic floor health isn't just a human issue. Learn how to spot signs of discomfort in your dog and when to seek professional veterinary care for their mobility.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/when-your-dog-struggles-understanding-canine-incontinence-and-mobility-163e3b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/163e3b.jpg",
+      "published_at": "2026-12-28T00:20:39Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-1da27a90",
+      "title": "Hip-Hop Podcasting Emerges as Modern Forum for Cultural Discourse",
+      "excerpt": "Hip-hop podcasting is evolving into a primary digital space for unfiltered cultural storytelling, mirroring the traditional role of the community barbershop.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/hip-hop-podcasting-emerges-as-modern-forum-for-cultural-discourse-8602b3.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/8602b3.jpg",
+      "published_at": "2026-12-28T00:20:10Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-bdda61ae",
       "title": "7 Viral Food Trends of 2026 That Are Actually Worth Your Kitchen Time",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-25T10:16:43Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-b608f4f0",
-      "title": "New Camouflaged Walking Mud Spider Identified: What Pet Owners Should Know",
-      "excerpt": "Researchers in Thailand have discovered a new spider species that uses soil as a permanent disguise, prompting a closer look at how hidden arachnids impact household safety.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/new-camouflaged-walking-mud-spider-identified-what-pet-owners-should-kno-bf3b99.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/bf3b99.jpg",
-      "published_at": "2026-12-25T10:16:29Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-bd63fc93",
-      "title": "Smart Household Maintenance: Saving Money While Keeping Pets Safe",
-      "excerpt": "Managing a household budget and keeping your home clean doesn't have to break the bank. Learn practical, pet-safe strategies to maintain your space efficiently.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-household-maintenance-saving-money-while-keeping-pets-safe-e2621c.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e2621c.jpg",
-      "published_at": "2026-12-25T10:10:17Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
     }
   ]
 }
