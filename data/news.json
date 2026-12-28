@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-28T14:21:19Z",
-  "count": 302,
+  "generated_at": "2026-12-28T16:23:35Z",
+  "count": 306,
   "articles": [
+    {
+      "id": "rss-8d1e76b3",
+      "title": "Is Your Pet’s Bedding Linked to Deforestation? What Pet Parents Need to Know",
+      "excerpt": "New reports link major textile manufacturers to deforestation. Here is how to check your pet's bedding and choose safer, more sustainable materials for your home.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/is-your-pet-s-bedding-linked-to-deforestation-what-pet-parents-need-to-k-af2f93.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/af2f93.jpg",
+      "published_at": "2026-12-28T16:18:56Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-43aca1b7",
+      "title": "Historical Foundations and Evolution of United States Policy Toward Cuba",
+      "excerpt": "A historical analysis of the long-standing U.S. strategy toward Cuba reveals a consistent pursuit of regional influence spanning from the Roosevelt era to the modern day.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/historical-foundations-and-evolution-of-united-states-policy-toward-cuba-cdbaa5.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/cdbaa5.jpg",
+      "published_at": "2026-12-28T16:17:51Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-d8e3ad18",
+      "title": "6 Essential Household Items to Refresh Your Home Systems Before 2027",
+      "excerpt": "Prepare your pantry and living spaces for the years ahead with these six practical items rooted in tradition and modern home maintenance standards.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/6-essential-household-items-to-refresh-your-home-systems-before-2027-d69331.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d69331.jpg",
+      "published_at": "2026-12-28T16:17:17Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-c57c224f",
       "title": "Himalayan Herbal Revival: What Pet Parents Need to Know About Rare Botanicals",
@@ -29,6 +68,19 @@
       "published_at": "2026-12-28T14:17:44Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-61c0eec8",
+      "title": "Why a Right-Angle Drill is the Secret to Stress-Free Home Repairs",
+      "excerpt": "Discover how this compact tool solves the frustration of tight spaces, from fixing kitchen cabinets to assembling furniture in narrow hallways.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-a-right-angle-drill-is-the-secret-to-stress-free-home-repairs-008965.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/008965.jpg",
+      "published_at": "2026-12-28T14:00:00Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
     },
     {
       "id": "rss-818cc050",
@@ -731,58 +783,6 @@
       "published_at": "2026-12-26T12:19:55Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-51058b97",
-      "title": "Federal Protection Proposed for Rare New Mexico Wildflower",
-      "excerpt": "The U.S. Fish and Wildlife Service moves to protect the Clover’s cactus and its habitat, signaling a shift in Southwest conservation efforts for local pet owners.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/federal-protection-proposed-for-rare-new-mexico-wildflower-e9f4c0.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e9f4c0.jpg",
-      "published_at": "2026-12-26T12:18:29Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-6cd6c773",
-      "title": "Multan Sultans Owner Cites Market Realities for PSL Overseas Spending",
-      "excerpt": "The owner of the Multan Sultans franchise defends recent high-value overseas player acquisitions as a necessary response to competitive global cricket markets.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/multan-sultans-owner-cites-market-realities-for-psl-overseas-spending-4ef0ef.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/4ef0ef.jpg",
-      "published_at": "2026-12-26T12:17:52Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-b899a0e6",
-      "title": "Frozen Pizza Recall: Plastic Contamination Risks in Five States",
-      "excerpt": "A recent USDA recall warns of plastic fragments in frozen pizzas. Learn how to identify affected batches and keep your kitchen safe from foreign material hazards.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/frozen-pizza-recall-plastic-contamination-risks-in-five-states-1dd013.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1dd013.jpg",
-      "published_at": "2026-12-26T10:18:28Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-7d9560b3",
-      "title": "New Pet Food Safety Alert: Checking Your Pantry for Recent Recalls",
-      "excerpt": "A recent dog food recall has prompted safety warnings for U.S. pet owners. Learn how to identify affected lots and protect your household from potential contamination.",
-      "category": "pet",
-      "sub_category": "pet-alerts",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/new-pet-food-safety-alert-checking-your-pantry-for-recent-recalls-70b67d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/70b67d.jpg",
-      "published_at": "2026-12-26T10:18:11Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
