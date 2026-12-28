@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-28T16:23:35Z",
-  "count": 306,
+  "generated_at": "2026-12-28T18:22:04Z",
+  "count": 309,
   "articles": [
+    {
+      "id": "rss-f4d3d604",
+      "title": "Living Near Raptors: How to Protect Wildlife and Pets in Your Own Backyard",
+      "excerpt": "Inspired by the legacy of Bay Area conservationists, learn how to safely coexist with local birds of prey while keeping your household pets secure and healthy.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/living-near-raptors-how-to-protect-wildlife-and-pets-in-your-own-backyar-1c181f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1c181f.jpg",
+      "published_at": "2026-12-28T18:20:21Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-1cb6a13e",
+      "title": "Major International Airlines Suspend Flights to Cuba Following US Air Strikes",
+      "excerpt": "Global carriers have halted operations to Cuba after the FAA extended airspace restrictions following recent US air strikes, forcing widespread flight rerouting.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/major-international-airlines-suspend-flights-to-cuba-following-us-air-st-9c1989.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9c1989.jpg",
+      "published_at": "2026-12-28T18:19:17Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-8e140a3a",
+      "title": "7 Affordable Sources for Reliable Cast Iron Cookware",
+      "excerpt": "Upgrade your kitchen arsenal without overspending. We have curated the most reliable retailers for high-quality, budget-friendly cast iron skillets and Dutch ovens.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/7-affordable-sources-for-reliable-cast-iron-cookware-21116a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/21116a.jpg",
+      "published_at": "2026-12-28T18:17:17Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-8d1e76b3",
       "title": "Is Your Pet’s Bedding Linked to Deforestation? What Pet Parents Need to Know",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-26T16:15:00Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-e9c5fcd1",
-      "title": "Mapping Your Pet’s Environment: A Guide to Local Safety and Sustainability",
-      "excerpt": "Understanding your local ecosystem is more than a conservation goal; it is a practical way to keep your pets safe from environmental hazards and toxic exposures.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/mapping-your-pet-s-environment-a-guide-to-local-safety-and-sustainabilit-0f2eda.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0f2eda.jpg",
-      "published_at": "2026-12-26T13:40:40Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-41a07f67",
-      "title": "Finland Investigates New Suspected Russian Airspace Violation",
-      "excerpt": "Finnish defense officials have launched an investigation into a suspected territorial airspace violation by Russian aircraft, following a recent missile incident.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/finland-investigates-new-suspected-russian-airspace-violation-2372a7.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2372a7.jpg",
-      "published_at": "2026-12-26T13:37:57Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-922a5777",
-      "title": "3D-Printed Homes: Could Future Construction Change How We Keep House?",
-      "excerpt": "Architectural innovations in Italy are testing 3D-printed, self-sufficient homes. We look at what this means for sustainable, pet-friendly maintenance.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/3d-printed-homes-could-future-construction-change-how-we-keep-house-024d56.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/024d56.jpg",
-      "published_at": "2026-12-26T12:19:55Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
     }
   ]
 }
