@@ -1,9 +1,61 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-28T18:22:04Z",
-  "count": 309,
+  "generated_at": "2026-12-28T20:19:46Z",
+  "count": 313,
   "articles": [
+    {
+      "id": "rss-473d869d",
+      "title": "Lithium Extraction and Your Pet: Understanding Environmental Safety",
+      "excerpt": "As global demand for lithium grows, pet parents should understand the environmental impact of mining and how to keep pets safe from potential local contaminants.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/lithium-extraction-and-your-pet-understanding-environmental-safety-b7a4f6.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b7a4f6.jpg",
+      "published_at": "2026-12-28T20:18:21Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-48579136",
+      "title": "Trump Cites Monroe Doctrine in Policy Shift Toward Cuba Intervention",
+      "excerpt": "The U.S. administration invokes a 19th-century diplomatic principle to justify potential actions against Cuba, marking a significant escalation in Western Hemisphere relations.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/trump-cites-monroe-doctrine-in-policy-shift-toward-cuba-intervention-25e8f1.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/25e8f1.jpg",
+      "published_at": "2026-12-28T20:17:49Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-bd21e493",
+      "title": "The Cleaning Spreadsheet Method: How a Detailed Tracker Keeps Your Home Fresh",
+      "excerpt": "Ditch vague resolutions for a data-driven approach to household maintenance. Learn how a structured spreadsheet can transform your pet-friendly cleaning routine.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-cleaning-spreadsheet-method-how-a-detailed-tracker-keeps-your-home-f-a2b3bf.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a2b3bf.jpg",
+      "published_at": "2026-12-28T20:16:53Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-02434f1d",
+      "title": "Trump Administration Executes Limited Military Strike Against Targets in Cuba",
+      "excerpt": "The U.S. president authorized a restricted military operation against Cuba, initiating a period of intense scrutiny regarding the administration's long-term regional strategy.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/trump-administration-executes-limited-military-strike-against-targets-in-b9d7aa.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b9d7aa.jpg",
+      "published_at": "2026-12-28T20:12:48Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-f4d3d604",
       "title": "Living Near Raptors: How to Protect Wildlife and Pets in Your Own Backyard",
@@ -731,58 +783,6 @@
       "published_at": "2026-12-27T00:16:52Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-1da8f632",
-      "title": "New HBO Documentary Explores Exoneration After Decades of Wrongful Imprisonment",
-      "excerpt": "A new documentary, 'When a Witness Recants,' chronicles the 36-year legal battle and eventual exoneration of Ransom Watkins and two friends.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/new-hbo-documentary-explores-exoneration-after-decades-of-wrongful-impri-05554c.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/05554c.jpg",
-      "published_at": "2026-12-26T22:21:29Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-5eac60c2",
-      "title": "Why This Glassware Brand’s New Percale Bedding Is a Bedroom Essential",
-      "excerpt": "A beloved kitchenware staple has expanded into the bedroom with crisp, hotel-quality cotton percale sheets that prioritize durability and ease of care.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-this-glassware-brand-s-new-percale-bedding-is-a-bedroom-essential-01e50c.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/01e50c.jpg",
-      "published_at": "2026-12-26T21:35:12Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-b4771dfe",
-      "title": "Mexican Navy Seizes 1.2 Tonnes of Cocaine in Pacific Maritime Operation",
-      "excerpt": "Mexican authorities have intercepted a major shipment of narcotics off the Pacific coast, marking a significant tactical success in ongoing maritime interdiction.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/mexican-navy-seizes-1-2-tonnes-of-cocaine-in-pacific-maritime-operation-7d4ad2.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/7d4ad2.jpg",
-      "published_at": "2026-12-26T20:47:28Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-2e5fcabc",
-      "title": "The $29 Amazon Solution That Actually Stops Pets From Shredding Your Sofa",
-      "excerpt": "Protect your upholstery from persistent scratching with this simple, highly-rated adhesive shield that blends seamlessly into your living room decor.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-29-amazon-solution-that-actually-stops-pets-from-shredding-your-sofa-8f1328.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/8f1328.jpg",
-      "published_at": "2026-12-26T16:15:00Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }
