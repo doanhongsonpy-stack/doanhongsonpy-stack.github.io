@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-28T06:25:35Z",
-  "count": 292,
+  "generated_at": "2026-12-28T08:19:05Z",
+  "count": 293,
   "articles": [
+    {
+      "id": "rss-93d37154",
+      "title": "Cultivating a Non-Toxic Kitchen: Teaching Kids Healthy Food Habits",
+      "excerpt": "Transform your kitchen into a learning hub where young people can explore fresh, eco-friendly ingredients while maintaining a pet-safe and chemical-free environment.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/cultivating-a-non-toxic-kitchen-teaching-kids-healthy-food-habits-cf4575.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/cf4575.jpg",
+      "published_at": "2026-12-28T08:16:34Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
     {
       "id": "rss-5829a155",
       "title": "Tigernuts and Your Pet: Understanding Safety and Soil Science",
@@ -768,19 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/why-the-tuscan-baked-spaghetti-is-the-only-pasta-dish-you-need-this-year-1e4f03.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/1e4f03.jpg",
       "published_at": "2026-12-25T17:00:00Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-26d6ec90",
-      "title": "The Pantry Staple That Makes Shoveling Snow Significantly Easier",
-      "excerpt": "Stop heavy, wet snow from sticking to your shovel with this simple, non-toxic kitchen hack that saves your back and speeds up your winter chore routine.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-pantry-staple-that-makes-shoveling-snow-significantly-easier-3d3c53.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/3d3c53.jpg",
-      "published_at": "2026-12-25T14:15:00Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
     }
