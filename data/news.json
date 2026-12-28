@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-28T12:18:27Z",
-  "count": 300,
+  "generated_at": "2026-12-28T14:21:19Z",
+  "count": 302,
   "articles": [
+    {
+      "id": "rss-c57c224f",
+      "title": "Himalayan Herbal Revival: What Pet Parents Need to Know About Rare Botanicals",
+      "excerpt": "As women farmers in India restore threatened medicinal plants like Kutki, U.S. pet owners must learn to navigate the safety of these potent Himalayan herbs.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/himalayan-herbal-revival-what-pet-parents-need-to-know-about-rare-botani-c8b1d0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c8b1d0.jpg",
+      "published_at": "2026-12-28T14:18:02Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-3a491d0f",
+      "title": "China Signals Resolute Countermeasures Against Proposed U.S. AI Chip Restrictions",
+      "excerpt": "Beijing warns of retaliatory actions as the United States considers further tightening export controls on advanced artificial intelligence semiconductors and technology.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/china-signals-resolute-countermeasures-against-proposed-u-s-ai-chip-rest-73caec.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/73caec.jpg",
+      "published_at": "2026-12-28T14:17:44Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-818cc050",
       "title": "From Dark Texas Kitchen to French Countryside: A Practical Renovation Guide",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-26T10:18:11Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-45b36c3b",
-      "title": "Sudan Alleges Ethiopian Incursion as Border Tensions Escalate Near RSF Fronts",
-      "excerpt": "Sudan accuses Ethiopia of supporting RSF territorial advances, while Addis Ababa denies involvement and calls for a ceasefire amid rising regional instability.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/sudan-alleges-ethiopian-incursion-as-border-tensions-escalate-near-rsf-f-3ea439.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/3ea439.jpg",
-      "published_at": "2026-12-26T10:17:54Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-6f671392",
-      "title": "Congo Ebola Outbreak Death Toll Surpasses 7,000 as Health Crisis Intensifies",
-      "excerpt": "The Democratic Republic of Congo reaches a grim milestone as health officials confirm that over 7,000 individuals have died during the ongoing Ebola virus outbreak.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/congo-ebola-outbreak-death-toll-surpasses-7-000-as-health-crisis-intensi-28300d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/28300d.jpg",
-      "published_at": "2026-12-26T10:13:23Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
