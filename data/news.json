@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-28T08:19:05Z",
-  "count": 293,
+  "generated_at": "2026-12-28T10:18:10Z",
+  "count": 296,
   "articles": [
+    {
+      "id": "rss-173c3bcb",
+      "title": "The Backward Hanger Hack: A Logical System for Decluttering Your Closet",
+      "excerpt": "Start the year with a simple visual audit of your wardrobe. Learn why turning your hangers backward on January 1 is the most effective way to identify what you actually wear.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-backward-hanger-hack-a-logical-system-for-decluttering-your-closet-45dc27.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/45dc27.jpg",
+      "published_at": "2026-12-28T10:17:26Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-d0a7e0c8",
+      "title": "Protecting Marine Life: New Migration Data for Scalloped Hammerhead Sharks",
+      "excerpt": "A breakthrough study tracks pregnant hammerhead sharks across the Pacific, revealing critical gaps in ocean protection that impact global marine health and coastal ecosystems.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-marine-life-new-migration-data-for-scalloped-hammerhead-shark-b5a41b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b5a41b.jpg",
+      "published_at": "2026-12-28T10:17:12Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-a2ab4ac9",
+      "title": "U.S. Crime Rates Continue Four-Year Decline as Analysts Study Long-Term Trends",
+      "excerpt": "New data confirms a sustained drop in national crime rates following a pandemic-era peak, prompting researchers to investigate strategies for maintaining this downward trajectory.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/u-s-crime-rates-continue-four-year-decline-as-analysts-study-long-term-t-a89dcf.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a89dcf.jpg",
+      "published_at": "2026-12-28T10:16:58Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-93d37154",
       "title": "Cultivating a Non-Toxic Kitchen: Teaching Kids Healthy Food Habits",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/taking-control-of-your-smart-home-data-a-practical-guide-for-pet-parents-e66c8a.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/e66c8a.jpg",
       "published_at": "2026-12-26T08:10:04Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-c828d494",
-      "title": "Smart Pantry Prep: Building a Resilient Household Supply",
-      "excerpt": "When global shifts impact supply chains, smart home management keeps your household steady. Learn how to optimize your pantry and pet supplies for long-term stability.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-pantry-prep-building-a-resilient-household-supply-68dfbb.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/68dfbb.jpg",
-      "published_at": "2026-12-26T04:00:08Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-4b8fe29f",
-      "title": "Forest Conservation Abroad: What It Means for Your Pet's Home Supplies",
-      "excerpt": "New South Wales is phasing out native forest logging by 2030. Here is how international timber shifts impact U.S. pet owners and your home supply chain.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/forest-conservation-abroad-what-it-means-for-your-pet-s-home-supplies-d968df.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d968df.jpg",
-      "published_at": "2026-12-25T17:35:14Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-0874b2ca",
-      "title": "Why the Tuscan Baked Spaghetti Is the Only Pasta Dish You Need This Year",
-      "excerpt": "Ditch the tedious layering of traditional lasagna for this year's most popular pasta trend. It is creamy, rich, and designed for efficient weeknight dinners.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-the-tuscan-baked-spaghetti-is-the-only-pasta-dish-you-need-this-year-1e4f03.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1e4f03.jpg",
-      "published_at": "2026-12-25T17:00:00Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
     }

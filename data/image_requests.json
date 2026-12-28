@@ -1,5 +1,35 @@
 [
   {
+    "article_id": "evergreen-2026-12-28-seo-dog-005",
+    "slug": "rescue-dog-apartment-crate-setup-a-guide-to-managing-separation-anxiety",
+    "hash6": "00d5fd",
+    "title": "Rescue Dog Apartment Crate Setup: A Guide to Managing Separation Anxiety",
+    "category": "pet",
+    "suggested_queries": [
+      "dog relaxing inside cozy apartment living room",
+      "Rescue Dog Apartment Crate Setup: A Guide to Managing Separation Anxiety"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-28T10:17:46Z",
+    "updated_at": "2026-12-28T10:17:46Z"
+  },
+  {
+    "article_id": "rss-4b3bf434",
+    "slug": "united-states-conducts-military-strike-on-naval-facility-in-havana-cuba",
+    "hash6": "d21df7",
+    "title": "United States Conducts Military Strike on Naval Facility in Havana, Cuba",
+    "category": "world",
+    "suggested_queries": [
+      "Havana harbor skyline naval ships",
+      "United States Conducts Military Strike on Naval Facility in Havana, Cuba"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-28T10:16:41Z",
+    "updated_at": "2026-12-28T10:16:41Z"
+  },
+  {
     "article_id": "rss-89029e4c",
     "slug": "japan-executes-two-death-row-inmates-including-2016-care-home-attacker",
     "hash6": "6c7156",
