@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/tigernuts-and-your-pet-understanding-safety-and-soil-science-f07bbb.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T06:18:45Z</news:publication_date>
+      <news:title>Tigernuts and Your Pet: Understanding Safety and Soil Science</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/nhs-reports-significant-rise-in-alcohol-related-liver-disease-among-seni-8d38e0.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T06:17:49Z</news:publication_date>
+      <news:title>NHS Reports Significant Rise in Alcohol-Related Liver Disease Among Seniors</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/smart-home-maintenance-keeping-your-space-pristine-while-budgeting-44459a.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T06:17:06Z</news:publication_date>
+      <news:title>Smart Home Maintenance: Keeping Your Space Pristine While Budgeting</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/from-screen-to-sanctuary-protecting-endangered-species-in-your-own-backy-c3af87.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T10:18:11Z</news:publication_date>
       <news:title>New Pet Food Safety Alert: Checking Your Pantry for Recent Recalls</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/sudan-alleges-ethiopian-incursion-as-border-tensions-escalate-near-rsf-f-3ea439.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T10:17:54Z</news:publication_date>
-      <news:title>Sudan Alleges Ethiopian Incursion as Border Tensions Escalate Near RSF Fronts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/congo-ebola-outbreak-death-toll-surpasses-7-000-as-health-crisis-intensi-28300d.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T10:13:23Z</news:publication_date>
-      <news:title>Congo Ebola Outbreak Death Toll Surpasses 7,000 as Health Crisis Intensifies</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/virginia-auto-shop-owners-drive-legislative-reform-for-rainwater-harvest-274602.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T10:00:00Z</news:publication_date>
-      <news:title>Virginia Auto Shop Owners Drive Legislative Reform for Rainwater Harvesting</news:title>
     </news:news>
   </url>
 </urlset>
