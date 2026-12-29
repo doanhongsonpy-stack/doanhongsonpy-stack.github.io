@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-29T09:41:29Z",
-  "count": 273,
+  "generated_at": "2026-12-29T10:18:58Z",
+  "count": 277,
   "articles": [
+    {
+      "id": "rss-954a5b13",
+      "title": "China Signals Strategic Balance Between Trade Retaliation and U.S. Stability",
+      "excerpt": "A veteran Chinese diplomat suggests Beijing will prioritize long-term bilateral stability even as it prepares responses to restrictive U.S. technology export control legislation.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/china-signals-strategic-balance-between-trade-retaliation-and-u-s-stabil-fbd974.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/fbd974.jpg",
+      "published_at": "2026-12-29T10:17:47Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-8e140a3a",
+      "title": "Where to Source Durable Cast Iron Cookware Without Overspending",
+      "excerpt": "Build a professional-grade kitchen on a budget by sourcing high-quality cast iron skillets and Dutch ovens from these reliable, cost-effective retailers.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/where-to-source-durable-cast-iron-cookware-without-overspending-a14f60.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a14f60.jpg",
+      "published_at": "2026-12-29T10:17:23Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-006c0cc1",
+      "title": "Dr. Chris Brown Mourns Mother: Lessons on Pet Care During Family Grief",
+      "excerpt": "As the beloved TV vet navigates the loss of his mother to Alzheimer’s, we examine how U.S. pet owners can maintain animal safety and health during times of personal crisis.",
+      "category": "pet",
+      "sub_category": "pet-alerts",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/dr-chris-brown-mourns-mother-lessons-on-pet-care-during-family-grief-24b44e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/24b44e.jpg",
+      "published_at": "2026-12-29T10:16:57Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-b33c2a7e",
       "title": "Sanaa Parents Prioritize Safety Over Education Amid Escalating Air Strikes",
@@ -68,6 +107,19 @@
       "published_at": "2026-12-29T08:41:53Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-ab2e64d2",
+      "title": "Malaysia's Anwar Ibrahim Rejects Zahid Hamidi for Deputy Prime Minister Role",
+      "excerpt": "Prime Minister Anwar Ibrahim has formally ruled out appointing Zahid Hamidi as his deputy, proposing instead a ministerial position within the Prime Minister's Department.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/malaysia-s-anwar-ibrahim-rejects-zahid-hamidi-for-deputy-prime-minister-dd1d98.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/dd1d98.jpg",
+      "published_at": "2026-12-29T07:52:57Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
     },
     {
       "id": "rss-02449091",
@@ -731,58 +783,6 @@
       "published_at": "2026-12-25T05:35:00Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-11e9d814",
-      "title": "Arctic Caribou Health Crisis: What Pet Parents Need to Know About Wildlife",
-      "excerpt": "New reports of illness in Canadian caribou populations highlight the importance of monitoring local wildlife health for the safety of our domestic companions.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/arctic-caribou-health-crisis-what-pet-parents-need-to-know-about-wildlif-eaf748.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/eaf748.jpg",
-      "published_at": "2026-12-25T04:37:44Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-fdd03d3f",
-      "title": "The $2 Oven Cleaning Method That Saves Your Lungs and Your Time",
-      "excerpt": "Skip the harsh chemical fumes and heavy scrubbing. This simple, pantry-friendly method uses steam and basic ingredients to refresh your oven interior safely.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-2-oven-cleaning-method-that-saves-your-lungs-and-your-time-605357.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/605357.jpg",
-      "published_at": "2026-12-25T01:37:42Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-dfb62292",
-      "title": "When Cats Scale Cabinets: Understanding the Urge to Climb High",
-      "excerpt": "A viral kitchen mishap reminds us that cats are natural climbers. Learn why your feline seeks the heights and how to make your home safer for their acrobatics.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/when-cats-scale-cabinets-understanding-the-urge-to-climb-high-c8af0e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/c8af0e.jpg",
-      "published_at": "2026-12-25T01:33:45Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-73fb5cf0",
-      "title": "Urgent: Cat Food Recall Expands to 17 States Over Salmonella Risks",
-      "excerpt": "A multi-state cat food recall has been issued due to potential salmonella contamination. Check your pantry and follow these safety steps to protect your pets.",
-      "category": "pet",
-      "sub_category": "pet-alerts",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/urgent-cat-food-recall-expands-to-17-states-over-salmonella-risks-9eef69.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/9eef69.jpg",
-      "published_at": "2026-12-24T23:39:02Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }

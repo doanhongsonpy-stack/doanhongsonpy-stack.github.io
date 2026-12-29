@@ -1,5 +1,20 @@
 [
   {
+    "article_id": "evergreen-2026-12-29-seo-dog-005",
+    "slug": "rescue-dog-apartment-crate-setup-a-guide-to-managing-separation-anxiety",
+    "hash6": "18b610",
+    "title": "Rescue Dog Apartment Crate Setup: A Guide to Managing Separation Anxiety",
+    "category": "pet",
+    "suggested_queries": [
+      "dog relaxing inside cozy apartment living room",
+      "Rescue Dog Apartment Crate Setup: A Guide to Managing Separation Anxiety"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-29T10:18:12Z",
+    "updated_at": "2026-12-29T10:18:12Z"
+  },
+  {
     "article_id": "rss-ab2e64d2",
     "slug": "malaysia-s-anwar-ibrahim-rejects-zahid-hamidi-for-deputy-prime-minister",
     "hash6": "dd1d98",
@@ -9,10 +24,12 @@
       "Putrajaya government building architecture",
       "Malaysia's Anwar Ibrahim Rejects Zahid Hamidi for Deputy Prime Minister Role"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-29T09:39:30Z",
-    "updated_at": "2026-12-29T09:39:30Z"
+    "updated_at": "2026-12-29T10:18:42Z",
+    "image_local": "/assets/images/dd1d98.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@nicosmit99?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Nico Smit</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-52d5c508",
