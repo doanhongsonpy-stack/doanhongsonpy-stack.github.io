@@ -2182,5 +2182,21 @@
     "source": "unsplash",
     "slug_hash": "51f958",
     "used_at": "2026-12-29T08:43:23Z"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Modern_kitchen_and_dining_area_in_a_bright_apartment_on_a_sunny_day_with_simple_decor_and_furniture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sha256": "c34cca28f990ac39c7d5adf20fd01bba37804f4dfbb4674f32fb7dca5e3a1099",
+    "dhash": "319ab6b0b8bcb438",
+    "source": "wikimedia",
+    "slug_hash": "e56494",
+    "used_at": "2026-12-29T09:36:09Z"
+  },
+  {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Old_Sana%27a_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sha256": "6ab5602d3eb343ade0256d0a52dbb4b04bdabf539fc1e7281b9e93b412f91331",
+    "dhash": "0b47fb5f37979f9d",
+    "source": "wikimedia",
+    "slug_hash": "9c1cd1",
+    "used_at": "2026-12-29T09:41:11Z"
   }
 ]

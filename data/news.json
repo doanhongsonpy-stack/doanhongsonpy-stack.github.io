@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-29T08:43:24Z",
-  "count": 271,
+  "generated_at": "2026-12-29T09:41:29Z",
+  "count": 273,
   "articles": [
+    {
+      "id": "rss-b33c2a7e",
+      "title": "Sanaa Parents Prioritize Safety Over Education Amid Escalating Air Strikes",
+      "excerpt": "Families in Yemen's capital, Sanaa, are keeping children home from school as intensified air strikes create a climate of fear and uncertainty for families.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/sanaa-parents-prioritize-safety-over-education-amid-escalating-air-strik-9c1cd1.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9c1cd1.jpg",
+      "published_at": "2026-12-29T09:41:11Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-9c426144",
+      "title": "Keeping Your Home 'Main Character' Ready: A Practical Cleaning Guide",
+      "excerpt": "Navigating the latest slang is easy, but keeping your living space tidy is a permanent requirement. Here is how to maintain a home that feels fresh and functional.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/keeping-your-home-main-character-ready-a-practical-cleaning-guide-e56494.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e56494.jpg",
+      "published_at": "2026-12-29T09:36:09Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-184bfcfe",
       "title": "Sunshine Mills Expands Pet Food Recall Over Elevated Aflatoxin Levels",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-24T23:39:02Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-077bb10d",
-      "title": "A $45,000 Kitchen Renovation That Prioritizes Flow and Mid-Century Style",
-      "excerpt": "See how a cramped, closed-in kitchen was transformed into an airy, functional space for $45,000, proving that smart design beats pure square footage.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/a-45-000-kitchen-renovation-that-prioritizes-flow-and-mid-century-style-3494ca.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/3494ca.jpg",
-      "published_at": "2026-12-24T23:00:00Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-63d119cc",
-      "title": "Severe Christmas Eve Storm Triggers Widespread U.S. Flight Disruptions",
-      "excerpt": "A powerful winter storm system has caused significant travel disruptions across the United States, leading to thousands of flight delays on Christmas Eve.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/severe-christmas-eve-storm-triggers-widespread-u-s-flight-disruptions-43b78a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/43b78a.jpg",
-      "published_at": "2026-12-24T21:33:54Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
