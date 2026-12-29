@@ -1,5 +1,20 @@
 [
   {
+    "article_id": "rss-4c72c52a",
+    "slug": "small-boat-arrivals-decline-in-2026-amid-ongoing-policy-debate",
+    "hash6": "d0412e",
+    "title": "Small Boat Arrivals Decline in 2026 Amid Ongoing Policy Debate",
+    "category": "world",
+    "suggested_queries": [
+      "coast guard patrol boat maritime border",
+      "Small Boat Arrivals Decline in 2026 Amid Ongoing Policy Debate"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-29T06:19:24Z",
+    "updated_at": "2026-12-29T06:19:24Z"
+  },
+  {
     "article_id": "rss-fc498b86",
     "slug": "managing-household-costs-smart-strategies-for-pet-parents",
     "hash6": "dd83fc",
@@ -9,10 +24,12 @@
       "organized cozy living room with pet",
       "Managing Household Costs: Smart Strategies for Pet Parents"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-29T05:37:18Z",
-    "updated_at": "2026-12-29T05:37:18Z"
+    "updated_at": "2026-12-29T06:24:09Z",
+    "image_local": "/assets/images/dd83fc.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@jennymarvin?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Jenny Marvin</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-3e7c4ef2",
@@ -24,10 +41,12 @@
       "freshwater river ecosystem nature",
       "Mercury Risks: What Amazon River Contamination Means for U.S. Pet Owners"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-29T05:35:40Z",
-    "updated_at": "2026-12-29T05:35:40Z"
+    "updated_at": "2026-12-29T06:25:20Z",
+    "image_local": "/assets/images/ff739b.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@wolfgang_hasselmann?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Wolfgang Hasselmann</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-158ac6fd",

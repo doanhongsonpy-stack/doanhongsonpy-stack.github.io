@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-29T05:37:39Z",
-  "count": 261,
+  "generated_at": "2026-12-29T06:25:21Z",
+  "count": 266,
   "articles": [
+    {
+      "id": "rss-02449091",
+      "title": "Why Global Coastal Infrastructure Matters for Your Pet’s Local Safety",
+      "excerpt": "When major industrial projects threaten distant ecosystems, the ripple effects can reach our own shores. Here is how to track environmental risks for pets.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/why-global-coastal-infrastructure-matters-for-your-pet-s-local-safety-ee31b2.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ee31b2.jpg",
+      "published_at": "2026-12-29T06:20:47Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-d34477ec",
+      "title": "Iran Foreign Minister Labels U.S. a Global Threat Amid Hormuz Shipping Attacks",
+      "excerpt": "Iranian Foreign Minister Abbas Araghchi has formally accused the U.S. of endangering global peace as reports emerge of maritime incidents in the Strait of Hormuz.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/iran-foreign-minister-labels-u-s-a-global-threat-amid-hormuz-shipping-at-5e745e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/5e745e.jpg",
+      "published_at": "2026-12-29T06:20:00Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-6c6379e4",
+      "title": "Smart Household Maintenance: Keeping Your Home Clean on a Budget",
+      "excerpt": "Learn how to maintain a tidy, pet-friendly home while managing rising living costs with these efficient, budget-conscious cleaning strategies.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/smart-household-maintenance-keeping-your-home-clean-on-a-budget-65044d.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/65044d.jpg",
+      "published_at": "2026-12-29T06:18:35Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
     {
       "id": "rss-2398418a",
       "title": "How a Florida Rescue’s Boxing Day Initiative Saved a Dog from Euthanasia",
@@ -29,6 +68,32 @@
       "published_at": "2026-12-29T05:33:31Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-fc498b86",
+      "title": "Managing Household Costs: Smart Strategies for Pet Parents",
+      "excerpt": "With rising living costs affecting households everywhere, learn how to streamline your home maintenance and pet care routines to save time and money effectively.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/managing-household-costs-smart-strategies-for-pet-parents-dd83fc.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/dd83fc.jpg",
+      "published_at": "2026-12-29T05:05:40Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-3e7c4ef2",
+      "title": "Mercury Risks: What Amazon River Contamination Means for U.S. Pet Owners",
+      "excerpt": "A major investigation into Amazonian mercury contamination highlights the dangers of heavy metals in aquatic ecosystems, offering a reminder for U.S. pet safety.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/mercury-risks-what-amazon-river-contamination-means-for-u-s-pet-owners-ff739b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ff739b.jpg",
+      "published_at": "2026-12-29T04:59:48Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
     },
     {
       "id": "rss-baf86442",
@@ -718,71 +783,6 @@
       "published_at": "2026-12-24T17:38:54Z",
       "is_evergreen": false,
       "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-1fbed24b",
-      "title": "What Tree Rings Reveal About Our Changing Climate and Your Green Backyard",
-      "excerpt": "Recent research shows trees are photosynthesizing faster than ever. Here is how you can support the local flora in your own backyard while keeping pets safe.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/what-tree-rings-reveal-about-our-changing-climate-and-your-green-backyar-d079f0.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d079f0.jpg",
-      "published_at": "2026-12-24T17:36:12Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-5a5f096f",
-      "title": "Zelensky and Putin Report Truce Stability as Allies Push for Extension",
-      "excerpt": "Leaders in Ukraine and Russia report a largely stable ceasefire, prompting international calls for a formal extension of the current cessation of hostilities.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/zelensky-and-putin-report-truce-stability-as-allies-push-for-extension-f4e442.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/f4e442.jpg",
-      "published_at": "2026-12-24T17:14:35Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-3fc1d34f",
-      "title": "Climate Volatility and Pet Safety: Preparing Your Home for Extreme Weather",
-      "excerpt": "As extreme weather events become more frequent and intense, pet owners must adapt their emergency plans to protect their animals from heatwaves, floods, and storms.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/climate-volatility-and-pet-safety-preparing-your-home-for-extreme-weathe-78c9b1.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/78c9b1.jpg",
-      "published_at": "2026-12-24T15:14:29Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-26ffdd3e",
-      "title": "Exotic Insect Trafficking Alert: Protecting Your Home and Local Ecosystems",
-      "excerpt": "A major seizure in Sri Lanka highlights the risks of the unregulated exotic pet trade. Learn how to verify your invertebrates and keep your household safe.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/exotic-insect-trafficking-alert-protecting-your-home-and-local-ecosystem-ad80ab.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ad80ab.jpg",
-      "published_at": "2026-12-24T15:10:09Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-c3984ba2",
-      "title": "Mastering the Slow Cooker: A Practical Guide to Low-Effort Family Meals",
-      "excerpt": "Simplify your evening routine with these essential tips for using your slow cooker effectively, ensuring safe, delicious meals with minimal hands-on effort.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/mastering-the-slow-cooker-a-practical-guide-to-low-effort-family-meals-34ae66.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/34ae66.jpg",
-      "published_at": "2026-12-24T14:00:00Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }
