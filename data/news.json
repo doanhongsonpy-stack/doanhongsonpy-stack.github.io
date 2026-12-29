@@ -1,8 +1,8 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-29T16:18:27Z",
-  "count": 287,
+  "generated_at": "2026-12-29T17:42:02Z",
+  "count": 289,
   "articles": [
     {
       "id": "rss-23b57865",
@@ -365,6 +365,19 @@
       "url": "https://cozyhomedispatch.com/articles/restoring-your-home-s-hidden-architectural-gems-a-practical-guide-aa5e28.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/aa5e28.jpg",
       "published_at": "2026-12-28T23:00:00Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-e9e7735e",
+      "title": "South Asian Food Inc. Recalls Dry Silver Pomfret Over Safety Concerns",
+      "excerpt": "A New York distributor has issued a recall for uneviscerated dried fish, which poses a significant risk of botulism if stored or consumed improperly.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/south-asian-food-inc-recalls-dry-silver-pomfret-over-safety-concerns-f426fb.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/f426fb.jpg",
+      "published_at": "2026-12-28T22:36:00Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
     },
@@ -770,19 +783,6 @@
       "published_at": "2026-12-25T12:17:25Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-2c817793",
-      "title": "Russian and Ukrainian Forces Trade Attacks as Truce Violations Mount",
-      "excerpt": "Civilian casualties reported on both sides of the Ukraine front line as Moscow and Kyiv exchange accusations regarding ongoing military engagements.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/russian-and-ukrainian-forces-trade-attacks-as-truce-violations-mount-6b4186.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/6b4186.jpg",
-      "published_at": "2026-12-25T12:14:08Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }

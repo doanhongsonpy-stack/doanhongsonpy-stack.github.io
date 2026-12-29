@@ -309,6 +309,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cozyhomedispatch.com/articles/south-asian-food-inc-recalls-dry-silver-pomfret-over-safety-concerns-f426fb.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T22:36:00Z</news:publication_date>
+      <news:title>South Asian Food Inc. Recalls Dry Silver Pomfret Over Safety Concerns</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/aldi-freezer-staples-optimizing-your-kitchen-inventory-for-efficiency-c5a584.html</loc>
     <news:news>
       <news:publication>
@@ -537,17 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T09:26:53Z</news:publication_date>
       <news:title>Streamline Your Laundry Room: How to Choose a Sorter for a Busy Pet Home</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/russian-missile-strikes-target-kyiv-infrastructure-following-end-of-holi-241224.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T09:09:57Z</news:publication_date>
-      <news:title>Russian Missile Strikes Target Kyiv Infrastructure Following End of Holiday Truce</news:title>
     </news:news>
   </url>
 </urlset>

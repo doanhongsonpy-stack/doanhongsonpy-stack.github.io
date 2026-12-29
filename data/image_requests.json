@@ -29,7 +29,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-29T13:36:30Z",
-    "updated_at": "2026-12-29T14:22:00Z",
+    "updated_at": "2026-12-29T17:20:34Z",
     "image_local": "/assets/images/73dea9.jpg",
     "media_credit_html": "Photo by <a href=\"https://unsplash.com/@ahmetyuksek?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Ahmet Yüksek ✪</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
@@ -46,7 +46,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-29T13:35:48Z",
-    "updated_at": "2026-12-29T14:23:10Z",
+    "updated_at": "2026-12-29T17:21:34Z",
     "image_local": "/assets/images/ca8934.jpg",
     "media_credit_html": "Photo by <a href=\"https://unsplash.com/@yohjixxxx?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Merci L</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
@@ -63,7 +63,7 @@
     "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-29T13:35:12Z",
-    "updated_at": "2026-12-29T16:18:04Z",
+    "updated_at": "2026-12-29T17:23:06Z",
     "image_local": "/assets/images/38242e.jpg",
     "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/dog-are-eyes-portrait-9413394/\" target=\"_blank\" rel=\"noopener noreferrer\">Zachtleven</a> via Pixabay"
   },
@@ -94,10 +94,12 @@
       "dog and owner sitting together",
       "Dr. Chris Brown Mourns Loss: A Reminder on Pet Routine and Care"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-29T13:33:35Z",
-    "updated_at": "2026-12-29T13:33:35Z"
+    "updated_at": "2026-12-29T17:26:24Z",
+    "image_local": "/assets/images/25405d.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@jamie452?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Jamie Street</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-ab2e64d2",
@@ -175,10 +177,12 @@
       "dried fish in pantry",
       "South Asian Food Inc. Recalls Dry Silver Pomfret Over Safety Concerns"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-29T08:41:36Z",
-    "updated_at": "2026-12-29T08:41:36Z"
+    "updated_at": "2026-12-29T17:28:56Z",
+    "image_local": "/assets/images/f426fb.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@ulfsandstrom?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Ulf Sandström</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-4c72c52a",
@@ -3649,5 +3653,50 @@
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-20T13:32:12Z",
     "updated_at": "2026-12-20T13:32:12Z"
+  },
+  {
+    "article_id": "rss-bf1d05f1",
+    "slug": "finland-s-president-stubb-reveals-rare-apology-from-putin-over-missile-i",
+    "hash6": "cd095d",
+    "title": "Finland’s President Stubb Reveals Rare Apology From Putin Over Missile Incident",
+    "category": "world",
+    "suggested_queries": [
+      "Finnish parliament building architecture",
+      "Finland’s President Stubb Reveals Rare Apology From Putin Over Missile Incident"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-29T17:38:12Z",
+    "updated_at": "2026-12-29T17:38:12Z"
+  },
+  {
+    "article_id": "rss-7b003c80",
+    "slug": "russian-strikes-on-zaporizhzhia-kill-three-injure-four-civilians",
+    "hash6": "3e9fc5",
+    "title": "Russian Strikes on Zaporizhzhia Kill Three, Injure Four Civilians",
+    "category": "world",
+    "suggested_queries": [
+      "Zaporizhzhia Ukraine city landscape",
+      "Russian Strikes on Zaporizhzhia Kill Three, Injure Four Civilians"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-29T17:36:44Z",
+    "updated_at": "2026-12-29T17:36:44Z"
+  },
+  {
+    "article_id": "rss-4149efac",
+    "slug": "trump-alleges-cuban-financial-ties-to-black-lives-matter-movement",
+    "hash6": "543e90",
+    "title": "Trump Alleges Cuban Financial Ties to Black Lives Matter Movement",
+    "category": "world",
+    "suggested_queries": [
+      "Havana city street architecture with vintage cars",
+      "Trump Alleges Cuban Financial Ties to Black Lives Matter Movement"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-29T17:35:41Z",
+    "updated_at": "2026-12-29T17:35:41Z"
   }
 ]
