@@ -1,5 +1,20 @@
 [
   {
+    "article_id": "rss-39ec6dad",
+    "slug": "ivory-coast-deploys-750-troops-to-support-multinational-mission-in-haiti",
+    "hash6": "cc0987",
+    "title": "Ivory Coast Deploys 750 Troops to Support Multinational Mission in Haiti",
+    "category": "world",
+    "suggested_queries": [
+      "United Nations peacekeeping mission vehicles",
+      "Ivory Coast Deploys 750 Troops to Support Multinational Mission in Haiti"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-29T14:19:20Z",
+    "updated_at": "2026-12-29T14:19:20Z"
+  },
+  {
     "article_id": "rss-4804cb57",
     "slug": "why-your-cat-looks-confused-when-your-baby-starts-laughing",
     "hash6": "73dea9",
@@ -9,10 +24,12 @@
       "cat watching baby on floor",
       "Why Your Cat Looks Confused When Your Baby Starts Laughing"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-29T13:36:30Z",
-    "updated_at": "2026-12-29T13:36:30Z"
+    "updated_at": "2026-12-29T14:22:00Z",
+    "image_local": "/assets/images/73dea9.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@ahmetyuksek?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Ahmet Yüksek ✪</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-d7f471f9",
@@ -24,10 +41,12 @@
       "child petting cat gently",
       "Building a Gentle Bond: How to Foster Safe Interactions Between Kids and Cats"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-29T13:35:48Z",
-    "updated_at": "2026-12-29T13:35:48Z"
+    "updated_at": "2026-12-29T14:23:10Z",
+    "image_local": "/assets/images/ca8934.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@yohjixxxx?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Merci L</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-26a755e6",
