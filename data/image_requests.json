@@ -1,5 +1,20 @@
 [
   {
+    "article_id": "rss-e9e7735e",
+    "slug": "south-asian-food-inc-recalls-dry-silver-pomfret-over-safety-concerns",
+    "hash6": "f426fb",
+    "title": "South Asian Food Inc. Recalls Dry Silver Pomfret Over Safety Concerns",
+    "category": "home",
+    "suggested_queries": [
+      "dried fish in pantry",
+      "South Asian Food Inc. Recalls Dry Silver Pomfret Over Safety Concerns"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-29T08:41:36Z",
+    "updated_at": "2026-12-29T08:41:36Z"
+  },
+  {
     "article_id": "rss-4c72c52a",
     "slug": "small-boat-arrivals-decline-in-2026-amid-ongoing-policy-debate",
     "hash6": "d0412e",
@@ -9,10 +24,12 @@
       "coast guard patrol boat maritime border",
       "Small Boat Arrivals Decline in 2026 Amid Ongoing Policy Debate"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-29T06:19:24Z",
-    "updated_at": "2026-12-29T06:19:24Z"
+    "updated_at": "2026-12-29T08:43:15Z",
+    "image_local": "/assets/images/d0412e.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@berkaroon?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Berke Can</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-fc498b86",
@@ -58,10 +75,12 @@
       "pet emergency kit preparation",
       "Protecting Pets During 2026’s Intensified Extreme Weather Events"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-29T05:34:18Z",
-    "updated_at": "2026-12-29T05:34:18Z"
+    "updated_at": "2026-12-29T08:43:23Z",
+    "image_local": "/assets/images/51f958.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@matnapo?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Mat Napo</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-913e97d0",

@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-29T06:25:21Z",
-  "count": 266,
+  "generated_at": "2026-12-29T08:43:24Z",
+  "count": 271,
   "articles": [
+    {
+      "id": "rss-184bfcfe",
+      "title": "Sunshine Mills Expands Pet Food Recall Over Elevated Aflatoxin Levels",
+      "excerpt": "A second recall alert has been issued for specific pet food brands due to toxic mold concerns. Learn which lot codes are affected and how to protect your pet's health.",
+      "category": "pet",
+      "sub_category": "pet-alerts",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/sunshine-mills-expands-pet-food-recall-over-elevated-aflatoxin-levels-714a2e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/714a2e.jpg",
+      "published_at": "2026-12-29T08:42:42Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-96d11b98",
+      "title": "Mongolia Enthrones 11-Year-Old Boy as Nation's New Spiritual Leader",
+      "excerpt": "Mongolia has officially recognized an 11-year-old boy as its highest spiritual authority, marking a significant religious transition for the Central Asian nation.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/mongolia-enthrones-11-year-old-boy-as-nation-s-new-spiritual-leader-4100d2.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4100d2.jpg",
+      "published_at": "2026-12-29T08:42:27Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-308e494f",
+      "title": "Frozen Pizza Recall Hits Five States Over Foreign Material Contamination",
+      "excerpt": "The USDA has issued a high-priority recall for 55,000 pounds of frozen pizza across five states. Learn how to identify affected batches and secure your kitchen.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/frozen-pizza-recall-hits-five-states-over-foreign-material-contamination-ca36dd.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ca36dd.jpg",
+      "published_at": "2026-12-29T08:41:53Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-02449091",
       "title": "Why Global Coastal Infrastructure Matters for Your Pet’s Local Safety",
@@ -44,6 +83,19 @@
       "persona": "Clean & Cozy Home Desk"
     },
     {
+      "id": "rss-4c72c52a",
+      "title": "Small Boat Arrivals Decline in 2026 Amid Ongoing Policy Debate",
+      "excerpt": "Government officials report a drop in small boat arrivals, attributing the trend to anti-smuggling operations, while opposition critics dispute the effectiveness.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/small-boat-arrivals-decline-in-2026-amid-ongoing-policy-debate-d0412e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d0412e.jpg",
+      "published_at": "2026-12-29T05:48:49Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
       "id": "rss-2398418a",
       "title": "How a Florida Rescue’s Boxing Day Initiative Saved a Dog from Euthanasia",
       "excerpt": "A Florida rescue organization turned a quiet holiday into a life-saving mission, highlighting the critical importance of community-led animal advocacy.",
@@ -68,6 +120,19 @@
       "published_at": "2026-12-29T05:33:31Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-158ac6fd",
+      "title": "Protecting Pets During 2026’s Intensified Extreme Weather Events",
+      "excerpt": "New climate data confirms extreme weather is becoming more frequent. Here is how U.S. pet parents can update their safety protocols to keep animals secure.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-pets-during-2026-s-intensified-extreme-weather-events-51f958.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/51f958.jpg",
+      "published_at": "2026-12-29T05:12:19Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
     },
     {
       "id": "rss-fc498b86",
@@ -718,71 +783,6 @@
       "published_at": "2026-12-24T21:33:54Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-df221252",
-      "title": "Wildlife Protections Shift: What Pet Owners Need to Know About Habitat Changes",
-      "excerpt": "Recent federal policy shifts regarding endangered species laws impact local ecosystems. Learn how these changes affect your backyard safety and local wildlife health.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/wildlife-protections-shift-what-pet-owners-need-to-know-about-habitat-ch-18c1ac.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/18c1ac.jpg",
-      "published_at": "2026-12-24T21:11:15Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-098ce4d6",
-      "title": "How Vermont’s Wildlife Volunteers Protect Local Ecosystems and Your Pets",
-      "excerpt": "Vermont’s endangered species rely on community volunteers for survival. Learn how these conservation efforts impact your backyard and keep your pets safe.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/how-vermont-s-wildlife-volunteers-protect-local-ecosystems-and-your-pets-ecda24.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ecda24.jpg",
-      "published_at": "2026-12-24T18:54:05Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-829b3358",
-      "title": "East Bay Animal Rescue Urges Safe Holiday Adoptions Amid Seasonal Surges",
-      "excerpt": "As East Bay Animal Rescue and Refuge opens doors for holiday adoptions, pet safety experts share essential protocols for bringing a new animal home during the busy winter season.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/east-bay-animal-rescue-urges-safe-holiday-adoptions-amid-seasonal-surges-6113b0.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/6113b0.jpg",
-      "published_at": "2026-12-24T18:37:16Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-48eed527",
-      "title": "Protecting Backyard Wildlife and Household Pets from Global Trade Risks",
-      "excerpt": "Learn how international wildlife trade impacts U.S. household safety and discover practical steps to keep your family and local ecosystem secure from hidden threats.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-backyard-wildlife-and-household-pets-from-global-trade-risks-8d1a6d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/8d1a6d.jpg",
-      "published_at": "2026-12-24T18:03:33Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-32b002ac",
-      "title": "Urgent Cat Food Recall: What You Need to Know About Salmonella Safety",
-      "excerpt": "A widespread pet food recall across 17 states highlights the need for vigilance. Learn how to check your pantry and protect your cat from potential illness.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/urgent-cat-food-recall-what-you-need-to-know-about-salmonella-safety-1d603f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1d603f.jpg",
-      "published_at": "2026-12-24T17:38:54Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
     }
   ]
 }
