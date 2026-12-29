@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-29T21:44:27Z",
-  "count": 292,
+  "generated_at": "2026-12-29T22:22:40Z",
+  "count": 295,
   "articles": [
+    {
+      "id": "rss-9432dd87",
+      "title": "The 2026 Cookware Editors Actually Keep in Their Kitchen Cabinets",
+      "excerpt": "After a year of rigorous testing, our editorial team narrowed down the pots and pans that earned a permanent spot in our homes. Here are the top performers.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-2026-cookware-editors-actually-keep-in-their-kitchen-cabinets-33cd8c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/33cd8c.jpg",
+      "published_at": "2026-12-29T22:18:25Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-940fa971",
+      "title": "How the 2026 Midterm Results Impact Your Local Wildlife and Pet Safety",
+      "excerpt": "Following recent election shifts, pet parents should understand how new environmental policies may influence local wildlife habitats and household safety.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/how-the-2026-midterm-results-impact-your-local-wildlife-and-pet-safety-d1c35d.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d1c35d.jpg",
+      "published_at": "2026-12-29T22:17:11Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-0160d98c",
+      "title": "Cuba Reasserts ‘War of the Whole People’ Doctrine Following U.S. Strikes",
+      "excerpt": "Following recent U.S. military strikes on Havana, Cuban officials have signaled a return to the 'War of the Whole People' defensive doctrine.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/cuba-reasserts-war-of-the-whole-people-doctrine-following-u-s-strikes-682696.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/682696.jpg",
+      "published_at": "2026-12-29T21:44:57Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-61263f43",
       "title": "Bitcoin Entrepreneur Proposes Private City Development on Caribbean Island",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-25T17:35:14Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-0874b2ca",
-      "title": "Why the Tuscan Baked Spaghetti Is the Only Pasta Dish You Need This Year",
-      "excerpt": "Ditch the tedious layering of traditional lasagna for this year's most popular pasta trend. It is creamy, rich, and designed for efficient weeknight dinners.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-the-tuscan-baked-spaghetti-is-the-only-pasta-dish-you-need-this-year-1e4f03.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1e4f03.jpg",
-      "published_at": "2026-12-25T17:00:00Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-26d6ec90",
-      "title": "The Pantry Staple That Makes Shoveling Snow Significantly Easier",
-      "excerpt": "Stop heavy, wet snow from sticking to your shovel with this simple, non-toxic kitchen hack that saves your back and speeds up your winter chore routine.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-pantry-staple-that-makes-shoveling-snow-significantly-easier-3d3c53.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/3d3c53.jpg",
-      "published_at": "2026-12-25T14:15:00Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-7402dc23",
-      "title": "Smart Household Strategies for Managing Rising Costs at Home",
-      "excerpt": "Navigate shifting economic conditions with practical pantry management, energy-saving habits, and cost-effective pet care tips for the modern American household.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-household-strategies-for-managing-rising-costs-at-home-d845fe.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d845fe.jpg",
-      "published_at": "2026-12-25T14:00:01Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }

@@ -1,5 +1,67 @@
 [
   {
+    "article_id": "rss-c16f3602",
+    "slug": "hezbollah-supporters-block-beirut-streets-amid-disarmament-pressure",
+    "hash6": "289a88",
+    "title": "Hezbollah Supporters Block Beirut Streets Amid Disarmament Pressure",
+    "category": "world",
+    "suggested_queries": [
+      "Beirut city skyline street protest",
+      "Hezbollah Supporters Block Beirut Streets Amid Disarmament Pressure"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-29T22:21:12Z",
+    "updated_at": "2026-12-29T22:21:12Z"
+  },
+  {
+    "article_id": "rss-615b7e99",
+    "slug": "havana-residents-navigate-daily-realities-following-recent-regional-deve",
+    "hash6": "be96d0",
+    "title": "Havana Residents Navigate Daily Realities Following Recent Regional Developments",
+    "category": "world",
+    "suggested_queries": [
+      "Havana harbor waterfront industrial landscape",
+      "Havana Residents Navigate Daily Realities Following Recent Regional Developments"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-29T22:20:32Z",
+    "updated_at": "2026-12-29T22:20:32Z"
+  },
+  {
+    "article_id": "rss-0160d98c",
+    "slug": "cuba-reasserts-war-of-the-whole-people-doctrine-following-u-s-strikes",
+    "hash6": "682696",
+    "title": "Cuba Reasserts ‘War of the Whole People’ Doctrine Following U.S. Strikes",
+    "category": "world",
+    "suggested_queries": [
+      "Havana city skyline architecture",
+      "Cuba Reasserts ‘War of the Whole People’ Doctrine Following U.S. Strikes"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-29T22:19:49Z",
+    "updated_at": "2026-12-29T22:22:39Z",
+    "image_local": "/assets/images/682696.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@dermanuskript?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Emanuel Haas</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
+    "article_id": "rss-b47b6dbd",
+    "slug": "international-criticism-mounts-following-u-s-military-strikes-on-cuba",
+    "hash6": "368c86",
+    "title": "International Criticism Mounts Following U.S. Military Strikes on Cuba",
+    "category": "world",
+    "suggested_queries": [
+      "diplomatic building exterior skyline",
+      "International Criticism Mounts Following U.S. Military Strikes on Cuba"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-29T22:19:09Z",
+    "updated_at": "2026-12-29T22:19:09Z"
+  },
+  {
     "article_id": "rss-832700e7",
     "slug": "marco-rubio-s-longstanding-focus-on-cuba-policy-and-foreign-affairs",
     "hash6": "9229f2",
