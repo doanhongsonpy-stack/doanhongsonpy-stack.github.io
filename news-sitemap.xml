@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/restoring-your-home-s-hidden-architectural-gems-safely-3e69a1.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T02:20:19Z</news:publication_date>
+      <news:title>Restoring Your Home’s Hidden Architectural Gems Safely</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/why-your-cat-prefers-the-tap-understanding-feline-hydration-habits-5ce16f.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T02:19:02Z</news:publication_date>
+      <news:title>Why Your Cat Prefers the Tap: Understanding Feline Hydration Habits</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/southern-australia-faces-catastrophic-fire-risk-amid-extreme-heat-and-wi-5023b7.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T02:17:36Z</news:publication_date>
+      <news:title>Southern Australia Faces Catastrophic Fire Risk Amid Extreme Heat and Winds</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/frozen-pizza-recall-how-to-audit-your-freezer-and-protect-your-household-af5c3b.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T14:17:35Z</news:publication_date>
       <news:title>Sparkling Wine for the Holidays: Sommelier-Approved Picks Under $25</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/house-rejects-defense-bill-provisions-targeting-wildlife-and-public-land-21ff05.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T14:17:16Z</news:publication_date>
-      <news:title>House Rejects Defense Bill Provisions Targeting Wildlife and Public Lands</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/israel-eliminates-hezbollah-commander-as-lebanon-suspends-internal-prote-61228b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:18:16Z</news:publication_date>
-      <news:title>Israel Eliminates Hezbollah Commander as Lebanon Suspends Internal Protests</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/smart-kitchen-systems-pro-hacks-for-freshness-and-efficiency-97d134.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:17:20Z</news:publication_date>
-      <news:title>Smart Kitchen Systems: Pro Hacks for Freshness and Efficiency</news:title>
     </news:news>
   </url>
 </urlset>

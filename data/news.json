@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-29T00:21:31Z",
-  "count": 317,
+  "generated_at": "2026-12-29T02:22:21Z",
+  "count": 320,
   "articles": [
+    {
+      "id": "rss-c9642178",
+      "title": "Restoring Your Home’s Hidden Architectural Gems Safely",
+      "excerpt": "When you uncover a vintage fireplace or architectural detail, cleaning it requires care. Here is how to refresh historic surfaces without harming your pets.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/restoring-your-home-s-hidden-architectural-gems-safely-3e69a1.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/3e69a1.jpg",
+      "published_at": "2026-12-29T02:20:19Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-0064e313",
+      "title": "Why Your Cat Prefers the Tap: Understanding Feline Hydration Habits",
+      "excerpt": "A viral video of a cat requesting tap water reminds us that feline hydration preferences are complex. Learn how to encourage healthy drinking habits at home.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-your-cat-prefers-the-tap-understanding-feline-hydration-habits-5ce16f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/5ce16f.jpg",
+      "published_at": "2026-12-29T02:19:02Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-ffa61424",
+      "title": "Southern Australia Faces Catastrophic Fire Risk Amid Extreme Heat and Winds",
+      "excerpt": "Authorities in Victoria and South Australia have issued total fire bans as extreme weather conditions elevate the risk of catastrophic bushfires across the region.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/southern-australia-faces-catastrophic-fire-risk-amid-extreme-heat-and-wi-5023b7.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/5023b7.jpg",
+      "published_at": "2026-12-29T02:17:36Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-308e494f",
       "title": "Frozen Pizza Recall: How to Audit Your Freezer and Protect Your Household",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/ocala-boxing-day-event-highlights-community-support-for-animal-rescues-5ebceb.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/5ebceb.jpg",
       "published_at": "2026-12-27T06:17:11Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-798f35d6",
-      "title": "England Braces for Extended Water Restrictions Amid Persistent Drought Conditions",
-      "excerpt": "Severe reservoir depletion across Southern England triggers warnings of mandatory water usage limits as the region enters a second consecutive year of drought conditions.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/england-braces-for-extended-water-restrictions-amid-persistent-drought-c-2afc0c.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2afc0c.jpg",
-      "published_at": "2026-12-27T06:16:54Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-d3489c8f",
-      "title": "Smart Kitchen Strategies to Offset Rising Household Credit Card Debt",
-      "excerpt": "Learn how to optimize your pantry systems and appliance maintenance to lower monthly expenses as national credit card balances reach record highs.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-kitchen-strategies-to-offset-rising-household-credit-card-debt-3f74f2.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/3f74f2.jpg",
-      "published_at": "2026-12-27T04:17:02Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-bd12cb9e",
-      "title": "Beulaville Animal Rescue Receives Vital Grant for Local Pet Welfare",
-      "excerpt": "A national nonprofit has awarded a grant to a Beulaville animal rescue, providing a much-needed boost for local pet safety, medical care, and community resources.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/beulaville-animal-rescue-receives-vital-grant-for-local-pet-welfare-6a5b99.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/6a5b99.jpg",
-      "published_at": "2026-12-27T02:21:33Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
     }
