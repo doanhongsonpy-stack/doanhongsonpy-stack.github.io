@@ -1,87 +1,9 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-29T12:20:03Z",
-  "count": 280,
+  "generated_at": "2026-12-29T13:37:02Z",
+  "count": 276,
   "articles": [
-    {
-      "id": "rss-4d40bb55",
-      "title": "U.S. Military Strikes on Havana Port Site Elicit Polarized Miami Response",
-      "excerpt": "Recent U.S. air operations targeting facilities in Havana have sparked a complex and divided reaction among the Cuban American community in South Florida.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/u-s-military-strikes-on-havana-port-site-elicit-polarized-miami-response-704aa8.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/704aa8.jpg",
-      "published_at": "2026-12-29T12:19:02Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-ddd34743",
-      "title": "The Spring-Klein Reset: 10 Ways Local Growth Redefines Your Home Routine",
-      "excerpt": "As local business shifts reshape the Spring-Klein area, we provide a practical guide to updating your household maintenance and pet-safe cleaning habits for the year ahead.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-spring-klein-reset-10-ways-local-growth-redefines-your-home-routine-435562.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/435562.jpg",
-      "published_at": "2026-12-29T12:17:29Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-ea7af529",
-      "title": "Climate Monitoring and Pet Safety: Lessons from the Pantanal Flood Network",
-      "excerpt": "New AI acoustic monitoring in Brazil’s wetlands offers a blueprint for how U.S. pet owners can use technology and early warning systems to protect animals from extreme weather.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/climate-monitoring-and-pet-safety-lessons-from-the-pantanal-flood-networ-9a7766.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/9a7766.jpg",
-      "published_at": "2026-12-29T12:17:16Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-954a5b13",
-      "title": "China Signals Strategic Balance Between Trade Retaliation and U.S. Stability",
-      "excerpt": "A veteran Chinese diplomat suggests Beijing will prioritize long-term bilateral stability even as it prepares responses to restrictive U.S. technology export control legislation.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/china-signals-strategic-balance-between-trade-retaliation-and-u-s-stabil-fbd974.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/fbd974.jpg",
-      "published_at": "2026-12-29T10:17:47Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-8e140a3a",
-      "title": "Where to Source Durable Cast Iron Cookware Without Overspending",
-      "excerpt": "Build a professional-grade kitchen on a budget by sourcing high-quality cast iron skillets and Dutch ovens from these reliable, cost-effective retailers.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/where-to-source-durable-cast-iron-cookware-without-overspending-a14f60.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/a14f60.jpg",
-      "published_at": "2026-12-29T10:17:23Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-006c0cc1",
-      "title": "Dr. Chris Brown Mourns Mother: Lessons on Pet Care During Family Grief",
-      "excerpt": "As the beloved TV vet navigates the loss of his mother to Alzheimer’s, we examine how U.S. pet owners can maintain animal safety and health during times of personal crisis.",
-      "category": "pet",
-      "sub_category": "pet-alerts",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/dr-chris-brown-mourns-mother-lessons-on-pet-care-during-family-grief-24b44e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/24b44e.jpg",
-      "published_at": "2026-12-29T10:16:57Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
     {
       "id": "rss-b33c2a7e",
       "title": "Sanaa Parents Prioritize Safety Over Education Amid Escalating Air Strikes",
@@ -226,6 +148,19 @@
       "persona": "Pet Safety & Recall Desk"
     },
     {
+      "id": "rss-89989521",
+      "title": "Maximizing Small Spaces: Why Slim Storage Baskets Are Essential",
+      "excerpt": "As urban living spaces shrink, slim storage baskets offer a practical way to organize pet gear and household essentials without cluttering your floor plan.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/maximizing-small-spaces-why-slim-storage-baskets-are-essential-78d32f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/78d32f.jpg",
+      "published_at": "2026-12-29T05:36:18Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
       "id": "rss-16fb9c3d",
       "title": "UK Financial Watchdog Issues Warning Over AI Agents and Bank Credentials",
       "excerpt": "The Financial Conduct Authority has cautioned consumers against sharing banking credentials with AI agents, citing significant security and regulatory risks.",
@@ -276,6 +211,19 @@
       "published_at": "2026-12-29T04:59:48Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-c9642178",
+      "title": "Restoring Your Home’s Hidden Architectural Gems: A Practical Guide",
+      "excerpt": "When you uncover original period features like a hidden fireplace, proper care is essential. Learn how to safely restore and maintain these historic finds.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/restoring-your-home-s-hidden-architectural-gems-a-practical-guide-aa5e28.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/aa5e28.jpg",
+      "published_at": "2026-12-28T23:00:00Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
     },
     {
       "id": "rss-baf86442",
@@ -783,6 +731,58 @@
       "published_at": "2026-12-25T10:10:17Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "evergreen-2026-12-25-seo-home-005",
+      "title": "Dryer Vent Cleaning Schedule: Pet Hair Fire Safety Guide for Homeowners",
+      "excerpt": "Protect your home from lint-fueled fires. Learn how pet hair accelerates dryer vent clogs and follow our professional maintenance schedule for a safer laundry room.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/dryer-vent-cleaning-schedule-pet-hair-fire-safety-guide-for-homeowners-c3f778.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c3f778.jpg",
+      "published_at": "2026-12-25T09:36:59Z",
+      "is_evergreen": true,
+      "persona": "Cozy Home Dispatch Evergreen Desk"
+    },
+    {
+      "id": "rss-4b6b247e",
+      "title": "From Rescue to Release: Lessons in Wildlife Conservation and Safety",
+      "excerpt": "The story of Lulingu the gorilla offers a powerful look at rehabilitation. Here is how U.S. pet owners can support ethical wildlife practices at home.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/from-rescue-to-release-lessons-in-wildlife-conservation-and-safety-32c7b1.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/32c7b1.jpg",
+      "published_at": "2026-12-25T09:22:07Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-9d38f290",
+      "title": "California Proposes Temporary Colorado River Water Relief for Basin States",
+      "excerpt": "California officials have offered a plan to address the Colorado River water deficit, testing whether its internal strategies can stabilize the regional supply.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/california-proposes-temporary-colorado-river-water-relief-for-basin-stat-574f78.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/574f78.jpg",
+      "published_at": "2026-12-25T05:35:00Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-11e9d814",
+      "title": "Arctic Caribou Health Crisis: What Pet Parents Need to Know About Wildlife",
+      "excerpt": "New reports of illness in Canadian caribou populations highlight the importance of monitoring local wildlife health for the safety of our domestic companions.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/arctic-caribou-health-crisis-what-pet-parents-need-to-know-about-wildlif-eaf748.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/eaf748.jpg",
+      "published_at": "2026-12-25T04:37:44Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
