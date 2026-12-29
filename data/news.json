@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-29T18:22:38Z",
-  "count": 293,
+  "generated_at": "2026-12-29T20:21:27Z",
+  "count": 296,
   "articles": [
+    {
+      "id": "rss-6b1a4c5f",
+      "title": "Doctors Without Borders Suspends South Sudan Medical Operations Following Attacks",
+      "excerpt": "Medical charity MSF has halted operations at two South Sudan clinics after staff members were subjected to repeated armed threats and targeted harassment.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/doctors-without-borders-suspends-south-sudan-medical-operations-followin-51be04.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/51be04.jpg",
+      "published_at": "2026-12-29T20:20:02Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-9432dd87",
+      "title": "The Best Cookware Our Editors Tested and Kept in 2026",
+      "excerpt": "After a year of rigorous testing in our home kitchens, we have narrowed down the essential pots and pans that earned a permanent spot in our cabinets.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-best-cookware-our-editors-tested-and-kept-in-2026-9d65b4.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9d65b4.jpg",
+      "published_at": "2026-12-29T20:17:32Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-b15d5ab9",
+      "title": "Cumberland Island Land Swap: What Pet Owners Need to Know About Wildlife",
+      "excerpt": "A proposed land swap on Georgia's Cumberland Island raises questions about habitat protection and the safety of domestic animals near wild spaces.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/cumberland-island-land-swap-what-pet-owners-need-to-know-about-wildlife-6c689d.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/6c689d.jpg",
+      "published_at": "2026-12-29T20:17:08Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-486d7d99",
       "title": "UK Meteorological Office Issues Winter Weather Alerts Ahead of New Year",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/smart-pantry-prep-building-a-resilient-household-supply-68dfbb.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/68dfbb.jpg",
       "published_at": "2026-12-26T04:00:08Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-4b8fe29f",
-      "title": "Forest Conservation Abroad: What It Means for Your Pet's Home Supplies",
-      "excerpt": "New South Wales is phasing out native forest logging by 2030. Here is how international timber shifts impact U.S. pet owners and your home supply chain.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/forest-conservation-abroad-what-it-means-for-your-pet-s-home-supplies-d968df.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d968df.jpg",
-      "published_at": "2026-12-25T17:35:14Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-0874b2ca",
-      "title": "Why the Tuscan Baked Spaghetti Is the Only Pasta Dish You Need This Year",
-      "excerpt": "Ditch the tedious layering of traditional lasagna for this year's most popular pasta trend. It is creamy, rich, and designed for efficient weeknight dinners.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-the-tuscan-baked-spaghetti-is-the-only-pasta-dish-you-need-this-year-1e4f03.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1e4f03.jpg",
-      "published_at": "2026-12-25T17:00:00Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-26d6ec90",
-      "title": "The Pantry Staple That Makes Shoveling Snow Significantly Easier",
-      "excerpt": "Stop heavy, wet snow from sticking to your shovel with this simple, non-toxic kitchen hack that saves your back and speeds up your winter chore routine.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-pantry-staple-that-makes-shoveling-snow-significantly-easier-3d3c53.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/3d3c53.jpg",
-      "published_at": "2026-12-25T14:15:00Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
     }
