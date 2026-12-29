@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/frozen-pizza-recall-how-to-audit-your-freezer-and-protect-your-household-af5c3b.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T00:18:21Z</news:publication_date>
+      <news:title>Frozen Pizza Recall: How to Audit Your Freezer and Protect Your Household</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/celebrating-a-year-of-compassion-how-your-support-changes-canine-lives-3899ad.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T00:16:51Z</news:publication_date>
+      <news:title>Celebrating a Year of Compassion: How Your Support Changes Canine Lives</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/putin-confirms-russian-missile-entered-finnish-airspace-citing-malfuncti-cb5755.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T10:17:20Z</news:publication_date>
       <news:title>Smart Kitchen Systems: Pro Hacks for Freshness and Efficiency</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/sunshine-mills-expands-pet-food-recall-due-to-aflatoxin-risk-ab3862.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:17:06Z</news:publication_date>
-      <news:title>Sunshine Mills Expands Pet Food Recall Due to Aflatoxin Risk</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/four-confirmed-dead-after-helicopter-crash-in-nepal-mountain-range-a7f546.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:16:42Z</news:publication_date>
-      <news:title>Four Confirmed Dead After Helicopter Crash in Nepal Mountain Range</news:title>
     </news:news>
   </url>
 </urlset>
