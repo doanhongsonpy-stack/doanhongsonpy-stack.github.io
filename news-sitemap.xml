@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/why-your-backyard-tree-health-matters-for-pet-safety-272cb9.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T04:21:53Z</news:publication_date>
+      <news:title>Why Your Backyard Tree Health Matters for Pet Safety</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/berlin-officials-implement-new-safety-measures-ahead-of-new-year-s-eve-de0320.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T04:20:16Z</news:publication_date>
+      <news:title>Berlin Officials Implement New Safety Measures Ahead of New Year's Eve</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/restoring-your-home-s-hidden-architectural-gems-safely-3e69a1.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T16:21:17Z</news:publication_date>
       <news:title>Rising US Pressure Linked to Mental Health Crisis Among Havana Residents</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/mastering-one-pan-efficiency-why-ground-beef-and-potatoes-won-2026-da7bbc.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T16:00:00Z</news:publication_date>
-      <news:title>Mastering One-Pan Efficiency: Why Ground Beef and Potatoes Won 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/sparkling-wine-for-the-holidays-sommelier-approved-picks-under-25-a1bb41.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T14:17:35Z</news:publication_date>
-      <news:title>Sparkling Wine for the Holidays: Sommelier-Approved Picks Under $25</news:title>
     </news:news>
   </url>
 </urlset>

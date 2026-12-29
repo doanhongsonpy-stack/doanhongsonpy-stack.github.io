@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-29T02:22:21Z",
-  "count": 320,
+  "generated_at": "2026-12-29T04:24:09Z",
+  "count": 322,
   "articles": [
+    {
+      "id": "rss-ad621423",
+      "title": "Why Your Backyard Tree Health Matters for Pet Safety",
+      "excerpt": "New conservation methods for counting trees remind us that our own backyards are ecosystems. Here is how to keep your pet safe around local trees and greenery.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/why-your-backyard-tree-health-matters-for-pet-safety-272cb9.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/272cb9.jpg",
+      "published_at": "2026-12-29T04:21:53Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-13e8ee96",
+      "title": "Berlin Officials Implement New Safety Measures Ahead of New Year's Eve",
+      "excerpt": "Berlin authorities are launching proactive safety initiatives and education programs to mitigate the annual spike in firework-related accidents during New Year's Eve.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/berlin-officials-implement-new-safety-measures-ahead-of-new-year-s-eve-de0320.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/de0320.jpg",
+      "published_at": "2026-12-29T04:20:16Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-c9642178",
       "title": "Restoring Your Home’s Hidden Architectural Gems Safely",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-27T08:16:44Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-2fd83857",
-      "title": "Smart Wedding Planning: Managing Household Budgets Amid Rising Costs",
-      "excerpt": "Learn how to balance a meaningful wedding celebration with long-term household financial stability through strategic planning and smart kitchen-focused hosting.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-wedding-planning-managing-household-budgets-amid-rising-costs-2f25f0.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2f25f0.jpg",
-      "published_at": "2026-12-27T06:17:46Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-658b15f3",
-      "title": "Ocala Boxing Day Event Highlights Community Support for Animal Rescues",
-      "excerpt": "Florida pet parents gathered for a holiday celebration focused on socialization and fundraising, proving how local events can bolster the safety net for shelter animals.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/ocala-boxing-day-event-highlights-community-support-for-animal-rescues-5ebceb.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/5ebceb.jpg",
-      "published_at": "2026-12-27T06:17:11Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
