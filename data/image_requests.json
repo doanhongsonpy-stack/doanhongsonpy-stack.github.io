@@ -1,5 +1,52 @@
 [
   {
+    "article_id": "rss-1e82d314",
+    "slug": "trump-cites-monroe-doctrine-to-justify-recent-u-s-strikes-on-cuba",
+    "hash6": "c9d6e1",
+    "title": "Trump Cites Monroe Doctrine to Justify Recent U.S. Strikes on Cuba",
+    "category": "world",
+    "suggested_queries": [
+      "Washington DC government building exterior",
+      "Trump Cites Monroe Doctrine to Justify Recent U.S. Strikes on Cuba"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-29T18:20:38Z",
+    "updated_at": "2026-12-29T18:21:43Z",
+    "image_local": "/assets/images/c9d6e1.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@tchompalov?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Vlad Tchompalov</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
+    "article_id": "rss-91b57e9a",
+    "slug": "uk-prime-minister-declines-to-condemn-u-s-strike-on-cuba-amid-global-ten",
+    "hash6": "b4a3b5",
+    "title": "UK Prime Minister Declines to Condemn U.S. Strike on Cuba Amid Global Tension",
+    "category": "world",
+    "suggested_queries": [
+      "parliament building exterior architecture",
+      "UK Prime Minister Declines to Condemn U.S. Strike on Cuba Amid Global Tension"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-29T18:19:12Z",
+    "updated_at": "2026-12-29T18:19:12Z"
+  },
+  {
+    "article_id": "rss-8f9c361e",
+    "slug": "brazil-canada-and-mexico-issue-joint-condemnation-of-u-s-attack-on-cuba",
+    "hash6": "ddc42c",
+    "title": "Brazil, Canada, and Mexico Issue Joint Condemnation of U.S. Attack on Cuba",
+    "category": "world",
+    "suggested_queries": [
+      "diplomatic summit meeting room",
+      "Brazil, Canada, and Mexico Issue Joint Condemnation of U.S. Attack on Cuba"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-29T18:18:20Z",
+    "updated_at": "2026-12-29T18:18:20Z"
+  },
+  {
     "article_id": "rss-39ec6dad",
     "slug": "ivory-coast-deploys-750-troops-to-support-multinational-mission-in-haiti",
     "hash6": "cc0987",

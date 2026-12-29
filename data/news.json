@@ -1,9 +1,61 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-29T17:42:02Z",
-  "count": 289,
+  "generated_at": "2026-12-29T18:22:38Z",
+  "count": 293,
   "articles": [
+    {
+      "id": "rss-486d7d99",
+      "title": "UK Meteorological Office Issues Winter Weather Alerts Ahead of New Year",
+      "excerpt": "Authorities in the United Kingdom have issued warnings for snow and ice as colder temperatures move across Scotland and northern England through New Year's Eve.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/uk-meteorological-office-issues-winter-weather-alerts-ahead-of-new-year-e53194.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e53194.jpg",
+      "published_at": "2026-12-29T18:21:12Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-954b9877",
+      "title": "Service at Home: Practical Ways to Give Back While Keeping Your Space Tidy",
+      "excerpt": "Transform your household routine into a force for good. Discover realistic, pet-safe ways to support your community while maintaining a clean, eco-friendly home.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/service-at-home-practical-ways-to-give-back-while-keeping-your-space-tid-59939f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/59939f.jpg",
+      "published_at": "2026-12-29T18:17:44Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-38b4844c",
+      "title": "New Global Forest Regulations: What Pet Parents Need to Know About Supply Chains",
+      "excerpt": "As the EUDR prepares to reshape global sourcing, U.S. pet owners should understand how forest-friendly regulations impact the safety and sustainability of pet products.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/new-global-forest-regulations-what-pet-parents-need-to-know-about-supply-f73b73.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/f73b73.jpg",
+      "published_at": "2026-12-29T18:17:11Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-1e82d314",
+      "title": "Trump Cites Monroe Doctrine to Justify Recent U.S. Strikes on Cuba",
+      "excerpt": "Former President Trump has invoked the Monroe Doctrine to defend recent U.S. military strikes against Cuba, signaling a shift in regional foreign policy.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/trump-cites-monroe-doctrine-to-justify-recent-u-s-strikes-on-cuba-c9d6e1.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c9d6e1.jpg",
+      "published_at": "2026-12-29T16:47:17Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-23b57865",
       "title": "Finland Enhances Air Defenses Following Russian Missile Interception",
@@ -731,58 +783,6 @@
       "published_at": "2026-12-25T14:15:00Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-7402dc23",
-      "title": "Smart Household Strategies for Managing Rising Costs at Home",
-      "excerpt": "Navigate shifting economic conditions with practical pantry management, energy-saving habits, and cost-effective pet care tips for the modern American household.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-household-strategies-for-managing-rising-costs-at-home-d845fe.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d845fe.jpg",
-      "published_at": "2026-12-25T14:00:01Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-004243b8",
-      "title": "Severe Winter Storms Disrupt U.S. Holiday Travel and Infrastructure",
-      "excerpt": "Widespread winter storms are causing significant travel disruptions across the United States as heavy rain, snow, and high winds impact major holiday transit routes.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/severe-winter-storms-disrupt-u-s-holiday-travel-and-infrastructure-2c60fb.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/2c60fb.jpg",
-      "published_at": "2026-12-25T13:33:32Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-ba4d771b",
-      "title": "Church Brothers Farms Recalls Champagne Salad Kits Over Undeclared Egg Risk",
-      "excerpt": "A limited recall affects Little Gems Salad Kits distributed across the U.S. due to missing allergen labels. Here is how to check your pantry and keep your kitchen safe.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/church-brothers-farms-recalls-champagne-salad-kits-over-undeclared-egg-r-999f64.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/999f64.jpg",
-      "published_at": "2026-12-25T12:17:44Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-8eee48c4",
-      "title": "A Massachusetts Rescue Seeks Urgent Medical Aid for Dog with Spinal Injury",
-      "excerpt": "A two-year-old dog in Massachusetts faces a critical spinal condition, highlighting the ongoing medical challenges and costs faced by local animal rescues.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/a-massachusetts-rescue-seeks-urgent-medical-aid-for-dog-with-spinal-inju-0a3a92.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/0a3a92.jpg",
-      "published_at": "2026-12-25T12:17:25Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
