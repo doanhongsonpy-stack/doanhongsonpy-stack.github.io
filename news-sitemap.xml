@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/u-s-military-strikes-on-havana-port-site-elicit-polarized-miami-response-704aa8.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:19:02Z</news:publication_date>
+      <news:title>U.S. Military Strikes on Havana Port Site Elicit Polarized Miami Response</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/the-spring-klein-reset-10-ways-local-growth-redefines-your-home-routine-435562.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:17:29Z</news:publication_date>
+      <news:title>The Spring-Klein Reset: 10 Ways Local Growth Redefines Your Home Routine</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/climate-monitoring-and-pet-safety-lessons-from-the-pantanal-flood-networ-9a7766.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:17:16Z</news:publication_date>
+      <news:title>Climate Monitoring and Pet Safety: Lessons from the Pantanal Flood Network</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/china-signals-strategic-balance-between-trade-retaliation-and-u-s-stabil-fbd974.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T13:33:32Z</news:publication_date>
       <news:title>Severe Winter Storms Disrupt U.S. Holiday Travel and Infrastructure</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/church-brothers-farms-recalls-champagne-salad-kits-over-undeclared-egg-r-999f64.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:17:44Z</news:publication_date>
-      <news:title>Church Brothers Farms Recalls Champagne Salad Kits Over Undeclared Egg Risk</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/a-massachusetts-rescue-seeks-urgent-medical-aid-for-dog-with-spinal-inju-0a3a92.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:17:25Z</news:publication_date>
-      <news:title>A Massachusetts Rescue Seeks Urgent Medical Aid for Dog with Spinal Injury</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/russian-and-ukrainian-forces-trade-attacks-as-truce-violations-mount-6b4186.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:14:08Z</news:publication_date>
-      <news:title>Russian and Ukrainian Forces Trade Attacks as Truce Violations Mount</news:title>
     </news:news>
   </url>
 </urlset>
