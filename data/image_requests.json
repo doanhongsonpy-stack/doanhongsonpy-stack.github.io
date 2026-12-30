@@ -24,10 +24,12 @@
       "washington dc capitol building sunset",
       "Federal Data Shows Significant Reduction in U.S. Social Safety Net Participation"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-30T10:16:38Z",
-    "updated_at": "2026-12-30T10:16:38Z"
+    "updated_at": "2026-12-30T12:18:00Z",
+    "image_local": "/assets/images/63310c.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@someguy?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Andy Feliciotti</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-ce36248f",

@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-30T10:18:31Z",
-  "count": 310,
+  "generated_at": "2026-12-30T12:18:15Z",
+  "count": 314,
   "articles": [
+    {
+      "id": "rss-2e2ea86b",
+      "title": "Streamlined Entryway Systems: Managing the Daily Mess of an Active Home",
+      "excerpt": "Transform your high-traffic entry zones with pet-safe cleaning routines and organizational systems designed to handle the chaos of a busy household.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/streamlined-entryway-systems-managing-the-daily-mess-of-an-active-home-cee939.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/cee939.jpg",
+      "published_at": "2026-12-30T12:17:23Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-4b1c6d6b",
+      "title": "Understanding the Snap: Why Dogs React and How to Rebuild Trust",
+      "excerpt": "When a loyal companion suddenly snaps, it can feel like a betrayal. Learn the hidden triggers behind this behavior and how to restore safety in your home.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/understanding-the-snap-why-dogs-react-and-how-to-rebuild-trust-6efbca.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/6efbca.jpg",
+      "published_at": "2026-12-30T12:17:07Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-c9a3f767",
+      "title": "Experts Question Evidence Regarding Cuba Drone Program Following U.S. Military Strike",
+      "excerpt": "Intelligence analysts and regional experts are challenging the White House's justification for recent strikes, citing a lack of evidence for an advanced Cuban drone threat.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/experts-question-evidence-regarding-cuba-drone-program-following-u-s-mil-efbd68.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/efbd68.jpg",
+      "published_at": "2026-12-30T12:16:51Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-8e140a3a",
       "title": "Where to Find High-Quality Cast Iron Cookware Without Overspending",
@@ -40,6 +79,19 @@
       "url": "https://cozyhomedispatch.com/articles/federal-planning-commission-sets-new-year-s-eve-vote-on-trump-projects-675475.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/675475.jpg",
       "published_at": "2026-12-30T10:16:56Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-280b483c",
+      "title": "Federal Data Shows Significant Reduction in U.S. Social Safety Net Participation",
+      "excerpt": "Recent federal figures reveal millions of Americans have lost access to food assistance and Medicaid, marking a substantial shift in the domestic welfare landscape.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/federal-data-shows-significant-reduction-in-u-s-social-safety-net-partic-63310c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/63310c.jpg",
+      "published_at": "2026-12-30T10:00:00Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     },
@@ -731,58 +783,6 @@
       "published_at": "2026-12-26T23:05:54Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-5eac60c2",
-      "title": "Why This Glassware Brand’s New Percale Bedding Is a Bedroom Essential",
-      "excerpt": "A beloved kitchenware staple has expanded into the bedroom with crisp, hotel-quality cotton percale sheets that prioritize durability and ease of care.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-this-glassware-brand-s-new-percale-bedding-is-a-bedroom-essential-01e50c.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/01e50c.jpg",
-      "published_at": "2026-12-26T21:35:12Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-b4771dfe",
-      "title": "Mexican Navy Seizes 1.2 Tonnes of Cocaine in Pacific Maritime Operation",
-      "excerpt": "Mexican authorities have intercepted a major shipment of narcotics off the Pacific coast, marking a significant tactical success in ongoing maritime interdiction.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/mexican-navy-seizes-1-2-tonnes-of-cocaine-in-pacific-maritime-operation-7d4ad2.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/7d4ad2.jpg",
-      "published_at": "2026-12-26T20:47:28Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-c2ff918c",
-      "title": "Iraq on High Alert as Kataib Hezbollah Issues Threats Against US Embassy",
-      "excerpt": "Iraqi security forces have escalated posture following direct threats from the Kataib Hezbollah militia against the United States diplomatic mission in Baghdad.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/iraq-on-high-alert-as-kataib-hezbollah-issues-threats-against-us-embassy-99b9a3.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/99b9a3.jpg",
-      "published_at": "2026-12-26T20:22:46Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-2e5fcabc",
-      "title": "The $29 Amazon Solution That Actually Stops Pets From Shredding Your Sofa",
-      "excerpt": "Protect your upholstery from persistent scratching with this simple, highly-rated adhesive shield that blends seamlessly into your living room decor.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-29-amazon-solution-that-actually-stops-pets-from-shredding-your-sofa-8f1328.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/8f1328.jpg",
-      "published_at": "2026-12-26T16:15:00Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }
