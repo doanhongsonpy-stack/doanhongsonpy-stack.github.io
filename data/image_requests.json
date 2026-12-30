@@ -1,5 +1,52 @@
 [
   {
+    "article_id": "rss-f5ce06f6",
+    "slug": "the-forgotten-tapir-why-global-conservation-matters-for-pet-owners",
+    "hash6": "466387",
+    "title": "The Forgotten Tapir: Why Global Conservation Matters for Pet Owners",
+    "category": "pet",
+    "suggested_queries": [
+      "Malayan tapir in lush rainforest",
+      "The Forgotten Tapir: Why Global Conservation Matters for Pet Owners"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-30T18:20:26Z",
+    "updated_at": "2026-12-30T18:20:26Z"
+  },
+  {
+    "article_id": "rss-142f018e",
+    "slug": "ridgefield-s-roar-animal-shelter-faces-critical-capacity-crisis",
+    "hash6": "f91785",
+    "title": "Ridgefield’s ROAR Animal Shelter Faces Critical Capacity Crisis",
+    "category": "pet",
+    "suggested_queries": [
+      "volunteer walking dog at animal shelter",
+      "Ridgefield’s ROAR Animal Shelter Faces Critical Capacity Crisis"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-30T18:19:23Z",
+    "updated_at": "2026-12-30T18:24:48Z",
+    "image_local": "/assets/images/f91785.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@judy_beth_morris_idaho?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Judy Beth Morris</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
+    "article_id": "rss-033844bd",
+    "slug": "protecting-your-pets-as-southwest-cacti-face-unprecedented-die-offs",
+    "hash6": "aa6e14",
+    "title": "Protecting Your Pets as Southwest Cacti Face Unprecedented Die-Offs",
+    "category": "pet",
+    "suggested_queries": [
+      "saguaro cactus desert sunset landscape",
+      "Protecting Your Pets as Southwest Cacti Face Unprecedented Die-Offs"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-30T18:18:17Z",
+    "updated_at": "2026-12-30T18:18:17Z"
+  },
+  {
     "article_id": "rss-cf83d593",
     "slug": "latin-american-alignment-with-u-s-policy-on-cuba-faces-scrutiny",
     "hash6": "f1b1a4",

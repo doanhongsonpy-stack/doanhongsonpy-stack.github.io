@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-30T16:22:41Z",
-  "count": 314,
+  "generated_at": "2026-12-30T18:25:34Z",
+  "count": 317,
   "articles": [
+    {
+      "id": "rss-cb621506",
+      "title": "Toxic Arsenic Risks: What Pet Parents Need to Know About Water Safety",
+      "excerpt": "Recent research on long-term environmental contamination highlights the importance of water safety for pets. Learn how to protect your animals from hidden toxins.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/toxic-arsenic-risks-what-pet-parents-need-to-know-about-water-safety-baf454.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/baf454.jpg",
+      "published_at": "2026-12-30T18:22:46Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-51ec85fa",
+      "title": "Spain’s King Felipe VI Nominates Alberto Núñez Feijóo for Prime Minister Vote",
+      "excerpt": "King Felipe VI has officially nominated Alberto Núñez Feijóo, leader of the People’s Party, to seek a parliamentary mandate to form Spain’s next government.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/spain-s-king-felipe-vi-nominates-alberto-n-ez-feij-o-for-prime-minister-0e167e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/0e167e.jpg",
+      "published_at": "2026-12-30T18:17:30Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-21a34c60",
       "title": "Maximize Your Pantry Space and Budget During Goldbelly’s Winter Sale",
@@ -81,6 +107,19 @@
       "published_at": "2026-12-30T13:35:55Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-142f018e",
+      "title": "Ridgefield’s ROAR Animal Shelter Faces Critical Capacity Crisis",
+      "excerpt": "After rescuing over 200 animals in 2026, the Ridgefield-based ROAR shelter is calling for urgent community support through fostering and financial donations.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/ridgefield-s-roar-animal-shelter-faces-critical-capacity-crisis-f91785.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/f91785.jpg",
+      "published_at": "2026-12-30T09:09:36Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
     },
     {
       "id": "rss-65b54447",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/israel-claims-assassination-of-hezbollah-chief-of-staff-amid-regional-es-95663b.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/95663b.jpg",
       "published_at": "2026-12-27T00:16:52Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-905d9353",
-      "title": "Dominican Republic Seizes Cuba-Bound Fuel Shipment with U.S. Assistance",
-      "excerpt": "Dominican authorities have confiscated a large diesel shipment destined for Cuba, marking a significant interdiction involving U.S. federal agencies.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/dominican-republic-seizes-cuba-bound-fuel-shipment-with-u-s-assistance-ce2fe5.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ce2fe5.jpg",
-      "published_at": "2026-12-27T00:00:02Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-aab7b7a9",
-      "title": "New Nor'easter Threatens Post-Holiday Travel Across United States",
-      "excerpt": "A developing Nor'easter is poised to impact travel corridors just days after severe weather disrupted transit for millions returning from Christmas celebrations.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/new-nor-easter-threatens-post-holiday-travel-across-united-states-3dde1b.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/3dde1b.jpg",
-      "published_at": "2026-12-26T23:30:51Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-ad056cb1",
-      "title": "Dominican Republic Seizes 70,000 Gallons of Diesel Bound for Cuba",
-      "excerpt": "Dominican authorities intercepted a shipment of 70,000 gallons of diesel destined for Cuba, marking a significant development in regional energy logistics.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/dominican-republic-seizes-70-000-gallons-of-diesel-bound-for-cuba-980b5e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/980b5e.jpg",
-      "published_at": "2026-12-26T23:05:54Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }
