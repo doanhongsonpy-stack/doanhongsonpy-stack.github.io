@@ -1,86 +1,47 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-30T00:20:48Z",
-  "count": 298,
+  "generated_at": "2026-12-30T01:43:41Z",
+  "count": 296,
   "articles": [
     {
-      "id": "rss-573d4b37",
-      "title": "Protecting Your Home and Pets During High-Risk Fire Seasons",
-      "excerpt": "Practical strategies for safeguarding your household and animal companions when local fire risks and environmental stressors spike in your community.",
+      "id": "rss-84ed497a",
+      "title": "German Town Council Votes to Terminate Muslim Community Prayer Space Lease",
+      "excerpt": "The town council of Velten has voted to end a lease for a Muslim prayer space following a resolution initiated by the AfD, sparking local criticism.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/german-town-council-votes-to-terminate-muslim-community-prayer-space-lea-1ee224.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1ee224.jpg",
+      "published_at": "2026-12-30T01:43:20Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-c8218cdd",
+      "title": "Smart Household Savings: Managing Costs While Keeping Your Home Pet-Safe",
+      "excerpt": "Navigate rising living costs with practical, pet-friendly cleaning strategies that save time and money without sacrificing your home's comfort.",
       "category": "home",
       "sub_category": "lifestyle",
       "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-your-home-and-pets-during-high-risk-fire-seasons-c2a121.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/c2a121.jpg",
-      "published_at": "2026-12-30T00:19:18Z",
+      "url": "https://cozyhomedispatch.com/articles/smart-household-savings-managing-costs-while-keeping-your-home-pet-safe-881a3c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/881a3c.jpg",
+      "published_at": "2026-12-30T01:36:03Z",
       "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
+      "persona": "Clean & Cozy Home Desk"
     },
     {
       "id": "rss-bd143ebd",
-      "title": "The Cat Café Reality: Assessing Feline Well-Being in Public Spaces",
-      "excerpt": "Cat cafés offer a unique social experience, but they present specific environmental challenges for our feline friends. Here is how to evaluate their welfare.",
+      "title": "The Truth About Cat Cafés: Prioritizing Feline Welfare Over Human Comfort",
+      "excerpt": "Cat cafés offer a unique social experience, but they present complex challenges for our feline companions. Here is how to spot a truly ethical establishment.",
       "category": "pet",
       "sub_category": "cats",
       "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-cat-caf-reality-assessing-feline-well-being-in-public-spaces-600171.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/600171.jpg",
-      "published_at": "2026-12-30T00:18:51Z",
+      "url": "https://cozyhomedispatch.com/articles/the-truth-about-cat-caf-s-prioritizing-feline-welfare-over-human-comfort-5d1d04.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/5d1d04.jpg",
+      "published_at": "2026-12-30T01:34:53Z",
       "is_evergreen": false,
       "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-97d3a714",
-      "title": "Zelenskyy Warns of Impending Russian Missile Campaign Ahead of New Year",
-      "excerpt": "Ukrainian officials have issued warnings regarding a potential large-scale Russian missile strike, urging citizens to prepare for infrastructure disruptions.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/zelenskyy-warns-of-impending-russian-missile-campaign-ahead-of-new-year-d23f30.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d23f30.jpg",
-      "published_at": "2026-12-30T00:18:22Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-9432dd87",
-      "title": "The 2026 Cookware Editors Actually Keep in Their Kitchen Cabinets",
-      "excerpt": "After a year of rigorous testing, our editorial team narrowed down the pots and pans that earned a permanent spot in our homes. Here are the top performers.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-2026-cookware-editors-actually-keep-in-their-kitchen-cabinets-33cd8c.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/33cd8c.jpg",
-      "published_at": "2026-12-29T22:18:25Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-940fa971",
-      "title": "How the 2026 Midterm Results Impact Your Local Wildlife and Pet Safety",
-      "excerpt": "Following recent election shifts, pet parents should understand how new environmental policies may influence local wildlife habitats and household safety.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/how-the-2026-midterm-results-impact-your-local-wildlife-and-pet-safety-d1c35d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d1c35d.jpg",
-      "published_at": "2026-12-29T22:17:11Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-0160d98c",
-      "title": "Cuba Reasserts ‘War of the Whole People’ Doctrine Following U.S. Strikes",
-      "excerpt": "Following recent U.S. military strikes on Havana, Cuban officials have signaled a return to the 'War of the Whole People' defensive doctrine.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/cuba-reasserts-war-of-the-whole-people-doctrine-following-u-s-strikes-682696.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/682696.jpg",
-      "published_at": "2026-12-29T21:44:57Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     },
     {
       "id": "rss-61263f43",
@@ -120,6 +81,19 @@
       "published_at": "2026-12-29T21:38:04Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-832700e7",
+      "title": "Marco Rubio’s Longstanding Focus on Cuba Policy and Foreign Affairs",
+      "excerpt": "An examination of Senator Marco Rubio's career-long commitment to Cuban policy and its influence on his evolving approach to U.S. foreign relations.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/marco-rubio-s-longstanding-focus-on-cuba-policy-and-foreign-affairs-9229f2.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9229f2.jpg",
+      "published_at": "2026-12-29T20:58:59Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
     },
     {
       "id": "rss-23b57865",
@@ -783,6 +757,32 @@
       "published_at": "2026-12-26T09:09:57Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-4a9fe308",
+      "title": "Taking Control of Your Smart Home Data: A Practical Guide for Pet Parents",
+      "excerpt": "New privacy features in home management apps mean you can finally opt out of data sharing. Here is how to secure your household's digital footprint today.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/taking-control-of-your-smart-home-data-a-practical-guide-for-pet-parents-e66c8a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e66c8a.jpg",
+      "published_at": "2026-12-26T08:10:04Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-c828d494",
+      "title": "Smart Pantry Prep: Building a Resilient Household Supply",
+      "excerpt": "When global shifts impact supply chains, smart home management keeps your household steady. Learn how to optimize your pantry and pet supplies for long-term stability.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/smart-pantry-prep-building-a-resilient-household-supply-68dfbb.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/68dfbb.jpg",
+      "published_at": "2026-12-26T04:00:08Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }
