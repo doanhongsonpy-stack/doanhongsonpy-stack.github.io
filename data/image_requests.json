@@ -1,5 +1,20 @@
 [
   {
+    "article_id": "rss-64253908",
+    "slug": "eco-friendly-winter-refresh-maintaining-a-non-toxic-pet-sanctuary",
+    "hash6": "93e1a2",
+    "title": "Eco-Friendly Winter Refresh: Maintaining a Non-Toxic Pet Sanctuary",
+    "category": "home",
+    "suggested_queries": [
+      "sunny clean modern living room",
+      "Eco-Friendly Winter Refresh: Maintaining a Non-Toxic Pet Sanctuary"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-30T02:17:21Z",
+    "updated_at": "2026-12-30T02:17:21Z"
+  },
+  {
     "article_id": "rss-6809a080",
     "slug": "kim-jong-un-vows-expansion-of-nuclear-arsenal-citing-u-s-policy",
     "hash6": "bd1015",
@@ -24,10 +39,12 @@
       "Washington DC federal courthouse building",
       "US Authorities Arrest Businessman Linked to Venezuelan President Maduro"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-30T01:39:04Z",
-    "updated_at": "2026-12-30T01:39:04Z"
+    "updated_at": "2026-12-30T02:19:12Z",
+    "image_local": "/assets/images/b5cae5.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/capitol-washington-dc-architecture-22546/\" target=\"_blank\" rel=\"noopener noreferrer\">JamesDeMers</a> via Pixabay"
   },
   {
     "article_id": "rss-ca8471ef",

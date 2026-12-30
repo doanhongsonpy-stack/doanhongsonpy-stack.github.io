@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-30T01:43:41Z",
-  "count": 296,
+  "generated_at": "2026-12-30T02:19:13Z",
+  "count": 300,
   "articles": [
+    {
+      "id": "rss-74acf584",
+      "title": "UN Emergency Session Reveals Growing Rift Between US and Europe Over Cuba",
+      "excerpt": "A recent United Nations emergency meeting has highlighted significant diplomatic friction as European allies distance themselves from the United States regarding Cuba policy.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/un-emergency-session-reveals-growing-rift-between-us-and-europe-over-cub-3d0f17.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/3d0f17.jpg",
+      "published_at": "2026-12-30T02:18:08Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-b4dbaf93",
+      "title": "Urban Daylighting: How Restored Waterways Inspire a Healthier, Fresher Home",
+      "excerpt": "London's project to unearth buried rivers offers a blueprint for U.S. homeowners to improve air quality and manage moisture through natural, eco-friendly strategies.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/urban-daylighting-how-restored-waterways-inspire-a-healthier-fresher-hom-ca6c0a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ca6c0a.jpg",
+      "published_at": "2026-12-30T02:17:44Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-63affb37",
+      "title": "Emergency Vet Visits and Your Job: Navigating Workplace Rights for Pet Parents",
+      "excerpt": "When a pet emergency strikes during work hours, knowing your rights and having a communication plan can help protect your career while you save your dog.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/emergency-vet-visits-and-your-job-navigating-workplace-rights-for-pet-pa-899dfe.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/899dfe.jpg",
+      "published_at": "2026-12-30T02:16:54Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
     {
       "id": "rss-84ed497a",
       "title": "German Town Council Votes to Terminate Muslim Community Prayer Space Lease",
@@ -42,6 +81,19 @@
       "published_at": "2026-12-30T01:34:53Z",
       "is_evergreen": false,
       "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-8b09ef83",
+      "title": "US Authorities Arrest Businessman Linked to Venezuelan President Maduro",
+      "excerpt": "The US Department of Justice has apprehended Walid Badih El Hage, alleging he engaged in bribery schemes to secure government contracts under Nicolas Maduro.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/us-authorities-arrest-businessman-linked-to-venezuelan-president-maduro-b5cae5.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b5cae5.jpg",
+      "published_at": "2026-12-30T01:13:25Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
     },
     {
       "id": "rss-61263f43",
@@ -731,58 +783,6 @@
       "published_at": "2026-12-26T10:00:00Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-e98dd7fd",
-      "title": "Streamline Your Laundry Room: How to Choose a Sorter for a Busy Pet Home",
-      "excerpt": "New market data shows a surge in laundry organization trends. Learn how to pick a space-saving sorter that handles pet hair and heavy loads with ease.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/streamline-your-laundry-room-how-to-choose-a-sorter-for-a-busy-pet-home-735e82.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/735e82.jpg",
-      "published_at": "2026-12-26T09:26:53Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-562ca3a0",
-      "title": "Russian Missile Strikes Target Kyiv Infrastructure Following End of Holiday Truce",
-      "excerpt": "Russian forces launched a series of missile strikes on Kyiv immediately following the conclusion of a temporary Christmas ceasefire, disrupting the city's water supply.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/russian-missile-strikes-target-kyiv-infrastructure-following-end-of-holi-241224.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/241224.jpg",
-      "published_at": "2026-12-26T09:09:57Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-4a9fe308",
-      "title": "Taking Control of Your Smart Home Data: A Practical Guide for Pet Parents",
-      "excerpt": "New privacy features in home management apps mean you can finally opt out of data sharing. Here is how to secure your household's digital footprint today.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/taking-control-of-your-smart-home-data-a-practical-guide-for-pet-parents-e66c8a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e66c8a.jpg",
-      "published_at": "2026-12-26T08:10:04Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-c828d494",
-      "title": "Smart Pantry Prep: Building a Resilient Household Supply",
-      "excerpt": "When global shifts impact supply chains, smart home management keeps your household steady. Learn how to optimize your pantry and pet supplies for long-term stability.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-pantry-prep-building-a-resilient-household-supply-68dfbb.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/68dfbb.jpg",
-      "published_at": "2026-12-26T04:00:08Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }
