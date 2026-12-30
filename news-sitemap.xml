@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/protecting-your-home-and-pets-during-high-risk-fire-seasons-c2a121.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T00:19:18Z</news:publication_date>
+      <news:title>Protecting Your Home and Pets During High-Risk Fire Seasons</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/the-cat-caf-reality-assessing-feline-well-being-in-public-spaces-600171.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T00:18:51Z</news:publication_date>
+      <news:title>The Cat Café Reality: Assessing Feline Well-Being in Public Spaces</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/zelenskyy-warns-of-impending-russian-missile-campaign-ahead-of-new-year-d23f30.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T00:18:22Z</news:publication_date>
+      <news:title>Zelenskyy Warns of Impending Russian Missile Campaign Ahead of New Year</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/the-2026-cookware-editors-actually-keep-in-their-kitchen-cabinets-33cd8c.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T13:37:57Z</news:publication_date>
       <news:title>Finland Investigates New Suspected Russian Airspace Violation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/3d-printed-homes-could-future-construction-change-how-we-keep-house-024d56.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T12:19:55Z</news:publication_date>
-      <news:title>3D-Printed Homes: Could Future Construction Change How We Keep House?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/federal-protection-proposed-for-rare-new-mexico-wildflower-e9f4c0.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T12:18:29Z</news:publication_date>
-      <news:title>Federal Protection Proposed for Rare New Mexico Wildflower</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/multan-sultans-owner-cites-market-realities-for-psl-overseas-spending-4ef0ef.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T12:17:52Z</news:publication_date>
-      <news:title>Multan Sultans Owner Cites Market Realities for PSL Overseas Spending</news:title>
     </news:news>
   </url>
 </urlset>

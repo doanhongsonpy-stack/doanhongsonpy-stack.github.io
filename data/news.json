@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-29T22:22:40Z",
-  "count": 295,
+  "generated_at": "2026-12-30T00:20:48Z",
+  "count": 298,
   "articles": [
+    {
+      "id": "rss-573d4b37",
+      "title": "Protecting Your Home and Pets During High-Risk Fire Seasons",
+      "excerpt": "Practical strategies for safeguarding your household and animal companions when local fire risks and environmental stressors spike in your community.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-your-home-and-pets-during-high-risk-fire-seasons-c2a121.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c2a121.jpg",
+      "published_at": "2026-12-30T00:19:18Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-bd143ebd",
+      "title": "The Cat Café Reality: Assessing Feline Well-Being in Public Spaces",
+      "excerpt": "Cat cafés offer a unique social experience, but they present specific environmental challenges for our feline friends. Here is how to evaluate their welfare.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-cat-caf-reality-assessing-feline-well-being-in-public-spaces-600171.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/600171.jpg",
+      "published_at": "2026-12-30T00:18:51Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-97d3a714",
+      "title": "Zelenskyy Warns of Impending Russian Missile Campaign Ahead of New Year",
+      "excerpt": "Ukrainian officials have issued warnings regarding a potential large-scale Russian missile strike, urging citizens to prepare for infrastructure disruptions.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/zelenskyy-warns-of-impending-russian-missile-campaign-ahead-of-new-year-d23f30.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d23f30.jpg",
+      "published_at": "2026-12-30T00:18:22Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-9432dd87",
       "title": "The 2026 Cookware Editors Actually Keep in Their Kitchen Cabinets",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-26T09:09:57Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-4a9fe308",
-      "title": "Taking Control of Your Smart Home Data: A Practical Guide for Pet Parents",
-      "excerpt": "New privacy features in home management apps mean you can finally opt out of data sharing. Here is how to secure your household's digital footprint today.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/taking-control-of-your-smart-home-data-a-practical-guide-for-pet-parents-e66c8a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e66c8a.jpg",
-      "published_at": "2026-12-26T08:10:04Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-c828d494",
-      "title": "Smart Pantry Prep: Building a Resilient Household Supply",
-      "excerpt": "When global shifts impact supply chains, smart home management keeps your household steady. Learn how to optimize your pantry and pet supplies for long-term stability.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-pantry-prep-building-a-resilient-household-supply-68dfbb.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/68dfbb.jpg",
-      "published_at": "2026-12-26T04:00:08Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-4b8fe29f",
-      "title": "Forest Conservation Abroad: What It Means for Your Pet's Home Supplies",
-      "excerpt": "New South Wales is phasing out native forest logging by 2030. Here is how international timber shifts impact U.S. pet owners and your home supply chain.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/forest-conservation-abroad-what-it-means-for-your-pet-s-home-supplies-d968df.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d968df.jpg",
-      "published_at": "2026-12-25T17:35:14Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
