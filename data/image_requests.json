@@ -9,10 +9,12 @@
       "organized modern kitchen pantry",
       "Smart Home Maintenance: Tracking Corporate Shifts and Your Pantry"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-30T05:37:55Z",
-    "updated_at": "2026-12-30T05:37:55Z"
+    "updated_at": "2026-12-30T06:18:57Z",
+    "image_local": "/assets/images/4cce21.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/cabinet-spices-orderly-organize-334128/\" target=\"_blank\" rel=\"noopener noreferrer\">LouAnnClark</a> via Pixabay"
   },
   {
     "article_id": "rss-501153b6",
@@ -24,10 +26,12 @@
       "sustainable pet food bowl",
       "New EU Deforestation Law: What It Means for Your Pet’s Food Supply"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-30T05:34:48Z",
-    "updated_at": "2026-12-30T05:34:48Z"
+    "updated_at": "2026-12-30T06:19:19Z",
+    "image_local": "/assets/images/dd4064.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/food-bowl-fressnapf-dog-food-281978/\" target=\"_blank\" rel=\"noopener noreferrer\">kalhh</a> via Pixabay"
   },
   {
     "article_id": "rss-330748ab",
@@ -39,10 +43,12 @@
       "suburban backyard garden fence",
       "Protecting Your Backyard: How to Monitor Local Wildlife and Pet Safety"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-30T05:33:58Z",
-    "updated_at": "2026-12-30T05:33:58Z"
+    "updated_at": "2026-12-30T06:20:04Z",
+    "image_local": "/assets/images/78ed84.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@lolita_nz?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Lolita Alekseeva</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-7b24c5d5",

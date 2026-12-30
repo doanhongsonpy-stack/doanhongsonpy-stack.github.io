@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-30T05:39:58Z",
-  "count": 298,
+  "generated_at": "2026-12-30T06:20:05Z",
+  "count": 304,
   "articles": [
+    {
+      "id": "rss-9432dd87",
+      "title": "The 2026 Cookware Our Editors Actually Use Every Single Day",
+      "excerpt": "We tested dozens of pots and pans this year. These are the specific pieces that earned a permanent spot in our kitchens and survived our rigorous daily testing.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-2026-cookware-our-editors-actually-use-every-single-day-a9f2bc.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a9f2bc.jpg",
+      "published_at": "2026-12-30T06:18:25Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-1cc98f12",
+      "title": "Preparing Your Pet for Extreme Weather: Lessons from Global Storm Patterns",
+      "excerpt": "As global weather patterns shift, pet parents must prioritize disaster readiness. Here is how to secure your home and animals against the rising threat of storms.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/preparing-your-pet-for-extreme-weather-lessons-from-global-storm-pattern-79fe85.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/79fe85.jpg",
+      "published_at": "2026-12-30T06:17:54Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-61f3c4e1",
+      "title": "California Braces for Series of Intense Storms as East Coast Recovers",
+      "excerpt": "California faces a multi-day deluge of rain and heavy mountain snow as the U.S. East Coast continues cleanup efforts following a recent nor'easter.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/california-braces-for-series-of-intense-storms-as-east-coast-recovers-c76753.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c76753.jpg",
+      "published_at": "2026-12-30T06:16:54Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-b4dbaf93",
       "title": "Urban Rewilding: What London’s Lost Rivers Teach Us About Home Water Health",
@@ -27,6 +66,32 @@
       "url": "https://cozyhomedispatch.com/articles/kentucky-rescue-operation-what-to-know-when-helping-neglected-animals-ba383e.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/ba383e.jpg",
       "published_at": "2026-12-30T05:37:23Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-330748ab",
+      "title": "Protecting Your Backyard: How to Monitor Local Wildlife and Pet Safety",
+      "excerpt": "As conservation efforts expand, pet parents should stay informed about local wildlife interactions to ensure the safety of their domestic animals at home.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-your-backyard-how-to-monitor-local-wildlife-and-pet-safety-78ed84.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/78ed84.jpg",
+      "published_at": "2026-12-30T04:28:04Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-501153b6",
+      "title": "New EU Deforestation Law: What It Means for Your Pet’s Food Supply",
+      "excerpt": "The EU’s new anti-deforestation mandate is changing global supply chains. Here is how these international shifts impact the ingredients in your pet's bowl.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/new-eu-deforestation-law-what-it-means-for-your-pet-s-food-supply-dd4064.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/dd4064.jpg",
+      "published_at": "2026-12-30T04:12:21Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
     },
@@ -499,6 +564,19 @@
       "persona": "Smart Kitchen & Living Editor"
     },
     {
+      "id": "rss-64253908",
+      "title": "Smart Home Maintenance: Tracking Corporate Shifts and Your Pantry",
+      "excerpt": "Understanding how corporate stability impacts your household goods and the practical steps to keep your kitchen running efficiently for your pets and family.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/smart-home-maintenance-tracking-corporate-shifts-and-your-pantry-4cce21.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4cce21.jpg",
+      "published_at": "2026-12-28T14:00:00Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
       "id": "rss-baf86442",
       "title": "Aldi Freezer Staples: Optimizing Your Kitchen Inventory for Efficiency",
       "excerpt": "Master your grocery budget and kitchen organization by leveraging Aldi's best-kept secrets, from high-protein frozen staples to smart pantry management strategies.",
@@ -705,84 +783,6 @@
       "published_at": "2026-12-26T10:18:28Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-7d9560b3",
-      "title": "New Pet Food Safety Alert: Checking Your Pantry for Recent Recalls",
-      "excerpt": "A recent dog food recall has prompted safety warnings for U.S. pet owners. Learn how to identify affected lots and protect your household from potential contamination.",
-      "category": "pet",
-      "sub_category": "pet-alerts",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/new-pet-food-safety-alert-checking-your-pantry-for-recent-recalls-70b67d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/70b67d.jpg",
-      "published_at": "2026-12-26T10:18:11Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-45b36c3b",
-      "title": "Sudan Alleges Ethiopian Incursion as Border Tensions Escalate Near RSF Fronts",
-      "excerpt": "Sudan accuses Ethiopia of supporting RSF territorial advances, while Addis Ababa denies involvement and calls for a ceasefire amid rising regional instability.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/sudan-alleges-ethiopian-incursion-as-border-tensions-escalate-near-rsf-f-3ea439.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/3ea439.jpg",
-      "published_at": "2026-12-26T10:17:54Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-6f671392",
-      "title": "Congo Ebola Outbreak Death Toll Surpasses 7,000 as Health Crisis Intensifies",
-      "excerpt": "The Democratic Republic of Congo reaches a grim milestone as health officials confirm that over 7,000 individuals have died during the ongoing Ebola virus outbreak.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/congo-ebola-outbreak-death-toll-surpasses-7-000-as-health-crisis-intensi-28300d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/28300d.jpg",
-      "published_at": "2026-12-26T10:13:23Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-e31c16d9",
-      "title": "Virginia Auto Shop Owners Drive Legislative Reform for Rainwater Harvesting",
-      "excerpt": "A family-owned automotive business in Southeastern Virginia has successfully lobbied for state law changes to promote sustainable water management and conservation.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/virginia-auto-shop-owners-drive-legislative-reform-for-rainwater-harvest-274602.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/274602.jpg",
-      "published_at": "2026-12-26T10:00:00Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-e98dd7fd",
-      "title": "Streamline Your Laundry Room: How to Choose a Sorter for a Busy Pet Home",
-      "excerpt": "New market data shows a surge in laundry organization trends. Learn how to pick a space-saving sorter that handles pet hair and heavy loads with ease.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/streamline-your-laundry-room-how-to-choose-a-sorter-for-a-busy-pet-home-735e82.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/735e82.jpg",
-      "published_at": "2026-12-26T09:26:53Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-562ca3a0",
-      "title": "Russian Missile Strikes Target Kyiv Infrastructure Following End of Holiday Truce",
-      "excerpt": "Russian forces launched a series of missile strikes on Kyiv immediately following the conclusion of a temporary Christmas ceasefire, disrupting the city's water supply.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/russian-missile-strikes-target-kyiv-infrastructure-following-end-of-holi-241224.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/241224.jpg",
-      "published_at": "2026-12-26T09:09:57Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
