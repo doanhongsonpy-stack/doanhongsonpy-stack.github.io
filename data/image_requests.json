@@ -1,48 +1,63 @@
 [
   {
-    "article_id": "rss-2c4a7a5a",
-    "slug": "two-air-force-f-16-fighter-jets-collide-on-tarmac-at-arizona-airport",
-    "hash6": "51b10f",
-    "title": "Two Air Force F-16 Fighter Jets Collide on Tarmac at Arizona Airport",
-    "category": "world",
-    "suggested_queries": [
-      "military fighter jets on desert runway",
-      "Two Air Force F-16 Fighter Jets Collide on Tarmac at Arizona Airport"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-30T04:18:34Z",
-    "updated_at": "2026-12-30T04:18:34Z"
-  },
-  {
-    "article_id": "rss-816edc1d",
-    "slug": "at-least-41-dead-following-major-truck-accident-in-central-nigeria",
-    "hash6": "c05518",
-    "title": "At Least 41 Dead Following Major Truck Accident in Central Nigeria",
-    "category": "world",
-    "suggested_queries": [
-      "central nigeria highway landscape road",
-      "At Least 41 Dead Following Major Truck Accident in Central Nigeria"
-    ],
-    "status": "pending",
-    "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-30T04:18:04Z",
-    "updated_at": "2026-12-30T04:18:04Z"
-  },
-  {
     "article_id": "rss-64253908",
-    "slug": "eco-friendly-winter-refresh-maintaining-a-non-toxic-pet-sanctuary",
-    "hash6": "93e1a2",
-    "title": "Eco-Friendly Winter Refresh: Maintaining a Non-Toxic Pet Sanctuary",
+    "slug": "smart-home-maintenance-tracking-corporate-shifts-and-your-pantry",
+    "hash6": "4cce21",
+    "title": "Smart Home Maintenance: Tracking Corporate Shifts and Your Pantry",
     "category": "home",
     "suggested_queries": [
-      "sunny clean modern living room",
-      "Eco-Friendly Winter Refresh: Maintaining a Non-Toxic Pet Sanctuary"
+      "organized modern kitchen pantry",
+      "Smart Home Maintenance: Tracking Corporate Shifts and Your Pantry"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-30T02:17:21Z",
-    "updated_at": "2026-12-30T02:17:21Z"
+    "created_at": "2026-12-30T05:37:55Z",
+    "updated_at": "2026-12-30T05:37:55Z"
+  },
+  {
+    "article_id": "rss-501153b6",
+    "slug": "new-eu-deforestation-law-what-it-means-for-your-pet-s-food-supply",
+    "hash6": "dd4064",
+    "title": "New EU Deforestation Law: What It Means for Your Pet’s Food Supply",
+    "category": "pet",
+    "suggested_queries": [
+      "sustainable pet food bowl",
+      "New EU Deforestation Law: What It Means for Your Pet’s Food Supply"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-30T05:34:48Z",
+    "updated_at": "2026-12-30T05:34:48Z"
+  },
+  {
+    "article_id": "rss-330748ab",
+    "slug": "protecting-your-backyard-how-to-monitor-local-wildlife-and-pet-safety",
+    "hash6": "78ed84",
+    "title": "Protecting Your Backyard: How to Monitor Local Wildlife and Pet Safety",
+    "category": "pet",
+    "suggested_queries": [
+      "suburban backyard garden fence",
+      "Protecting Your Backyard: How to Monitor Local Wildlife and Pet Safety"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-30T05:33:58Z",
+    "updated_at": "2026-12-30T05:33:58Z"
+  },
+  {
+    "article_id": "rss-7b24c5d5",
+    "slug": "the-great-desert-skink-lessons-in-burrowing-and-habitat-safety",
+    "hash6": "9c390d",
+    "title": "The Great Desert Skink: Lessons in Burrowing and Habitat Safety",
+    "category": "pet",
+    "suggested_queries": [
+      "Australian desert landscape skink",
+      "The Great Desert Skink: Lessons in Burrowing and Habitat Safety"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-30T05:32:30Z",
+    "updated_at": "2026-12-30T05:32:30Z"
   },
   {
     "article_id": "rss-6809a080",
@@ -69,12 +84,10 @@
       "Washington DC federal courthouse building",
       "US Authorities Arrest Businessman Linked to Venezuelan President Maduro"
     ],
-    "status": "fulfilled",
+    "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-30T01:39:04Z",
-    "updated_at": "2026-12-30T02:19:12Z",
-    "image_local": "/assets/images/b5cae5.jpg",
-    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/capitol-washington-dc-architecture-22546/\" target=\"_blank\" rel=\"noopener noreferrer\">JamesDeMers</a> via Pixabay"
+    "updated_at": "2026-12-30T01:39:04Z"
   },
   {
     "article_id": "rss-ca8471ef",
