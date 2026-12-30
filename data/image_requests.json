@@ -9,10 +9,12 @@
       "California coastline storm clouds",
       "California Braces for Prolonged Winter Storm Conditions Through New Year"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-30T20:18:28Z",
-    "updated_at": "2026-12-30T20:18:28Z"
+    "updated_at": "2026-12-30T22:18:33Z",
+    "image_local": "/assets/images/306ccb.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@stewi?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Stephan Widua</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-f5ce06f6",
@@ -56,10 +58,12 @@
       "saguaro cactus desert sunset landscape",
       "Protecting Your Pets as Southwest Cacti Face Unprecedented Die-Offs"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-30T18:18:17Z",
-    "updated_at": "2026-12-30T18:18:17Z"
+    "updated_at": "2026-12-30T22:19:52Z",
+    "image_local": "/assets/images/aa6e14.jpg",
+    "media_credit_html": "Photo by <a href=\"https://pixabay.com/photos/dog-animal-puppy-pet-mammal-4390885/\" target=\"_blank\" rel=\"noopener noreferrer\">minka2507</a> via Pixabay"
   },
   {
     "article_id": "rss-cf83d593",

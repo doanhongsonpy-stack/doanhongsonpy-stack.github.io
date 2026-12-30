@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-30T20:21:27Z",
-  "count": 320,
+  "generated_at": "2026-12-30T22:19:54Z",
+  "count": 325,
   "articles": [
+    {
+      "id": "rss-fe636f90",
+      "title": "Wildlife Conservation and Your Pet: Lessons from the 2026 Mongabay Newscast",
+      "excerpt": "Discover how global conservation efforts impact your household and learn essential steps to protect your pets from emerging environmental risks and local wildlife interactions.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/wildlife-conservation-and-your-pet-lessons-from-the-2026-mongabay-newsca-6cd236.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/6cd236.jpg",
+      "published_at": "2026-12-30T22:18:02Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-9a515b5d",
+      "title": "Sudan Submits Evidence to UN Alleging Ethiopian Involvement in Drone Attacks",
+      "excerpt": "Sudan's foreign ministry has formally presented the United Nations with evidence alleging that Ethiopia allowed its territory to be used for drone strikes.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/sudan-submits-evidence-to-un-alleging-ethiopian-involvement-in-drone-att-da510a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/da510a.jpg",
+      "published_at": "2026-12-30T22:17:36Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-2181d6c5",
+      "title": "Scaling Back: Lessons in Intentional Living from Rural Homesteaders",
+      "excerpt": "A Mumbai couple's transition to a 3.5-acre rural homestead offers practical blueprints for U.S. households looking to simplify, reduce waste, and reconnect with nature.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/scaling-back-lessons-in-intentional-living-from-rural-homesteaders-d4a4ee.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d4a4ee.jpg",
+      "published_at": "2026-12-30T22:17:07Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-ccdbbb77",
       "title": "Finding Joy: How to Document Your Cat’s Daily Moments at Home",
@@ -44,6 +83,19 @@
       "persona": "Smart Kitchen & Living Editor"
     },
     {
+      "id": "rss-6fae8133",
+      "title": "California Braces for Prolonged Winter Storm Conditions Through New Year",
+      "excerpt": "A powerful winter storm is currently impacting California with high winds, heavy precipitation, and dangerous coastal conditions as the state enters the new year.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/california-braces-for-prolonged-winter-storm-conditions-through-new-year-306ccb.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/306ccb.jpg",
+      "published_at": "2026-12-30T19:57:31Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
       "id": "rss-cb621506",
       "title": "Toxic Arsenic Risks: What Pet Parents Need to Know About Water Safety",
       "excerpt": "Recent research on long-term environmental contamination highlights the importance of water safety for pets. Learn how to protect your animals from hidden toxins.",
@@ -68,6 +120,19 @@
       "published_at": "2026-12-30T18:17:30Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-033844bd",
+      "title": "Protecting Your Pets as Southwest Cacti Face Unprecedented Die-Offs",
+      "excerpt": "Extreme heat is causing desert cacti to collapse across the U.S. Southwest. Learn how to keep your pets safe from decaying spines and changing desert landscapes.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-your-pets-as-southwest-cacti-face-unprecedented-die-offs-aa6e14.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/aa6e14.jpg",
+      "published_at": "2026-12-30T17:56:23Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
     },
     {
       "id": "rss-21a34c60",
@@ -718,71 +783,6 @@
       "published_at": "2026-12-29T05:12:19Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-fc498b86",
-      "title": "Managing Household Costs: Smart Strategies for Pet Parents",
-      "excerpt": "With rising living costs affecting households everywhere, learn how to streamline your home maintenance and pet care routines to save time and money effectively.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/managing-household-costs-smart-strategies-for-pet-parents-dd83fc.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/dd83fc.jpg",
-      "published_at": "2026-12-29T05:05:40Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-3e7c4ef2",
-      "title": "Mercury Risks: What Amazon River Contamination Means for U.S. Pet Owners",
-      "excerpt": "A major investigation into Amazonian mercury contamination highlights the dangers of heavy metals in aquatic ecosystems, offering a reminder for U.S. pet safety.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/mercury-risks-what-amazon-river-contamination-means-for-u-s-pet-owners-ff739b.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ff739b.jpg",
-      "published_at": "2026-12-29T04:59:48Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-c9642178",
-      "title": "Restoring Your Home’s Hidden Architectural Gems: A Practical Guide",
-      "excerpt": "When you uncover original period features like a hidden fireplace, proper care is essential. Learn how to safely restore and maintain these historic finds.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/restoring-your-home-s-hidden-architectural-gems-a-practical-guide-aa5e28.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/aa5e28.jpg",
-      "published_at": "2026-12-28T23:00:00Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-e9e7735e",
-      "title": "South Asian Food Inc. Recalls Dry Silver Pomfret Over Safety Concerns",
-      "excerpt": "A New York distributor has issued a recall for uneviscerated dried fish, which poses a significant risk of botulism if stored or consumed improperly.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/south-asian-food-inc-recalls-dry-silver-pomfret-over-safety-concerns-f426fb.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/f426fb.jpg",
-      "published_at": "2026-12-28T22:36:00Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-64253908",
-      "title": "Smart Home Maintenance: Tracking Corporate Shifts and Your Pantry",
-      "excerpt": "Understanding how corporate stability impacts your household goods and the practical steps to keep your kitchen running efficiently for your pets and family.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-home-maintenance-tracking-corporate-shifts-and-your-pantry-4cce21.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/4cce21.jpg",
-      "published_at": "2026-12-28T14:00:00Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }
