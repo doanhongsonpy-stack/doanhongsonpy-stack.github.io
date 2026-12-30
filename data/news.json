@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-30T13:37:53Z",
+  "generated_at": "2026-12-30T14:25:51Z",
   "count": 311,
   "articles": [
+    {
+      "id": "rss-8e140a3a",
+      "title": "7 Reliable Sources for Affordable, High-Quality Cast Iron Cookware",
+      "excerpt": "Upgrade your kitchen staples without overspending. Discover the best retailers for durable cast iron skillets, Dutch ovens, and griddles that last a lifetime.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/7-reliable-sources-for-affordable-high-quality-cast-iron-cookware-46538d.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/46538d.jpg",
+      "published_at": "2026-12-30T14:21:05Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-0064e313",
+      "title": "The Science of the Tap: Why Cats Crave Running Water and How to Help",
+      "excerpt": "A viral street cat's clever fountain trick highlights a deep-seated feline instinct for fresh, moving water that every indoor cat parent should understand.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-science-of-the-tap-why-cats-crave-running-water-and-how-to-help-de15e3.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/de15e3.jpg",
+      "published_at": "2026-12-30T14:18:37Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
     {
       "id": "rss-5d0f2d22",
       "title": "UK Labor Market Faces Structural Shift as AI Integration Accelerates by 2027",
@@ -187,19 +213,6 @@
       "persona": "Feline Behavior Editor"
     },
     {
-      "id": "rss-ca8471ef",
-      "title": "Google Reports Theft of Proprietary AI Code Following Christmas Cyber-Attack",
-      "excerpt": "Google has confirmed a security breach involving the theft of proprietary artificial intelligence code, marking a significant incident in a wave of cyber-attacks.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/google-reports-theft-of-proprietary-ai-code-following-christmas-cyber-at-e6a518.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e6a518.jpg",
-      "published_at": "2026-12-30T01:21:01Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
       "id": "rss-8b09ef83",
       "title": "US Authorities Arrest Businessman Linked to Venezuelan President Maduro",
       "excerpt": "The US Department of Justice has apprehended Walid Badih El Hage, alleging he engaged in bribery schemes to secure government contracts under Nicolas Maduro.",
@@ -250,19 +263,6 @@
       "published_at": "2026-12-29T21:38:04Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-f2b44bfe",
-      "title": "Aid Group Reports Over 5,700 Migrant Deaths on Routes to Spain This Year",
-      "excerpt": "A prominent aid organization has confirmed that more than 5,700 individuals perished attempting to reach Spain by sea in 2024, highlighting ongoing migration risks.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/aid-group-reports-over-5-700-migrant-deaths-on-routes-to-spain-this-year-23f8a1.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/23f8a1.jpg",
-      "published_at": "2026-12-29T21:06:31Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     },
     {
       "id": "rss-832700e7",
