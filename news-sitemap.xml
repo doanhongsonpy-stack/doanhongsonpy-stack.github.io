@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/the-dry-january-kitchen-organizing-your-home-for-a-low-alcohol-lifestyle-3e3f8f.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T08:18:09Z</news:publication_date>
+      <news:title>The Dry January Kitchen: Organizing Your Home for a Low-Alcohol Lifestyle</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/pet-emergencies-and-your-job-navigating-workplace-rights-for-dog-parents-7f71b1.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T08:17:51Z</news:publication_date>
+      <news:title>Pet Emergencies and Your Job: Navigating Workplace Rights for Dog Parents</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/florida-authorities-arrest-mother-after-infant-discovered-alone-in-locke-6fa0eb.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T08:17:12Z</news:publication_date>
+      <news:title>Florida Authorities Arrest Mother After Infant Discovered Alone in Locked Vehicle</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/the-2026-cookware-our-editors-actually-use-every-single-day-a9f2bc.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T00:16:52Z</news:publication_date>
       <news:title>Israel Claims Assassination of Hezbollah Chief of Staff Amid Regional Escalation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/dominican-republic-seizes-cuba-bound-fuel-shipment-with-u-s-assistance-ce2fe5.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T00:00:02Z</news:publication_date>
-      <news:title>Dominican Republic Seizes Cuba-Bound Fuel Shipment with U.S. Assistance</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/new-nor-easter-threatens-post-holiday-travel-across-united-states-3dde1b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:30:51Z</news:publication_date>
-      <news:title>New Nor'easter Threatens Post-Holiday Travel Across United States</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/dominican-republic-seizes-70-000-gallons-of-diesel-bound-for-cuba-980b5e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T23:05:54Z</news:publication_date>
-      <news:title>Dominican Republic Seizes 70,000 Gallons of Diesel Bound for Cuba</news:title>
     </news:news>
   </url>
 </urlset>

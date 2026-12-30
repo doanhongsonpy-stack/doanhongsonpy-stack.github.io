@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-30T06:20:05Z",
-  "count": 304,
+  "generated_at": "2026-12-30T08:18:56Z",
+  "count": 307,
   "articles": [
+    {
+      "id": "rss-65b54447",
+      "title": "The Dry January Kitchen: Organizing Your Home for a Low-Alcohol Lifestyle",
+      "excerpt": "Transform your kitchen and social habits this January with expert-backed strategies for managing temptation and curating a sophisticated non-alcoholic home bar.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/the-dry-january-kitchen-organizing-your-home-for-a-low-alcohol-lifestyle-3e3f8f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/3e3f8f.jpg",
+      "published_at": "2026-12-30T08:18:09Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-63affb37",
+      "title": "Pet Emergencies and Your Job: Navigating Workplace Rights for Dog Parents",
+      "excerpt": "When a veterinary crisis strikes during work hours, knowing your rights and how to communicate with your employer can protect both your dog and your career.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/pet-emergencies-and-your-job-navigating-workplace-rights-for-dog-parents-7f71b1.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/7f71b1.jpg",
+      "published_at": "2026-12-30T08:17:51Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-63987ba9",
+      "title": "Florida Authorities Arrest Mother After Infant Discovered Alone in Locked Vehicle",
+      "excerpt": "A Florida woman faces charges after a bystander alerted law enforcement to an infant left unattended in a parked car during a shopping trip, sparking local safety concerns.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/florida-authorities-arrest-mother-after-infant-discovered-alone-in-locke-6fa0eb.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/6fa0eb.jpg",
+      "published_at": "2026-12-30T08:17:12Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-9432dd87",
       "title": "The 2026 Cookware Our Editors Actually Use Every Single Day",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/3d-printed-homes-could-future-construction-change-how-we-keep-house-024d56.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/024d56.jpg",
       "published_at": "2026-12-26T12:19:55Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-51058b97",
-      "title": "Federal Protection Proposed for Rare New Mexico Wildflower",
-      "excerpt": "The U.S. Fish and Wildlife Service moves to protect the Clover’s cactus and its habitat, signaling a shift in Southwest conservation efforts for local pet owners.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/federal-protection-proposed-for-rare-new-mexico-wildflower-e9f4c0.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e9f4c0.jpg",
-      "published_at": "2026-12-26T12:18:29Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-6cd6c773",
-      "title": "Multan Sultans Owner Cites Market Realities for PSL Overseas Spending",
-      "excerpt": "The owner of the Multan Sultans franchise defends recent high-value overseas player acquisitions as a necessary response to competitive global cricket markets.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/multan-sultans-owner-cites-market-realities-for-psl-overseas-spending-4ef0ef.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/4ef0ef.jpg",
-      "published_at": "2026-12-26T12:17:52Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-b899a0e6",
-      "title": "Frozen Pizza Recall: Plastic Contamination Risks in Five States",
-      "excerpt": "A recent USDA recall warns of plastic fragments in frozen pizzas. Learn how to identify affected batches and keep your kitchen safe from foreign material hazards.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/frozen-pizza-recall-plastic-contamination-risks-in-five-states-1dd013.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1dd013.jpg",
-      "published_at": "2026-12-26T10:18:28Z",
       "is_evergreen": false,
       "persona": "Clean & Cozy Home Desk"
     }
