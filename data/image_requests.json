@@ -1,35 +1,78 @@
 [
   {
-    "article_id": "rss-67e54555",
-    "slug": "why-a-candle-warmer-lamp-is-the-smartest-kitchen-lighting-upgrade-under",
-    "hash6": "ead71a",
-    "title": "Why a Candle Warmer Lamp Is the Smartest Kitchen Lighting Upgrade Under $30",
-    "category": "home",
+    "article_id": "rss-018c887a",
+    "slug": "decoding-cat-vomit-when-to-clean-up-and-when-to-call-the-vet",
+    "hash6": "938779",
+    "title": "Decoding Cat Vomit: When to Clean Up and When to Call the Vet",
+    "category": "pet",
     "suggested_queries": [
-      "cozy kitchen counter lamp ambient light",
-      "Why a Candle Warmer Lamp Is the Smartest Kitchen Lighting Upgrade Under $30"
+      "indoor cat resting on floor",
+      "Decoding Cat Vomit: When to Clean Up and When to Call the Vet"
     ],
     "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-30T10:17:30Z",
-    "updated_at": "2026-12-30T10:17:30Z"
+    "created_at": "2026-12-30T13:37:21Z",
+    "updated_at": "2026-12-30T13:37:21Z"
   },
   {
-    "article_id": "rss-280b483c",
-    "slug": "federal-data-shows-significant-reduction-in-u-s-social-safety-net-partic",
-    "hash6": "63310c",
-    "title": "Federal Data Shows Significant Reduction in U.S. Social Safety Net Participation",
+    "article_id": "rss-68a522b8",
+    "slug": "nigeria-police-launch-manhunt-for-seyi-vibez-following-fatal-concert-unr",
+    "hash6": "c87c2e",
+    "title": "Nigeria Police Launch Manhunt for Seyi Vibez Following Fatal Concert Unrest",
     "category": "world",
     "suggested_queries": [
-      "washington dc capitol building sunset",
-      "Federal Data Shows Significant Reduction in U.S. Social Safety Net Participation"
+      "Lagos Nigeria city skyline dusk",
+      "Nigeria Police Launch Manhunt for Seyi Vibez Following Fatal Concert Unrest"
     ],
-    "status": "fulfilled",
+    "status": "pending",
     "reason": "no_clean_stock_passed_vision_qc",
-    "created_at": "2026-12-30T10:16:38Z",
-    "updated_at": "2026-12-30T12:18:00Z",
-    "image_local": "/assets/images/63310c.jpg",
-    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@someguy?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Andy Feliciotti</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+    "created_at": "2026-12-30T13:34:09Z",
+    "updated_at": "2026-12-30T13:34:09Z"
+  },
+  {
+    "article_id": "rss-ffac0d09",
+    "slug": "santos-goalkeeper-diogenes-dies-following-speedboat-accident-in-brazil",
+    "hash6": "794496",
+    "title": "Santos Goalkeeper Diogenes Dies Following Speedboat Accident in Brazil",
+    "category": "world",
+    "suggested_queries": [
+      "brazilian coastline aerial view",
+      "Santos Goalkeeper Diogenes Dies Following Speedboat Accident in Brazil"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-30T13:33:22Z",
+    "updated_at": "2026-12-30T13:33:22Z"
+  },
+  {
+    "article_id": "rss-e9bc3d9c",
+    "slug": "deadly-strikes-reported-in-russia-and-ukraine-ahead-of-proposed-new-year",
+    "hash6": "f79452",
+    "title": "Deadly Strikes Reported in Russia and Ukraine Ahead of Proposed New Year Truce",
+    "category": "world",
+    "suggested_queries": [
+      "urban cityscape winter conflict scene",
+      "Deadly Strikes Reported in Russia and Ukraine Ahead of Proposed New Year Truce"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-30T13:32:33Z",
+    "updated_at": "2026-12-30T13:32:33Z"
+  },
+  {
+    "article_id": "rss-6b1b6017",
+    "slug": "pentagon-report-highlights-accelerated-chinese-military-modernization-ne",
+    "hash6": "ca8f93",
+    "title": "Pentagon Report Highlights Accelerated Chinese Military Modernization Near Taiwan",
+    "category": "world",
+    "suggested_queries": [
+      "Taiwan Strait naval patrol",
+      "Pentagon Report Highlights Accelerated Chinese Military Modernization Near Taiwan"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-30T13:31:57Z",
+    "updated_at": "2026-12-30T13:31:57Z"
   },
   {
     "article_id": "rss-ce36248f",
@@ -152,10 +195,12 @@
       "Washington DC federal courthouse building",
       "US Authorities Arrest Businessman Linked to Venezuelan President Maduro"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-30T01:39:04Z",
-    "updated_at": "2026-12-30T01:39:04Z"
+    "updated_at": "2026-12-30T09:26:43Z",
+    "image_local": "/assets/images/b5cae5.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@vincentyuan87?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Vincent Y @USA</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-ca8471ef",
@@ -167,10 +212,12 @@
       "modern glass office building exterior",
       "Google Reports Theft of Proprietary AI Code Following Christmas Cyber-Attack"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-30T01:37:51Z",
-    "updated_at": "2026-12-30T01:37:51Z"
+    "updated_at": "2026-12-30T09:27:05Z",
+    "image_local": "/assets/images/e6a518.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@dimaspros?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Dimitris Asproloupos</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-832700e7",
@@ -199,10 +246,12 @@
       "Atlantic Ocean maritime horizon",
       "Aid Group Reports Over 5,700 Migrant Deaths on Routes to Spain This Year"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-29T21:40:00Z",
-    "updated_at": "2026-12-29T21:40:00Z"
+    "updated_at": "2026-12-30T09:27:32Z",
+    "image_local": "/assets/images/23f8a1.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@xcrap?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">César Couto</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-39ec6dad",
