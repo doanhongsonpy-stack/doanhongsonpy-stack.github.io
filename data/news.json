@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-30T14:25:51Z",
-  "count": 311,
+  "generated_at": "2026-12-30T16:22:41Z",
+  "count": 314,
   "articles": [
+    {
+      "id": "rss-21a34c60",
+      "title": "Maximize Your Pantry Space and Budget During Goldbelly’s Winter Sale",
+      "excerpt": "Streamline your post-holiday kitchen with smart bulk-buy strategies and professional storage tips while scoring up to 39% off premium food deliveries.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/maximize-your-pantry-space-and-budget-during-goldbelly-s-winter-sale-fe0d15.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/fe0d15.jpg",
+      "published_at": "2026-12-30T16:18:27Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-08e74bf6",
+      "title": "Why Your Golden Retriever Greets You With a Toy and How to Manage High-Energy Welcomes",
+      "excerpt": "Discover the sweet science behind Archie the Golden Retriever's toy-carrying habit and learn practical tips for managing your dog's over-the-top homecoming excitement.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-your-golden-retriever-greets-you-with-a-toy-and-how-to-manage-high-e-44b4f3.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/44b4f3.jpg",
+      "published_at": "2026-12-30T16:17:54Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-b893f76c",
+      "title": "Sudan Accuses Ethiopia of Aiding Rebel Groups Amid Border Security Escalation",
+      "excerpt": "Sudan's foreign ministry reports the neutralization of an armed group on the Ethiopian border as diplomatic tensions rise over alleged territorial violations and rebel support.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/sudan-accuses-ethiopia-of-aiding-rebel-groups-amid-border-security-escal-79fbc6.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/79fbc6.jpg",
+      "published_at": "2026-12-30T16:17:28Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-8e140a3a",
       "title": "7 Reliable Sources for Affordable, High-Quality Cast Iron Cookware",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/dominican-republic-seizes-70-000-gallons-of-diesel-bound-for-cuba-980b5e.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/980b5e.jpg",
       "published_at": "2026-12-26T23:05:54Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-5eac60c2",
-      "title": "Why This Glassware Brand’s New Percale Bedding Is a Bedroom Essential",
-      "excerpt": "A beloved kitchenware staple has expanded into the bedroom with crisp, hotel-quality cotton percale sheets that prioritize durability and ease of care.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-this-glassware-brand-s-new-percale-bedding-is-a-bedroom-essential-01e50c.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/01e50c.jpg",
-      "published_at": "2026-12-26T21:35:12Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-b4771dfe",
-      "title": "Mexican Navy Seizes 1.2 Tonnes of Cocaine in Pacific Maritime Operation",
-      "excerpt": "Mexican authorities have intercepted a major shipment of narcotics off the Pacific coast, marking a significant tactical success in ongoing maritime interdiction.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/mexican-navy-seizes-1-2-tonnes-of-cocaine-in-pacific-maritime-operation-7d4ad2.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/7d4ad2.jpg",
-      "published_at": "2026-12-26T20:47:28Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-c2ff918c",
-      "title": "Iraq on High Alert as Kataib Hezbollah Issues Threats Against US Embassy",
-      "excerpt": "Iraqi security forces have escalated posture following direct threats from the Kataib Hezbollah militia against the United States diplomatic mission in Baghdad.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/iraq-on-high-alert-as-kataib-hezbollah-issues-threats-against-us-embassy-99b9a3.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/99b9a3.jpg",
-      "published_at": "2026-12-26T20:22:46Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }
