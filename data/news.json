@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-31T12:18:17Z",
-  "count": 344,
+  "generated_at": "2026-12-31T14:18:58Z",
+  "count": 347,
   "articles": [
+    {
+      "id": "rss-7170a807",
+      "title": "Upgrade Your Home Theater for Less: The JBL Bar 1300X Is Currently Half Price",
+      "excerpt": "Save $850 on a factory-reconditioned JBL Bar 1300X and transform your living room into a cinematic experience without the premium price tag.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/upgrade-your-home-theater-for-less-the-jbl-bar-1300x-is-currently-half-p-ba6515.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ba6515.jpg",
+      "published_at": "2026-12-31T14:17:38Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-6b07c7fc",
+      "title": "Adopting a Working Breed: Lessons from Hartwell’s 'Deputy Dog'",
+      "excerpt": "When a local animal rescue highlights a high-drive 'Deputy Dog,' it serves as a vital reminder for households to prepare for the unique safety needs of working breeds.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/adopting-a-working-breed-lessons-from-hartwell-s-deputy-dog-8e651a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/8e651a.jpg",
+      "published_at": "2026-12-31T14:17:19Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-8dd6e856",
+      "title": "Iran Issues Combat Warning as Trump Evaluates Potential Military Strikes",
+      "excerpt": "Global tensions escalate as Iran declares military readiness following reports that U.S. President Donald Trump discussed resuming major combat operations during high-level meetings.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/iran-issues-combat-warning-as-trump-evaluates-potential-military-strikes-55c3ac.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/55c3ac.jpg",
+      "published_at": "2026-12-31T14:17:03Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-58c5ee31",
       "title": "5 Outdated Kitchen Habits to Retire for a More Efficient Home",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-29T16:16:43Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-3d727a11",
-      "title": "Trump Challenges U.S. Chip Policy and Taiwan Status Amid Global Trade Tensions",
-      "excerpt": "Donald Trump has questioned U.S. semiconductor restrictions and Taiwan's sovereignty, prompting swift diplomatic pushback as new trade regulations loom.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/trump-challenges-u-s-chip-policy-and-taiwan-status-amid-global-trade-ten-aa076b.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/aa076b.jpg",
-      "published_at": "2026-12-29T14:20:00Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-c343a2ac",
-      "title": "Managing Household Records and Donations with Transparency and Order",
-      "excerpt": "Learn how to organize your charitable giving and household documentation to ensure your home finances remain as clear and crisp as your freshly laundered linens.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/managing-household-records-and-donations-with-transparency-and-order-c3fc52.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/c3fc52.jpg",
-      "published_at": "2026-12-29T14:17:51Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-790bfa02",
-      "title": "Why Your Golden Retriever Craves Deep Pressure Snuggles and How to Bond",
-      "excerpt": "Discover the science behind the Golden Retriever 'lean' and learn how to create a safe, cozy environment for your dog to enjoy restorative deep-pressure snuggling.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-your-golden-retriever-craves-deep-pressure-snuggles-and-how-to-bond-6f479d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/6f479d.jpg",
-      "published_at": "2026-12-29T14:16:55Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
     }
   ]
 }
