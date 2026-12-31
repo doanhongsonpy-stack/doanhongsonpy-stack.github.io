@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/smart-pantry-strategies-to-combat-rising-household-costs-d8990e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T04:17:18Z</news:publication_date>
+      <news:title>Smart Pantry Strategies to Combat Rising Household Costs</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/protecting-local-habitats-why-environmental-safeguards-matter-for-pets-10fcfb.html</loc>
     <news:news>
       <news:publication>
@@ -537,17 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T12:29:32Z</news:publication_date>
       <news:title>When Your Golden Retriever Demands Constant Attention on the Couch</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/why-your-golden-retriever-demands-affection-during-mealtime-38242e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T11:44:10Z</news:publication_date>
-      <news:title>Why Your Golden Retriever Demands Affection During Mealtime</news:title>
     </news:news>
   </url>
 </urlset>

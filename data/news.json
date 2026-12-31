@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-31T02:20:08Z",
-  "count": 331,
+  "generated_at": "2026-12-31T04:23:21Z",
+  "count": 332,
   "articles": [
+    {
+      "id": "rss-a0bc3114",
+      "title": "Smart Pantry Strategies to Combat Rising Household Costs",
+      "excerpt": "Rising costs are hitting home budgets hard. Learn how to optimize your kitchen inventory and reduce waste to keep your household running smoothly and affordably.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/smart-pantry-strategies-to-combat-rising-household-costs-d8990e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d8990e.jpg",
+      "published_at": "2026-12-31T04:17:18Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-f012edc3",
       "title": "Protecting Local Habitats: Why Environmental Safeguards Matter for Pets",
@@ -770,19 +783,6 @@
       "published_at": "2026-12-29T06:20:47Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-d34477ec",
-      "title": "Iran Foreign Minister Labels U.S. a Global Threat Amid Hormuz Shipping Attacks",
-      "excerpt": "Iranian Foreign Minister Abbas Araghchi has formally accused the U.S. of endangering global peace as reports emerge of maritime incidents in the Strait of Hormuz.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/iran-foreign-minister-labels-u-s-a-global-threat-amid-hormuz-shipping-at-5e745e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/5e745e.jpg",
-      "published_at": "2026-12-29T06:20:00Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
