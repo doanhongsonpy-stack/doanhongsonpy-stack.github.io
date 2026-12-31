@@ -26,10 +26,12 @@
       "suburban backyard forest edge sunset",
       "Global Wildlife Conflict Trends: Lessons for U.S. Pet Owners in 2026"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2026-12-31T18:17:40Z",
-    "updated_at": "2026-12-31T18:17:40Z"
+    "updated_at": "2026-12-31T20:19:04Z",
+    "image_local": "/assets/images/1ee674.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@qy_liu?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">QY Liu</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "evergreen-2026-12-31-seo-dog-005",
