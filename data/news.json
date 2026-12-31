@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-31T08:18:24Z",
-  "count": 338,
+  "generated_at": "2026-12-31T10:18:22Z",
+  "count": 341,
   "articles": [
+    {
+      "id": "rss-271ec166",
+      "title": "Smart Household Budgeting: Managing High Living Costs with Pets in 2027",
+      "excerpt": "Rising costs are hitting New Hampshire and beyond. Learn how to maintain a clean, pet-friendly home while cutting expenses without sacrificing quality of life.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/smart-household-budgeting-managing-high-living-costs-with-pets-in-2027-486fb1.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/486fb1.jpg",
+      "published_at": "2026-12-31T10:17:22Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-da4bb550",
+      "title": "Protecting Backyard Wildlife and Pets During Large-Scale Industrial Shifts",
+      "excerpt": "As international industrial projects like the Dangote refinery impact global ecosystems, U.S. pet owners must learn to safeguard local wildlife and domestic animals.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-backyard-wildlife-and-pets-during-large-scale-industrial-shif-e4240a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e4240a.jpg",
+      "published_at": "2026-12-31T10:17:06Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-656201c9",
+      "title": "Russia and Ukraine Begin Two-Day New Year Ceasefire Amid Prisoner Swap Plans",
+      "excerpt": "Moscow and Kyiv have entered a 48-hour holiday truce to facilitate prisoner exchanges, marking the second of three planned seasonal pauses in active hostilities.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/russia-and-ukraine-begin-two-day-new-year-ceasefire-amid-prisoner-swap-p-b7de50.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b7de50.jpg",
+      "published_at": "2026-12-31T10:16:49Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-141bdb7c",
       "title": "Safety Alert: Point Reyes Farmstead Cheese Recalls Soft-Ripened Varieties",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-29T11:44:10Z",
       "is_evergreen": false,
       "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-d7f471f9",
-      "title": "Building a Gentle Bond: How to Foster Safe Interactions Between Kids and Cats",
-      "excerpt": "A viral video of a kitten and a young child highlights the beauty of feline-human bonds. Learn how to cultivate this relationship through safety and respect.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/building-a-gentle-bond-how-to-foster-safe-interactions-between-kids-and-ca8934.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ca8934.jpg",
-      "published_at": "2026-12-29T10:56:37Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-4804cb57",
-      "title": "Why Your Cat Looks Confused When Your Baby Starts Laughing",
-      "excerpt": "When an infant’s giggles lead to a feline’s furrowed brow, it’s more than just a funny moment—it’s a fascinating study in interspecies communication and sensory processing.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-your-cat-looks-confused-when-your-baby-starts-laughing-73dea9.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/73dea9.jpg",
-      "published_at": "2026-12-29T10:52:29Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-b33c2a7e",
-      "title": "Sanaa Parents Prioritize Safety Over Education Amid Escalating Air Strikes",
-      "excerpt": "Families in Yemen's capital, Sanaa, are keeping children home from school as intensified air strikes create a climate of fear and uncertainty for families.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/sanaa-parents-prioritize-safety-over-education-amid-escalating-air-strik-9c1cd1.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/9c1cd1.jpg",
-      "published_at": "2026-12-29T09:41:11Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
