@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-31T14:18:58Z",
-  "count": 347,
+  "generated_at": "2026-12-31T16:18:49Z",
+  "count": 350,
   "articles": [
+    {
+      "id": "rss-2bae14b3",
+      "title": "The Essential Guide to Cleaning and Preserving Your Wooden Spoons",
+      "excerpt": "Learn the professional method for cleaning wooden kitchen tools to prevent cracking, odors, and warping while maintaining a beautiful natural finish for years.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-essential-guide-to-cleaning-and-preserving-your-wooden-spoons-31f51f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/31f51f.jpg",
+      "published_at": "2026-12-31T16:17:35Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-d2f93dea",
+      "title": "Deciphering the Shadow: Why Your Cat Follows Your Every Move",
+      "excerpt": "When a playful game of hide-and-seek reveals a clingy companion, it is time to look closer at the science of feline attachment and indoor enrichment strategies.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/deciphering-the-shadow-why-your-cat-follows-your-every-move-fbe8e6.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/fbe8e6.jpg",
+      "published_at": "2026-12-31T16:17:18Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-69bd1300",
+      "title": "MSF France President Criticizes Israel’s Appointment to UNICEF Executive Board",
+      "excerpt": "Isabelle Defourny of Médecins Sans Frontières France labels Israel's upcoming term on the UNICEF board as a contradiction of the United Nations' humanitarian mission.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/msf-france-president-criticizes-israel-s-appointment-to-unicef-executive-ba1866.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ba1866.jpg",
+      "published_at": "2026-12-31T16:16:51Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-7170a807",
       "title": "Upgrade Your Home Theater for Less: The JBL Bar 1300X Is Currently Half Price",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-29T20:58:59Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-23b57865",
-      "title": "Finland Enhances Air Defenses Following Russian Missile Interception",
-      "excerpt": "NATO member Finland invests $85 million in advanced drone detection radar systems to bolster border security after successfully downing a Russian missile.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/finland-enhances-air-defenses-following-russian-missile-interception-3f1a8f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/3f1a8f.jpg",
-      "published_at": "2026-12-29T16:17:32Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-14ac3d34",
-      "title": "Digital Market Volatility and Your Household Financial Security Plan",
-      "excerpt": "Recent suspicious activity on prediction platforms highlights the need for families to protect their digital assets and maintain stable home financial systems.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/digital-market-volatility-and-your-household-financial-security-plan-7e7057.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/7e7057.jpg",
-      "published_at": "2026-12-29T16:17:10Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-a2ba7f4d",
-      "title": "Copper Mining and Your Pet: Understanding Heavy Metal Risks in Local Soil",
-      "excerpt": "As global copper demand shifts agricultural landscapes, pet parents must stay vigilant about heavy metal exposure and soil safety for outdoor animals.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/copper-mining-and-your-pet-understanding-heavy-metal-risks-in-local-soil-10359b.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/10359b.jpg",
-      "published_at": "2026-12-29T16:16:43Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
