@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-31T04:23:21Z",
-  "count": 332,
+  "generated_at": "2026-12-31T06:21:49Z",
+  "count": 335,
   "articles": [
+    {
+      "id": "rss-56291cc7",
+      "title": "From Corporate Strategy to Soil: Building a Sustainable Home Ecosystem",
+      "excerpt": "Learn how to transition from high-stress city living to a self-sufficient, eco-friendly household through methodical planning and sustainable kitchen systems.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/from-corporate-strategy-to-soil-building-a-sustainable-home-ecosystem-791c3f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/791c3f.jpg",
+      "published_at": "2026-12-31T06:20:10Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-98172b03",
+      "title": "Satellite Monitoring Gaps: Why Your Pet’s Food Sourcing Matters",
+      "excerpt": "New research shows satellite monitoring struggles to distinguish forests from plantations, impacting the transparency of ingredients in your pet's bowl.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/satellite-monitoring-gaps-why-your-pet-s-food-sourcing-matters-7c001e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/7c001e.jpg",
+      "published_at": "2026-12-31T06:19:40Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-6a867492",
+      "title": "US Exits UNESCO Again Amid Stalled Financial Obligations Totaling $757 Million",
+      "excerpt": "The United States has formally withdrawn from UNESCO for a second time, leaving behind an unpaid debt of $757 million in membership dues.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/us-exits-unesco-again-amid-stalled-financial-obligations-totaling-757-mi-25dc1a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/25dc1a.jpg",
+      "published_at": "2026-12-31T06:18:42Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-a0bc3114",
       "title": "Smart Pantry Strategies to Combat Rising Household Costs",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-29T08:42:27Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-308e494f",
-      "title": "Frozen Pizza Recall Hits Five States Over Foreign Material Contamination",
-      "excerpt": "The USDA has issued a high-priority recall for 55,000 pounds of frozen pizza across five states. Learn how to identify affected batches and secure your kitchen.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/frozen-pizza-recall-hits-five-states-over-foreign-material-contamination-ca36dd.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ca36dd.jpg",
-      "published_at": "2026-12-29T08:41:53Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-ab2e64d2",
-      "title": "Malaysia's Anwar Ibrahim Rejects Zahid Hamidi for Deputy Prime Minister Role",
-      "excerpt": "Prime Minister Anwar Ibrahim has formally ruled out appointing Zahid Hamidi as his deputy, proposing instead a ministerial position within the Prime Minister's Department.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/malaysia-s-anwar-ibrahim-rejects-zahid-hamidi-for-deputy-prime-minister-dd1d98.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/dd1d98.jpg",
-      "published_at": "2026-12-29T07:52:57Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-02449091",
-      "title": "Why Global Coastal Infrastructure Matters for Your Pet’s Local Safety",
-      "excerpt": "When major industrial projects threaten distant ecosystems, the ripple effects can reach our own shores. Here is how to track environmental risks for pets.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/why-global-coastal-infrastructure-matters-for-your-pet-s-local-safety-ee31b2.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ee31b2.jpg",
-      "published_at": "2026-12-29T06:20:47Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }

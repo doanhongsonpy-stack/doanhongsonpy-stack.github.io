@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/from-corporate-strategy-to-soil-building-a-sustainable-home-ecosystem-791c3f.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T06:20:10Z</news:publication_date>
+      <news:title>From Corporate Strategy to Soil: Building a Sustainable Home Ecosystem</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/satellite-monitoring-gaps-why-your-pet-s-food-sourcing-matters-7c001e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T06:19:40Z</news:publication_date>
+      <news:title>Satellite Monitoring Gaps: Why Your Pet’s Food Sourcing Matters</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/us-exits-unesco-again-amid-stalled-financial-obligations-totaling-757-mi-25dc1a.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T06:18:42Z</news:publication_date>
+      <news:title>US Exits UNESCO Again Amid Stalled Financial Obligations Totaling $757 Million</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/smart-pantry-strategies-to-combat-rising-household-costs-d8990e.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T14:17:51Z</news:publication_date>
       <news:title>Managing Household Records and Donations with Transparency and Order</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/why-your-golden-retriever-craves-deep-pressure-snuggles-and-how-to-bond-6f479d.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:16:55Z</news:publication_date>
-      <news:title>Why Your Golden Retriever Craves Deep Pressure Snuggles and How to Bond</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/ivory-coast-deploys-750-troops-to-support-multinational-mission-in-haiti-cc0987.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:57:43Z</news:publication_date>
-      <news:title>Ivory Coast Deploys 750 Troops to Support Multinational Mission in Haiti</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/when-your-golden-retriever-demands-constant-attention-on-the-couch-a7449f.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:29:32Z</news:publication_date>
-      <news:title>When Your Golden Retriever Demands Constant Attention on the Couch</news:title>
     </news:news>
   </url>
 </urlset>

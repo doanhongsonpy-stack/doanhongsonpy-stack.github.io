@@ -1,5 +1,35 @@
 [
   {
+    "article_id": "rss-3d648409",
+    "slug": "brazilian-goalkeeper-diogenes-vinicius-dies-in-fatal-speedboat-accident",
+    "hash6": "0fbecb",
+    "title": "Brazilian Goalkeeper Diogenes Vinicius Dies in Fatal Speedboat Accident",
+    "category": "world",
+    "suggested_queries": [
+      "Brazilian coastline aerial view",
+      "Brazilian Goalkeeper Diogenes Vinicius Dies in Fatal Speedboat Accident"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-31T06:18:10Z",
+    "updated_at": "2026-12-31T06:18:10Z"
+  },
+  {
+    "article_id": "rss-d67f178c",
+    "slug": "u-s-enacts-legislation-banning-chinese-manufactured-vehicles-from-domest",
+    "hash6": "d31a83",
+    "title": "U.S. Enacts Legislation Banning Chinese-Manufactured Vehicles from Domestic Market",
+    "category": "world",
+    "suggested_queries": [
+      "modern industrial manufacturing plant exterior",
+      "U.S. Enacts Legislation Banning Chinese-Manufactured Vehicles from Domestic Market"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-31T06:17:27Z",
+    "updated_at": "2026-12-31T06:17:27Z"
+  },
+  {
     "article_id": "rss-ac36f986",
     "slug": "papuan-leaders-urge-peace-talks-amid-escalating-violence-in-indonesia",
     "hash6": "f99136",
