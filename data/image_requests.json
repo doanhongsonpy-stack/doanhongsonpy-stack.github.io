@@ -1,5 +1,37 @@
 [
   {
+    "article_id": "rss-fb8517f9",
+    "slug": "smart-home-reality-keeping-your-kitchen-and-pets-safe-in-the-ai-era",
+    "hash6": "aaf012",
+    "title": "Smart Home Reality: Keeping Your Kitchen and Pets Safe in the AI Era",
+    "category": "home",
+    "suggested_queries": [
+      "modern minimalist kitchen interior",
+      "Smart Home Reality: Keeping Your Kitchen and Pets Safe in the AI Era"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-31T18:18:45Z",
+    "updated_at": "2026-12-31T18:20:15Z",
+    "image_local": "/assets/images/aaf012.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@___atmos?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Caroline Badran</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
+    "article_id": "rss-d5ad5a0d",
+    "slug": "global-wildlife-conflict-trends-lessons-for-u-s-pet-owners-in-2026",
+    "hash6": "1ee674",
+    "title": "Global Wildlife Conflict Trends: Lessons for U.S. Pet Owners in 2026",
+    "category": "pet",
+    "suggested_queries": [
+      "suburban backyard forest edge sunset",
+      "Global Wildlife Conflict Trends: Lessons for U.S. Pet Owners in 2026"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-31T18:17:40Z",
+    "updated_at": "2026-12-31T18:17:40Z"
+  },
+  {
     "article_id": "evergreen-2026-12-31-seo-dog-005",
     "slug": "rescue-dog-apartment-crate-setup-a-guide-to-reducing-separation-anxiety",
     "hash6": "7606f1",
