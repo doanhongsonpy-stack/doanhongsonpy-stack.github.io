@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-31T10:18:22Z",
-  "count": 341,
+  "generated_at": "2026-12-31T12:18:17Z",
+  "count": 344,
   "articles": [
+    {
+      "id": "rss-58c5ee31",
+      "title": "5 Outdated Kitchen Habits to Retire for a More Efficient Home",
+      "excerpt": "Streamline your pantry and countertops by swapping cluttered organizers and harsh chemicals for these professional-grade, sustainable kitchen systems.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/5-outdated-kitchen-habits-to-retire-for-a-more-efficient-home-eb9ee8.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/eb9ee8.jpg",
+      "published_at": "2026-12-31T12:17:13Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-9a2e1e99",
+      "title": "Protecting Migratory Wildlife: How Climate Shifts Impact Your Backyard Ecosystem",
+      "excerpt": "Recent shifts in monarch butterfly migration patterns highlight the urgent need for U.S. homeowners to create resilient habitats for traveling wildlife.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-migratory-wildlife-how-climate-shifts-impact-your-backyard-ec-8be275.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/8be275.jpg",
+      "published_at": "2026-12-31T12:17:00Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-16cdc03a",
+      "title": "Turkish Mayor Defends Decision to Rename Street After Footballer Mohamed Salah",
+      "excerpt": "A Turkish municipal leader is standing by a controversial move to rename a prominent avenue after Egyptian striker Mohamed Salah following his impact on the local sports scene.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/turkish-mayor-defends-decision-to-rename-street-after-footballer-mohamed-ef4ccb.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ef4ccb.jpg",
+      "published_at": "2026-12-31T12:16:44Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-271ec166",
       "title": "Smart Household Budgeting: Managing High Living Costs with Pets in 2027",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/why-your-golden-retriever-craves-deep-pressure-snuggles-and-how-to-bond-6f479d.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/6f479d.jpg",
       "published_at": "2026-12-29T14:16:55Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-39ec6dad",
-      "title": "Ivory Coast Deploys 750 Troops to Support Multinational Mission in Haiti",
-      "excerpt": "Ivory Coast has officially commenced the deployment of 750 personnel to Haiti to assist local police in ongoing efforts to stabilize the nation against gangs.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/ivory-coast-deploys-750-troops-to-support-multinational-mission-in-haiti-cc0987.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/cc0987.jpg",
-      "published_at": "2026-12-29T13:57:43Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-d76e1fc3",
-      "title": "When Your Golden Retriever Demands Constant Attention on the Couch",
-      "excerpt": "Is your Golden Retriever acting like a demanding toddler? Learn why your dog insists on being the center of your world and how to manage the behavior.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/when-your-golden-retriever-demands-constant-attention-on-the-couch-a7449f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/a7449f.jpg",
-      "published_at": "2026-12-29T12:29:32Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-26a755e6",
-      "title": "Why Your Golden Retriever Demands Affection During Mealtime",
-      "excerpt": "When your dog interrupts your lunch for a cuddle, it is more than just a cute moment. Here is how to interpret your Golden Retriever's need for connection.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-your-golden-retriever-demands-affection-during-mealtime-38242e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/38242e.jpg",
-      "published_at": "2026-12-29T11:44:10Z",
       "is_evergreen": false,
       "persona": "Canine Care & Training Editor"
     }
