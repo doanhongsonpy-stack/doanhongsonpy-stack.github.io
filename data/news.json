@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-31T00:25:38Z",
-  "count": 328,
+  "generated_at": "2026-12-31T02:20:08Z",
+  "count": 331,
   "articles": [
+    {
+      "id": "rss-f012edc3",
+      "title": "Protecting Local Habitats: Why Environmental Safeguards Matter for Pets",
+      "excerpt": "A landmark court ruling in Indonesia highlights the importance of environmental protections. Here is how U.S. pet parents can advocate for local wildlife safety.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-local-habitats-why-environmental-safeguards-matter-for-pets-10fcfb.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/10fcfb.jpg",
+      "published_at": "2026-12-31T02:18:16Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-27720edc",
+      "title": "UN Demands Urgent Action Following Surge in Cuban Dissident Detentions",
+      "excerpt": "United Nations officials have issued an urgent call for the release of political detainees in Cuba amid reports of increased surveillance and arrests.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/un-demands-urgent-action-following-surge-in-cuban-dissident-detentions-c0976b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c0976b.jpg",
+      "published_at": "2026-12-31T02:17:46Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-5e7f2ed5",
+      "title": "Spring Cleaning for the Digital Age: Managing Your Home's Tech Clutter",
+      "excerpt": "Modern households are accumulating digital and physical debris at record speeds. Here is how to refresh your living space and manage your smart home systems.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/spring-cleaning-for-the-digital-age-managing-your-home-s-tech-clutter-dd6b71.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/dd6b71.jpg",
+      "published_at": "2026-12-31T02:17:16Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-adb6774a",
       "title": "Can Coconut Oil Help Your Dog’s Dry Skin? A Practical Guide",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-29T06:20:00Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-6c6379e4",
-      "title": "Smart Household Maintenance: Keeping Your Home Clean on a Budget",
-      "excerpt": "Learn how to maintain a tidy, pet-friendly home while managing rising living costs with these efficient, budget-conscious cleaning strategies.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-household-maintenance-keeping-your-home-clean-on-a-budget-65044d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/65044d.jpg",
-      "published_at": "2026-12-29T06:18:35Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-4c72c52a",
-      "title": "Small Boat Arrivals Decline in 2026 Amid Ongoing Policy Debate",
-      "excerpt": "Government officials report a drop in small boat arrivals, attributing the trend to anti-smuggling operations, while opposition critics dispute the effectiveness.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/small-boat-arrivals-decline-in-2026-amid-ongoing-policy-debate-d0412e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d0412e.jpg",
-      "published_at": "2026-12-29T05:48:49Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-2398418a",
-      "title": "How a Florida Rescue’s Boxing Day Initiative Saved a Dog from Euthanasia",
-      "excerpt": "A Florida rescue organization turned a quiet holiday into a life-saving mission, highlighting the critical importance of community-led animal advocacy.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/how-a-florida-rescue-s-boxing-day-initiative-saved-a-dog-from-euthanasia-d18df5.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d18df5.jpg",
-      "published_at": "2026-12-29T05:36:43Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
