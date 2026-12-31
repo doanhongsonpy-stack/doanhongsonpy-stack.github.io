@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/safety-alert-point-reyes-farmstead-cheese-recalls-soft-ripened-varieties-a6252b.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T08:17:38Z</news:publication_date>
+      <news:title>Safety Alert: Point Reyes Farmstead Cheese Recalls Soft-Ripened Varieties</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/protecting-your-pets-from-contaminated-water-sources-lessons-from-the-se-8e3e04.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T08:17:23Z</news:publication_date>
+      <news:title>Protecting Your Pets from Contaminated Water Sources: Lessons from the Sekenani</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/severe-snowfall-and-avalanches-claim-25-lives-in-kashmir-region-89fc55.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T08:16:37Z</news:publication_date>
+      <news:title>Severe Snowfall and Avalanches Claim 25 Lives in Kashmir Region</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/from-corporate-strategy-to-soil-building-a-sustainable-home-ecosystem-791c3f.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T16:17:10Z</news:publication_date>
       <news:title>Digital Market Volatility and Your Household Financial Security Plan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/copper-mining-and-your-pet-understanding-heavy-metal-risks-in-local-soil-10359b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:16:43Z</news:publication_date>
-      <news:title>Copper Mining and Your Pet: Understanding Heavy Metal Risks in Local Soil</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/trump-challenges-u-s-chip-policy-and-taiwan-status-amid-global-trade-ten-aa076b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:20:00Z</news:publication_date>
-      <news:title>Trump Challenges U.S. Chip Policy and Taiwan Status Amid Global Trade Tensions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/managing-household-records-and-donations-with-transparency-and-order-c3fc52.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:17:51Z</news:publication_date>
-      <news:title>Managing Household Records and Donations with Transparency and Order</news:title>
     </news:news>
   </url>
 </urlset>

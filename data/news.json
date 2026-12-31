@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-31T06:21:49Z",
-  "count": 335,
+  "generated_at": "2026-12-31T08:18:24Z",
+  "count": 338,
   "articles": [
+    {
+      "id": "rss-141bdb7c",
+      "title": "Safety Alert: Point Reyes Farmstead Cheese Recalls Soft-Ripened Varieties",
+      "excerpt": "California-based Point Reyes Farmstead Cheese Company issues a voluntary recall of soft-ripened cheeses due to potential Listeria monocytogenes contamination.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/safety-alert-point-reyes-farmstead-cheese-recalls-soft-ripened-varieties-a6252b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a6252b.jpg",
+      "published_at": "2026-12-31T08:17:38Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-af510e33",
+      "title": "Protecting Your Pets from Contaminated Water Sources: Lessons from the Sekenani",
+      "excerpt": "Recent reports of river pollution highlight the critical need for pet owners to monitor local water quality and prevent exposure to hazardous runoff and waste.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-your-pets-from-contaminated-water-sources-lessons-from-the-se-8e3e04.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/8e3e04.jpg",
+      "published_at": "2026-12-31T08:17:23Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-9c83dba0",
+      "title": "Severe Snowfall and Avalanches Claim 25 Lives in Kashmir Region",
+      "excerpt": "At least 25 people, including four Indian army personnel, have died following the heaviest snowfall to hit the Kashmir region in decades, triggering lethal avalanches.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/severe-snowfall-and-avalanches-claim-25-lives-in-kashmir-region-89fc55.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/89fc55.jpg",
+      "published_at": "2026-12-31T08:16:37Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-56291cc7",
       "title": "From Corporate Strategy to Soil: Building a Sustainable Home Ecosystem",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/sanaa-parents-prioritize-safety-over-education-amid-escalating-air-strik-9c1cd1.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/9c1cd1.jpg",
       "published_at": "2026-12-29T09:41:11Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-9c426144",
-      "title": "Keeping Your Home 'Main Character' Ready: A Practical Cleaning Guide",
-      "excerpt": "Navigating the latest slang is easy, but keeping your living space tidy is a permanent requirement. Here is how to maintain a home that feels fresh and functional.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/keeping-your-home-main-character-ready-a-practical-cleaning-guide-e56494.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e56494.jpg",
-      "published_at": "2026-12-29T09:36:09Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-184bfcfe",
-      "title": "Sunshine Mills Expands Pet Food Recall Over Elevated Aflatoxin Levels",
-      "excerpt": "A second recall alert has been issued for specific pet food brands due to toxic mold concerns. Learn which lot codes are affected and how to protect your pet's health.",
-      "category": "pet",
-      "sub_category": "pet-alerts",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/sunshine-mills-expands-pet-food-recall-over-elevated-aflatoxin-levels-714a2e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/714a2e.jpg",
-      "published_at": "2026-12-29T08:42:42Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-96d11b98",
-      "title": "Mongolia Enthrones 11-Year-Old Boy as Nation's New Spiritual Leader",
-      "excerpt": "Mongolia has officially recognized an 11-year-old boy as its highest spiritual authority, marking a significant religious transition for the Central Asian nation.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/mongolia-enthrones-11-year-old-boy-as-nation-s-new-spiritual-leader-4100d2.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/4100d2.jpg",
-      "published_at": "2026-12-29T08:42:27Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }
