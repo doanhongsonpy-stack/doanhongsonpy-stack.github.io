@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-30T22:19:54Z",
-  "count": 325,
+  "generated_at": "2026-12-31T00:25:38Z",
+  "count": 328,
   "articles": [
+    {
+      "id": "rss-adb6774a",
+      "title": "Can Coconut Oil Help Your Dog’s Dry Skin? A Practical Guide",
+      "excerpt": "Is coconut oil the right remedy for your pup's itchy patches? Learn how to safely apply it, when to skip it, and why your vet needs to be part of the plan.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/can-coconut-oil-help-your-dog-s-dry-skin-a-practical-guide-4cda83.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4cda83.jpg",
+      "published_at": "2026-12-31T00:20:27Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-e6616095",
+      "title": "Tensions Escalate as Cuban Government Faces Internal Dissent and U.S. Pressure",
+      "excerpt": "Cuban dissidents report a government crackdown as U.S. and Cuban leadership exchange sharp rhetoric regarding the future of the communist nation.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/tensions-escalate-as-cuban-government-faces-internal-dissent-and-u-s-pre-61c797.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/61c797.jpg",
+      "published_at": "2026-12-31T00:19:55Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-2a8b619e",
+      "title": "Ditching Upper Cabinets: A Practical Guide to Galley Kitchen Efficiency",
+      "excerpt": "Removing upper cabinets can transform a cramped galley kitchen into an airy, organized space. Learn how to maximize your storage without sacrificing daily utility.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/ditching-upper-cabinets-a-practical-guide-to-galley-kitchen-efficiency-e489c8.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e489c8.jpg",
+      "published_at": "2026-12-31T00:17:13Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-fe636f90",
       "title": "Wildlife Conservation and Your Pet: Lessons from the 2026 Mongabay Newscast",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/how-a-florida-rescue-s-boxing-day-initiative-saved-a-dog-from-euthanasia-d18df5.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/d18df5.jpg",
       "published_at": "2026-12-29T05:36:43Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-89989521",
-      "title": "Maximizing Small Spaces: Why Slim Storage Baskets Are Essential",
-      "excerpt": "As urban living spaces shrink, slim storage baskets offer a practical way to organize pet gear and household essentials without cluttering your floor plan.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/maximizing-small-spaces-why-slim-storage-baskets-are-essential-78d32f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/78d32f.jpg",
-      "published_at": "2026-12-29T05:36:18Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-16fb9c3d",
-      "title": "UK Financial Watchdog Issues Warning Over AI Agents and Bank Credentials",
-      "excerpt": "The Financial Conduct Authority has cautioned consumers against sharing banking credentials with AI agents, citing significant security and regulatory risks.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/uk-financial-watchdog-issues-warning-over-ai-agents-and-bank-credentials-245fa2.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/245fa2.jpg",
-      "published_at": "2026-12-29T05:33:31Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-158ac6fd",
-      "title": "Protecting Pets During 2026’s Intensified Extreme Weather Events",
-      "excerpt": "New climate data confirms extreme weather is becoming more frequent. Here is how U.S. pet parents can update their safety protocols to keep animals secure.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-pets-during-2026-s-intensified-extreme-weather-events-51f958.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/51f958.jpg",
-      "published_at": "2026-12-29T05:12:19Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
     }
