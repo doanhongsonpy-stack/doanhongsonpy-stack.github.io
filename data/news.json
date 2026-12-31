@@ -1,9 +1,61 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-31T20:19:53Z",
-  "count": 358,
+  "generated_at": "2026-12-31T22:20:43Z",
+  "count": 362,
   "articles": [
+    {
+      "id": "rss-5ee23e9e",
+      "title": "Downsizing Your Household: Practical Steps for a More Manageable Home",
+      "excerpt": "As housing costs shift, many households are reconsidering their space. Learn how to streamline your home systems and pantry for a more efficient lifestyle.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/downsizing-your-household-practical-steps-for-a-more-manageable-home-22a40c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/22a40c.jpg",
+      "published_at": "2026-12-31T22:19:15Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-4967534f",
+      "title": "Keeping Your Dog Safe During Global Crises and Supply Chain Shifts",
+      "excerpt": "When international instability impacts supply chains, pet parents need a plan. Here is how to secure your dog’s nutrition and health essentials today.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/keeping-your-dog-safe-during-global-crises-and-supply-chain-shifts-ec1eaa.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ec1eaa.jpg",
+      "published_at": "2026-12-31T22:18:48Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-1785000c",
+      "title": "Brazilian President Lula Excludes Marina Silva From New Cabinet Appointments",
+      "excerpt": "President Luiz Inácio Lula da Silva has excluded environmentalist Marina Silva from his new cabinet, citing exhaustion, a claim she has publicly disputed.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/brazilian-president-lula-excludes-marina-silva-from-new-cabinet-appointm-5f639e.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/5f639e.jpg",
+      "published_at": "2026-12-31T22:18:24Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-7f0306af",
+      "title": "Havana Faces Heightened Tensions Following Recent U.S. Military Strikes",
+      "excerpt": "BBC reports indicate rising instability in Cuba as residents navigate severe economic hardship and the aftermath of recent U.S. military actions.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/havana-faces-heightened-tensions-following-recent-u-s-military-strikes-589c82.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/589c82.jpg",
+      "published_at": "2026-12-31T21:09:02Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-1b8d5d6a",
       "title": "Safety Alert: Vevor Children’s Ride-on Toys Recalled Over Lead Paint Risks",
@@ -731,58 +783,6 @@
       "published_at": "2026-12-30T06:16:54Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-b4dbaf93",
-      "title": "Urban Rewilding: What London’s Lost Rivers Teach Us About Home Water Health",
-      "excerpt": "London is unearthing buried streams to restore local ecosystems. Here is how you can apply these principles of water management and natural drainage to your home.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/urban-rewilding-what-london-s-lost-rivers-teach-us-about-home-water-heal-fdd65b.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/fdd65b.jpg",
-      "published_at": "2026-12-30T05:38:55Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-c4a01b3e",
-      "title": "Kentucky Rescue Operation: What to Know When Helping Neglected Animals",
-      "excerpt": "Following the discovery of 101 neglected dogs in Kentucky, local shelters are mobilizing. Here is how pet parents can support recovery efforts safely.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/kentucky-rescue-operation-what-to-know-when-helping-neglected-animals-ba383e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ba383e.jpg",
-      "published_at": "2026-12-30T05:37:23Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-330748ab",
-      "title": "Protecting Your Backyard: How to Monitor Local Wildlife and Pet Safety",
-      "excerpt": "As conservation efforts expand, pet parents should stay informed about local wildlife interactions to ensure the safety of their domestic animals at home.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-your-backyard-how-to-monitor-local-wildlife-and-pet-safety-78ed84.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/78ed84.jpg",
-      "published_at": "2026-12-30T04:28:04Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-501153b6",
-      "title": "New EU Deforestation Law: What It Means for Your Pet’s Food Supply",
-      "excerpt": "The EU’s new anti-deforestation mandate is changing global supply chains. Here is how these international shifts impact the ingredients in your pet's bowl.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/new-eu-deforestation-law-what-it-means-for-your-pet-s-food-supply-dd4064.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/dd4064.jpg",
-      "published_at": "2026-12-30T04:12:21Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }

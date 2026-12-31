@@ -1,5 +1,37 @@
 [
   {
+    "article_id": "rss-7f0306af",
+    "slug": "havana-faces-heightened-tensions-following-recent-u-s-military-strikes",
+    "hash6": "589c82",
+    "title": "Havana Faces Heightened Tensions Following Recent U.S. Military Strikes",
+    "category": "world",
+    "suggested_queries": [
+      "Havana city street architecture",
+      "Havana Faces Heightened Tensions Following Recent U.S. Military Strikes"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-31T22:17:56Z",
+    "updated_at": "2026-12-31T22:19:42Z",
+    "image_local": "/assets/images/589c82.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@grizzlyil?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Alex G</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
+    "article_id": "rss-e683747a",
+    "slug": "us-president-addresses-stranded-americans-in-cuba-amid-security-concerns",
+    "hash6": "c05868",
+    "title": "US President Addresses Stranded Americans in Cuba Amid Security Concerns",
+    "category": "world",
+    "suggested_queries": [
+      "diplomatic building exterior sunset",
+      "US President Addresses Stranded Americans in Cuba Amid Security Concerns"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2026-12-31T22:17:08Z",
+    "updated_at": "2026-12-31T22:17:08Z"
+  },
+  {
     "article_id": "rss-fb8517f9",
     "slug": "smart-home-reality-keeping-your-kitchen-and-pets-safe-in-the-ai-era",
     "hash6": "aaf012",
