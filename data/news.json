@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2027-01-01T18:22:42Z",
-  "count": 393,
+  "generated_at": "2027-01-01T20:22:07Z",
+  "count": 395,
   "articles": [
+    {
+      "id": "rss-74ff81f0",
+      "title": "Greener Living: Why Brazil’s Forest Recovery Matters for Your Cozy Home",
+      "excerpt": "Brazil’s historic drop in deforestation offers a glimmer of hope for the planet. Here is how you can bring that eco-conscious spirit into your daily home routine.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/greener-living-why-brazil-s-forest-recovery-matters-for-your-cozy-home-3dba42.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/3dba42.jpg",
+      "published_at": "2027-01-01T20:18:14Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-6d58ff0d",
+      "title": "Protecting Wildlife Corridors: What Pet Parents Need to Know",
+      "excerpt": "New conservation models are securing habitats for North American wildlife. Learn how to keep your pets safe while respecting local ecosystems and wildlife zones.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/protecting-wildlife-corridors-what-pet-parents-need-to-know-f83fd4.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/f83fd4.jpg",
+      "published_at": "2027-01-01T20:17:45Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-334c7a56",
       "title": "Severe Storm System Brings Flooding and Blizzard Conditions to California",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-31T08:16:37Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-56291cc7",
-      "title": "From Corporate Strategy to Soil: Building a Sustainable Home Ecosystem",
-      "excerpt": "Learn how to transition from high-stress city living to a self-sufficient, eco-friendly household through methodical planning and sustainable kitchen systems.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/from-corporate-strategy-to-soil-building-a-sustainable-home-ecosystem-791c3f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/791c3f.jpg",
-      "published_at": "2026-12-31T06:20:10Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-98172b03",
-      "title": "Satellite Monitoring Gaps: Why Your Pet’s Food Sourcing Matters",
-      "excerpt": "New research shows satellite monitoring struggles to distinguish forests from plantations, impacting the transparency of ingredients in your pet's bowl.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/satellite-monitoring-gaps-why-your-pet-s-food-sourcing-matters-7c001e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/7c001e.jpg",
-      "published_at": "2026-12-31T06:19:40Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }

@@ -5,8 +5,28 @@
     <link>https://cozyhomedispatch.com/</link>
     <description>Practical U.S. reporting on dog &amp; cat safety, veterinary recalls, and clean household living.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 01 Jan 2027 18:22:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:22:07 +0000</lastBuildDate>
     <atom:link href="https://cozyhomedispatch.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Greener Living: Why Brazil’s Forest Recovery Matters for Your Cozy Home</title>
+      <link>https://cozyhomedispatch.com/articles/greener-living-why-brazil-s-forest-recovery-matters-for-your-cozy-home-3dba42.html</link>
+      <guid isPermaLink="true">https://cozyhomedispatch.com/articles/greener-living-why-brazil-s-forest-recovery-matters-for-your-cozy-home-3dba42.html</guid>
+      <pubDate>Fri, 01 Jan 2027 20:18:14 +0000</pubDate>
+      <dc:creator>Clean &amp; Cozy Home Desk</dc:creator>
+      <category>home</category>
+      <description>Brazil’s historic drop in deforestation offers a glimmer of hope for the planet. Here is how you can bring that eco-conscious spirit into your daily home routine.</description>
+      <media:content url="https://cozyhomedispatch.com/assets/images/3dba42.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+    </item>
+    <item>
+      <title>Protecting Wildlife Corridors: What Pet Parents Need to Know</title>
+      <link>https://cozyhomedispatch.com/articles/protecting-wildlife-corridors-what-pet-parents-need-to-know-f83fd4.html</link>
+      <guid isPermaLink="true">https://cozyhomedispatch.com/articles/protecting-wildlife-corridors-what-pet-parents-need-to-know-f83fd4.html</guid>
+      <pubDate>Fri, 01 Jan 2027 20:17:45 +0000</pubDate>
+      <dc:creator>Pet Safety &amp; Recall Desk</dc:creator>
+      <category>pet</category>
+      <description>New conservation models are securing habitats for North American wildlife. Learn how to keep your pets safe while respecting local ecosystems and wildlife zones.</description>
+      <media:content url="https://cozyhomedispatch.com/assets/images/f83fd4.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+    </item>
     <item>
       <title>Severe Storm System Brings Flooding and Blizzard Conditions to California</title>
       <link>https://cozyhomedispatch.com/articles/severe-storm-system-brings-flooding-and-blizzard-conditions-to-californi-c7b39a.html</link>
@@ -286,26 +306,6 @@
       <category>home</category>
       <description>We spent the year interviewing dozens of professional chefs to uncover the most practical, time-saving techniques for your home kitchen and pantry management.</description>
       <media:content url="https://cozyhomedispatch.com/assets/images/151c8b.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-    </item>
-    <item>
-      <title>Mexican Gray Wolf Status Change: What Pet Owners Need to Know</title>
-      <link>https://cozyhomedispatch.com/articles/mexican-gray-wolf-status-change-what-pet-owners-need-to-know-013062.html</link>
-      <guid isPermaLink="true">https://cozyhomedispatch.com/articles/mexican-gray-wolf-status-change-what-pet-owners-need-to-know-013062.html</guid>
-      <pubDate>Fri, 01 Jan 2027 00:17:12 +0000</pubDate>
-      <dc:creator>Pet Safety &amp; Recall Desk</dc:creator>
-      <category>pet</category>
-      <description>Recent federal reclassifications regarding the Mexican gray wolf impact wildlife management. Here is how pet owners living in range states should stay informed.</description>
-      <media:content url="https://cozyhomedispatch.com/assets/images/013062.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-    </item>
-    <item>
-      <title>Millions Face 26% Surge in Energy Costs as New Price Cap Takes Effect</title>
-      <link>https://cozyhomedispatch.com/articles/millions-face-26-surge-in-energy-costs-as-new-price-cap-takes-effect-7bc017.html</link>
-      <guid isPermaLink="true">https://cozyhomedispatch.com/articles/millions-face-26-surge-in-energy-costs-as-new-price-cap-takes-effect-7bc017.html</guid>
-      <pubDate>Fri, 01 Jan 2027 00:16:45 +0000</pubDate>
-      <dc:creator>World &amp; Breaking News Desk</dc:creator>
-      <category>world</category>
-      <description>A significant rise in energy price caps has triggered a 26% increase in household bills, though government relief measures are set to reach 20 million homes.</description>
-      <media:content url="https://cozyhomedispatch.com/assets/images/7bc017.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
     </item>
   </channel>
 </rss>
