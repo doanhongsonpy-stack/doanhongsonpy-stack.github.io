@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2027-01-01T08:19:25Z",
-  "count": 377,
+  "generated_at": "2027-01-01T10:18:20Z",
+  "count": 380,
   "articles": [
+    {
+      "id": "rss-587c1bc6",
+      "title": "Cranston Animal Rescue Evacuates Pets Ahead of Christmas Eve Storm",
+      "excerpt": "A Rhode Island shelter moves vulnerable animals to safety before a holiday storm, highlighting the critical need for household emergency preparedness this winter.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/cranston-animal-rescue-evacuates-pets-ahead-of-christmas-eve-storm-7217e8.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/7217e8.jpg",
+      "published_at": "2027-01-01T10:17:35Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-22e9123c",
+      "title": "United Kingdom Implements Landmark Ban on Tobacco Sales to Future Generations",
+      "excerpt": "New British legislation officially takes effect, permanently prohibiting the sale of tobacco products to any individual born on or after January 1, 2009.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/united-kingdom-implements-landmark-ban-on-tobacco-sales-to-future-genera-4d8f37.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4d8f37.jpg",
+      "published_at": "2027-01-01T10:17:10Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-ae70517c",
+      "title": "Why Now Is the Best Time to Upgrade Your Home Audio System",
+      "excerpt": "Take advantage of rare seasonal discounts on premium soundbars and speakers to enhance your living space with high-fidelity audio and seamless smart integration.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-now-is-the-best-time-to-upgrade-your-home-audio-system-79bfe8.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/79bfe8.jpg",
+      "published_at": "2027-01-01T10:16:52Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-8a273696",
       "title": "Wildlife Safety Lessons from Global Youth: Protecting Our Local Ecosystems",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-30T20:19:02Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-162f46b7",
-      "title": "The 3 Best Small Kitchen Appliances Under $130 of 2026",
-      "excerpt": "We analyzed reader data to find the most reliable, high-performing kitchen gadgets that cost less than $130. Here are the three countertop winners.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-3-best-small-kitchen-appliances-under-130-of-2026-4a7610.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/4a7610.jpg",
-      "published_at": "2026-12-30T20:17:16Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-6fae8133",
-      "title": "California Braces for Prolonged Winter Storm Conditions Through New Year",
-      "excerpt": "A powerful winter storm is currently impacting California with high winds, heavy precipitation, and dangerous coastal conditions as the state enters the new year.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/california-braces-for-prolonged-winter-storm-conditions-through-new-year-306ccb.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/306ccb.jpg",
-      "published_at": "2026-12-30T19:57:31Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-cb621506",
-      "title": "Toxic Arsenic Risks: What Pet Parents Need to Know About Water Safety",
-      "excerpt": "Recent research on long-term environmental contamination highlights the importance of water safety for pets. Learn how to protect your animals from hidden toxins.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/toxic-arsenic-risks-what-pet-parents-need-to-know-about-water-safety-baf454.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/baf454.jpg",
-      "published_at": "2026-12-30T18:22:46Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }

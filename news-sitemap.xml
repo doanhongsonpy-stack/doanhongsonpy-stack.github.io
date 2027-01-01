@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/cranston-animal-rescue-evacuates-pets-ahead-of-christmas-eve-storm-7217e8.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T10:17:35Z</news:publication_date>
+      <news:title>Cranston Animal Rescue Evacuates Pets Ahead of Christmas Eve Storm</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/united-kingdom-implements-landmark-ban-on-tobacco-sales-to-future-genera-4d8f37.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T10:17:10Z</news:publication_date>
+      <news:title>United Kingdom Implements Landmark Ban on Tobacco Sales to Future Generations</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/why-now-is-the-best-time-to-upgrade-your-home-audio-system-79bfe8.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T10:16:52Z</news:publication_date>
+      <news:title>Why Now Is the Best Time to Upgrade Your Home Audio System</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/wildlife-safety-lessons-from-global-youth-protecting-our-local-ecosystem-6a1e19.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T02:18:16Z</news:publication_date>
       <news:title>Protecting Local Habitats: Why Environmental Safeguards Matter for Pets</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/un-demands-urgent-action-following-surge-in-cuban-dissident-detentions-c0976b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T02:17:46Z</news:publication_date>
-      <news:title>UN Demands Urgent Action Following Surge in Cuban Dissident Detentions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/spring-cleaning-for-the-digital-age-managing-your-home-s-tech-clutter-dd6b71.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T02:17:16Z</news:publication_date>
-      <news:title>Spring Cleaning for the Digital Age: Managing Your Home's Tech Clutter</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/can-coconut-oil-help-your-dog-s-dry-skin-a-practical-guide-4cda83.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T00:20:27Z</news:publication_date>
-      <news:title>Can Coconut Oil Help Your Dog’s Dry Skin? A Practical Guide</news:title>
     </news:news>
   </url>
 </urlset>
