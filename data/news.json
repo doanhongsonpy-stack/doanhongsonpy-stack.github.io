@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2027-01-01T04:21:06Z",
-  "count": 371,
+  "generated_at": "2027-01-01T06:20:48Z",
+  "count": 374,
   "articles": [
+    {
+      "id": "rss-20dedc15",
+      "title": "Packaging Waste and Your Pet: Why Extended Producer Responsibility Matters",
+      "excerpt": "New global shifts in packaging accountability could change how we manage pet supplies. Here is what pet parents need to know about safety and waste reduction.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/packaging-waste-and-your-pet-why-extended-producer-responsibility-matter-9f5a78.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9f5a78.jpg",
+      "published_at": "2027-01-01T06:18:56Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-d1069a4e",
+      "title": "Global Sports Calendar 2027: Major Tournaments and Key International Events",
+      "excerpt": "The 2027 sporting calendar features a dense schedule of international competitions, including the FIFA Women’s World Cup and the Cricket World Cup.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/global-sports-calendar-2027-major-tournaments-and-key-international-even-d942ae.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/d942ae.jpg",
+      "published_at": "2027-01-01T06:18:26Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-2f8d960f",
+      "title": "The Pantry Efficiency Guide: Using High-Quality Ice Cream as a Custard Shortcut",
+      "excerpt": "Streamline your dessert preparation by leveraging the pre-emulsified chemistry of premium ice cream to create professional-grade custards and French toast bases.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-pantry-efficiency-guide-using-high-quality-ice-cream-as-a-custard-sh-af81e0.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/af81e0.jpg",
+      "published_at": "2027-01-01T06:16:55Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-5d27370c",
       "title": "Rooted in Safety: How Native Gardening Protects Your Backyard Ecosystem",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/maximize-your-pantry-space-and-budget-during-goldbelly-s-winter-sale-fe0d15.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/fe0d15.jpg",
       "published_at": "2026-12-30T16:18:27Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-08e74bf6",
-      "title": "Why Your Golden Retriever Greets You With a Toy and How to Manage High-Energy Welcomes",
-      "excerpt": "Discover the sweet science behind Archie the Golden Retriever's toy-carrying habit and learn practical tips for managing your dog's over-the-top homecoming excitement.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/why-your-golden-retriever-greets-you-with-a-toy-and-how-to-manage-high-e-44b4f3.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/44b4f3.jpg",
-      "published_at": "2026-12-30T16:17:54Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-b893f76c",
-      "title": "Sudan Accuses Ethiopia of Aiding Rebel Groups Amid Border Security Escalation",
-      "excerpt": "Sudan's foreign ministry reports the neutralization of an armed group on the Ethiopian border as diplomatic tensions rise over alleged territorial violations and rebel support.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/sudan-accuses-ethiopia-of-aiding-rebel-groups-amid-border-security-escal-79fbc6.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/79fbc6.jpg",
-      "published_at": "2026-12-30T16:17:28Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-8e140a3a",
-      "title": "7 Reliable Sources for Affordable, High-Quality Cast Iron Cookware",
-      "excerpt": "Upgrade your kitchen staples without overspending. Discover the best retailers for durable cast iron skillets, Dutch ovens, and griddles that last a lifetime.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/7-reliable-sources-for-affordable-high-quality-cast-iron-cookware-46538d.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/46538d.jpg",
-      "published_at": "2026-12-30T14:21:05Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
     }

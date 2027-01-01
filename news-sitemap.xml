@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/packaging-waste-and-your-pet-why-extended-producer-responsibility-matter-9f5a78.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T06:18:56Z</news:publication_date>
+      <news:title>Packaging Waste and Your Pet: Why Extended Producer Responsibility Matters</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/global-sports-calendar-2027-major-tournaments-and-key-international-even-d942ae.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T06:18:26Z</news:publication_date>
+      <news:title>Global Sports Calendar 2027: Major Tournaments and Key International Events</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/the-pantry-efficiency-guide-using-high-quality-ice-cream-as-a-custard-sh-af81e0.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T06:16:55Z</news:publication_date>
+      <news:title>The Pantry Efficiency Guide: Using High-Quality Ice Cream as a Custard Shortcut</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/rooted-in-safety-how-native-gardening-protects-your-backyard-ecosystem-77482f.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T22:18:02Z</news:publication_date>
       <news:title>Wildlife Conservation and Your Pet: Lessons from the 2026 Mongabay Newscast</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/sudan-submits-evidence-to-un-alleging-ethiopian-involvement-in-drone-att-da510a.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T22:17:36Z</news:publication_date>
-      <news:title>Sudan Submits Evidence to UN Alleging Ethiopian Involvement in Drone Attacks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/scaling-back-lessons-in-intentional-living-from-rural-homesteaders-d4a4ee.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T22:17:07Z</news:publication_date>
-      <news:title>Scaling Back: Lessons in Intentional Living from Rural Homesteaders</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/finding-joy-how-to-document-your-cat-s-daily-moments-at-home-8159dc.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T20:19:32Z</news:publication_date>
-      <news:title>Finding Joy: How to Document Your Cat’s Daily Moments at Home</news:title>
     </news:news>
   </url>
 </urlset>
