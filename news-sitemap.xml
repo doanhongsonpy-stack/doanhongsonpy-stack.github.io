@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/kitchen-wisdom-the-best-pro-tips-we-gathered-from-chefs-this-year-151c8b.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T00:17:43Z</news:publication_date>
+      <news:title>Kitchen Wisdom: The Best Pro Tips We Gathered From Chefs This Year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/mexican-gray-wolf-status-change-what-pet-owners-need-to-know-013062.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T00:17:12Z</news:publication_date>
+      <news:title>Mexican Gray Wolf Status Change: What Pet Owners Need to Know</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/millions-face-26-surge-in-energy-costs-as-new-price-cap-takes-effect-7bc017.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T00:16:45Z</news:publication_date>
+      <news:title>Millions Face 26% Surge in Energy Costs as New Price Cap Takes Effect</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/downsizing-your-household-practical-steps-for-a-more-manageable-home-22a40c.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T17:56:23Z</news:publication_date>
       <news:title>Protecting Your Pets as Southwest Cacti Face Unprecedented Die-Offs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/maximize-your-pantry-space-and-budget-during-goldbelly-s-winter-sale-fe0d15.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T16:18:27Z</news:publication_date>
-      <news:title>Maximize Your Pantry Space and Budget During Goldbelly’s Winter Sale</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/why-your-golden-retriever-greets-you-with-a-toy-and-how-to-manage-high-e-44b4f3.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T16:17:54Z</news:publication_date>
-      <news:title>Why Your Golden Retriever Greets You With a Toy and How to Manage High-Energy Welcomes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/sudan-accuses-ethiopia-of-aiding-rebel-groups-amid-border-security-escal-79fbc6.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T16:17:28Z</news:publication_date>
-      <news:title>Sudan Accuses Ethiopia of Aiding Rebel Groups Amid Border Security Escalation</news:title>
     </news:news>
   </url>
 </urlset>

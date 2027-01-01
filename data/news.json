@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2026-12-31T22:20:43Z",
-  "count": 362,
+  "generated_at": "2027-01-01T00:19:31Z",
+  "count": 365,
   "articles": [
+    {
+      "id": "rss-7f756d11",
+      "title": "Kitchen Wisdom: The Best Pro Tips We Gathered From Chefs This Year",
+      "excerpt": "We spent the year interviewing dozens of professional chefs to uncover the most practical, time-saving techniques for your home kitchen and pantry management.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/kitchen-wisdom-the-best-pro-tips-we-gathered-from-chefs-this-year-151c8b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/151c8b.jpg",
+      "published_at": "2027-01-01T00:17:43Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-20a45326",
+      "title": "Mexican Gray Wolf Status Change: What Pet Owners Need to Know",
+      "excerpt": "Recent federal reclassifications regarding the Mexican gray wolf impact wildlife management. Here is how pet owners living in range states should stay informed.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/mexican-gray-wolf-status-change-what-pet-owners-need-to-know-013062.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/013062.jpg",
+      "published_at": "2027-01-01T00:17:12Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-cf38c42d",
+      "title": "Millions Face 26% Surge in Energy Costs as New Price Cap Takes Effect",
+      "excerpt": "A significant rise in energy price caps has triggered a 26% increase in household bills, though government relief measures are set to reach 20 million homes.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/millions-face-26-surge-in-energy-costs-as-new-price-cap-takes-effect-7bc017.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/7bc017.jpg",
+      "published_at": "2027-01-01T00:16:45Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-5ee23e9e",
       "title": "Downsizing Your Household: Practical Steps for a More Manageable Home",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/florida-authorities-arrest-mother-after-infant-discovered-alone-in-locke-6fa0eb.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/6fa0eb.jpg",
       "published_at": "2026-12-30T08:17:12Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-9432dd87",
-      "title": "The 2026 Cookware Our Editors Actually Use Every Single Day",
-      "excerpt": "We tested dozens of pots and pans this year. These are the specific pieces that earned a permanent spot in our kitchens and survived our rigorous daily testing.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-2026-cookware-our-editors-actually-use-every-single-day-a9f2bc.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/a9f2bc.jpg",
-      "published_at": "2026-12-30T06:18:25Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-1cc98f12",
-      "title": "Preparing Your Pet for Extreme Weather: Lessons from Global Storm Patterns",
-      "excerpt": "As global weather patterns shift, pet parents must prioritize disaster readiness. Here is how to secure your home and animals against the rising threat of storms.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/preparing-your-pet-for-extreme-weather-lessons-from-global-storm-pattern-79fe85.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/79fe85.jpg",
-      "published_at": "2026-12-30T06:17:54Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-61f3c4e1",
-      "title": "California Braces for Series of Intense Storms as East Coast Recovers",
-      "excerpt": "California faces a multi-day deluge of rain and heavy mountain snow as the U.S. East Coast continues cleanup efforts following a recent nor'easter.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/california-braces-for-series-of-intense-storms-as-east-coast-recovers-c76753.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/c76753.jpg",
-      "published_at": "2026-12-30T06:16:54Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }
