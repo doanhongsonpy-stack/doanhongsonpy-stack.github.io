@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2027-01-01T16:19:11Z",
-  "count": 391,
+  "generated_at": "2027-01-01T18:22:42Z",
+  "count": 393,
   "articles": [
+    {
+      "id": "rss-334c7a56",
+      "title": "Severe Storm System Brings Flooding and Blizzard Conditions to California",
+      "excerpt": "A powerful New Year's storm system has triggered widespread flooding in Southern California while dumping feet of snow across the state's mountain ranges.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/severe-storm-system-brings-flooding-and-blizzard-conditions-to-californi-c7b39a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c7b39a.jpg",
+      "published_at": "2027-01-01T18:21:04Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-02c3c593",
+      "title": "10 Clever Organization Essentials to Simplify Your Daily Home Routine",
+      "excerpt": "Upgrade your home systems with these practical, high-utility tools designed to streamline pantry storage, pet care, and daily cleaning habits.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/10-clever-organization-essentials-to-simplify-your-daily-home-routine-6a346b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/6a346b.jpg",
+      "published_at": "2027-01-01T18:19:05Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-d5819933",
       "title": "Unlocking Your Dog’s Potential: 9 Surprising Ways Canines Learn",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-31T06:19:40Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-6a867492",
-      "title": "US Exits UNESCO Again Amid Stalled Financial Obligations Totaling $757 Million",
-      "excerpt": "The United States has formally withdrawn from UNESCO for a second time, leaving behind an unpaid debt of $757 million in membership dues.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/us-exits-unesco-again-amid-stalled-financial-obligations-totaling-757-mi-25dc1a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/25dc1a.jpg",
-      "published_at": "2026-12-31T06:18:42Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-a0bc3114",
-      "title": "Smart Pantry Strategies to Combat Rising Household Costs",
-      "excerpt": "Rising costs are hitting home budgets hard. Learn how to optimize your kitchen inventory and reduce waste to keep your household running smoothly and affordably.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-pantry-strategies-to-combat-rising-household-costs-d8990e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d8990e.jpg",
-      "published_at": "2026-12-31T04:17:18Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }
