@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2027-01-01T02:20:35Z",
-  "count": 368,
+  "generated_at": "2027-01-01T04:21:06Z",
+  "count": 371,
   "articles": [
+    {
+      "id": "rss-5d27370c",
+      "title": "Rooted in Safety: How Native Gardening Protects Your Backyard Ecosystem",
+      "excerpt": "Learn how choosing the right trees and plants can stabilize your soil and create a safer, erosion-free environment for your pets and home.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/rooted-in-safety-how-native-gardening-protects-your-backyard-ecosystem-77482f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/77482f.jpg",
+      "published_at": "2027-01-01T04:18:55Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-f947cb40",
+      "title": "Trump Invokes 1954 Communist Control Act to Restrict Ties with Cuba",
+      "excerpt": "The U.S. administration has initiated a review of the 1954 Communist Control Act, signaling a shift in policy regarding diplomatic and economic relations with Cuba.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/trump-invokes-1954-communist-control-act-to-restrict-ties-with-cuba-b636fd.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/b636fd.jpg",
+      "published_at": "2027-01-01T04:17:49Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-ccf19856",
+      "title": "Wildlife Trade Shifts: What U.S. Pet Owners Need to Know About Global Risks",
+      "excerpt": "A new study on commercial hunting in Laos highlights growing biodiversity risks that can impact global health and the safety of exotic pets in American homes.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/wildlife-trade-shifts-what-u-s-pet-owners-need-to-know-about-global-risk-a2d47b.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/a2d47b.jpg",
+      "published_at": "2027-01-01T03:03:51Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-24b33498",
       "title": "The Home Gym Weight Mystery: How to Calculate Your Equipment's Baseline",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-30T14:21:05Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-0064e313",
-      "title": "The Science of the Tap: Why Cats Crave Running Water and How to Help",
-      "excerpt": "A viral street cat's clever fountain trick highlights a deep-seated feline instinct for fresh, moving water that every indoor cat parent should understand.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-science-of-the-tap-why-cats-crave-running-water-and-how-to-help-de15e3.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/de15e3.jpg",
-      "published_at": "2026-12-30T14:18:37Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-5d0f2d22",
-      "title": "UK Labor Market Faces Structural Shift as AI Integration Accelerates by 2027",
-      "excerpt": "A new report identifies 2027 as a pivotal year for the British workforce, citing the convergence of inflation, rising operational costs, and rapid AI adoption.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/uk-labor-market-faces-structural-shift-as-ai-integration-accelerates-by-94572e.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/94572e.jpg",
-      "published_at": "2026-12-30T13:35:55Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-142f018e",
-      "title": "Ridgefield’s ROAR Animal Shelter Faces Critical Capacity Crisis",
-      "excerpt": "After rescuing over 200 animals in 2026, the Ridgefield-based ROAR shelter is calling for urgent community support through fostering and financial donations.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/ridgefield-s-roar-animal-shelter-faces-critical-capacity-crisis-f91785.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/f91785.jpg",
-      "published_at": "2026-12-30T09:09:36Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
