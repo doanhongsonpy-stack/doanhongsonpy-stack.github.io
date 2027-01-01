@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/from-four-birds-to-hundreds-lessons-from-the-mauritius-kestrel-recovery-c77092.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T14:18:39Z</news:publication_date>
+      <news:title>From Four Birds to Hundreds: Lessons from the Mauritius Kestrel Recovery</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/uk-labour-government-advances-employment-reforms-while-retaining-zero-ho-19549c.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T14:17:37Z</news:publication_date>
+      <news:title>UK Labour Government Advances Employment Reforms While Retaining Zero-Hours Contracts</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/maximizing-a-10-square-foot-kitchen-systems-for-small-space-efficiency-7b6c84.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T14:16:55Z</news:publication_date>
+      <news:title>Maximizing a 10-Square-Foot Kitchen: Systems for Small-Space Efficiency</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/community-fundraising-boosts-local-animal-rescue-and-wildlife-support-3e2f77.html</loc>
     <news:news>
       <news:publication>
@@ -229,6 +262,17 @@
       </news:publication>
       <news:publication_date>2027-01-01T00:16:45Z</news:publication_date>
       <news:title>Millions Face 26% Surge in Energy Costs as New Price Cap Takes Effect</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/legal-action-targets-animal-rescue-over-alleged-mass-graves-and-neglect-6695a3.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T22:28:48Z</news:publication_date>
+      <news:title>Legal Action Targets Animal Rescue Over Alleged Mass Graves and Neglect</news:title>
     </news:news>
   </url>
   <url>
@@ -504,50 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T08:17:38Z</news:publication_date>
       <news:title>Safety Alert: Point Reyes Farmstead Cheese Recalls Soft-Ripened Varieties</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/protecting-your-pets-from-contaminated-water-sources-lessons-from-the-se-8e3e04.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T08:17:23Z</news:publication_date>
-      <news:title>Protecting Your Pets from Contaminated Water Sources: Lessons from the Sekenani</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/severe-snowfall-and-avalanches-claim-25-lives-in-kashmir-region-89fc55.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T08:16:37Z</news:publication_date>
-      <news:title>Severe Snowfall and Avalanches Claim 25 Lives in Kashmir Region</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/from-corporate-strategy-to-soil-building-a-sustainable-home-ecosystem-791c3f.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T06:20:10Z</news:publication_date>
-      <news:title>From Corporate Strategy to Soil: Building a Sustainable Home Ecosystem</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/satellite-monitoring-gaps-why-your-pet-s-food-sourcing-matters-7c001e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T06:19:40Z</news:publication_date>
-      <news:title>Satellite Monitoring Gaps: Why Your Pet’s Food Sourcing Matters</news:title>
     </news:news>
   </url>
 </urlset>
