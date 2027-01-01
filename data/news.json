@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2027-01-01T10:18:20Z",
-  "count": 380,
+  "generated_at": "2027-01-01T12:18:43Z",
+  "count": 383,
   "articles": [
+    {
+      "id": "rss-58bcae3f",
+      "title": "Community Fundraising Boosts Local Animal Rescue and Wildlife Support",
+      "excerpt": "A recent collaboration between local businesses has raised vital funds for animal rescue efforts, highlighting the critical role of community support in pet safety.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/community-fundraising-boosts-local-animal-rescue-and-wildlife-support-3e2f77.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/3e2f77.jpg",
+      "published_at": "2027-01-01T12:17:54Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-740fa1b6",
+      "title": "Pope Leo XIV Denounces 'Worship of Power' in New Year Address for Global Peace",
+      "excerpt": "Pope Leo XIV opened the new year with a call for spiritual salvation, warning against the global obsession with technological progress and the pursuit of political dominance.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/pope-leo-xiv-denounces-worship-of-power-in-new-year-address-for-global-p-ba09fb.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/ba09fb.jpg",
+      "published_at": "2027-01-01T12:17:18Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-27cac0a6",
+      "title": "Global Economic Shifts: How Smart Kitchen Planning Protects Your Budget",
+      "excerpt": "As international trade reforms signal shifting market costs, learn how to audit your pantry and optimize appliance efficiency to keep your household budget resilient.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/global-economic-shifts-how-smart-kitchen-planning-protects-your-budget-2e8b99.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2e8b99.jpg",
+      "published_at": "2027-01-01T12:16:39Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
     {
       "id": "rss-587c1bc6",
       "title": "Cranston Animal Rescue Evacuates Pets Ahead of Christmas Eve Storm",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/sudan-submits-evidence-to-un-alleging-ethiopian-involvement-in-drone-att-da510a.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/da510a.jpg",
       "published_at": "2026-12-30T22:17:36Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-2181d6c5",
-      "title": "Scaling Back: Lessons in Intentional Living from Rural Homesteaders",
-      "excerpt": "A Mumbai couple's transition to a 3.5-acre rural homestead offers practical blueprints for U.S. households looking to simplify, reduce waste, and reconnect with nature.",
-      "category": "home",
-      "sub_category": "eco",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/scaling-back-lessons-in-intentional-living-from-rural-homesteaders-d4a4ee.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d4a4ee.jpg",
-      "published_at": "2026-12-30T22:17:07Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-ccdbbb77",
-      "title": "Finding Joy: How to Document Your Cat’s Daily Moments at Home",
-      "excerpt": "Transform your daily routine into a meaningful narrative by observing your cat's unique personality and habits. Here is how to capture the magic of your home.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/finding-joy-how-to-document-your-cat-s-daily-moments-at-home-8159dc.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/8159dc.jpg",
-      "published_at": "2026-12-30T20:19:32Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-3d3ba2cc",
-      "title": "Israel Appointed to UNICEF Executive Board Amid Ongoing Gaza Conflict",
-      "excerpt": "Israel has been appointed to the UNICEF Executive Board, a move drawing scrutiny due to the high number of child fatalities reported in the Gaza conflict.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/israel-appointed-to-unicef-executive-board-amid-ongoing-gaza-conflict-d3bdfb.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/d3bdfb.jpg",
-      "published_at": "2026-12-30T20:19:02Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }

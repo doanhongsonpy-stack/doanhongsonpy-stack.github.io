@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/community-fundraising-boosts-local-animal-rescue-and-wildlife-support-3e2f77.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T12:17:54Z</news:publication_date>
+      <news:title>Community Fundraising Boosts Local Animal Rescue and Wildlife Support</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/pope-leo-xiv-denounces-worship-of-power-in-new-year-address-for-global-p-ba09fb.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T12:17:18Z</news:publication_date>
+      <news:title>Pope Leo XIV Denounces 'Worship of Power' in New Year Address for Global Peace</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/global-economic-shifts-how-smart-kitchen-planning-protects-your-budget-2e8b99.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T12:16:39Z</news:publication_date>
+      <news:title>Global Economic Shifts: How Smart Kitchen Planning Protects Your Budget</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/cranston-animal-rescue-evacuates-pets-ahead-of-christmas-eve-storm-7217e8.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T06:19:40Z</news:publication_date>
       <news:title>Satellite Monitoring Gaps: Why Your Pet’s Food Sourcing Matters</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/us-exits-unesco-again-amid-stalled-financial-obligations-totaling-757-mi-25dc1a.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T06:18:42Z</news:publication_date>
-      <news:title>US Exits UNESCO Again Amid Stalled Financial Obligations Totaling $757 Million</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/smart-pantry-strategies-to-combat-rising-household-costs-d8990e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T04:17:18Z</news:publication_date>
-      <news:title>Smart Pantry Strategies to Combat Rising Household Costs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/protecting-local-habitats-why-environmental-safeguards-matter-for-pets-10fcfb.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T02:18:16Z</news:publication_date>
-      <news:title>Protecting Local Habitats: Why Environmental Safeguards Matter for Pets</news:title>
     </news:news>
   </url>
 </urlset>
