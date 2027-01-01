@@ -1,5 +1,22 @@
 [
   {
+    "article_id": "rss-66c2deca",
+    "slug": "managing-multi-dog-households-when-a-new-bed-becomes-a-playground",
+    "hash6": "4fc9f2",
+    "title": "Managing Multi-Dog Households: When a New Bed Becomes a Playground",
+    "category": "pet",
+    "suggested_queries": [
+      "doberman resting on dog bed",
+      "Managing Multi-Dog Households: When a New Bed Becomes a Playground"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2027-01-01T16:17:51Z",
+    "updated_at": "2027-01-01T16:18:38Z",
+    "image_local": "/assets/images/4fc9f2.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@annaspoljar?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Anna Spoljar</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
     "article_id": "evergreen-2027-01-01-seo-dog-005",
     "slug": "rescue-dog-apartment-crate-setup-a-guide-to-managing-separation-anxiety",
     "hash6": "80e61c",

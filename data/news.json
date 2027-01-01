@@ -1,9 +1,61 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2027-01-01T14:20:12Z",
-  "count": 387,
+  "generated_at": "2027-01-01T16:19:11Z",
+  "count": 391,
   "articles": [
+    {
+      "id": "rss-d5819933",
+      "title": "Unlocking Your Dog’s Potential: 9 Surprising Ways Canines Learn",
+      "excerpt": "Discover how your dog processes the world through observation and memory, and learn practical ways to sharpen their skills during everyday household routines.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/unlocking-your-dog-s-potential-9-surprising-ways-canines-learn-80aa84.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/80aa84.jpg",
+      "published_at": "2027-01-01T16:18:13Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
+    {
+      "id": "rss-26783d1c",
+      "title": "US Political Landscape Shifts as Lame-Duck Trump Faces Democratic Congress",
+      "excerpt": "The United States enters a complex governance phase in 2027 as a Republican presidency navigates a divided legislature ahead of the 2028 election cycle.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/us-political-landscape-shifts-as-lame-duck-trump-faces-democratic-congre-efb394.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/efb394.jpg",
+      "published_at": "2027-01-01T16:17:19Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-8b40d729",
+      "title": "The Sheet Pan System: Revitalizing Weeknight Chicken with Harissa and Cabbage",
+      "excerpt": "Break the cycle of repetitive poultry dinners with a methodical approach to sheet pan roasting that balances bold North African spices with family-friendly textures.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-sheet-pan-system-revitalizing-weeknight-chicken-with-harissa-and-cab-29a182.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/29a182.jpg",
+      "published_at": "2027-01-01T16:16:59Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-66c2deca",
+      "title": "Managing Multi-Dog Households: When a New Bed Becomes a Playground",
+      "excerpt": "A new orthopedic bed can help a Doberman manage anxiety, but only if her sibling stops the chaos. Learn how to protect your dog's peace in a multi-pet home.",
+      "category": "pet",
+      "sub_category": "dogs",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/managing-multi-dog-households-when-a-new-bed-becomes-a-playground-4fc9f2.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/4fc9f2.jpg",
+      "published_at": "2027-01-01T16:00:00Z",
+      "is_evergreen": false,
+      "persona": "Canine Care & Training Editor"
+    },
     {
       "id": "rss-e26951a5",
       "title": "From Four Birds to Hundreds: Lessons from the Mauritius Kestrel Recovery",
@@ -731,58 +783,6 @@
       "published_at": "2026-12-31T04:17:18Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-f012edc3",
-      "title": "Protecting Local Habitats: Why Environmental Safeguards Matter for Pets",
-      "excerpt": "A landmark court ruling in Indonesia highlights the importance of environmental protections. Here is how U.S. pet parents can advocate for local wildlife safety.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-local-habitats-why-environmental-safeguards-matter-for-pets-10fcfb.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/10fcfb.jpg",
-      "published_at": "2026-12-31T02:18:16Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-27720edc",
-      "title": "UN Demands Urgent Action Following Surge in Cuban Dissident Detentions",
-      "excerpt": "United Nations officials have issued an urgent call for the release of political detainees in Cuba amid reports of increased surveillance and arrests.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/un-demands-urgent-action-following-surge-in-cuban-dissident-detentions-c0976b.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/c0976b.jpg",
-      "published_at": "2026-12-31T02:17:46Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-5e7f2ed5",
-      "title": "Spring Cleaning for the Digital Age: Managing Your Home's Tech Clutter",
-      "excerpt": "Modern households are accumulating digital and physical debris at record speeds. Here is how to refresh your living space and manage your smart home systems.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/spring-cleaning-for-the-digital-age-managing-your-home-s-tech-clutter-dd6b71.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/dd6b71.jpg",
-      "published_at": "2026-12-31T02:17:16Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-adb6774a",
-      "title": "Can Coconut Oil Help Your Dog’s Dry Skin? A Practical Guide",
-      "excerpt": "Is coconut oil the right remedy for your pup's itchy patches? Learn how to safely apply it, when to skip it, and why your vet needs to be part of the plan.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/can-coconut-oil-help-your-dog-s-dry-skin-a-practical-guide-4cda83.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/4cda83.jpg",
-      "published_at": "2026-12-31T00:20:27Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
     }
   ]
 }
