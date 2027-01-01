@@ -1,5 +1,35 @@
 [
   {
+    "article_id": "evergreen-2027-01-01-seo-dog-005",
+    "slug": "rescue-dog-apartment-crate-setup-a-practical-guide-to-curbing-separation",
+    "hash6": "416480",
+    "title": "Rescue Dog Apartment Crate Setup: A Practical Guide to Curbing Separation Anxiety",
+    "category": "pet",
+    "suggested_queries": [
+      "dog relaxing inside cozy apartment living room",
+      "Rescue Dog Apartment Crate Setup: A Practical Guide to Curbing Separation Anxiety"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2027-01-01T08:18:45Z",
+    "updated_at": "2027-01-01T08:18:45Z"
+  },
+  {
+    "article_id": "rss-0dae08ca",
+    "slug": "wildlife-safety-alert-why-protecting-the-pangolin-matters-for-global-hea",
+    "hash6": "613481",
+    "title": "Wildlife Safety Alert: Why Protecting the Pangolin Matters for Global Health",
+    "category": "pet",
+    "suggested_queries": [
+      "pangolin in natural forest habitat",
+      "Wildlife Safety Alert: Why Protecting the Pangolin Matters for Global Health"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2027-01-01T08:17:52Z",
+    "updated_at": "2027-01-01T08:17:52Z"
+  },
+  {
     "article_id": "rss-3309ef1f",
     "slug": "tesla-unveils-humanoid-robot-prototypes-amid-rising-labor-market-anxiety",
     "hash6": "38a81d",
