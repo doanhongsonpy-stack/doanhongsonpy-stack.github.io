@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2027-01-01T00:19:31Z",
-  "count": 365,
+  "generated_at": "2027-01-01T02:20:35Z",
+  "count": 368,
   "articles": [
+    {
+      "id": "rss-24b33498",
+      "title": "The Home Gym Weight Mystery: How to Calculate Your Equipment's Baseline",
+      "excerpt": "Struggling to track your progress on Smith machines or leg presses? Learn how to determine the true starting weight of your home gym equipment.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-home-gym-weight-mystery-how-to-calculate-your-equipment-s-baseline-c4070f.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c4070f.jpg",
+      "published_at": "2027-01-01T02:18:40Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-6dcc0ecd",
+      "title": "Why a Bag of Cat Litter Is Your Best Winter Road Trip Companion",
+      "excerpt": "You don't need a feline passenger to benefit from keeping cat litter in your trunk this winter. Discover why this household staple is a vital tool for road safety.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/why-a-bag-of-cat-litter-is-your-best-winter-road-trip-companion-47db83.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/47db83.jpg",
+      "published_at": "2027-01-01T02:17:34Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-c54d7aca",
+      "title": "Trump Administration Implements 15 Percent Tariff on Copper Imports to United States",
+      "excerpt": "The White House announces a new 15 percent tariff on copper imports effective this Friday, with plans to double the rate to 30 percent by January 2028.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/trump-administration-implements-15-percent-tariff-on-copper-imports-to-u-53bad5.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/53bad5.jpg",
+      "published_at": "2027-01-01T02:17:05Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-7f756d11",
       "title": "Kitchen Wisdom: The Best Pro Tips We Gathered From Chefs This Year",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-30T09:09:36Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-65b54447",
-      "title": "The Dry January Kitchen: Organizing Your Home for a Low-Alcohol Lifestyle",
-      "excerpt": "Transform your kitchen and social habits this January with expert-backed strategies for managing temptation and curating a sophisticated non-alcoholic home bar.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/the-dry-january-kitchen-organizing-your-home-for-a-low-alcohol-lifestyle-3e3f8f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/3e3f8f.jpg",
-      "published_at": "2026-12-30T08:18:09Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-63affb37",
-      "title": "Pet Emergencies and Your Job: Navigating Workplace Rights for Dog Parents",
-      "excerpt": "When a veterinary crisis strikes during work hours, knowing your rights and how to communicate with your employer can protect both your dog and your career.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/pet-emergencies-and-your-job-navigating-workplace-rights-for-dog-parents-7f71b1.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/7f71b1.jpg",
-      "published_at": "2026-12-30T08:17:51Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-63987ba9",
-      "title": "Florida Authorities Arrest Mother After Infant Discovered Alone in Locked Vehicle",
-      "excerpt": "A Florida woman faces charges after a bystander alerted law enforcement to an infant left unattended in a parked car during a shopping trip, sparking local safety concerns.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/florida-authorities-arrest-mother-after-infant-discovered-alone-in-locke-6fa0eb.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/6fa0eb.jpg",
-      "published_at": "2026-12-30T08:17:12Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }

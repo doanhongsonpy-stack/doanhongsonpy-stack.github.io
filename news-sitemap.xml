@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/the-home-gym-weight-mystery-how-to-calculate-your-equipment-s-baseline-c4070f.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T02:18:40Z</news:publication_date>
+      <news:title>The Home Gym Weight Mystery: How to Calculate Your Equipment's Baseline</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/why-a-bag-of-cat-litter-is-your-best-winter-road-trip-companion-47db83.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T02:17:34Z</news:publication_date>
+      <news:title>Why a Bag of Cat Litter Is Your Best Winter Road Trip Companion</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/trump-administration-implements-15-percent-tariff-on-copper-imports-to-u-53bad5.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T02:17:05Z</news:publication_date>
+      <news:title>Trump Administration Implements 15 Percent Tariff on Copper Imports to United States</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/kitchen-wisdom-the-best-pro-tips-we-gathered-from-chefs-this-year-151c8b.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T19:57:31Z</news:publication_date>
       <news:title>California Braces for Prolonged Winter Storm Conditions Through New Year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/toxic-arsenic-risks-what-pet-parents-need-to-know-about-water-safety-baf454.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:22:46Z</news:publication_date>
-      <news:title>Toxic Arsenic Risks: What Pet Parents Need to Know About Water Safety</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/spain-s-king-felipe-vi-nominates-alberto-n-ez-feij-o-for-prime-minister-0e167e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:17:30Z</news:publication_date>
-      <news:title>Spain’s King Felipe VI Nominates Alberto Núñez Feijóo for Prime Minister Vote</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/protecting-your-pets-as-southwest-cacti-face-unprecedented-die-offs-aa6e14.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T17:56:23Z</news:publication_date>
-      <news:title>Protecting Your Pets as Southwest Cacti Face Unprecedented Die-Offs</news:title>
     </news:news>
   </url>
 </urlset>
