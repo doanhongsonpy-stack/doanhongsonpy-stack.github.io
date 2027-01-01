@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2027-01-01T20:22:07Z",
-  "count": 395,
+  "generated_at": "2027-01-01T22:22:30Z",
+  "count": 398,
   "articles": [
+    {
+      "id": "rss-b0eb8452",
+      "title": "The One-Pot Chicken Recipe That Finally Solves Your Pantry Clutter",
+      "excerpt": "Amy Poehler’s favorite weeknight dinner is a masterclass in efficiency, proving you don't need a dozen obscure ingredients to create a satisfying, reliable meal.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-one-pot-chicken-recipe-that-finally-solves-your-pantry-clutter-841a89.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/841a89.jpg",
+      "published_at": "2027-01-01T22:20:45Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-fc7d12b0",
+      "title": "Bringing Home a Kitten When You Are Not a Cat Person: A Survival Guide",
+      "excerpt": "Adding a rescue kitten to a household with a dog requires patience. Here is how to navigate the transition for both your new feline and your resident pet.",
+      "category": "pet",
+      "sub_category": "cats",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/bringing-home-a-kitten-when-you-are-not-a-cat-person-a-survival-guide-9cdabf.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/9cdabf.jpg",
+      "published_at": "2027-01-01T22:18:28Z",
+      "is_evergreen": false,
+      "persona": "Feline Behavior Editor"
+    },
+    {
+      "id": "rss-50fe0522",
+      "title": "Severe Winter Storm Triggers Ongoing Flood Alerts Across Southern California",
+      "excerpt": "A persistent multi-day winter storm continues to impact Southern California, prompting authorities to maintain flood alerts as heavy precipitation persists.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/severe-winter-storm-triggers-ongoing-flood-alerts-across-southern-califo-e81a0c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e81a0c.jpg",
+      "published_at": "2027-01-01T22:17:43Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-74ff81f0",
       "title": "Greener Living: Why Brazil’s Forest Recovery Matters for Your Cozy Home",
@@ -742,45 +781,6 @@
       "url": "https://cozyhomedispatch.com/articles/russia-and-ukraine-begin-two-day-new-year-ceasefire-amid-prisoner-swap-p-b7de50.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/b7de50.jpg",
       "published_at": "2026-12-31T10:16:49Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-141bdb7c",
-      "title": "Safety Alert: Point Reyes Farmstead Cheese Recalls Soft-Ripened Varieties",
-      "excerpt": "California-based Point Reyes Farmstead Cheese Company issues a voluntary recall of soft-ripened cheeses due to potential Listeria monocytogenes contamination.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/safety-alert-point-reyes-farmstead-cheese-recalls-soft-ripened-varieties-a6252b.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/a6252b.jpg",
-      "published_at": "2026-12-31T08:17:38Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-af510e33",
-      "title": "Protecting Your Pets from Contaminated Water Sources: Lessons from the Sekenani",
-      "excerpt": "Recent reports of river pollution highlight the critical need for pet owners to monitor local water quality and prevent exposure to hazardous runoff and waste.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-your-pets-from-contaminated-water-sources-lessons-from-the-se-8e3e04.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/8e3e04.jpg",
-      "published_at": "2026-12-31T08:17:23Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-9c83dba0",
-      "title": "Severe Snowfall and Avalanches Claim 25 Lives in Kashmir Region",
-      "excerpt": "At least 25 people, including four Indian army personnel, have died following the heaviest snowfall to hit the Kashmir region in decades, triggering lethal avalanches.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/severe-snowfall-and-avalanches-claim-25-lives-in-kashmir-region-89fc55.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/89fc55.jpg",
-      "published_at": "2026-12-31T08:16:37Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
     }

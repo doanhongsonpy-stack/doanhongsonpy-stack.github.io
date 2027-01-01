@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/the-one-pot-chicken-recipe-that-finally-solves-your-pantry-clutter-841a89.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T22:20:45Z</news:publication_date>
+      <news:title>The One-Pot Chicken Recipe That Finally Solves Your Pantry Clutter</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/bringing-home-a-kitten-when-you-are-not-a-cat-person-a-survival-guide-9cdabf.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T22:18:28Z</news:publication_date>
+      <news:title>Bringing Home a Kitten When You Are Not a Cat Person: A Survival Guide</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/severe-winter-storm-triggers-ongoing-flood-alerts-across-southern-califo-e81a0c.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T22:17:43Z</news:publication_date>
+      <news:title>Severe Winter Storm Triggers Ongoing Flood Alerts Across Southern California</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/greener-living-why-brazil-s-forest-recovery-matters-for-your-cozy-home-3dba42.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T16:16:51Z</news:publication_date>
       <news:title>MSF France President Criticizes Israel’s Appointment to UNICEF Executive Board</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/global-wildlife-conflict-trends-lessons-for-u-s-pet-owners-in-2026-1ee674.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T15:54:23Z</news:publication_date>
-      <news:title>Global Wildlife Conflict Trends: Lessons for U.S. Pet Owners in 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/upgrade-your-home-theater-for-less-the-jbl-bar-1300x-is-currently-half-p-ba6515.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T14:17:38Z</news:publication_date>
-      <news:title>Upgrade Your Home Theater for Less: The JBL Bar 1300X Is Currently Half Price</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/adopting-a-working-breed-lessons-from-hartwell-s-deputy-dog-8e651a.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T14:17:19Z</news:publication_date>
-      <news:title>Adopting a Working Breed: Lessons from Hartwell’s 'Deputy Dog'</news:title>
     </news:news>
   </url>
 </urlset>
