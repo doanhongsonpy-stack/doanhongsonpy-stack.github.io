@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/powerful-winter-storm-triggers-flash-flooding-and-mudslides-across-calif-3086ea.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T01:07:09Z</news:publication_date>
+      <news:title>Powerful Winter Storm Triggers Flash Flooding and Mudslides Across California</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/the-one-pot-chicken-recipe-that-finally-solves-your-pantry-clutter-841a89.html</loc>
     <news:news>
       <news:publication>
@@ -537,17 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T16:17:18Z</news:publication_date>
       <news:title>Deciphering the Shadow: Why Your Cat Follows Your Every Move</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/msf-france-president-criticizes-israel-s-appointment-to-unicef-executive-ba1866.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T16:16:51Z</news:publication_date>
-      <news:title>MSF France President Criticizes Israel’s Appointment to UNICEF Executive Board</news:title>
     </news:news>
   </url>
 </urlset>

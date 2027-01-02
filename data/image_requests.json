@@ -1,5 +1,67 @@
 [
   {
+    "article_id": "rss-be938dec",
+    "slug": "dozens-dead-and-missing-following-massive-avalanches-in-indian-himalayas",
+    "hash6": "57ef9c",
+    "title": "Dozens Dead and Missing Following Massive Avalanches in Indian Himalayas",
+    "category": "world",
+    "suggested_queries": [
+      "Himalayan mountain range landscape",
+      "Dozens Dead and Missing Following Massive Avalanches in Indian Himalayas"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2027-01-02T02:20:02Z",
+    "updated_at": "2027-01-02T02:20:02Z"
+  },
+  {
+    "article_id": "rss-45bd3fef",
+    "slug": "powerful-winter-storm-triggers-flash-flooding-and-mudslides-across-calif",
+    "hash6": "3086ea",
+    "title": "Powerful Winter Storm Triggers Flash Flooding and Mudslides Across California",
+    "category": "world",
+    "suggested_queries": [
+      "flooded urban street California",
+      "Powerful Winter Storm Triggers Flash Flooding and Mudslides Across California"
+    ],
+    "status": "fulfilled",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2027-01-02T02:18:55Z",
+    "updated_at": "2027-01-02T02:20:57Z",
+    "image_local": "/assets/images/3086ea.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@brianwangenheim?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Brian Wangenheim</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
+  },
+  {
+    "article_id": "rss-df9995dc",
+    "slug": "iran-launches-missile-barrage-against-israel-following-renewed-joint-str",
+    "hash6": "358f18",
+    "title": "Iran Launches Missile Barrage Against Israel Following Renewed Joint Strikes",
+    "category": "world",
+    "suggested_queries": [
+      "Middle East parliament building skyline",
+      "Iran Launches Missile Barrage Against Israel Following Renewed Joint Strikes"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2027-01-02T02:18:09Z",
+    "updated_at": "2027-01-02T02:18:09Z"
+  },
+  {
+    "article_id": "rss-9ae870ad",
+    "slug": "us-media-reports-suggest-israeli-attempt-to-target-iran-s-supreme-leader",
+    "hash6": "b519e2",
+    "title": "US Media Reports Suggest Israeli Attempt to Target Iran’s Supreme Leader",
+    "category": "world",
+    "suggested_queries": [
+      "Middle East government parliament building",
+      "US Media Reports Suggest Israeli Attempt to Target Iran’s Supreme Leader"
+    ],
+    "status": "pending",
+    "reason": "no_clean_stock_passed_vision_qc",
+    "created_at": "2027-01-02T02:17:30Z",
+    "updated_at": "2027-01-02T02:17:30Z"
+  },
+  {
     "article_id": "rss-44e80630",
     "slug": "missile-alerts-triggered-across-ukraine-following-expiration-of-ceasefir",
     "hash6": "d7ca91",

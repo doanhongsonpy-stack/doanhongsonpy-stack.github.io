@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2027-01-02T00:22:03Z",
-  "count": 398,
+  "generated_at": "2027-01-02T02:21:25Z",
+  "count": 399,
   "articles": [
+    {
+      "id": "rss-45bd3fef",
+      "title": "Powerful Winter Storm Triggers Flash Flooding and Mudslides Across California",
+      "excerpt": "A severe winter storm struck California on New Year's Day, causing widespread flash flooding in Los Angeles and dangerous mudslides throughout the region.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/powerful-winter-storm-triggers-flash-flooding-and-mudslides-across-calif-3086ea.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/3086ea.jpg",
+      "published_at": "2027-01-02T01:07:09Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-b0eb8452",
       "title": "The One-Pot Chicken Recipe That Finally Solves Your Pantry Clutter",
@@ -770,19 +783,6 @@
       "published_at": "2026-12-31T10:17:06Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-656201c9",
-      "title": "Russia and Ukraine Begin Two-Day New Year Ceasefire Amid Prisoner Swap Plans",
-      "excerpt": "Moscow and Kyiv have entered a 48-hour holiday truce to facilitate prisoner exchanges, marking the second of three planned seasonal pauses in active hostilities.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/russia-and-ukraine-begin-two-day-new-year-ceasefire-amid-prisoner-swap-p-b7de50.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/b7de50.jpg",
-      "published_at": "2026-12-31T10:16:49Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }
