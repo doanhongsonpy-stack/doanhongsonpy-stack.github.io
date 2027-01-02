@@ -1,9 +1,22 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2027-01-02T04:21:21Z",
-  "count": 401,
+  "generated_at": "2027-01-02T06:21:59Z",
+  "count": 402,
   "articles": [
+    {
+      "id": "rss-6f7d3211",
+      "title": "Trump Initiates Military Actions in Iran and Cuba Amid Congressional Transition",
+      "excerpt": "President Trump has authorized major military operations in Iran and Cuba, creating a volatile landscape as Democrats prepare to assume control of Congress.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/trump-initiates-military-actions-in-iran-and-cuba-amid-congressional-tra-f5ce54.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/f5ce54.jpg",
+      "published_at": "2027-01-02T06:19:16Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
     {
       "id": "rss-c8056ae5",
       "title": "The Best Physical Planners to Organize Your Household in 2027",
@@ -770,19 +783,6 @@
       "published_at": "2026-12-31T12:17:00Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-16cdc03a",
-      "title": "Turkish Mayor Defends Decision to Rename Street After Footballer Mohamed Salah",
-      "excerpt": "A Turkish municipal leader is standing by a controversial move to rename a prominent avenue after Egyptian striker Mohamed Salah following his impact on the local sports scene.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/turkish-mayor-defends-decision-to-rename-street-after-footballer-mohamed-ef4ccb.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ef4ccb.jpg",
-      "published_at": "2026-12-31T12:16:44Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }

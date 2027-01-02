@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/trump-initiates-military-actions-in-iran-and-cuba-amid-congressional-tra-f5ce54.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T06:19:16Z</news:publication_date>
+      <news:title>Trump Initiates Military Actions in Iran and Cuba Amid Congressional Transition</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/the-best-physical-planners-to-organize-your-household-in-2027-1534b7.html</loc>
     <news:news>
       <news:publication>
@@ -537,17 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T18:17:06Z</news:publication_date>
       <news:title>Global Celebrations Mark Arrival of 2027 as New Year Sweeps Across Time Zones</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/smart-home-reality-keeping-your-kitchen-and-pets-safe-in-the-ai-era-aaf012.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T17:31:03Z</news:publication_date>
-      <news:title>Smart Home Reality: Keeping Your Kitchen and Pets Safe in the AI Era</news:title>
     </news:news>
   </url>
 </urlset>
