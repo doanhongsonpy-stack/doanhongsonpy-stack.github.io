@@ -5,8 +5,28 @@
     <link>https://cozyhomedispatch.com/</link>
     <description>Practical U.S. reporting on dog &amp; cat safety, veterinary recalls, and clean household living.</description>
     <language>en-US</language>
-    <lastBuildDate>Sat, 02 Jan 2027 12:18:15 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:21:10 +0000</lastBuildDate>
     <atom:link href="https://cozyhomedispatch.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eco-Friendly Home Design: Lessons from the Hexham Sustainable Build</title>
+      <link>https://cozyhomedispatch.com/articles/eco-friendly-home-design-lessons-from-the-hexham-sustainable-build-477a99.html</link>
+      <guid isPermaLink="true">https://cozyhomedispatch.com/articles/eco-friendly-home-design-lessons-from-the-hexham-sustainable-build-477a99.html</guid>
+      <pubDate>Sat, 02 Jan 2027 14:17:13 +0000</pubDate>
+      <dc:creator>Smart Kitchen &amp; Living Editor</dc:creator>
+      <category>home</category>
+      <description>Discover how the latest sustainable construction techniques in Hexham provide a blueprint for creating a non-toxic, energy-efficient kitchen and living space.</description>
+      <media:content url="https://cozyhomedispatch.com/assets/images/477a99.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+    </item>
+    <item>
+      <title>From Extinction to Recovery: Lessons for Domestic Pet Safety and Conservation</title>
+      <link>https://cozyhomedispatch.com/articles/from-extinction-to-recovery-lessons-for-domestic-pet-safety-and-conserva-763ade.html</link>
+      <guid isPermaLink="true">https://cozyhomedispatch.com/articles/from-extinction-to-recovery-lessons-for-domestic-pet-safety-and-conserva-763ade.html</guid>
+      <pubDate>Sat, 02 Jan 2027 14:16:51 +0000</pubDate>
+      <dc:creator>Pet Safety &amp; Recall Desk</dc:creator>
+      <category>pet</category>
+      <description>The Arabian Oryx's return from the brink of extinction offers a vital blueprint for wildlife preservation and proactive household safety for pet owners.</description>
+      <media:content url="https://cozyhomedispatch.com/assets/images/763ade.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
+    </item>
     <item>
       <title>Global Powers Call for Restraint Following Renewed Military Strikes on Iran</title>
       <link>https://cozyhomedispatch.com/articles/global-powers-call-for-restraint-following-renewed-military-strikes-on-i-cde229.html</link>
@@ -286,26 +306,6 @@
       <category>home</category>
       <description>Transform a chaotic kitchen corner into a functional culinary hub by prioritizing vertical storage, uniform organization, and smart workflow logistics.</description>
       <media:content url="https://cozyhomedispatch.com/assets/images/7b6c84.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-    </item>
-    <item>
-      <title>Community Fundraising Boosts Local Animal Rescue and Wildlife Support</title>
-      <link>https://cozyhomedispatch.com/articles/community-fundraising-boosts-local-animal-rescue-and-wildlife-support-3e2f77.html</link>
-      <guid isPermaLink="true">https://cozyhomedispatch.com/articles/community-fundraising-boosts-local-animal-rescue-and-wildlife-support-3e2f77.html</guid>
-      <pubDate>Fri, 01 Jan 2027 12:17:54 +0000</pubDate>
-      <dc:creator>Pet Safety &amp; Recall Desk</dc:creator>
-      <category>pet</category>
-      <description>A recent collaboration between local businesses has raised vital funds for animal rescue efforts, highlighting the critical role of community support in pet safety.</description>
-      <media:content url="https://cozyhomedispatch.com/assets/images/3e2f77.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
-    </item>
-    <item>
-      <title>Pope Leo XIV Denounces 'Worship of Power' in New Year Address for Global Peace</title>
-      <link>https://cozyhomedispatch.com/articles/pope-leo-xiv-denounces-worship-of-power-in-new-year-address-for-global-p-ba09fb.html</link>
-      <guid isPermaLink="true">https://cozyhomedispatch.com/articles/pope-leo-xiv-denounces-worship-of-power-in-new-year-address-for-global-p-ba09fb.html</guid>
-      <pubDate>Fri, 01 Jan 2027 12:17:18 +0000</pubDate>
-      <dc:creator>World &amp; Breaking News Desk</dc:creator>
-      <category>world</category>
-      <description>Pope Leo XIV opened the new year with a call for spiritual salvation, warning against the global obsession with technological progress and the pursuit of political dominance.</description>
-      <media:content url="https://cozyhomedispatch.com/assets/images/ba09fb.jpg" medium="image" type="image/jpeg" width="1200" height="675" />
     </item>
   </channel>
 </rss>

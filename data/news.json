@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2027-01-02T12:18:15Z",
-  "count": 413,
+  "generated_at": "2027-01-02T14:21:10Z",
+  "count": 415,
   "articles": [
+    {
+      "id": "rss-3d1f5bb3",
+      "title": "Eco-Friendly Home Design: Lessons from the Hexham Sustainable Build",
+      "excerpt": "Discover how the latest sustainable construction techniques in Hexham provide a blueprint for creating a non-toxic, energy-efficient kitchen and living space.",
+      "category": "home",
+      "sub_category": "eco",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/eco-friendly-home-design-lessons-from-the-hexham-sustainable-build-477a99.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/477a99.jpg",
+      "published_at": "2027-01-02T14:17:13Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-33e4921d",
+      "title": "From Extinction to Recovery: Lessons for Domestic Pet Safety and Conservation",
+      "excerpt": "The Arabian Oryx's return from the brink of extinction offers a vital blueprint for wildlife preservation and proactive household safety for pet owners.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/from-extinction-to-recovery-lessons-for-domestic-pet-safety-and-conserva-763ade.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/763ade.jpg",
+      "published_at": "2027-01-02T14:16:51Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-fe8b98d6",
       "title": "Global Powers Call for Restraint Following Renewed Military Strikes on Iran",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-31T18:19:37Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-9da3c2c0",
-      "title": "Celebrating Recovery: How to Safely Introduce Treats After Kennel Cough",
-      "excerpt": "After two weeks of recovery, Merry the foster dog finally enjoyed her first pup cup. Here is how to safely transition your dog back to treats after illness.",
-      "category": "pet",
-      "sub_category": "dogs",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/celebrating-recovery-how-to-safely-introduce-treats-after-kennel-cough-5e62c6.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/5e62c6.jpg",
-      "published_at": "2026-12-31T18:18:04Z",
-      "is_evergreen": false,
-      "persona": "Canine Care & Training Editor"
-    },
-    {
-      "id": "rss-80051bdf",
-      "title": "Global Celebrations Mark Arrival of 2027 as New Year Sweeps Across Time Zones",
-      "excerpt": "Nations across the globe have officially welcomed 2027, with public festivities ranging from fireworks displays in Sydney to traditional ceremonies in Kiribati.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/global-celebrations-mark-arrival-of-2027-as-new-year-sweeps-across-time-e32e49.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e32e49.jpg",
-      "published_at": "2026-12-31T18:17:06Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
     }
   ]
 }

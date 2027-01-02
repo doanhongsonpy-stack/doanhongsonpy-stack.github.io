@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/eco-friendly-home-design-lessons-from-the-hexham-sustainable-build-477a99.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T14:17:13Z</news:publication_date>
+      <news:title>Eco-Friendly Home Design: Lessons from the Hexham Sustainable Build</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/from-extinction-to-recovery-lessons-for-domestic-pet-safety-and-conserva-763ade.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T14:16:51Z</news:publication_date>
+      <news:title>From Extinction to Recovery: Lessons for Domestic Pet Safety and Conservation</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/global-powers-call-for-restraint-following-renewed-military-strikes-on-i-cde229.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2027-01-01T00:17:12Z</news:publication_date>
       <news:title>Mexican Gray Wolf Status Change: What Pet Owners Need to Know</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/millions-face-26-surge-in-energy-costs-as-new-price-cap-takes-effect-7bc017.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T00:16:45Z</news:publication_date>
-      <news:title>Millions Face 26% Surge in Energy Costs as New Price Cap Takes Effect</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/legal-action-targets-animal-rescue-over-alleged-mass-graves-and-neglect-6695a3.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T22:28:48Z</news:publication_date>
-      <news:title>Legal Action Targets Animal Rescue Over Alleged Mass Graves and Neglect</news:title>
     </news:news>
   </url>
 </urlset>
