@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2027-01-02T08:20:31Z",
-  "count": 406,
+  "generated_at": "2027-01-02T10:18:12Z",
+  "count": 409,
   "articles": [
+    {
+      "id": "rss-87bffd1b",
+      "title": "Tensions Escalate as U.S. and Israel Resume Strikes Against Iranian Targets",
+      "excerpt": "Washington and Jerusalem intensify military operations against Iran as Tehran warns of unprecedented retaliation and U.S. leadership signals a prolonged campaign.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/tensions-escalate-as-u-s-and-israel-resume-strikes-against-iranian-targe-068117.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/068117.jpg",
+      "published_at": "2027-01-02T10:17:29Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-e43b1042",
+      "title": "Smart Pantry Systems: Professional Methods to Extend Food Longevity",
+      "excerpt": "Master the science of food preservation with these methodical kitchen hacks designed to reduce waste and keep your household staples fresh for weeks longer.",
+      "category": "home",
+      "sub_category": "kitchen",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/smart-pantry-systems-professional-methods-to-extend-food-longevity-fdf694.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/fdf694.jpg",
+      "published_at": "2027-01-02T10:17:11Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-58a5f447",
+      "title": "Safe Transitions: Preparing Your Home for Senior Rescue Cats",
+      "excerpt": "Welcoming senior pairs like Bebe and Tabby requires specific safety protocols. Learn how to audit your home for hazards and ensure a smooth rescue transition.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/safe-transitions-preparing-your-home-for-senior-rescue-cats-22c9fb.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/22c9fb.jpg",
+      "published_at": "2027-01-02T10:16:55Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-9d97ac46",
       "title": "Iranian Official Saeed Jalili Confirmed Dead Following Targeted Strikes",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-31T16:17:18Z",
       "is_evergreen": false,
       "persona": "Feline Behavior Editor"
-    },
-    {
-      "id": "rss-69bd1300",
-      "title": "MSF France President Criticizes Israel’s Appointment to UNICEF Executive Board",
-      "excerpt": "Isabelle Defourny of Médecins Sans Frontières France labels Israel's upcoming term on the UNICEF board as a contradiction of the United Nations' humanitarian mission.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/msf-france-president-criticizes-israel-s-appointment-to-unicef-executive-ba1866.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ba1866.jpg",
-      "published_at": "2026-12-31T16:16:51Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-d5ad5a0d",
-      "title": "Global Wildlife Conflict Trends: Lessons for U.S. Pet Owners in 2026",
-      "excerpt": "As international efforts to manage human-wildlife conflict face scaling hurdles, American households must prioritize proactive perimeter safety and pet protection strategies.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/global-wildlife-conflict-trends-lessons-for-u-s-pet-owners-in-2026-1ee674.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/1ee674.jpg",
-      "published_at": "2026-12-31T15:54:23Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-7170a807",
-      "title": "Upgrade Your Home Theater for Less: The JBL Bar 1300X Is Currently Half Price",
-      "excerpt": "Save $850 on a factory-reconditioned JBL Bar 1300X and transform your living room into a cinematic experience without the premium price tag.",
-      "category": "home",
-      "sub_category": "home-cleaning",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/upgrade-your-home-theater-for-less-the-jbl-bar-1300x-is-currently-half-p-ba6515.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/ba6515.jpg",
-      "published_at": "2026-12-31T14:17:38Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
     }
   ]
 }
