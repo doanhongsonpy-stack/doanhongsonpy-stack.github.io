@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2027-01-02T06:21:59Z",
-  "count": 402,
+  "generated_at": "2027-01-02T08:20:31Z",
+  "count": 406,
   "articles": [
+    {
+      "id": "rss-9d97ac46",
+      "title": "Iranian Official Saeed Jalili Confirmed Dead Following Targeted Strikes",
+      "excerpt": "Senior Iranian official Saeed Jalili, a prominent figure in conservative politics, has been confirmed dead following recent strikes, marking a shift in the regional landscape.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/iranian-official-saeed-jalili-confirmed-dead-following-targeted-strikes-f0ccf1.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/f0ccf1.jpg",
+      "published_at": "2027-01-02T08:17:21Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-2776f541",
+      "title": "Maximizing a 650-Square-Foot Cabin: Small Space Lessons from Colorado",
+      "excerpt": "Discover how a family of three balances vintage style and pet-friendly organization in a compact mountain home without sacrificing comfort or cleanliness.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/maximizing-a-650-square-foot-cabin-small-space-lessons-from-colorado-7e1f63.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/7e1f63.jpg",
+      "published_at": "2027-01-02T08:17:01Z",
+      "is_evergreen": false,
+      "persona": "Clean & Cozy Home Desk"
+    },
+    {
+      "id": "rss-d158d5dd",
+      "title": "Mountain Gorilla Population Hits Milestone: Lessons in Wildlife Conservation",
+      "excerpt": "New data reveals mountain gorilla numbers have surpassed 1,000, offering a rare success story in conservation that provides a blueprint for protecting vulnerable species.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/mountain-gorilla-population-hits-milestone-lessons-in-wildlife-conservat-e6bf03.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/e6bf03.jpg",
+      "published_at": "2027-01-02T08:16:41Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-6f7d3211",
       "title": "Trump Initiates Military Actions in Iran and Cuba Amid Congressional Transition",
@@ -40,6 +79,19 @@
       "url": "https://cozyhomedispatch.com/articles/red-wolf-conservation-why-north-carolina-pet-owners-must-stay-alert-389434.html",
       "image_url": "https://cozyhomedispatch.com/assets/images/389434.jpg",
       "published_at": "2027-01-02T04:16:46Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
+    {
+      "id": "rss-94a504ba",
+      "title": "Animated Endangered Species: What Your Favorite Characters Teach Us About Real Wildlife",
+      "excerpt": "From beloved animated films to real-world conservation, learn how to support the endangered species that inspired your favorite on-screen characters.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/animated-endangered-species-what-your-favorite-characters-teach-us-about-c4d5c6.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/c4d5c6.jpg",
+      "published_at": "2027-01-02T01:32:48Z",
       "is_evergreen": false,
       "persona": "Pet Safety & Recall Desk"
     },
@@ -731,58 +783,6 @@
       "published_at": "2026-12-31T14:17:38Z",
       "is_evergreen": false,
       "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-6b07c7fc",
-      "title": "Adopting a Working Breed: Lessons from Hartwell’s 'Deputy Dog'",
-      "excerpt": "When a local animal rescue highlights a high-drive 'Deputy Dog,' it serves as a vital reminder for households to prepare for the unique safety needs of working breeds.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/adopting-a-working-breed-lessons-from-hartwell-s-deputy-dog-8e651a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/8e651a.jpg",
-      "published_at": "2026-12-31T14:17:19Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
-    },
-    {
-      "id": "rss-8dd6e856",
-      "title": "Iran Issues Combat Warning as Trump Evaluates Potential Military Strikes",
-      "excerpt": "Global tensions escalate as Iran declares military readiness following reports that U.S. President Donald Trump discussed resuming major combat operations during high-level meetings.",
-      "category": "world",
-      "sub_category": "world-news",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/iran-issues-combat-warning-as-trump-evaluates-potential-military-strikes-55c3ac.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/55c3ac.jpg",
-      "published_at": "2026-12-31T14:17:03Z",
-      "is_evergreen": false,
-      "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-58c5ee31",
-      "title": "5 Outdated Kitchen Habits to Retire for a More Efficient Home",
-      "excerpt": "Streamline your pantry and countertops by swapping cluttered organizers and harsh chemicals for these professional-grade, sustainable kitchen systems.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/5-outdated-kitchen-habits-to-retire-for-a-more-efficient-home-eb9ee8.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/eb9ee8.jpg",
-      "published_at": "2026-12-31T12:17:13Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-9a2e1e99",
-      "title": "Protecting Migratory Wildlife: How Climate Shifts Impact Your Backyard Ecosystem",
-      "excerpt": "Recent shifts in monarch butterfly migration patterns highlight the urgent need for U.S. homeowners to create resilient habitats for traveling wildlife.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-migratory-wildlife-how-climate-shifts-impact-your-backyard-ec-8be275.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/8be275.jpg",
-      "published_at": "2026-12-31T12:17:00Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }

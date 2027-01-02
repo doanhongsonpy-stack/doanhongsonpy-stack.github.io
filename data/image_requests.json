@@ -9,10 +9,12 @@
       "wildlife conservation forest nature",
       "Animated Endangered Species: What Your Favorite Characters Teach Us About Real Wildlife"
     ],
-    "status": "pending",
+    "status": "fulfilled",
     "reason": "no_clean_stock_passed_vision_qc",
     "created_at": "2027-01-02T06:20:05Z",
-    "updated_at": "2027-01-02T06:20:05Z"
+    "updated_at": "2027-01-02T08:17:41Z",
+    "image_local": "/assets/images/c4d5c6.jpg",
+    "media_credit_html": "Photo by <a href=\"https://unsplash.com/@parkerphotography?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Anthony Parker</a> on <a href=\"https://unsplash.com/?utm_source=cozy_home_dispatch&utm_medium=referral\" target=\"_blank\" rel=\"noopener noreferrer\">Unsplash</a>"
   },
   {
     "article_id": "rss-da8364a0",
