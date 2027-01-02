@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/the-best-physical-planners-to-organize-your-household-in-2027-1534b7.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T04:17:19Z</news:publication_date>
+      <news:title>The Best Physical Planners to Organize Your Household in 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/red-wolf-conservation-why-north-carolina-pet-owners-must-stay-alert-389434.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T04:16:46Z</news:publication_date>
+      <news:title>Red Wolf Conservation: Why North Carolina Pet Owners Must Stay Alert</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/powerful-winter-storm-triggers-flash-flooding-and-mudslides-across-calif-3086ea.html</loc>
     <news:news>
       <news:publication>
@@ -526,28 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T17:31:03Z</news:publication_date>
       <news:title>Smart Home Reality: Keeping Your Kitchen and Pets Safe in the AI Era</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/the-essential-guide-to-cleaning-and-preserving-your-wooden-spoons-31f51f.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T16:17:35Z</news:publication_date>
-      <news:title>The Essential Guide to Cleaning and Preserving Your Wooden Spoons</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/deciphering-the-shadow-why-your-cat-follows-your-every-move-fbe8e6.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T16:17:18Z</news:publication_date>
-      <news:title>Deciphering the Shadow: Why Your Cat Follows Your Every Move</news:title>
     </news:news>
   </url>
 </urlset>

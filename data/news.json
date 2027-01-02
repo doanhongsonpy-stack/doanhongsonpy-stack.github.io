@@ -1,9 +1,35 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2027-01-02T02:21:25Z",
-  "count": 399,
+  "generated_at": "2027-01-02T04:21:21Z",
+  "count": 401,
   "articles": [
+    {
+      "id": "rss-c8056ae5",
+      "title": "The Best Physical Planners to Organize Your Household in 2027",
+      "excerpt": "Ditch the digital clutter and reclaim your schedule. We tested the top physical planners to help you manage home maintenance, pet care, and daily life.",
+      "category": "home",
+      "sub_category": "home-cleaning",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/the-best-physical-planners-to-organize-your-household-in-2027-1534b7.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/1534b7.jpg",
+      "published_at": "2027-01-02T04:17:19Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-9e61a3a2",
+      "title": "Red Wolf Conservation: Why North Carolina Pet Owners Must Stay Alert",
+      "excerpt": "With fewer than 30 red wolves remaining in the wild, local pet owners in North Carolina play a critical role in protecting this endangered species.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/red-wolf-conservation-why-north-carolina-pet-owners-must-stay-alert-389434.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/389434.jpg",
+      "published_at": "2027-01-02T04:16:46Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-45bd3fef",
       "title": "Powerful Winter Storm Triggers Flash Flooding and Mudslides Across California",
@@ -757,32 +783,6 @@
       "published_at": "2026-12-31T12:16:44Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-271ec166",
-      "title": "Smart Household Budgeting: Managing High Living Costs with Pets in 2027",
-      "excerpt": "Rising costs are hitting New Hampshire and beyond. Learn how to maintain a clean, pet-friendly home while cutting expenses without sacrificing quality of life.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-household-budgeting-managing-high-living-costs-with-pets-in-2027-486fb1.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/486fb1.jpg",
-      "published_at": "2026-12-31T10:17:22Z",
-      "is_evergreen": false,
-      "persona": "Clean & Cozy Home Desk"
-    },
-    {
-      "id": "rss-da4bb550",
-      "title": "Protecting Backyard Wildlife and Pets During Large-Scale Industrial Shifts",
-      "excerpt": "As international industrial projects like the Dangote refinery impact global ecosystems, U.S. pet owners must learn to safeguard local wildlife and domestic animals.",
-      "category": "pet",
-      "sub_category": "wildlife",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/protecting-backyard-wildlife-and-pets-during-large-scale-industrial-shif-e4240a.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/e4240a.jpg",
-      "published_at": "2026-12-31T10:17:06Z",
-      "is_evergreen": false,
-      "persona": "Pet Safety & Recall Desk"
     }
   ]
 }
