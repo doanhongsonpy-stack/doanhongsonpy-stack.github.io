@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cozyhomedispatch.com/articles/global-powers-call-for-restraint-following-renewed-military-strikes-on-i-cde229.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:17:30Z</news:publication_date>
+      <news:title>Global Powers Call for Restraint Following Renewed Military Strikes on Iran</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/smart-pantry-systems-to-combat-rising-grocery-and-household-costs-2b3e7c.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:16:49Z</news:publication_date>
+      <news:title>Smart Pantry Systems to Combat Rising Grocery and Household Costs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cozyhomedispatch.com/articles/new-insect-discoveries-and-protecting-your-pets-from-emerging-backyard-r-6eac1a.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cozy Home Dispatch</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:16:30Z</news:publication_date>
+      <news:title>New Insect Discoveries and Protecting Your Pets from Emerging Backyard Risks</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cozyhomedispatch.com/articles/tensions-escalate-as-u-s-and-israel-resume-strikes-against-iranian-targe-068117.html</loc>
     <news:news>
       <news:publication>
@@ -515,39 +548,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T22:28:48Z</news:publication_date>
       <news:title>Legal Action Targets Animal Rescue Over Alleged Mass Graves and Neglect</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/downsizing-your-household-practical-steps-for-a-more-manageable-home-22a40c.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T22:19:15Z</news:publication_date>
-      <news:title>Downsizing Your Household: Practical Steps for a More Manageable Home</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/keeping-your-dog-safe-during-global-crises-and-supply-chain-shifts-ec1eaa.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T22:18:48Z</news:publication_date>
-      <news:title>Keeping Your Dog Safe During Global Crises and Supply Chain Shifts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cozyhomedispatch.com/articles/brazilian-president-lula-excludes-marina-silva-from-new-cabinet-appointm-5f639e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Cozy Home Dispatch</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T22:18:24Z</news:publication_date>
-      <news:title>Brazilian President Lula Excludes Marina Silva From New Cabinet Appointments</news:title>
     </news:news>
   </url>
 </urlset>

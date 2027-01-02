@@ -1,9 +1,48 @@
 {
   "brand": "Cozy Home Dispatch",
   "site_url": "https://cozyhomedispatch.com",
-  "generated_at": "2027-01-02T10:18:12Z",
-  "count": 409,
+  "generated_at": "2027-01-02T12:18:15Z",
+  "count": 413,
   "articles": [
+    {
+      "id": "rss-fe8b98d6",
+      "title": "Global Powers Call for Restraint Following Renewed Military Strikes on Iran",
+      "excerpt": "International leaders urge immediate de-escalation as a new cycle of US-Israeli military actions and Iranian responses raises concerns over a broader regional conflict.",
+      "category": "world",
+      "sub_category": "world-news",
+      "tier": "core",
+      "url": "https://cozyhomedispatch.com/articles/global-powers-call-for-restraint-following-renewed-military-strikes-on-i-cde229.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/cde229.jpg",
+      "published_at": "2027-01-02T12:17:30Z",
+      "is_evergreen": false,
+      "persona": "World & Breaking News Desk"
+    },
+    {
+      "id": "rss-950f7e3a",
+      "title": "Smart Pantry Systems to Combat Rising Grocery and Household Costs",
+      "excerpt": "Learn how to optimize your kitchen inventory and extend ingredient shelf life to protect your household budget during the current cost-of-living crisis.",
+      "category": "home",
+      "sub_category": "lifestyle",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/smart-pantry-systems-to-combat-rising-grocery-and-household-costs-2b3e7c.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/2b3e7c.jpg",
+      "published_at": "2027-01-02T12:16:49Z",
+      "is_evergreen": false,
+      "persona": "Smart Kitchen & Living Editor"
+    },
+    {
+      "id": "rss-455374d7",
+      "title": "New Insect Discoveries and Protecting Your Pets from Emerging Backyard Risks",
+      "excerpt": "As scientists identify thousands of new tropical insect species, U.S. pet owners must stay vigilant against local pests and potential invasive health threats in their own yards.",
+      "category": "pet",
+      "sub_category": "wildlife",
+      "tier": "extended",
+      "url": "https://cozyhomedispatch.com/articles/new-insect-discoveries-and-protecting-your-pets-from-emerging-backyard-r-6eac1a.html",
+      "image_url": "https://cozyhomedispatch.com/assets/images/6eac1a.jpg",
+      "published_at": "2027-01-02T12:16:30Z",
+      "is_evergreen": false,
+      "persona": "Pet Safety & Recall Desk"
+    },
     {
       "id": "rss-87bffd1b",
       "title": "Tensions Escalate as U.S. and Israel Resume Strikes Against Iranian Targets",
@@ -744,45 +783,6 @@
       "published_at": "2026-12-31T18:17:06Z",
       "is_evergreen": false,
       "persona": "World & Breaking News Desk"
-    },
-    {
-      "id": "rss-fb8517f9",
-      "title": "Smart Home Reality: Keeping Your Kitchen and Pets Safe in the AI Era",
-      "excerpt": "As AI integrates into our everyday appliances, here is how to maintain control over your kitchen systems and keep your pets safe from automated mishaps.",
-      "category": "home",
-      "sub_category": "lifestyle",
-      "tier": "extended",
-      "url": "https://cozyhomedispatch.com/articles/smart-home-reality-keeping-your-kitchen-and-pets-safe-in-the-ai-era-aaf012.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/aaf012.jpg",
-      "published_at": "2026-12-31T17:31:03Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-2bae14b3",
-      "title": "The Essential Guide to Cleaning and Preserving Your Wooden Spoons",
-      "excerpt": "Learn the professional method for cleaning wooden kitchen tools to prevent cracking, odors, and warping while maintaining a beautiful natural finish for years.",
-      "category": "home",
-      "sub_category": "kitchen",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/the-essential-guide-to-cleaning-and-preserving-your-wooden-spoons-31f51f.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/31f51f.jpg",
-      "published_at": "2026-12-31T16:17:35Z",
-      "is_evergreen": false,
-      "persona": "Smart Kitchen & Living Editor"
-    },
-    {
-      "id": "rss-d2f93dea",
-      "title": "Deciphering the Shadow: Why Your Cat Follows Your Every Move",
-      "excerpt": "When a playful game of hide-and-seek reveals a clingy companion, it is time to look closer at the science of feline attachment and indoor enrichment strategies.",
-      "category": "pet",
-      "sub_category": "cats",
-      "tier": "core",
-      "url": "https://cozyhomedispatch.com/articles/deciphering-the-shadow-why-your-cat-follows-your-every-move-fbe8e6.html",
-      "image_url": "https://cozyhomedispatch.com/assets/images/fbe8e6.jpg",
-      "published_at": "2026-12-31T16:17:18Z",
-      "is_evergreen": false,
-      "persona": "Feline Behavior Editor"
     }
   ]
 }
